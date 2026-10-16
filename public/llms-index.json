@@ -1,0 +1,2732 @@
+{
+  "site": {
+    "name": "Loja de Móveis Marília",
+    "url": "https://www.lojademoveismarilia.com.br",
+    "description": "Móveis indicados por um montador de Móveis profissional. Compare ofertas de sofás, guarda-roupas, cozinhas e racks do Mercado Livre e da Shopee, verificando medidas, materiais, avaliações, frete e condições antes de comprar.",
+    "lastUpdated": "2026-10-16T17:44:00.938Z"
+  },
+  "categories": [
+    {
+      "slug": "paineis",
+      "label": "Painéis e Racks",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/paineis",
+      "description": "Encontre as melhores ofertas de Painéis e Racks com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "racks",
+      "label": "Racks",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/racks",
+      "description": "Encontre as melhores ofertas de Racks com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 8
+    },
+    {
+      "slug": "sofas",
+      "label": "Sofás",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/sofas",
+      "description": "Encontre as melhores ofertas de Sofás com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [
+        "melhores-sofas-retrateis-2026"
+      ],
+      "productCount": 15
+    },
+    {
+      "slug": "mesas",
+      "label": "Mesas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/mesas",
+      "description": "Encontre as melhores ofertas de Mesas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 20
+    },
+    {
+      "slug": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/guarda-roupas",
+      "description": "Encontre as melhores ofertas de Guarda-Roupas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ],
+      "productCount": 52
+    },
+    {
+      "slug": "quartos",
+      "label": "Quartos",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/quartos",
+      "description": "Encontre as melhores ofertas de Quartos com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 24
+    },
+    {
+      "slug": "comodas",
+      "label": "Cômodas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/comodas",
+      "description": "Encontre as melhores ofertas de Cômodas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "cabeceiras",
+      "label": "Cabeceiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/cabeceiras",
+      "description": "Encontre as melhores ofertas de Cabeceiras com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 7
+    },
+    {
+      "slug": "penteadeiras",
+      "label": "Penteadeiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/penteadeiras",
+      "description": "Encontre as melhores ofertas de Penteadeiras com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "sapateiras",
+      "label": "Sapateiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/sapateiras",
+      "description": "Encontre as melhores ofertas de Sapateiras com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 1
+    },
+    {
+      "slug": "poltronas",
+      "label": "Poltronas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/poltronas",
+      "description": "Encontre as melhores ofertas de Poltronas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 4
+    },
+    {
+      "slug": "banquetas",
+      "label": "Banquetas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/banquetas",
+      "description": "Encontre as melhores ofertas de Banquetas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 2
+    },
+    {
+      "slug": "cozinhas",
+      "label": "Cozinhas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/cozinhas",
+      "description": "Encontre as melhores ofertas de Cozinhas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ],
+      "productCount": 16
+    },
+    {
+      "slug": "home-office",
+      "label": "Home Office",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/home-office",
+      "description": "Encontre as melhores ofertas de Home Office com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [
+        "moveis-home-office-barato"
+      ],
+      "productCount": 25
+    },
+    {
+      "slug": "area-externa",
+      "label": "Área Externa",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/area-externa",
+      "description": "Encontre as melhores ofertas de Área Externa com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [
+        "moveis-area-externa"
+      ],
+      "productCount": 5
+    },
+    {
+      "slug": "cadeiras",
+      "label": "Cadeiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/cadeiras",
+      "description": "Encontre as melhores ofertas de Cadeiras com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "moveis-para-estudantes",
+      "label": "Móveis para Estudantes",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/moveis-para-estudantes",
+      "description": "Encontre as melhores ofertas de Móveis para Estudantes com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 4
+    },
+    {
+      "slug": "moveis-para-bebe",
+      "label": "Móveis para Bebê",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/moveis-para-bebe",
+      "description": "Encontre as melhores ofertas de Móveis para Bebê com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 8
+    },
+    {
+      "slug": "gamer",
+      "label": "Móveis Gamer",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/gamer",
+      "description": "Encontre as melhores ofertas de Móveis Gamer com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 24
+    },
+    {
+      "slug": "mdf-mdp",
+      "label": "MDF e MDP",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/mdf-mdp",
+      "description": "Encontre as melhores ofertas de MDF e MDP com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos",
+      "description": "Encontre as melhores ofertas de Eletrodomésticos com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 28
+    },
+    {
+      "slug": "liquidificadores",
+      "label": "Liquidificadores",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/liquidificadores",
+      "description": "Encontre as melhores ofertas de Liquidificadores com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 6
+    },
+    {
+      "slug": "microondas",
+      "label": "Micro-ondas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/microondas",
+      "description": "Encontre as melhores ofertas de Micro-ondas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/geladeiras",
+      "description": "Encontre as melhores ofertas de Geladeiras e Refrigeradores com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 11
+    },
+    {
+      "slug": "air-fryers",
+      "label": "Air Fryers",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/air-fryers",
+      "description": "Encontre as melhores ofertas de Air Fryers com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 1
+    },
+    {
+      "slug": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/ar-condicionado",
+      "description": "Encontre as melhores ofertas de Ar Condicionado com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 3
+    }
+  ],
+  "guides": [
+    {
+      "slug": "moveis-area-externa",
+      "title": "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-area-externa",
+      "description": "",
+      "keywords": [
+        "móveis para área externa"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-planejados-vs-modulados",
+      "title": "Móveis Planejados vs Modulados: Qual Vale Mais a Pena?",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-planejados-vs-modulados",
+      "description": "",
+      "keywords": [
+        "móveis planejados vs modulados"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-home-office-barato",
+      "title": "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-home-office-barato",
+      "description": "",
+      "keywords": [
+        "móveis para home office barato"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-cozinha-pequena",
+      "title": "Móveis para Cozinha Pequena: Guia Completo para Aproveitar Cada Centímetro",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-cozinha-pequena",
+      "description": "",
+      "keywords": [
+        "móveis para cozinha pequena"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-varanda-jardim",
+      "title": "Móveis para Varanda e Jardim: Guia Completo para Montar o Espaço Externo",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-varanda-jardim",
+      "description": "",
+      "keywords": [
+        "móveis para varanda e jardim"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-quarto-casal",
+      "title": "Móveis para Quarto de Casal: Conforto, Espaço e Organização",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-quarto-casal",
+      "description": "",
+      "keywords": [
+        "móveis para quarto de casal"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-quarto-infantil",
+      "title": "Móveis para Quarto Infantil: Como Montar um Quarto Seguro e Funcional",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-quarto-infantil",
+      "description": "",
+      "keywords": [
+        "móveis para quarto infantil"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "sofa-retratil-vale-a-pena",
+      "title": "Sofá Retrátil Vale a Pena? Veja Prós e Contras Antes de Comprar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/sofa-retratil-vale-a-pena",
+      "description": "",
+      "keywords": [
+        "sofá retrátil vale a pena"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "melhores-sofas-retrateis-2026",
+      "title": "Melhores Sofás Retráteis para Apartamento Pequeno em 2026",
+      "url": "https://www.lojademoveismarilia.com.br/guia/melhores-sofas-retrateis-2026",
+      "description": "",
+      "keywords": [
+        "melhores sofás retráteis 2026"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "sofa-retratil-ou-reclinavel",
+      "title": "Sofá Retrátil ou Reclinável: Qual Escolher para Sua Sala?",
+      "url": "https://www.lojademoveismarilia.com.br/guia/sofa-retratil-ou-reclinavel",
+      "description": "",
+      "keywords": [
+        "sofá retrátil ou reclinável"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "sofa-de-canto-ou-sofa-retratil",
+      "title": "Sofá de Canto ou Sofá Retrátil: Qual Ocupa Menos Espaço?",
+      "url": "https://www.lojademoveismarilia.com.br/guia/sofa-de-canto-ou-sofa-retratil",
+      "description": "",
+      "keywords": [
+        "sofá de canto ou sofá retrátil"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "guarda-roupa-casal-mdf-ou-mdp",
+      "title": "Guarda-Roupa Casal MDF ou MDP: Qual é Melhor e Mais Resistente?",
+      "url": "https://www.lojademoveismarilia.com.br/guia/guarda-roupa-casal-mdf-ou-mdp",
+      "description": "",
+      "keywords": [
+        "guarda-roupa casal mdf ou mdp"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "melhores-guarda-roupas-casal-baratos",
+      "title": "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026",
+      "url": "https://www.lojademoveismarilia.com.br/guia/melhores-guarda-roupas-casal-baratos",
+      "description": "",
+      "keywords": [
+        "melhores guarda-roupas casal baratos"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-escolher-guarda-roupa-ideal",
+      "title": "Como Escolher Guarda-Roupa Ideal para Quarto Pequeno",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-escolher-guarda-roupa-ideal",
+      "description": "",
+      "keywords": [
+        "como escolher guarda-roupa ideal"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "cozinha-modulada-pequena-vale-a-pena",
+      "title": "Cozinha Modulada Pequena Vale a Pena? Veja Antes de Comprar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/cozinha-modulada-pequena-vale-a-pena",
+      "description": "",
+      "keywords": [
+        "cozinha modulada pequena vale a pena"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "melhores-cozinhas-moduladas-baratas",
+      "title": "Melhores Cozinhas Moduladas Baratas para Apartamento",
+      "url": "https://www.lojademoveismarilia.com.br/guia/melhores-cozinhas-moduladas-baratas",
+      "description": "",
+      "keywords": [
+        "melhores cozinhas moduladas baratas"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-escolher-moveis-apartamento-pequeno",
+      "title": "Como Escolher Móveis para Apartamento Pequeno sem Errar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-escolher-moveis-apartamento-pequeno",
+      "description": "",
+      "keywords": [
+        "como escolher móveis para apartamento pequeno"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "conjunto-sala-de-jantar",
+      "title": "Conjunto Sala de Jantar: Como Escolher o Melhor Modelo para Sua Casa",
+      "url": "https://www.lojademoveismarilia.com.br/guia/conjunto-sala-de-jantar",
+      "description": "",
+      "keywords": [
+        "conjunto sala de jantar"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "melhor-air-fryer-2026",
+      "title": "Melhor Air Fryer 2026: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/melhor-air-fryer-2026",
+      "description": "",
+      "keywords": [
+        "melhor air fryer 2026"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "duvidas-frequentes-air-fryer",
+      "title": "Dúvidas Frequentes sobre Air Fryer: Segurança, Limpeza, Consumo e Mais",
+      "url": "https://www.lojademoveismarilia.com.br/guia/duvidas-frequentes-air-fryer",
+      "description": "",
+      "keywords": [
+        "duvidas frequentes air fryer"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "por-que-moveis-estalam",
+      "title": "Por Que Móveis Estalam de Madrugada? A Explicação Real",
+      "url": "https://www.lojademoveismarilia.com.br/guia/por-que-moveis-estalam",
+      "description": "",
+      "keywords": [
+        "por que móveis estalam de madrugada"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-envelopar-moveis",
+      "title": "Como Envelopar Móveis: Passo a Passo Completo para Renovar Sem Pintar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-envelopar-moveis",
+      "description": "",
+      "keywords": [
+        "como envelopar móveis passo a passo"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "mdf-vs-mdp-diferenca",
+      "title": "MDF vs MDP: a Diferença que Define a Durabilidade dos Seus Móveis",
+      "url": "https://www.lojademoveismarilia.com.br/guia/mdf-vs-mdp-diferenca",
+      "description": "",
+      "keywords": [
+        "diferença entre mdf e mdp"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-restaurar-moveis-madeira",
+      "title": "Como Restaurar Móveis de Madeira: Do Arranhado ao Acabamento Novo",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-restaurar-moveis-madeira",
+      "description": "",
+      "keywords": [
+        "como restaurar móveis de madeira"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-pintar-moveis-madeira",
+      "title": "Como Pintar Móveis de Madeira: Guia Completo para um Acabamento Profissional",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-pintar-moveis-madeira",
+      "description": "",
+      "keywords": [
+        "como pintar móveis de madeira"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "guia-instalacao-painel-tv",
+      "title": "Como Instalar Painel de TV: Guia Completo com Tipos de Bucha e Altura Ideal",
+      "url": "https://www.lojademoveismarilia.com.br/guia/guia-instalacao-painel-tv",
+      "description": "",
+      "keywords": [
+        "como instalar painel de tv"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "guarda-roupa-mdf-mdp",
+      "title": "Guarda Roupa Mdf Mdp: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/guarda-roupa-mdf-mdp",
+      "description": "",
+      "keywords": [
+        "guarda roupa mdf mdp"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-comprar-moveis-casas-bahia",
+      "title": "Como Comprar Moveis Casas Bahia: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-comprar-moveis-casas-bahia",
+      "description": "",
+      "keywords": [
+        "como comprar moveis casas bahia"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "entrega-montagem-moveis",
+      "title": "Entrega Montagem Moveis: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/entrega-montagem-moveis",
+      "description": "",
+      "keywords": [
+        "entrega montagem moveis"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-limpar-moveis-madeira",
+      "title": "Como Limpar Moveis Madeira: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-limpar-moveis-madeira",
+      "description": "",
+      "keywords": [
+        "como limpar moveis madeira"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "sofa-custo-beneficio",
+      "title": "Sofa Custo Beneficio: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/sofa-custo-beneficio",
+      "description": "",
+      "keywords": [
+        "sofa custo beneficio"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "colchao-cama-box-densidade",
+      "title": "Colchao Cama Box Densidade: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/colchao-cama-box-densidade",
+      "description": "",
+      "keywords": [
+        "colchao cama box densidade"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-shopee-sao-bons",
+      "title": "Móveis da Shopee são Bons? Guia Completo para Comprar com Segurança",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-shopee-sao-bons",
+      "description": "",
+      "keywords": [
+        "móveis shopee são bons"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-comprar-moveis-ojas-100",
+      "title": "Como Comprar Moveis Ojas 100: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-comprar-moveis-ojas-100",
+      "description": "",
+      "keywords": [
+        "como comprar moveis ojas 100"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "como-limpar-moveis-mdf-mdp",
+      "title": "Como Limpar Moveis Mdf Mdp: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/como-limpar-moveis-mdf-mdp",
+      "description": "",
+      "keywords": [
+        "como limpar moveis mdf mdp"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "colchao-cama-box",
+      "title": "Colchao Cama Box: Guia Prático e Honesto",
+      "url": "https://www.lojademoveismarilia.com.br/guia/colchao-cama-box",
+      "description": "",
+      "keywords": [
+        "colchao cama box"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "melhores-lojas-moveis-online",
+      "title": "Melhores Lojas de Móveis Online em 2026: Onde Comprar com Segurança",
+      "url": "https://www.lojademoveismarilia.com.br/guia/melhores-lojas-moveis-online",
+      "description": "",
+      "keywords": [
+        "melhores lojas de móveis online"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-outlet-pequenos-defeitos",
+      "title": "Móveis Outlet com Pequenos Defeitos: Vale a Pena Comprar?",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-outlet-pequenos-defeitos",
+      "description": "",
+      "keywords": [
+        "móveis outlet com pequenos defeitos"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-frete-gratis-entrega-rapida",
+      "title": "Móveis com Frete Grátis e Entrega Rápida: Como Encontrar e Não Cair em Armadilha",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-frete-gratis-entrega-rapida",
+      "description": "",
+      "keywords": [
+        "móveis com frete grátis e entrega rápida"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-usados-perto-de-mim",
+      "title": "Móveis Usados Perto de Mim: Como Encontrar, Negociar e Não Se Arrepender",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-usados-perto-de-mim",
+      "description": "",
+      "keywords": [
+        "móveis usados perto de mim"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "lojas-moveis-sao-paulo",
+      "title": "Lojas de Móveis em São Paulo: Os Melhores Endereços e Como Economizar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/lojas-moveis-sao-paulo",
+      "description": "",
+      "keywords": [
+        "lojas de móveis em são paulo"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "lojas-moveis-curitiba",
+      "title": "Lojas de Móveis em Curitiba: Onde Comprar e Como Economizar",
+      "url": "https://www.lojademoveismarilia.com.br/guia/lojas-moveis-curitiba",
+      "description": "",
+      "keywords": [
+        "lojas de móveis em curitiba"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "tipos-madeira-para-moveis",
+      "title": "Tipos de Madeira para Móveis: Qual Usar em Cada Situação",
+      "url": "https://www.lojademoveismarilia.com.br/guia/tipos-madeira-para-moveis",
+      "description": "",
+      "keywords": [
+        "tipos de madeira para móveis"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "quanto-custa-moveis-planejados",
+      "title": "Quanto Custam Móveis Planejados em 2026: Tabela de Preços por Cômodo",
+      "url": "https://www.lojademoveismarilia.com.br/guia/quanto-custa-moveis-planejados",
+      "description": "",
+      "keywords": [
+        "quanto custam móveis planejados"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-de-pallet-como-fazer",
+      "title": "Móveis de Pallet: Como Fazer do Zero com Segurança e Bom Resultado",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-de-pallet-como-fazer",
+      "description": "",
+      "keywords": [
+        "móveis de pallet como fazer"
+      ],
+      "wordCount": 0
+    },
+    {
+      "slug": "moveis-industriais-sala",
+      "title": "Móveis Industriais para Sala: Estilo Urbano com Aço e Madeira",
+      "url": "https://www.lojademoveismarilia.com.br/guia/moveis-industriais-sala",
+      "description": "",
+      "keywords": [
+        "móveis industriais para sala"
+      ],
+      "wordCount": 0
+    }
+  ],
+  "pages": [
+    {
+      "slug": "moveis-gamer",
+      "title": "Guia de Móveis Gamer",
+      "url": "https://www.lojademoveismarilia.com.br/moveis-gamer",
+      "description": "Guia completo para montar seu setup gamer com as melhores ofertas do Mercado Livre e Shopee. Cadeiras, mesas, iluminação e acessórios gamers."
+    },
+    {
+      "slug": "moveis-para-estudantes",
+      "title": "Móveis para Estudantes",
+      "url": "https://www.lojademoveismarilia.com.br/moveis-para-estudantes",
+      "description": "Guia completo para estudantes universitários sobre móveis compactos, baratos e funcionais."
+    },
+    {
+      "slug": "moveis-para-bebe",
+      "title": "Móveis para Bebê",
+      "url": "https://www.lojademoveismarilia.com.br/moveis-para-bebe",
+      "description": "Guia de móveis seguros e adequados para o quarto do bebê."
+    },
+    {
+      "slug": "geladeiras-brastemp",
+      "title": "Geladeiras Brastemp",
+      "url": "https://www.lojademoveismarilia.com.br/geladeiras-brastemp",
+      "description": "Seleção de geladeiras Brastemp com diferentes capacidades, configurações e tecnologias para a cozinha."
+    },
+    {
+      "slug": "como-avaliamos-os-produtos",
+      "title": "Como avaliamos os produtos",
+      "url": "https://www.lojademoveismarilia.com.br/como-avaliamos-os-produtos",
+      "description": "Critérios usados para analisar móveis e eletrodomésticos antes de indicar uma oferta."
+    },
+    {
+      "slug": "comparativos",
+      "title": "Comparativos de produtos",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos",
+      "description": "Comparativos práticos de móveis e eletrodomésticos para ajudar na decisão de compra."
+    },
+    {
+      "slug": "reviews",
+      "title": "Reviews de móveis e eletrodomésticos",
+      "url": "https://www.lojademoveismarilia.com.br/reviews",
+      "description": "Análises práticas de produtos com informações para ajudar na decisão de compra."
+    },
+    {
+      "slug": "geladeira-brastemp-ou-electrolux",
+      "title": "Geladeira Brastemp ou Electrolux",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-electrolux",
+      "description": "Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B."
+    },
+    {
+      "slug": "melhores-geladeiras-frost-free",
+      "title": "Melhores geladeiras Frost Free",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/melhores-geladeiras-frost-free",
+      "description": "Seleção de geladeiras Frost Free para comparar antes da compra."
+    },
+    {
+      "slug": "geladeira-brastemp-ou-consul",
+      "title": "Geladeira Brastemp ou Consul",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-consul",
+      "description": "Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK."
+    },
+    {
+      "slug": "montadores-marilia",
+      "title": "Montadores em Marília",
+      "url": "https://www.lojademoveismarilia.com.br/montadores/marilia",
+      "description": "Serviço de montagem de móveis em Marília e região. Montador profissional com experiência."
+    },
+    {
+      "slug": "politicas",
+      "title": "Políticas e Transparência",
+      "url": "https://www.lojademoveismarilia.com.br/politicas",
+      "description": "Políticas de privacidade, termos de uso e transparência do site."
+    },
+    {
+      "slug": "contato",
+      "title": "Contato",
+      "url": "https://www.lojademoveismarilia.com.br/contato",
+      "description": "Entre em contato conosco por e-mail ou WhatsApp."
+    }
+  ],
+  "specialPages": [
+    {
+      "slug": "moveis-gamer",
+      "title": "Guia de Móveis Gamer",
+      "url": "https://www.lojademoveismarilia.com.br/moveis-gamer",
+      "description": "Guia completo para montar seu setup gamer com ofertas do Mercado Livre e da Shopee."
+    },
+    {
+      "slug": "montadores-marilia",
+      "title": "Montadores em Marília",
+      "url": "https://www.lojademoveismarilia.com.br/montadores/marilia",
+      "description": "Serviço de montagem de móveis em Marília e região."
+    },
+    {
+      "slug": "geladeiras-brastemp",
+      "title": "Geladeiras Brastemp",
+      "url": "https://www.lojademoveismarilia.com.br/geladeiras-brastemp",
+      "description": "Seleção de geladeiras Brastemp com diferentes capacidades, configurações e tecnologias para a cozinha."
+    },
+    {
+      "slug": "como-avaliamos-os-produtos",
+      "title": "Como avaliamos os produtos",
+      "url": "https://www.lojademoveismarilia.com.br/como-avaliamos-os-produtos",
+      "description": "Critérios usados para analisar móveis e eletrodomésticos antes de indicar uma oferta."
+    },
+    {
+      "slug": "comparativos",
+      "title": "Comparativos de produtos",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos",
+      "description": "Comparativos práticos de móveis e eletrodomésticos para ajudar na decisão de compra."
+    },
+    {
+      "slug": "reviews",
+      "title": "Reviews de móveis e eletrodomésticos",
+      "url": "https://www.lojademoveismarilia.com.br/reviews",
+      "description": "Análises práticas de produtos com informações para ajudar na decisão de compra."
+    },
+    {
+      "slug": "geladeira-brastemp-ou-electrolux",
+      "title": "Geladeira Brastemp ou Electrolux",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-electrolux",
+      "description": "Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B."
+    },
+    {
+      "slug": "melhores-geladeiras-frost-free",
+      "title": "Melhores geladeiras Frost Free",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/melhores-geladeiras-frost-free",
+      "description": "Seleção de geladeiras Frost Free para comparar antes da compra."
+    },
+    {
+      "slug": "geladeira-brastemp-ou-consul",
+      "title": "Geladeira Brastemp ou Consul",
+      "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-consul",
+      "description": "Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK."
+    }
+  ],
+  "statistics": {
+    "totalCategories": 26,
+    "totalGuides": 46,
+    "totalPages": 21,
+    "totalProducts": 197,
+    "generatedAt": "2026-10-16T17:44:00.938Z",
+    "lastUpdated": "2026-10-16T17:44:00.938Z"
+  },
+  "entities": {
+    "materials": [
+      "mdf",
+      "mdp",
+      "vidro",
+      "temperado",
+      "madeira",
+      "aço",
+      "plástico",
+      "ferro",
+      "couro",
+      "tecido",
+      "linho",
+      "tecidos",
+      "veludo",
+      "alumínio",
+      "laminado",
+      "suede",
+      "resina"
+    ],
+    "environments": [
+      "quarto",
+      "cozinha",
+      "sala",
+      "banheiro",
+      "home office",
+      "escritório",
+      "estudo",
+      "varanda",
+      "jardim"
+    ],
+    "types": [
+      "guarda-roupa",
+      "cama",
+      "armário",
+      "cozinha",
+      "balcão",
+      "mesa",
+      "painel",
+      "prateleira",
+      "nicho",
+      "estante",
+      "rack",
+      "cômoda",
+      "bancada",
+      "escrivaninha",
+      "sof",
+      "chaise",
+      "sofá",
+      "aparador",
+      "cadeira"
+    ],
+    "brands": [
+      "Panorama Móveis",
+      "Suburban Gold",
+      "Móveis Marília",
+      "Madesa",
+      "Móveis Home",
+      "Gelius Móveis",
+      "Linea Brasil",
+      "Aquarel",
+      "Nina",
+      "Ben",
+      "Uli",
+      "Multimoveis",
+      "Diamante",
+      "Aramóveis",
+      "Philco",
+      "Consul",
+      "COMFCASA",
+      "Mondial",
+      "Brastemp",
+      "HQ",
+      "Midea",
+      "Gree",
+      "Móveis Bela",
+      "Perfin",
+      "Maxi do Brasil",
+      "Loja do Tesouro",
+      "Estate",
+      "Móveis Albergoni",
+      "Office",
+      "Roma",
+      "Zanzini",
+      "Acacia",
+      "AJL",
+      "Isis",
+      "Probel",
+      "Hellen",
+      "Espresso Móveis",
+      "Yescasa",
+      "Montreal",
+      "Celflex",
+      "Cama inBox",
+      "Oliart",
+      "Santos Andirá",
+      "D'Doro",
+      "Novo Horizonte",
+      "Manbel",
+      "Amoudi Móveis",
+      "Tonielque Móveis",
+      "Atualle",
+      "Notável",
+      "Santos André",
+      "Fellicci Móveis",
+      "UP Home Decor",
+      "Maxel",
+      "Emovell",
+      "Rufato",
+      "Cama Inbox",
+      "Adonai Estofados",
+      "Netsofas",
+      "King House",
+      "Madeira Prima",
+      "Móveis Bechara",
+      "Multimóveis",
+      "Caemmun",
+      "By House",
+      "Colibri",
+      "Mavaular",
+      "Viero",
+      "Carraro",
+      "Sonetto Móveis",
+      "Maplan",
+      "Bistro",
+      "Moderna Mobília",
+      "La Mobília",
+      "Cel Móveis",
+      "Electrolux",
+      "Philips Walita",
+      "Flora",
+      "Henn",
+      "FD",
+      "KASABELA Interiores",
+      "Lyam Decor",
+      "Albatroz",
+      "Bartira",
+      "Jomátri Móveis",
+      "LuvinCo",
+      "NSY",
+      "Python Fly",
+      "Eagle Force",
+      "Mancer",
+      "Aitek",
+      "Zetra",
+      "Innovatech21",
+      "BRK Racing",
+      "Playstation",
+      "DT3",
+      "Albatroz Móveis",
+      "Gelius",
+      "MX Móveis",
+      "Liberty Móveis",
+      "Kelan",
+      "Genérica",
+      "Lunim",
+      "Lívia",
+      "Patrimar",
+      "Aspecto Móveis",
+      "Bosch",
+      "BelarStore",
+      "Acesse Móveis",
+      "Espaço Junco",
+      "Decoren",
+      "Não informado no anúncio",
+      "Sallêto Móveis",
+      "Móveis Lopas",
+      "HQ Screen",
+      "Samsung"
+    ],
+    "platforms": [
+      "Shopee",
+      "Mercado Livre",
+      "Amazon"
+    ],
+    "colors": [
+      "branco",
+      "preto",
+      "cinza",
+      "marrom",
+      "bege",
+      "creme",
+      "rosa",
+      "azul",
+      "pinho",
+      "prata",
+      "dourado",
+      "vermelho",
+      "amarelo",
+      "verde"
+    ],
+    "styles": [
+      "moderno",
+      "clássico",
+      "contemporâneo",
+      "minimalista",
+      "industrial",
+      "boho",
+      "rústico",
+      "vintage"
+    ],
+    "benefits": [
+      "durável",
+      "resistente",
+      "confortável",
+      "fácil de montar",
+      "ecológico",
+      "sustentável",
+      "com rodas",
+      "ergonômico",
+      "reclinável",
+      "impermeável",
+      "ajustável",
+      "com usb"
+    ],
+    "problems": [
+      "versátil",
+      "fácil limpeza",
+      "para apartamento pequeno",
+      "multifuncional",
+      "para espaços compactos",
+      "economia de espaço",
+      "personalizável",
+      "montagem simples"
+    ],
+    "priceRanges": [],
+    "targetAudiences": [],
+    "sizes": [],
+    "functionalities": []
+  },
+  "searchIntents": [
+    {
+      "category": "paineis",
+      "label": "Painéis e Racks",
+      "searchTerms": [
+        "comprar Painéis e Racks",
+        "melhor Painéis e Racks",
+        "Painéis e Racks barato",
+        "Painéis e Racks preço",
+        "como escolher Painéis e Racks",
+        "dicas de Painéis e Racks",
+        "Painéis e Racks para apartamento pequeno",
+        "Painéis e Racks sob medida",
+        "o que é Painéis e Racks",
+        "qual o melhor Painéis e Racks"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "racks",
+      "label": "Racks",
+      "searchTerms": [
+        "comprar Racks",
+        "melhor Racks",
+        "Racks barato",
+        "Racks preço",
+        "como escolher Racks",
+        "dicas de Racks",
+        "Racks para apartamento pequeno",
+        "Racks sob medida",
+        "o que é Racks",
+        "qual o melhor Racks"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "sofas",
+      "label": "Sofás",
+      "searchTerms": [
+        "comprar Sofás",
+        "melhor Sofás",
+        "Sofás barato",
+        "Sofás preço",
+        "como escolher Sofás",
+        "dicas de Sofás",
+        "Sofás para apartamento pequeno",
+        "Sofás sob medida",
+        "o que é Sofás",
+        "qual o melhor Sofás"
+      ],
+      "relatedGuides": [
+        "melhores-sofas-retrateis-2026"
+      ]
+    },
+    {
+      "category": "mesas",
+      "label": "Mesas",
+      "searchTerms": [
+        "comprar Mesas",
+        "melhor Mesas",
+        "Mesas barato",
+        "Mesas preço",
+        "como escolher Mesas",
+        "dicas de Mesas",
+        "Mesas para apartamento pequeno",
+        "Mesas sob medida",
+        "o que é Mesas",
+        "qual o melhor Mesas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "searchTerms": [
+        "comprar Guarda-Roupas",
+        "melhor Guarda-Roupas",
+        "Guarda-Roupas barato",
+        "Guarda-Roupas preço",
+        "como escolher Guarda-Roupas",
+        "dicas de Guarda-Roupas",
+        "Guarda-Roupas para apartamento pequeno",
+        "Guarda-Roupas sob medida",
+        "o que é Guarda-Roupas",
+        "qual o melhor Guarda-Roupas"
+      ],
+      "relatedGuides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ]
+    },
+    {
+      "category": "quartos",
+      "label": "Quartos",
+      "searchTerms": [
+        "comprar Quartos",
+        "melhor Quartos",
+        "Quartos barato",
+        "Quartos preço",
+        "como escolher Quartos",
+        "dicas de Quartos",
+        "Quartos para apartamento pequeno",
+        "Quartos sob medida",
+        "o que é Quartos",
+        "qual o melhor Quartos"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "comodas",
+      "label": "Cômodas",
+      "searchTerms": [
+        "comprar Cômodas",
+        "melhor Cômodas",
+        "Cômodas barato",
+        "Cômodas preço",
+        "como escolher Cômodas",
+        "dicas de Cômodas",
+        "Cômodas para apartamento pequeno",
+        "Cômodas sob medida",
+        "o que é Cômodas",
+        "qual o melhor Cômodas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "cabeceiras",
+      "label": "Cabeceiras",
+      "searchTerms": [
+        "comprar Cabeceiras",
+        "melhor Cabeceiras",
+        "Cabeceiras barato",
+        "Cabeceiras preço",
+        "como escolher Cabeceiras",
+        "dicas de Cabeceiras",
+        "Cabeceiras para apartamento pequeno",
+        "Cabeceiras sob medida",
+        "o que é Cabeceiras",
+        "qual o melhor Cabeceiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
+      "searchTerms": [
+        "comprar Penteadeiras",
+        "melhor Penteadeiras",
+        "Penteadeiras barato",
+        "Penteadeiras preço",
+        "como escolher Penteadeiras",
+        "dicas de Penteadeiras",
+        "Penteadeiras para apartamento pequeno",
+        "Penteadeiras sob medida",
+        "o que é Penteadeiras",
+        "qual o melhor Penteadeiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "sapateiras",
+      "label": "Sapateiras",
+      "searchTerms": [
+        "comprar Sapateiras",
+        "melhor Sapateiras",
+        "Sapateiras barato",
+        "Sapateiras preço",
+        "como escolher Sapateiras",
+        "dicas de Sapateiras",
+        "Sapateiras para apartamento pequeno",
+        "Sapateiras sob medida",
+        "o que é Sapateiras",
+        "qual o melhor Sapateiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "poltronas",
+      "label": "Poltronas",
+      "searchTerms": [
+        "comprar Poltronas",
+        "melhor Poltronas",
+        "Poltronas barato",
+        "Poltronas preço",
+        "como escolher Poltronas",
+        "dicas de Poltronas",
+        "Poltronas para apartamento pequeno",
+        "Poltronas sob medida",
+        "o que é Poltronas",
+        "qual o melhor Poltronas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "banquetas",
+      "label": "Banquetas",
+      "searchTerms": [
+        "comprar Banquetas",
+        "melhor Banquetas",
+        "Banquetas barato",
+        "Banquetas preço",
+        "como escolher Banquetas",
+        "dicas de Banquetas",
+        "Banquetas para apartamento pequeno",
+        "Banquetas sob medida",
+        "o que é Banquetas",
+        "qual o melhor Banquetas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "searchTerms": [
+        "comprar Cozinhas",
+        "melhor Cozinhas",
+        "Cozinhas barato",
+        "Cozinhas preço",
+        "como escolher Cozinhas",
+        "dicas de Cozinhas",
+        "Cozinhas para apartamento pequeno",
+        "Cozinhas sob medida",
+        "o que é Cozinhas",
+        "qual o melhor Cozinhas"
+      ],
+      "relatedGuides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ]
+    },
+    {
+      "category": "home-office",
+      "label": "Home Office",
+      "searchTerms": [
+        "comprar Home Office",
+        "melhor Home Office",
+        "Home Office barato",
+        "Home Office preço",
+        "como escolher Home Office",
+        "dicas de Home Office",
+        "Home Office para apartamento pequeno",
+        "Home Office sob medida",
+        "o que é Home Office",
+        "qual o melhor Home Office"
+      ],
+      "relatedGuides": [
+        "moveis-home-office-barato"
+      ]
+    },
+    {
+      "category": "area-externa",
+      "label": "Área Externa",
+      "searchTerms": [
+        "comprar Área Externa",
+        "melhor Área Externa",
+        "Área Externa barato",
+        "Área Externa preço",
+        "como escolher Área Externa",
+        "dicas de Área Externa",
+        "Área Externa para apartamento pequeno",
+        "Área Externa sob medida",
+        "o que é Área Externa",
+        "qual o melhor Área Externa"
+      ],
+      "relatedGuides": [
+        "moveis-area-externa"
+      ]
+    },
+    {
+      "category": "cadeiras",
+      "label": "Cadeiras",
+      "searchTerms": [
+        "comprar Cadeiras",
+        "melhor Cadeiras",
+        "Cadeiras barato",
+        "Cadeiras preço",
+        "como escolher Cadeiras",
+        "dicas de Cadeiras",
+        "Cadeiras para apartamento pequeno",
+        "Cadeiras sob medida",
+        "o que é Cadeiras",
+        "qual o melhor Cadeiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "moveis-para-estudantes",
+      "label": "Móveis para Estudantes",
+      "searchTerms": [
+        "comprar Móveis para Estudantes",
+        "melhor Móveis para Estudantes",
+        "Móveis para Estudantes barato",
+        "Móveis para Estudantes preço",
+        "como escolher Móveis para Estudantes",
+        "dicas de Móveis para Estudantes",
+        "Móveis para Estudantes para apartamento pequeno",
+        "Móveis para Estudantes sob medida",
+        "o que é Móveis para Estudantes",
+        "qual o melhor Móveis para Estudantes"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "moveis-para-bebe",
+      "label": "Móveis para Bebê",
+      "searchTerms": [
+        "comprar Móveis para Bebê",
+        "melhor Móveis para Bebê",
+        "Móveis para Bebê barato",
+        "Móveis para Bebê preço",
+        "como escolher Móveis para Bebê",
+        "dicas de Móveis para Bebê",
+        "Móveis para Bebê para apartamento pequeno",
+        "Móveis para Bebê sob medida",
+        "o que é Móveis para Bebê",
+        "qual o melhor Móveis para Bebê"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "gamer",
+      "label": "Móveis Gamer",
+      "searchTerms": [
+        "comprar Móveis Gamer",
+        "melhor Móveis Gamer",
+        "Móveis Gamer barato",
+        "Móveis Gamer preço",
+        "como escolher Móveis Gamer",
+        "dicas de Móveis Gamer",
+        "Móveis Gamer para apartamento pequeno",
+        "Móveis Gamer sob medida",
+        "o que é Móveis Gamer",
+        "qual o melhor Móveis Gamer"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "mdf-mdp",
+      "label": "MDF e MDP",
+      "searchTerms": [
+        "comprar MDF e MDP",
+        "melhor MDF e MDP",
+        "MDF e MDP barato",
+        "MDF e MDP preço",
+        "como escolher MDF e MDP",
+        "dicas de MDF e MDP",
+        "MDF e MDP para apartamento pequeno",
+        "MDF e MDP sob medida",
+        "o que é MDF e MDP",
+        "qual o melhor MDF e MDP"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "searchTerms": [
+        "comprar Eletrodomésticos",
+        "melhor Eletrodomésticos",
+        "Eletrodomésticos barato",
+        "Eletrodomésticos preço",
+        "como escolher Eletrodomésticos",
+        "dicas de Eletrodomésticos",
+        "Eletrodomésticos para apartamento pequeno",
+        "Eletrodomésticos sob medida",
+        "o que é Eletrodomésticos",
+        "qual o melhor Eletrodomésticos"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "searchTerms": [
+        "comprar Liquidificadores",
+        "melhor Liquidificadores",
+        "Liquidificadores barato",
+        "Liquidificadores preço",
+        "como escolher Liquidificadores",
+        "dicas de Liquidificadores",
+        "Liquidificadores para apartamento pequeno",
+        "Liquidificadores sob medida",
+        "o que é Liquidificadores",
+        "qual o melhor Liquidificadores"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "searchTerms": [
+        "comprar Micro-ondas",
+        "melhor Micro-ondas",
+        "Micro-ondas barato",
+        "Micro-ondas preço",
+        "como escolher Micro-ondas",
+        "dicas de Micro-ondas",
+        "Micro-ondas para apartamento pequeno",
+        "Micro-ondas sob medida",
+        "o que é Micro-ondas",
+        "qual o melhor Micro-ondas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
+      "searchTerms": [
+        "comprar Geladeiras e Refrigeradores",
+        "melhor Geladeiras e Refrigeradores",
+        "Geladeiras e Refrigeradores barato",
+        "Geladeiras e Refrigeradores preço",
+        "como escolher Geladeiras e Refrigeradores",
+        "dicas de Geladeiras e Refrigeradores",
+        "Geladeiras e Refrigeradores para apartamento pequeno",
+        "Geladeiras e Refrigeradores sob medida",
+        "o que é Geladeiras e Refrigeradores",
+        "qual o melhor Geladeiras e Refrigeradores"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "searchTerms": [
+        "comprar Air Fryers",
+        "melhor Air Fryers",
+        "Air Fryers barato",
+        "Air Fryers preço",
+        "como escolher Air Fryers",
+        "dicas de Air Fryers",
+        "Air Fryers para apartamento pequeno",
+        "Air Fryers sob medida",
+        "o que é Air Fryers",
+        "qual o melhor Air Fryers"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "searchTerms": [
+        "comprar Ar Condicionado",
+        "melhor Ar Condicionado",
+        "Ar Condicionado barato",
+        "Ar Condicionado preço",
+        "como escolher Ar Condicionado",
+        "dicas de Ar Condicionado",
+        "Ar Condicionado para apartamento pequeno",
+        "Ar Condicionado sob medida",
+        "o que é Ar Condicionado",
+        "qual o melhor Ar Condicionado"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo",
+      "searchTerms": [
+        "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo",
+        "o que é móveis para área externa:  peças resistentes ao tempo",
+        "como fazer móveis para área externa:  peças resistentes ao tempo",
+        "dicas sobre móveis para área externa:  peças resistentes ao tempo",
+        "tutorial móveis para área externa:  peças resistentes ao tempo",
+        "móveis para área externa:  peças resistentes ao tempo passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-area-externa"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis Planejados vs Modulados: Qual Vale Mais a Pena?",
+      "searchTerms": [
+        "Móveis Planejados vs Modulados: Qual Vale Mais a Pena?",
+        "o que é móveis planejados vs modulados: qual vale mais a pena?",
+        "como fazer móveis planejados vs modulados: qual vale mais a pena?",
+        "dicas sobre móveis planejados vs modulados: qual vale mais a pena?",
+        "tutorial móveis planejados vs modulados: qual vale mais a pena?",
+        "móveis planejados vs modulados: qual vale mais a pena? passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-planejados-vs-modulados"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco",
+      "searchTerms": [
+        "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco",
+        "o que é móveis para home office barato: monte um escritório produtivo gastando pouco",
+        "como fazer móveis para home office barato: monte um escritório produtivo gastando pouco",
+        "dicas sobre móveis para home office barato: monte um escritório produtivo gastando pouco",
+        "tutorial móveis para home office barato: monte um escritório produtivo gastando pouco",
+        "móveis para home office barato: monte um escritório produtivo gastando pouco passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-home-office-barato"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Cozinha Pequena: Guia Completo para Aproveitar Cada Centímetro",
+      "searchTerms": [
+        "Móveis para Cozinha Pequena: Guia Completo para Aproveitar Cada Centímetro",
+        "o que é móveis para cozinha pequena:  completo para aproveitar cada centímetro",
+        "como fazer móveis para cozinha pequena:  completo para aproveitar cada centímetro",
+        "dicas sobre móveis para cozinha pequena:  completo para aproveitar cada centímetro",
+        "tutorial móveis para cozinha pequena:  completo para aproveitar cada centímetro",
+        "móveis para cozinha pequena:  completo para aproveitar cada centímetro passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-cozinha-pequena"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Varanda e Jardim: Guia Completo para Montar o Espaço Externo",
+      "searchTerms": [
+        "Móveis para Varanda e Jardim: Guia Completo para Montar o Espaço Externo",
+        "o que é móveis para varanda e jardim:  completo para montar o espaço externo",
+        "como fazer móveis para varanda e jardim:  completo para montar o espaço externo",
+        "dicas sobre móveis para varanda e jardim:  completo para montar o espaço externo",
+        "tutorial móveis para varanda e jardim:  completo para montar o espaço externo",
+        "móveis para varanda e jardim:  completo para montar o espaço externo passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-varanda-jardim"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Quarto de Casal: Conforto, Espaço e Organização",
+      "searchTerms": [
+        "Móveis para Quarto de Casal: Conforto, Espaço e Organização",
+        "o que é móveis para quarto de casal: conforto, espaço e organização",
+        "como fazer móveis para quarto de casal: conforto, espaço e organização",
+        "dicas sobre móveis para quarto de casal: conforto, espaço e organização",
+        "tutorial móveis para quarto de casal: conforto, espaço e organização",
+        "móveis para quarto de casal: conforto, espaço e organização passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-quarto-casal"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis para Quarto Infantil: Como Montar um Quarto Seguro e Funcional",
+      "searchTerms": [
+        "Móveis para Quarto Infantil: Como Montar um Quarto Seguro e Funcional",
+        "o que é móveis para quarto infantil: como montar um quarto seguro e funcional",
+        "como fazer móveis para quarto infantil: como montar um quarto seguro e funcional",
+        "dicas sobre móveis para quarto infantil: como montar um quarto seguro e funcional",
+        "tutorial móveis para quarto infantil: como montar um quarto seguro e funcional",
+        "móveis para quarto infantil: como montar um quarto seguro e funcional passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-quarto-infantil"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Sofá Retrátil Vale a Pena? Veja Prós e Contras Antes de Comprar",
+      "searchTerms": [
+        "Sofá Retrátil Vale a Pena? Veja Prós e Contras Antes de Comprar",
+        "o que é sofá retrátil vale a pena? veja prós e contras antes de comprar",
+        "como fazer sofá retrátil vale a pena? veja prós e contras antes de comprar",
+        "dicas sobre sofá retrátil vale a pena? veja prós e contras antes de comprar",
+        "tutorial sofá retrátil vale a pena? veja prós e contras antes de comprar",
+        "sofá retrátil vale a pena? veja prós e contras antes de comprar passo a passo"
+      ],
+      "relatedGuides": [
+        "sofa-retratil-vale-a-pena"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Melhores Sofás Retráteis para Apartamento Pequeno em 2026",
+      "searchTerms": [
+        "Melhores Sofás Retráteis para Apartamento Pequeno em 2026",
+        "o que é melhores sofás retráteis para apartamento pequeno em 2026",
+        "como fazer melhores sofás retráteis para apartamento pequeno em 2026",
+        "dicas sobre melhores sofás retráteis para apartamento pequeno em 2026",
+        "tutorial melhores sofás retráteis para apartamento pequeno em 2026",
+        "melhores sofás retráteis para apartamento pequeno em 2026 passo a passo"
+      ],
+      "relatedGuides": [
+        "melhores-sofas-retrateis-2026"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Sofá Retrátil ou Reclinável: Qual Escolher para Sua Sala?",
+      "searchTerms": [
+        "Sofá Retrátil ou Reclinável: Qual Escolher para Sua Sala?",
+        "o que é sofá retrátil ou reclinável: qual escolher para sua sala?",
+        "como fazer sofá retrátil ou reclinável: qual escolher para sua sala?",
+        "dicas sobre sofá retrátil ou reclinável: qual escolher para sua sala?",
+        "tutorial sofá retrátil ou reclinável: qual escolher para sua sala?",
+        "sofá retrátil ou reclinável: qual escolher para sua sala? passo a passo"
+      ],
+      "relatedGuides": [
+        "sofa-retratil-ou-reclinavel"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Sofá de Canto ou Sofá Retrátil: Qual Ocupa Menos Espaço?",
+      "searchTerms": [
+        "Sofá de Canto ou Sofá Retrátil: Qual Ocupa Menos Espaço?",
+        "o que é sofá de canto ou sofá retrátil: qual ocupa menos espaço?",
+        "como fazer sofá de canto ou sofá retrátil: qual ocupa menos espaço?",
+        "dicas sobre sofá de canto ou sofá retrátil: qual ocupa menos espaço?",
+        "tutorial sofá de canto ou sofá retrátil: qual ocupa menos espaço?",
+        "sofá de canto ou sofá retrátil: qual ocupa menos espaço? passo a passo"
+      ],
+      "relatedGuides": [
+        "sofa-de-canto-ou-sofa-retratil"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Guarda-Roupa Casal MDF ou MDP: Qual é Melhor e Mais Resistente?",
+      "searchTerms": [
+        "Guarda-Roupa Casal MDF ou MDP: Qual é Melhor e Mais Resistente?",
+        "o que é guarda-roupa casal mdf ou mdp: qual é melhor e mais resistente?",
+        "como fazer guarda-roupa casal mdf ou mdp: qual é melhor e mais resistente?",
+        "dicas sobre guarda-roupa casal mdf ou mdp: qual é melhor e mais resistente?",
+        "tutorial guarda-roupa casal mdf ou mdp: qual é melhor e mais resistente?",
+        "guarda-roupa casal mdf ou mdp: qual é melhor e mais resistente? passo a passo"
+      ],
+      "relatedGuides": [
+        "guarda-roupa-casal-mdf-ou-mdp"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026",
+      "searchTerms": [
+        "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026",
+        "o que é melhores guarda-roupas casal baratos e espaçosos em 2026",
+        "como fazer melhores guarda-roupas casal baratos e espaçosos em 2026",
+        "dicas sobre melhores guarda-roupas casal baratos e espaçosos em 2026",
+        "tutorial melhores guarda-roupas casal baratos e espaçosos em 2026",
+        "melhores guarda-roupas casal baratos e espaçosos em 2026 passo a passo"
+      ],
+      "relatedGuides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Escolher Guarda-Roupa Ideal para Quarto Pequeno",
+      "searchTerms": [
+        "Como Escolher Guarda-Roupa Ideal para Quarto Pequeno",
+        "o que é guarda-roupa ideal para quarto pequeno",
+        "como fazer guarda-roupa ideal para quarto pequeno",
+        "dicas sobre guarda-roupa ideal para quarto pequeno",
+        "tutorial guarda-roupa ideal para quarto pequeno",
+        "guarda-roupa ideal para quarto pequeno passo a passo"
+      ],
+      "relatedGuides": [
+        "como-escolher-guarda-roupa-ideal"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Cozinha Modulada Pequena Vale a Pena? Veja Antes de Comprar",
+      "searchTerms": [
+        "Cozinha Modulada Pequena Vale a Pena? Veja Antes de Comprar",
+        "o que é cozinha modulada pequena vale a pena? veja antes de comprar",
+        "como fazer cozinha modulada pequena vale a pena? veja antes de comprar",
+        "dicas sobre cozinha modulada pequena vale a pena? veja antes de comprar",
+        "tutorial cozinha modulada pequena vale a pena? veja antes de comprar",
+        "cozinha modulada pequena vale a pena? veja antes de comprar passo a passo"
+      ],
+      "relatedGuides": [
+        "cozinha-modulada-pequena-vale-a-pena"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Melhores Cozinhas Moduladas Baratas para Apartamento",
+      "searchTerms": [
+        "Melhores Cozinhas Moduladas Baratas para Apartamento",
+        "o que é melhores cozinhas moduladas baratas para apartamento",
+        "como fazer melhores cozinhas moduladas baratas para apartamento",
+        "dicas sobre melhores cozinhas moduladas baratas para apartamento",
+        "tutorial melhores cozinhas moduladas baratas para apartamento",
+        "melhores cozinhas moduladas baratas para apartamento passo a passo"
+      ],
+      "relatedGuides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Escolher Móveis para Apartamento Pequeno sem Errar",
+      "searchTerms": [
+        "Como Escolher Móveis para Apartamento Pequeno sem Errar",
+        "o que é móveis para apartamento pequeno sem errar",
+        "como fazer móveis para apartamento pequeno sem errar",
+        "dicas sobre móveis para apartamento pequeno sem errar",
+        "tutorial móveis para apartamento pequeno sem errar",
+        "móveis para apartamento pequeno sem errar passo a passo"
+      ],
+      "relatedGuides": [
+        "como-escolher-moveis-apartamento-pequeno"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Conjunto Sala de Jantar: Como Escolher o Melhor Modelo para Sua Casa",
+      "searchTerms": [
+        "Conjunto Sala de Jantar: Como Escolher o Melhor Modelo para Sua Casa",
+        "o que é conjunto sala de jantar:  o melhor modelo para sua casa",
+        "como fazer conjunto sala de jantar:  o melhor modelo para sua casa",
+        "dicas sobre conjunto sala de jantar:  o melhor modelo para sua casa",
+        "tutorial conjunto sala de jantar:  o melhor modelo para sua casa",
+        "conjunto sala de jantar:  o melhor modelo para sua casa passo a passo"
+      ],
+      "relatedGuides": [
+        "conjunto-sala-de-jantar"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Melhor Air Fryer 2026: Guia Prático e Honesto",
+      "searchTerms": [
+        "Melhor Air Fryer 2026: Guia Prático e Honesto",
+        "o que é melhor air fryer 2026:  prático e honesto",
+        "como fazer melhor air fryer 2026:  prático e honesto",
+        "dicas sobre melhor air fryer 2026:  prático e honesto",
+        "tutorial melhor air fryer 2026:  prático e honesto",
+        "melhor air fryer 2026:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "melhor-air-fryer-2026"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Dúvidas Frequentes sobre Air Fryer: Segurança, Limpeza, Consumo e Mais",
+      "searchTerms": [
+        "Dúvidas Frequentes sobre Air Fryer: Segurança, Limpeza, Consumo e Mais",
+        "o que é dúvidas frequentes sobre air fryer: segurança, limpeza, consumo e mais",
+        "como fazer dúvidas frequentes sobre air fryer: segurança, limpeza, consumo e mais",
+        "dicas sobre dúvidas frequentes sobre air fryer: segurança, limpeza, consumo e mais",
+        "tutorial dúvidas frequentes sobre air fryer: segurança, limpeza, consumo e mais",
+        "dúvidas frequentes sobre air fryer: segurança, limpeza, consumo e mais passo a passo"
+      ],
+      "relatedGuides": [
+        "duvidas-frequentes-air-fryer"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Por Que Móveis Estalam de Madrugada? A Explicação Real",
+      "searchTerms": [
+        "Por Que Móveis Estalam de Madrugada? A Explicação Real",
+        "o que é por que móveis estalam de madrugada? a explicação real",
+        "como fazer por que móveis estalam de madrugada? a explicação real",
+        "dicas sobre por que móveis estalam de madrugada? a explicação real",
+        "tutorial por que móveis estalam de madrugada? a explicação real",
+        "por que móveis estalam de madrugada? a explicação real passo a passo"
+      ],
+      "relatedGuides": [
+        "por-que-moveis-estalam"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Envelopar Móveis: Passo a Passo Completo para Renovar Sem Pintar",
+      "searchTerms": [
+        "Como Envelopar Móveis: Passo a Passo Completo para Renovar Sem Pintar",
+        "o que é como envelopar móveis:  completo para renovar sem pintar",
+        "como fazer como envelopar móveis:  completo para renovar sem pintar",
+        "dicas sobre como envelopar móveis:  completo para renovar sem pintar",
+        "tutorial como envelopar móveis:  completo para renovar sem pintar",
+        "como envelopar móveis:  completo para renovar sem pintar passo a passo"
+      ],
+      "relatedGuides": [
+        "como-envelopar-moveis"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "MDF vs MDP: a Diferença que Define a Durabilidade dos Seus Móveis",
+      "searchTerms": [
+        "MDF vs MDP: a Diferença que Define a Durabilidade dos Seus Móveis",
+        "o que é mdf vs mdp: a diferença que define a durabilidade dos seus móveis",
+        "como fazer mdf vs mdp: a diferença que define a durabilidade dos seus móveis",
+        "dicas sobre mdf vs mdp: a diferença que define a durabilidade dos seus móveis",
+        "tutorial mdf vs mdp: a diferença que define a durabilidade dos seus móveis",
+        "mdf vs mdp: a diferença que define a durabilidade dos seus móveis passo a passo"
+      ],
+      "relatedGuides": [
+        "mdf-vs-mdp-diferenca"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Restaurar Móveis de Madeira: Do Arranhado ao Acabamento Novo",
+      "searchTerms": [
+        "Como Restaurar Móveis de Madeira: Do Arranhado ao Acabamento Novo",
+        "o que é como restaurar móveis de madeira: do arranhado ao acabamento novo",
+        "como fazer como restaurar móveis de madeira: do arranhado ao acabamento novo",
+        "dicas sobre como restaurar móveis de madeira: do arranhado ao acabamento novo",
+        "tutorial como restaurar móveis de madeira: do arranhado ao acabamento novo",
+        "como restaurar móveis de madeira: do arranhado ao acabamento novo passo a passo"
+      ],
+      "relatedGuides": [
+        "como-restaurar-moveis-madeira"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Pintar Móveis de Madeira: Guia Completo para um Acabamento Profissional",
+      "searchTerms": [
+        "Como Pintar Móveis de Madeira: Guia Completo para um Acabamento Profissional",
+        "o que é como pintar móveis de madeira:  completo para um acabamento profissional",
+        "como fazer como pintar móveis de madeira:  completo para um acabamento profissional",
+        "dicas sobre como pintar móveis de madeira:  completo para um acabamento profissional",
+        "tutorial como pintar móveis de madeira:  completo para um acabamento profissional",
+        "como pintar móveis de madeira:  completo para um acabamento profissional passo a passo"
+      ],
+      "relatedGuides": [
+        "como-pintar-moveis-madeira"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Instalar Painel de TV: Guia Completo com Tipos de Bucha e Altura Ideal",
+      "searchTerms": [
+        "Como Instalar Painel de TV: Guia Completo com Tipos de Bucha e Altura Ideal",
+        "o que é como instalar painel de tv:  completo com tipos de bucha e altura ideal",
+        "como fazer como instalar painel de tv:  completo com tipos de bucha e altura ideal",
+        "dicas sobre como instalar painel de tv:  completo com tipos de bucha e altura ideal",
+        "tutorial como instalar painel de tv:  completo com tipos de bucha e altura ideal",
+        "como instalar painel de tv:  completo com tipos de bucha e altura ideal passo a passo"
+      ],
+      "relatedGuides": [
+        "guia-instalacao-painel-tv"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Guarda Roupa Mdf Mdp: Guia Prático e Honesto",
+      "searchTerms": [
+        "Guarda Roupa Mdf Mdp: Guia Prático e Honesto",
+        "o que é guarda roupa mdf mdp:  prático e honesto",
+        "como fazer guarda roupa mdf mdp:  prático e honesto",
+        "dicas sobre guarda roupa mdf mdp:  prático e honesto",
+        "tutorial guarda roupa mdf mdp:  prático e honesto",
+        "guarda roupa mdf mdp:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "guarda-roupa-mdf-mdp"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Comprar Moveis Casas Bahia: Guia Prático e Honesto",
+      "searchTerms": [
+        "Como Comprar Moveis Casas Bahia: Guia Prático e Honesto",
+        "o que é como comprar moveis casas bahia:  prático e honesto",
+        "como fazer como comprar moveis casas bahia:  prático e honesto",
+        "dicas sobre como comprar moveis casas bahia:  prático e honesto",
+        "tutorial como comprar moveis casas bahia:  prático e honesto",
+        "como comprar moveis casas bahia:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "como-comprar-moveis-casas-bahia"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Entrega Montagem Moveis: Guia Prático e Honesto",
+      "searchTerms": [
+        "Entrega Montagem Moveis: Guia Prático e Honesto",
+        "o que é entrega montagem moveis:  prático e honesto",
+        "como fazer entrega montagem moveis:  prático e honesto",
+        "dicas sobre entrega montagem moveis:  prático e honesto",
+        "tutorial entrega montagem moveis:  prático e honesto",
+        "entrega montagem moveis:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "entrega-montagem-moveis"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Limpar Moveis Madeira: Guia Prático e Honesto",
+      "searchTerms": [
+        "Como Limpar Moveis Madeira: Guia Prático e Honesto",
+        "o que é como limpar moveis madeira:  prático e honesto",
+        "como fazer como limpar moveis madeira:  prático e honesto",
+        "dicas sobre como limpar moveis madeira:  prático e honesto",
+        "tutorial como limpar moveis madeira:  prático e honesto",
+        "como limpar moveis madeira:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "como-limpar-moveis-madeira"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Sofa Custo Beneficio: Guia Prático e Honesto",
+      "searchTerms": [
+        "Sofa Custo Beneficio: Guia Prático e Honesto",
+        "o que é sofa custo beneficio:  prático e honesto",
+        "como fazer sofa custo beneficio:  prático e honesto",
+        "dicas sobre sofa custo beneficio:  prático e honesto",
+        "tutorial sofa custo beneficio:  prático e honesto",
+        "sofa custo beneficio:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "sofa-custo-beneficio"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Colchao Cama Box Densidade: Guia Prático e Honesto",
+      "searchTerms": [
+        "Colchao Cama Box Densidade: Guia Prático e Honesto",
+        "o que é colchao cama box densidade:  prático e honesto",
+        "como fazer colchao cama box densidade:  prático e honesto",
+        "dicas sobre colchao cama box densidade:  prático e honesto",
+        "tutorial colchao cama box densidade:  prático e honesto",
+        "colchao cama box densidade:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "colchao-cama-box-densidade"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis da Shopee são Bons? Guia Completo para Comprar com Segurança",
+      "searchTerms": [
+        "Móveis da Shopee são Bons? Guia Completo para Comprar com Segurança",
+        "o que é móveis da shopee são bons?  completo para comprar com segurança",
+        "como fazer móveis da shopee são bons?  completo para comprar com segurança",
+        "dicas sobre móveis da shopee são bons?  completo para comprar com segurança",
+        "tutorial móveis da shopee são bons?  completo para comprar com segurança",
+        "móveis da shopee são bons?  completo para comprar com segurança passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-shopee-sao-bons"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Comprar Moveis Ojas 100: Guia Prático e Honesto",
+      "searchTerms": [
+        "Como Comprar Moveis Ojas 100: Guia Prático e Honesto",
+        "o que é como comprar moveis ojas 100:  prático e honesto",
+        "como fazer como comprar moveis ojas 100:  prático e honesto",
+        "dicas sobre como comprar moveis ojas 100:  prático e honesto",
+        "tutorial como comprar moveis ojas 100:  prático e honesto",
+        "como comprar moveis ojas 100:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "como-comprar-moveis-ojas-100"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Como Limpar Moveis Mdf Mdp: Guia Prático e Honesto",
+      "searchTerms": [
+        "Como Limpar Moveis Mdf Mdp: Guia Prático e Honesto",
+        "o que é como limpar moveis mdf mdp:  prático e honesto",
+        "como fazer como limpar moveis mdf mdp:  prático e honesto",
+        "dicas sobre como limpar moveis mdf mdp:  prático e honesto",
+        "tutorial como limpar moveis mdf mdp:  prático e honesto",
+        "como limpar moveis mdf mdp:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "como-limpar-moveis-mdf-mdp"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Colchao Cama Box: Guia Prático e Honesto",
+      "searchTerms": [
+        "Colchao Cama Box: Guia Prático e Honesto",
+        "o que é colchao cama box:  prático e honesto",
+        "como fazer colchao cama box:  prático e honesto",
+        "dicas sobre colchao cama box:  prático e honesto",
+        "tutorial colchao cama box:  prático e honesto",
+        "colchao cama box:  prático e honesto passo a passo"
+      ],
+      "relatedGuides": [
+        "colchao-cama-box"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Melhores Lojas de Móveis Online em 2026: Onde Comprar com Segurança",
+      "searchTerms": [
+        "Melhores Lojas de Móveis Online em 2026: Onde Comprar com Segurança",
+        "o que é melhores lojas de móveis online em 2026: onde comprar com segurança",
+        "como fazer melhores lojas de móveis online em 2026: onde comprar com segurança",
+        "dicas sobre melhores lojas de móveis online em 2026: onde comprar com segurança",
+        "tutorial melhores lojas de móveis online em 2026: onde comprar com segurança",
+        "melhores lojas de móveis online em 2026: onde comprar com segurança passo a passo"
+      ],
+      "relatedGuides": [
+        "melhores-lojas-moveis-online"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis Outlet com Pequenos Defeitos: Vale a Pena Comprar?",
+      "searchTerms": [
+        "Móveis Outlet com Pequenos Defeitos: Vale a Pena Comprar?",
+        "o que é móveis outlet com pequenos defeitos: vale a pena comprar?",
+        "como fazer móveis outlet com pequenos defeitos: vale a pena comprar?",
+        "dicas sobre móveis outlet com pequenos defeitos: vale a pena comprar?",
+        "tutorial móveis outlet com pequenos defeitos: vale a pena comprar?",
+        "móveis outlet com pequenos defeitos: vale a pena comprar? passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-outlet-pequenos-defeitos"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis com Frete Grátis e Entrega Rápida: Como Encontrar e Não Cair em Armadilha",
+      "searchTerms": [
+        "Móveis com Frete Grátis e Entrega Rápida: Como Encontrar e Não Cair em Armadilha",
+        "o que é móveis com frete grátis e entrega rápida: como encontrar e não cair em armadilha",
+        "como fazer móveis com frete grátis e entrega rápida: como encontrar e não cair em armadilha",
+        "dicas sobre móveis com frete grátis e entrega rápida: como encontrar e não cair em armadilha",
+        "tutorial móveis com frete grátis e entrega rápida: como encontrar e não cair em armadilha",
+        "móveis com frete grátis e entrega rápida: como encontrar e não cair em armadilha passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-frete-gratis-entrega-rapida"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis Usados Perto de Mim: Como Encontrar, Negociar e Não Se Arrepender",
+      "searchTerms": [
+        "Móveis Usados Perto de Mim: Como Encontrar, Negociar e Não Se Arrepender",
+        "o que é móveis usados perto de mim: como encontrar, negociar e não se arrepender",
+        "como fazer móveis usados perto de mim: como encontrar, negociar e não se arrepender",
+        "dicas sobre móveis usados perto de mim: como encontrar, negociar e não se arrepender",
+        "tutorial móveis usados perto de mim: como encontrar, negociar e não se arrepender",
+        "móveis usados perto de mim: como encontrar, negociar e não se arrepender passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-usados-perto-de-mim"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Lojas de Móveis em São Paulo: Os Melhores Endereços e Como Economizar",
+      "searchTerms": [
+        "Lojas de Móveis em São Paulo: Os Melhores Endereços e Como Economizar",
+        "o que é lojas de móveis em são paulo: os melhores endereços e como economizar",
+        "como fazer lojas de móveis em são paulo: os melhores endereços e como economizar",
+        "dicas sobre lojas de móveis em são paulo: os melhores endereços e como economizar",
+        "tutorial lojas de móveis em são paulo: os melhores endereços e como economizar",
+        "lojas de móveis em são paulo: os melhores endereços e como economizar passo a passo"
+      ],
+      "relatedGuides": [
+        "lojas-moveis-sao-paulo"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Lojas de Móveis em Curitiba: Onde Comprar e Como Economizar",
+      "searchTerms": [
+        "Lojas de Móveis em Curitiba: Onde Comprar e Como Economizar",
+        "o que é lojas de móveis em curitiba: onde comprar e como economizar",
+        "como fazer lojas de móveis em curitiba: onde comprar e como economizar",
+        "dicas sobre lojas de móveis em curitiba: onde comprar e como economizar",
+        "tutorial lojas de móveis em curitiba: onde comprar e como economizar",
+        "lojas de móveis em curitiba: onde comprar e como economizar passo a passo"
+      ],
+      "relatedGuides": [
+        "lojas-moveis-curitiba"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Tipos de Madeira para Móveis: Qual Usar em Cada Situação",
+      "searchTerms": [
+        "Tipos de Madeira para Móveis: Qual Usar em Cada Situação",
+        "o que é tipos de madeira para móveis: qual usar em cada situação",
+        "como fazer tipos de madeira para móveis: qual usar em cada situação",
+        "dicas sobre tipos de madeira para móveis: qual usar em cada situação",
+        "tutorial tipos de madeira para móveis: qual usar em cada situação",
+        "tipos de madeira para móveis: qual usar em cada situação passo a passo"
+      ],
+      "relatedGuides": [
+        "tipos-madeira-para-moveis"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Quanto Custam Móveis Planejados em 2026: Tabela de Preços por Cômodo",
+      "searchTerms": [
+        "Quanto Custam Móveis Planejados em 2026: Tabela de Preços por Cômodo",
+        "o que é quanto custam móveis planejados em 2026: tabela de preços por cômodo",
+        "como fazer quanto custam móveis planejados em 2026: tabela de preços por cômodo",
+        "dicas sobre quanto custam móveis planejados em 2026: tabela de preços por cômodo",
+        "tutorial quanto custam móveis planejados em 2026: tabela de preços por cômodo",
+        "quanto custam móveis planejados em 2026: tabela de preços por cômodo passo a passo"
+      ],
+      "relatedGuides": [
+        "quanto-custa-moveis-planejados"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis de Pallet: Como Fazer do Zero com Segurança e Bom Resultado",
+      "searchTerms": [
+        "Móveis de Pallet: Como Fazer do Zero com Segurança e Bom Resultado",
+        "o que é móveis de pallet: como fazer do zero com segurança e bom resultado",
+        "como fazer móveis de pallet: como fazer do zero com segurança e bom resultado",
+        "dicas sobre móveis de pallet: como fazer do zero com segurança e bom resultado",
+        "tutorial móveis de pallet: como fazer do zero com segurança e bom resultado",
+        "móveis de pallet: como fazer do zero com segurança e bom resultado passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-de-pallet-como-fazer"
+      ]
+    },
+    {
+      "category": "guide",
+      "label": "Móveis Industriais para Sala: Estilo Urbano com Aço e Madeira",
+      "searchTerms": [
+        "Móveis Industriais para Sala: Estilo Urbano com Aço e Madeira",
+        "o que é móveis industriais para sala: estilo urbano com aço e madeira",
+        "como fazer móveis industriais para sala: estilo urbano com aço e madeira",
+        "dicas sobre móveis industriais para sala: estilo urbano com aço e madeira",
+        "tutorial móveis industriais para sala: estilo urbano com aço e madeira",
+        "móveis industriais para sala: estilo urbano com aço e madeira passo a passo"
+      ],
+      "relatedGuides": [
+        "moveis-industriais-sala"
+      ]
+    }
+  ],
+  "contentClusters": [
+    {
+      "category": "paineis",
+      "label": "Painéis e Racks",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "racks",
+      "label": "Racks",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "sofas",
+      "label": "Sofás",
+      "guides": [
+        "melhores-sofas-retrateis-2026"
+      ],
+      "guideTitles": [
+        "Melhores Sofás Retráteis para Apartamento Pequeno em 2026"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "mesas",
+      "label": "Mesas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "guides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ],
+      "guideTitles": [
+        "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "quartos",
+      "label": "Quartos",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "comodas",
+      "label": "Cômodas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "cabeceiras",
+      "label": "Cabeceiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "sapateiras",
+      "label": "Sapateiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "poltronas",
+      "label": "Poltronas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "banquetas",
+      "label": "Banquetas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "guides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ],
+      "guideTitles": [
+        "Melhores Cozinhas Moduladas Baratas para Apartamento"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "home-office",
+      "label": "Home Office",
+      "guides": [
+        "moveis-home-office-barato"
+      ],
+      "guideTitles": [
+        "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "area-externa",
+      "label": "Área Externa",
+      "guides": [
+        "moveis-area-externa"
+      ],
+      "guideTitles": [
+        "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "cadeiras",
+      "label": "Cadeiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "moveis-para-estudantes",
+      "label": "Móveis para Estudantes",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "moveis-para-bebe",
+      "label": "Móveis para Bebê",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "gamer",
+      "label": "Móveis Gamer",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "mdf-mdp",
+      "label": "MDF e MDP",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    }
+  ],
+  "contentOpportunities": [
+    {
+      "type": "missing-guide",
+      "category": "paineis",
+      "label": "Painéis e Racks",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Painéis e Racks' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "racks",
+      "label": "Racks",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Racks' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "thin-content",
+      "category": "sofas",
+      "label": "Sofás",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Sofás para ambientes pequenos' ou 'Guia de manutenção de Sofás'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "missing-guide",
+      "category": "mesas",
+      "label": "Mesas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Mesas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "thin-content",
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Guarda-Roupas para ambientes pequenos' ou 'Guia de manutenção de Guarda-Roupas'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "missing-guide",
+      "category": "quartos",
+      "label": "Quartos",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Quartos' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "comodas",
+      "label": "Cômodas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Cômodas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "cabeceiras",
+      "label": "Cabeceiras",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Cabeceiras' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Penteadeiras' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "sapateiras",
+      "label": "Sapateiras",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Sapateiras' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "poltronas",
+      "label": "Poltronas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Poltronas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "banquetas",
+      "label": "Banquetas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Banquetas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "thin-content",
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Cozinhas para ambientes pequenos' ou 'Guia de manutenção de Cozinhas'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "thin-content",
+      "category": "home-office",
+      "label": "Home Office",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Home Office para ambientes pequenos' ou 'Guia de manutenção de Home Office'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "missing-guide",
+      "category": "cadeiras",
+      "label": "Cadeiras",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Cadeiras' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "gamer",
+      "label": "Móveis Gamer",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Móveis Gamer' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Eletrodomésticos' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Liquidificadores' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Micro-ondas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Geladeiras e Refrigeradores' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Air Fryers' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Ar Condicionado' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "material-gap",
+      "material": "MDF",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do MDF em móveis' ou 'MDF vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "MDP",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do MDP em móveis' ou 'MDP vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "madeira maciça",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do madeira maciça em móveis' ou 'madeira maciça vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "vidro temperado",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do vidro temperado em móveis' ou 'vidro temperado vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "aço inox",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do aço inox em móveis' ou 'aço inox vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "alumínio",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do alumínio em móveis' ou 'alumínio vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "couro sintético",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do couro sintético em móveis' ou 'couro sintético vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    },
+    {
+      "type": "material-gap",
+      "material": "linho",
+      "gap": "Material não coberto em guias",
+      "impact": "médio",
+      "suggestion": "Criar guia sobre 'Vantagens e desvantagens do linho em móveis' ou 'linho vs outros materiais: comparação completa'",
+      "estimatedEffort": "médio",
+      "priority": "média"
+    }
+  ]
+}
