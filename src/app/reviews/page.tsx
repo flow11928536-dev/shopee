@@ -5,12 +5,12 @@ import { products, SITE } from "@/data/products";
 import type { Product } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Reviews de móveis e eletrodomésticos | Loja de Móveis Marília",
+  title: "Reviews de móveis e eletrodomésticos",
   description:
     "Reviews e análises de móveis e eletrodomésticos com pontos fortes, cuidados, medidas e link para conferir a oferta atual.",
   alternates: { canonical: `${SITE.url}/reviews` },
   openGraph: {
-    title: "Reviews de móveis e eletrodomésticos | Loja de Móveis Marília",
+    title: "Reviews de móveis e eletrodomésticos",
     description:
       "Análises práticas para entender para quem cada produto faz sentido antes da compra.",
     url: `${SITE.url}/reviews`,

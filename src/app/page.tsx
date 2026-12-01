@@ -1,714 +1,172 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  CATEGORY_LABELS,
-  SITE,
-  products,
-} from "@/data/products";
-import type { Product, ProductCategory } from "@/types";
-import CategoryCarousel from "@/components/CategoryCarousel";
+import { ArrowRight, Check, Ruler, ShieldCheck, Sparkles } from "lucide-react";
+import ProductCard from "@/components/ProductCard";
+import { CATEGORY_LABELS, SITE, products } from "@/data/products";
 
-const CATEGORY_BANNERS: Record<string, string> = {
-  cozinhas: "/banners/cozinhas.avif",
-  "guarda-roupas": "/banners/banner_guarda-roupas.avif",
-  paineis:
-    "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp",
-  sofas:
-    "/banners/sofa-modular-evo-270m-chaise-direita-creme-cama-inbox.webp",
-  quartos: "/banners/quarto-completo_desk-400px.avif",
-  mesas:
-    "/banners/conjunto-sala-jantar-mesa-120cm-vidro-4-cadeiras-olimpia-moderna-mobilia.webp",
-  racks:
-    "/banners/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
-  cabeceiras: "/banners/cabeceiras.webp",
-  comodas: "/banners/comodas.webp",
-  penteadeiras: "/banners/penteadeira-banner.webp",
-  sapateiras: "/banners/sapateira-giratoria-com-espelho.webp",
-};
+const HERO_IMAGE = "/banners/banner-meio.jpg";
 
-const heroBanner =
-  "/imagens/produtos/estante-home-soberano-227cm-led-marrom-gelius-90-polegadas.webp";
+const categorySpots = [
+  { slug: "sofas", label: "Sofás", note: "conforto para a sala", image: "/banners/sofa-canto-luna-organico-265cm-bege-claro-celflex.webp" },
+  { slug: "guarda-roupas", label: "Guarda-roupas", note: "organização no quarto", image: "/banners/banner_guarda-roupas.avif" },
+  { slug: "cozinhas", label: "Cozinhas", note: "módulos e praticidade", image: "/banners/cozinhas.avif" },
+  { slug: "paineis", label: "Painéis e racks", note: "uma sala mais leve", image: "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp" },
+  { slug: "quartos", label: "Quartos", note: "conjuntos completos", image: "/banners/quarto-completo_desk-400px.avif" },
+  { slug: "eletrodomesticos", label: "Eletrodomésticos", note: "compare antes de investir", image: "/banners/geladeira-barata.webp" },
+];
 
-const featuredCategories = [
-  "sofas",
-  "guarda-roupas",
-  "cozinhas",
-  "paineis",
-  "mesas",
-  "quartos",
-] as const;
+const editorialLinks = [
+  { href: "/guias/sofa-retratil-sala-pequena", tag: "Sala", title: "Como escolher um sofá para sala pequena", copy: "Medidas, circulação e os pontos que realmente mudam o conforto." },
+  { href: "/guia/mdf-vs-mdp-diferenca", tag: "Materiais", title: "MDF ou MDP: qual faz sentido?", copy: "Uma explicação direta para comparar acabamento, resistência e custo." },
+  { href: "/como-avaliamos-os-produtos", tag: "Método", title: "O que conferimos antes de recomendar", copy: "Conheça os critérios usados para organizar as análises do catálogo." },
+];
 
-type FeaturedCategory = (typeof featuredCategories)[number];
+const faqItems = [
+  { question: "O site vende os móveis diretamente?", answer: "Não. A Loja de Móveis Marília é um portal independente de curadoria. Ao clicar em uma oferta, você vai para o marketplace ou vendedor indicado, onde a compra, o pagamento, a entrega e a garantia são tratados." },
+  { question: "Como vocês escolhem os produtos?", answer: "Organizamos os itens por categoria e usamos as informações disponíveis no catálogo, como medidas, materiais, avaliações, marca, pontos de atenção e contexto de uso. Quando há uma nota técnica do montador, ela aparece na página do produto." },
+  { question: "O preço mostrado é definitivo?", answer: "Não necessariamente. Preço, frete, estoque, prazo, vendedor, voltagem e condições podem variar. Por isso, os CTAs levam ao anúncio atual para você confirmar os dados antes de finalizar." },
+];
 
-function getFeaturedProducts(
-  category: FeaturedCategory,
-  limit = 1,
-): Product[] {
+function getFeaturedProducts() {
   return products
-    .filter((product) => {
-      const productCategories = [
-        product.category,
-        product.mainCategory,
-        ...(product.categories ?? []),
-      ].filter(Boolean);
-
-      return productCategories.includes(category as ProductCategory);
-    })
-    .filter((product) => Boolean(product.affiliateLink))
-    .sort((a, b) => {
-      const ratingDifference = b.rating - a.rating;
-
-      if (ratingDifference !== 0) {
-        return ratingDifference;
-      }
-
-      return b.reviews - a.reviews;
-    })
-    .slice(0, limit);
+    .filter((product) => Boolean(product.affiliateLink && product.displayImage))
+    .sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0))
+    .slice(0, 4);
 }
 
-const featuredProducts = featuredCategories.flatMap((category) =>
-  getFeaturedProducts(category),
-);
-
-function getProductDescription(product: Product) {
-  if (product.notaMontador) {
-    return product.notaMontador;
-  }
-
-  if (product.caracteristicas?.length) {
-    return product.caracteristicas[0];
-  }
-
-  return `Veja medidas, avaliações e condições atuais no ${product.platform}.`;
-}
-
-function ProductCard({ product }: { product: Product }) {
-  const imageSrc = product.displayImage || product.imageFile;
-
-  return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E8E0D7] bg-white shadow-[0_5px_20px_rgba(38,29,20,0.04)] transition duration-300 hover:-translate-y-1 hover:border-[#C5A880] hover:shadow-[0_14px_32px_rgba(38,29,20,0.1)]">
-      <Link
-        href={`/produto/${product.slug}`}
-        className="relative block overflow-hidden bg-[#F4F0EA]"
-      >
-        <div className="absolute left-3 top-3 z-10 flex flex-wrap gap-1.5">
-          {product.badge && (
-            <span className="rounded-full bg-[#1E1B18] px-2.5 py-1 text-[9px] font-bold uppercase tracking-wider text-white">
-              {product.badge}
-            </span>
-          )}
-
-          {product.rating >= 4.8 && (
-            <span className="rounded-full bg-[#A08055] px-2.5 py-1 text-[9px] font-bold text-white">
-              Mais avaliado
-            </span>
-          )}
-        </div>
-
-        <Image
-          src={imageSrc}
-          alt={product.alt || product.name}
-          width={500}
-          height={420}
-          className="aspect-[5/4] w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-        />
-      </Link>
-
-      <div className="flex flex-1 flex-col p-4">
-        <div className="flex items-center justify-between gap-2">
-          <span className="text-[10px] font-semibold uppercase tracking-wider text-[#A08055]">
-            {product.platform}
-          </span>
-
-          <span className="text-xs font-semibold text-[#4F463D]">
-            ★ {product.rating.toFixed(1)}
-            <span className="ml-1 font-normal text-[#93877A]">
-              ({product.reviews.toLocaleString("pt-BR")})
-            </span>
-          </span>
-        </div>
-
-        <Link href={`/produto/${product.slug}`}>
-          <h3 className="mt-2 line-clamp-2 min-h-[42px] text-sm font-semibold leading-5 text-[#241E19] transition group-hover:text-[#9A7545]">
-            {product.name}
-          </h3>
-        </Link>
-
-        <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#756A5F]">
-          {getProductDescription(product)}
-        </p>
-
-        <div className="mt-auto pt-4">
-          <div className="mb-4 rounded-xl bg-[#F7F3EE] px-3 py-2.5">
-            <p className="text-sm font-semibold text-[#51483F]">
-              Veja a oferta atual
-            </p>
-
-            <p className="mt-1 text-[10px] leading-relaxed text-[#93877A]">
-              Preço, frete, estoque e condições são confirmados no marketplace.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 gap-2">
-            <Link
-              href={`/produto/${product.slug}`}
-              className="inline-flex items-center justify-center rounded-full border border-[#DCD1C4] px-3 py-2.5 text-[10px] font-semibold uppercase tracking-wider text-[#51483F] transition hover:border-[#A08055] hover:bg-[#F7F1E9]"
-            >
-              Ver análise
-            </Link>
-
-            <a
-              href={product.affiliateLink}
-              target="_blank"
-              rel="sponsored nofollow noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-[#241E19] px-3 py-2.5 text-[10px] font-semibold uppercase tracking-wider text-white transition hover:bg-[#A08055]"
-            >
-              Ver oferta
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-  );
+function getApplianceProducts() {
+  return products
+    .filter((product) => Boolean(product.affiliateLink && product.displayImage) && (product.mainCategory === "eletrodomesticos" || product.category === "eletrodomesticos"))
+    .sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0))
+    .slice(0, 3);
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-
-  title:
-    "Móveis recomendados para comprar online | Loja de Móveis Marília",
-
-  description:
-    "Compare móveis e eletrodomésticos disponíveis para entrega em todo o Brasil. Veja medidas, materiais, avaliações e condições antes de comprar.",
-
-  keywords: [
-    "loja de móveis Marília",
-    "móveis online",
-    "comprar móveis online",
-    "sofá Mercado Livre",
-    "guarda-roupa Shopee",
-    "geladeiras Amazon",
-    "eletrodomésticos Amazon",
-    "móveis baratos",
-    "móveis indicados por montador",
-  ],
-
-  alternates: {
-    canonical: SITE.url,
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
-
+  title: "Móveis para comprar online com mais segurança",
+  description: "Compare móveis e eletrodomésticos por medidas, materiais, avaliações e contexto de uso antes de abrir a oferta atual no marketplace.",
+  keywords: ["móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "eletrodomésticos", "móveis para casa"],
+  alternates: { canonical: SITE.url },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
-    title:
-      "Móveis recomendados para comprar online | Loja de Móveis Marília",
-
-    description:
-      "Compare medidas, avaliações e ofertas de móveis e eletrodomésticos antes de comprar.",
-
-    url: SITE.url,
-    siteName: "Loja de Móveis Marília",
-
-    images: [
-      {
-        url: heroBanner,
-        secureUrl: heroBanner,
-        width: 1600,
-        height: 900,
-        alt: "Móveis selecionados para comprar online",
-        type: "image/webp",
-      },
-    ],
-
     type: "website",
+    url: SITE.url,
+    title: "Móveis para comprar online com mais segurança",
+    description: "Uma curadoria independente para comparar móveis, medidas, materiais e condições antes do checkout.",
+    siteName: SITE.name,
     locale: "pt_BR",
+    images: [{ url: `${SITE.url}${HERO_IMAGE}`, width: 1568, height: 672, alt: "Ambiente com móveis selecionados pela Loja de Móveis Marília" }],
   },
-
-  twitter: {
-    card: "summary_large_image",
-    title:
-      "Móveis recomendados para comprar online | Loja de Móveis Marília",
-    description:
-      "Compare móveis e eletrodomésticos com orientação de montador profissional.",
-    images: [heroBanner],
-  },
-};
-
-export const viewport = {
-  width: "device-width",
-  initialScale: 1,
-  maximumScale: 5,
-  themeColor: "#1a1612",
-};
-
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": `${SITE.url}/#organization`,
-  name: "Loja de Móveis Marília",
-  url: SITE.url,
-  description:
-    "Portal independente de curadoria de móveis e eletrodomésticos com análise editorial e links de afiliado para ofertas em marketplaces.",
-  logo: {
-    "@type": "ImageObject",
-    url: `${SITE.url}/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png`,
-    width: 512,
-    height: 512,
-  },
-  areaServed: {
-    "@type": "Country",
-    name: "Brasil",
-  },
+  twitter: { card: "summary_large_image", title: "Móveis para comprar online com mais segurança", description: "Compare antes de abrir a oferta atual.", images: [`${SITE.url}${HERO_IMAGE}`] },
 };
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Como funciona a compra?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Você escolhe o produto aqui no site e clica em Ver oferta. Depois é encaminhado ao marketplace, onde confere preço, frete, prazo, pagamento e garantia antes de finalizar a compra.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "O site vende os móveis diretamente?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Não. A Loja de Móveis Marília é um portal independente de curadoria. A compra, o pagamento, a entrega e o atendimento são realizados pelo vendedor no marketplace.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "O preço mostrado é definitivo?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Não necessariamente. Preço, frete, estoque e prazo podem variar conforme o marketplace, vendedor, CEP e momento da consulta. Recomendamos confirmar essas informações antes de finalizar a compra.",
-      },
-    },
-  ],
+  mainEntity: faqItems.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })),
+};
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Produtos em destaque",
+  itemListElement: getFeaturedProducts().map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `${SITE.url}/produto/${product.slug}` })),
 };
 
 export default function HomePage() {
-  return (
-    <div className="overflow-x-hidden bg-[#FAF8F5] font-sans text-[#1E1B18] antialiased selection:bg-[#C5A880]/30 selection:text-[#1E1B18]">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organizationSchema),
-        }}
-      />
+  const featuredProducts = getFeaturedProducts();
+  const applianceProducts = getApplianceProducts();
+  const catalogCount = products.length;
+  const linkedCount = products.filter((product) => Boolean(product.affiliateLink)).length;
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqSchema),
-        }}
-      />
+  return (
+    <div className="marketplace-shell">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }} />
 
       <main>
-        {/* Hero */}
-        <section
-          className="mx-auto grid max-w-6xl gap-8 px-4 pb-10 pt-8 md:grid-cols-[1fr_0.9fr] md:items-center md:px-8 md:pb-14 md:pt-14"
-          aria-labelledby="home-title"
-        >
-          <div>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">
-              Curadoria de móveis para comprar melhor
-            </p>
-
-            <h1
-              id="home-title"
-              className="max-w-2xl font-serif text-4xl font-light leading-[1.08] tracking-tight text-[#1E1B18] md:text-6xl"
-            >
-              Móveis indicados por um montador de Móveis profissional
-
-            </h1>
-
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-neutral-600 md:text-lg">
-              Compare medidas, materiais, avaliações e ofertas da Amazon,
-              do Mercado Livre e da Shopee antes de comprar.
-            </p>
-
+        <section className="site-container hero-grid" aria-labelledby="home-title">
+          <div className="hero-copy">
+            <p className="eyebrow">Curadoria independente · compra informada</p>
+            <h1 id="home-title" className="mt-4">Escolha o móvel certo. <em>Compre no lugar certo.</em></h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Compare medidas, materiais, avaliações e pontos de atenção antes de sair daqui para a oferta atual na Amazon, no Mercado Livre ou na Shopee.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <Link
-                href="#ofertas-destaque"
-                className="inline-flex items-center justify-center rounded-full bg-[#1E1B18] px-6 py-3 text-xs font-semibold uppercase tracking-widest text-white transition hover:bg-[#A08055]"
-              >
-                Ver ofertas em destaque
-              </Link>
-
-              <Link
-                href="#categorias"
-                className="inline-flex items-center justify-center rounded-full border border-[#1E1B18] px-6 py-3 text-xs font-semibold uppercase tracking-widest text-[#1E1B18] transition hover:bg-[#1E1B18] hover:text-white"
-              >
-                Escolher por ambiente
-              </Link>
+              <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver escolhas em destaque <ArrowRight size={17} /></Link>
+              <Link href="#categorias" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#ccd6db] bg-white px-6 text-sm font-extrabold text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Escolher por ambiente</Link>
             </div>
-
-            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs text-neutral-500">
-              <span>✓ Amazon, Mercado Livre e Shopee</span>
-              <span>✓ Análise de montador</span>
-              <span>✓ Compra no marketplace</span>
+            <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-[#6f7c86]">
+              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Sem preço inventado</span>
+              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Link afiliado identificado</span>
+              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Conteúdo em português</span>
             </div>
           </div>
 
-          <div className="relative overflow-hidden rounded-[2rem] bg-[#E9E0D5] shadow-[0_18px_45px_rgba(38,29,20,0.12)]">
-            <Image
-              src={heroBanner}
-              alt="Móvel selecionado pela Loja de Móveis Marília"
-              width={1600}
-              height={900}
-              priority
-              className="aspect-[4/3] h-full w-full object-cover"
-            />
-
-            <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-[#1E1B18]/90 p-4 text-white backdrop-blur">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D7B98E]">
-                Como comprar melhor
-              </p>
-
-              <p className="mt-1 text-sm">
-                Veja medidas, avaliações e condições antes de clicar em
-                comprar.
-              </p>
+          <div className="hero-media">
+            <Image src={HERO_IMAGE} alt="Ambiente com móveis selecionados pela Loja de Móveis Marília" fill priority sizes="(max-width: 767px) 100vw, 48vw" className="object-cover" />
+            <div className="hero-media-content">
+              <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#ffc5b6]">Antes do checkout</p>
+              <strong className="mt-2">Uma boa medida evita uma compra ruim.</strong>
+              <p className="mt-3 max-w-sm text-sm leading-6 text-white/75">Abra a análise, entenda os cuidados e só então confira a condição do marketplace.</p>
             </div>
           </div>
         </section>
 
-        <div className="mx-auto max-w-6xl space-y-14 px-4 pb-12 md:space-y-20 md:px-8 md:pb-20">
-          {/* Categorias */}
-          <section id="categorias" aria-labelledby="categories-title">
-            <div className="mb-4 flex items-end justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">
-                  Comece por onde precisa
-                </p>
+        <section className="site-container" aria-label="Números da curadoria">
+          <div className="signal-strip">
+            <div className="signal-item"><strong>{catalogCount} itens organizados</strong><span>Catálogo editorial por ambiente, tipo e intenção de compra.</span></div>
+            <div className="signal-item"><strong>{linkedCount} ofertas para conferir</strong><span>Links direcionam ao anúncio atual, sem promessa de preço fixo.</span></div>
+            <div className="signal-item"><strong>Contexto antes do clique</strong><span>Medidas, materiais, avaliações e limitações em primeiro plano.</span></div>
+          </div>
+        </section>
 
-                <h2
-                  id="categories-title"
-                  className="mt-2 font-serif text-2xl font-light md:text-3xl"
-                >
-                  Escolha por ambiente
-                </h2>
-              </div>
-
-              <span className="hidden text-xs uppercase tracking-widest text-neutral-400 md:block">
-                Ofertas para comparar
-              </span>
-            </div>
-
-            <div className="rounded-2xl border border-neutral-200/60 bg-[#F4F1EC]/60 p-3 sm:p-4 md:p-5">
-              <CategoryCarousel
-                items={featuredCategories.map((category) => ({
-                  slug: category,
-                  label: CATEGORY_LABELS[category] || category,
-                  image:
-                    CATEGORY_BANNERS[category] ||
-                    "/banners/moveis-gamers.webp",
-                }))}
-              />
-            </div>
-          </section>
-
-          {/* Ofertas em destaque */}
-          <section id="ofertas-destaque" aria-labelledby="offers-title">
-            <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">
-                  Seleção da curadoria
-                </p>
-
-                <h2
-                  id="offers-title"
-                  className="mt-2 font-serif text-2xl font-light md:text-3xl"
-                >
-                  Ofertas em destaque
-                </h2>
-
-                <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#756A5F]">
-                  Produtos bem avaliados para você comparar antes de abrir o
-                  anúncio no marketplace.
-                </p>
-              </div>
-
-              <Link
-                href="/guias"
-                className="w-fit text-xs font-semibold uppercase tracking-widest text-[#8B6A43] transition hover:text-[#241E19]"
-              >
-                Como escolher melhor →
+        <section id="categorias" className="site-container scroll-mt-32 pt-20" aria-labelledby="categories-title">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div><p className="eyebrow">Navegue por intenção</p><h2 id="categories-title" className="section-title mt-3">Comece pelo ambiente.</h2><p className="section-copy mt-3 max-w-xl">Uma seleção visual para você chegar mais rápido ao tipo de móvel que procura.</p></div>
+            <Link href="/categoria/sofas" className="inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Ver todas as categorias <ArrowRight size={15} /></Link>
+          </div>
+          <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {categorySpots.map((category) => (
+              <Link key={category.slug} href={`/categoria/${category.slug}`} className="category-card group" aria-label={`Ver ${category.label}`}>
+                <Image src={category.image} alt="" fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                <span className="category-card-content"><strong>{category.label}</strong><span>{category.note}</span></span>
               </Link>
+            ))}
+          </div>
+        </section>
+
+        <section id="ofertas" className="site-container scroll-mt-32 pt-20" aria-labelledby="offers-title">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div><p className="eyebrow">Curadoria em destaque</p><h2 id="offers-title" className="section-title mt-3">Produtos para olhar primeiro.</h2><p className="section-copy mt-3 max-w-xl">As escolhas abaixo combinam avaliação disponível no catálogo e informação suficiente para você continuar a pesquisa com mais segurança.</p></div>
+            <Link href="/reviews" className="inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Ver reviews <ArrowRight size={15} /></Link>
+          </div>
+          <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {featuredProducts.map((product) => <ProductCard key={product.id} {...product} />)}
+          </div>
+        </section>
+
+        <section className="site-container pt-20" aria-labelledby="trust-title">
+          <div className="dark-panel grid gap-8 p-6 sm:p-9 lg:grid-cols-[0.82fr_1.18fr] lg:p-12">
+            <div><p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#ffc5b6]">Não somos o marketplace</p><h2 id="trust-title" className="mt-3">A decisão fica mais leve quando a informação aparece antes da oferta.</h2><p className="mt-5 max-w-md">Nosso papel é organizar a pesquisa. A compra acontece no vendedor, com preço, frete, prazo e garantia confirmados por você no anúncio atual.</p><Link href="/politicas" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-[#ffc5b6]">Ler a política de transparência <ArrowRight size={15} /></Link></div>
+            <div className="grid gap-3 sm:grid-cols-3 lg:content-center">
+              <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5"><Ruler size={20} className="text-[#ffc5b6]" /><h3 className="mt-5 font-extrabold text-white">Medidas</h3><p className="mt-2 text-xs leading-6 text-white/60">O que conferir para o móvel caber no ambiente e no caminho até ele.</p></div>
+              <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5"><ShieldCheck size={20} className="text-[#ffc5b6]" /><h3 className="mt-5 font-extrabold text-white">Pontos de atenção</h3><p className="mt-2 text-xs leading-6 text-white/60">Limitações, voltagem, materiais e condições que merecem uma segunda olhada.</p></div>
+              <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5"><Sparkles size={20} className="text-[#ffc5b6]" /><h3 className="mt-5 font-extrabold text-white">Contexto</h3><p className="mt-2 text-xs leading-6 text-white/60">Conteúdo editorial para conectar a dúvida certa ao produto certo.</p></div>
             </div>
+          </div>
+        </section>
 
-            {featuredProducts.length > 0 ? (
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {featuredProducts.map((product) => (
-                  <ProductCard key={product.id} product={product} />
-                ))}
-              </div>
-            ) : (
-              <div className="rounded-2xl border border-dashed border-[#D9CFC3] bg-white p-8 text-center text-sm text-[#756A5F]">
-                Em breve, novas ofertas serão adicionadas à seleção.
-              </div>
-            )}
+        <section className="site-container pt-20" aria-labelledby="editorial-title">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"><div><p className="eyebrow">Conteúdo que ajuda</p><h2 id="editorial-title" className="section-title mt-3">Antes de comprar, leia o essencial.</h2></div><Link href="/guias" className="inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Abrir hub de guias <ArrowRight size={15} /></Link></div>
+          <div className="mt-7 grid gap-4 md:grid-cols-3">{editorialLinks.map((card) => <Link key={card.href} href={card.href} className="editorial-card"><span className="eyebrow">{card.tag}</span><h3 className="mt-5">{card.title}</h3><p className="mt-3">{card.copy}</p><span className="mt-auto pt-7 text-sm font-extrabold text-[#b84b34]">Ler conteúdo <ArrowRight size={14} className="ml-1 inline" /></span></Link>)}</div>
+        </section>
 
-            <div className="mt-6 text-center">
-              <Link
-                href="/categoria/sofas"
-                className="inline-flex rounded-full border border-[#D9CFC3] px-6 py-3 text-xs font-semibold uppercase tracking-widest text-[#51483F] transition hover:border-[#A08055] hover:bg-white"
-              >
-                Ver todas as categorias
-              </Link>
-            </div>
-          </section>
+        {applianceProducts.length > 0 && <section className="site-container pt-20" aria-labelledby="appliance-title"><div className="rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9"><div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"><div><p className="eyebrow">Compra de maior valor</p><h2 id="appliance-title" className="section-title mt-3">Eletrodomésticos pedem mais conferência.</h2><p className="section-copy mt-3 max-w-2xl">Capacidade, voltagem, dimensões, assistência e caminho de instalação podem mudar completamente a escolha. Compare com calma.</p></div><Link href="/categoria/eletrodomesticos" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#17212b] px-5 py-3 text-sm font-extrabold text-white transition hover:bg-[#34414d]">Ver eletro <ArrowRight size={15} /></Link></div><div className="mt-7 grid gap-5 md:grid-cols-3">{applianceProducts.map((product) => <ProductCard key={`appliance-${product.id}`} {...product} />)}</div></div></section>}
 
-          {/* Eletrodomésticos de maior intenção de compra */}
-          <section
-            id="eletrodomesticos-destaque"
-            aria-labelledby="appliances-title"
-            className="rounded-[1.5rem] border border-[#E3D7C8] bg-[#F5EFE7] p-5 md:p-8"
-          >
-            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">
-                  Compra de maior valor
-                </p>
-                <h2 id="appliances-title" className="mt-2 font-serif text-2xl font-light md:text-3xl">
-                  Eletrodomésticos para comparar com calma
-                </h2>
-                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#756A5F]">
-                  Geladeiras e outros eletrodomésticos exigem atenção a medidas, capacidade, voltagem e condições de entrega. Veja a análise antes de abrir a oferta.
-                </p>
-              </div>
-              <Link
-                href="/geladeiras-brastemp"
-                className="w-fit rounded-full bg-[#241E19] px-5 py-3 text-xs font-semibold uppercase tracking-widest text-white transition hover:bg-[#A08055]"
-              >
-                Ver geladeiras
-              </Link>
-            </div>
+        <section className="site-container pt-20" aria-labelledby="how-title"><div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr]"><div><p className="eyebrow">Como funciona</p><h2 id="how-title" className="section-title mt-3">Três passos antes do checkout.</h2><p className="section-copy mt-4 max-w-md">A jornada é simples: informação primeiro, oferta depois.</p></div><div className="grid gap-3 sm:grid-cols-3"><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">01</span><h3 className="mt-5 font-extrabold text-[#17212b]">Escolha o ambiente</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Comece por uma categoria ou por um guia de compra.</p></div><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">02</span><h3 className="mt-5 font-extrabold text-[#17212b]">Leia a análise</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Confira medidas, avaliações, contexto e limitações.</p></div><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">03</span><h3 className="mt-5 font-extrabold text-[#17212b]">Confira a oferta</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Valide preço, frete, estoque e condições no anúncio atual.</p></div></div></div></section>
 
-            {(() => {
-              const applianceProducts = products
-                .filter((product) => {
-                  const categories = [
-                    product.category,
-                    product.mainCategory,
-                    ...(product.categories ?? []),
-                  ].filter(Boolean);
-                  return categories.includes("geladeiras" as ProductCategory) || categories.includes("eletrodomesticos" as ProductCategory);
-                })
-                .filter((product) => Boolean(product.affiliateLink))
-                .sort((a, b) => b.rating - a.rating || b.reviews - a.reviews)
-                .slice(0, 3);
+        <section className="site-container pt-20" aria-labelledby="faq-title"><div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr]"><div><p className="eyebrow">Transparência sem rodeios</p><h2 id="faq-title" className="section-title mt-3">Dúvidas frequentes.</h2><p className="section-copy mt-4 max-w-sm">Se a sua dúvida não estiver aqui, fale com a gente pelo contato do site.</p><Link href="/contato" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Entrar em contato <ArrowRight size={15} /></Link></div><div className="faq-list">{faqItems.map((item) => <details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></div></section>
 
-              return applianceProducts.length > 0 ? (
-                <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3">
-                  {applianceProducts.map((product) => (
-                    <ProductCard key={`appliance-${product.id}`} product={product} />
-                  ))}
-                </div>
-              ) : (
-                <p className="mt-6 rounded-2xl border border-dashed border-[#D9CFC3] bg-white p-5 text-sm text-[#756A5F]">
-                  Em breve, novas opções de eletrodomésticos serão adicionadas.
-                </p>
-              );
-            })()}
-          </section>
-
-          {/* Confiança */}
-          <section
-            className="rounded-[1.5rem] bg-[#241E19] p-6 text-white md:p-9"
-            aria-labelledby="trust-title"
-          >
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D7B98E]">
-              Por que confiar na curadoria?
-            </p>
-
-            <h2
-              id="trust-title"
-              className="mt-2 max-w-2xl font-serif text-2xl font-light md:text-3xl"
-            >
-              Informação prática antes do clique
-            </h2>
-
-            <div className="mt-7 grid gap-4 md:grid-cols-3">
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-5">
-                <p className="font-semibold">Medidas e materiais</p>
-
-                <p className="mt-2 text-sm leading-relaxed text-white/70">
-                  Compare dimensões, estrutura, acabamento e o espaço
-                  necessário para a montagem.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-5">
-                <p className="font-semibold">Avaliações reais</p>
-
-                <p className="mt-2 text-sm leading-relaxed text-white/70">
-                  Veja a nota e a quantidade de avaliações antes de consultar
-                  o anúncio.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-white/15 bg-white/5 p-5">
-                <p className="font-semibold">Compra transparente</p>
-
-                <p className="mt-2 text-sm leading-relaxed text-white/70">
-                  O pagamento, frete, entrega e garantia são tratados
-                  diretamente no marketplace.
-                </p>
-              </div>
-            </div>
-
-            <p className="mt-6 text-xs leading-relaxed text-white/55">
-              A Loja de Móveis Marília é um portal independente de curadoria.
-              Alguns links podem gerar comissão, sem custo adicional para você.
-            </p>
-          </section>
-
-          {/* Guias */}
-          <section aria-labelledby="articles-title">
-            <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">
-                  Conteúdo para ajudar na decisão
-                </p>
-
-                <h2
-                  id="articles-title"
-                  className="mt-2 font-serif text-2xl font-light md:text-3xl"
-                >
-                  Guias para escolher melhor
-                </h2>
-
-                <p className="mt-2 text-sm text-neutral-500">
-                  Informações práticas para evitar erros antes da compra.
-                </p>
-              </div>
-
-              <Link
-                href="/guias"
-                className="w-fit rounded-full border border-neutral-200 px-5 py-2.5 text-xs uppercase tracking-widest transition hover:bg-[#1E1B18] hover:text-white"
-              >
-                Ver todos os guias
-              </Link>
-            </div>
-
-            <div className="mt-6 grid grid-cols-1 gap-3 md:grid-cols-3">
-              {[
-                {
-                  title: "MDF ou MDP: qual escolher?",
-                  href: "/guia/mdf-vs-mdp-diferenca",
-                  desc: "Diferenças práticas para guarda-roupa, cozinha e painel.",
-                },
-                {
-                  title: "Sofá para sala compacta",
-                  href: "/guias/sofa-retratil-sala-pequena",
-                  desc: "Medidas e modelos que ajudam a otimizar espaço.",
-                },
-                {
-                  title: "Como comprar móveis na Shopee",
-                  href: "/guia/moveis-shopee-sao-bons",
-                  desc: "O que verificar em avaliações, vendedor, frete e garantia.",
-                },
-              ].map((card) => (
-                <Link
-                  key={card.href}
-                  href={card.href}
-                  className="group rounded-xl border border-neutral-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#C5A880] hover:shadow-sm"
-                >
-                  <h3 className="text-base font-medium text-[#241E19]">
-                    {card.title}
-                  </h3>
-
-                  <p className="mt-2 text-sm leading-relaxed text-neutral-500">
-                    {card.desc}
-                  </p>
-
-                  <span className="mt-4 inline-block text-xs uppercase tracking-widest text-[#75604A] transition group-hover:text-[#A08055]">
-                    Ler guia →
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          {/* FAQ */}
-          <section
-            className="rounded-2xl border border-neutral-200/60 bg-white p-6 md:p-8"
-            aria-labelledby="faq-title"
-          >
-            <h2 id="faq-title" className="font-serif text-2xl font-light">
-              Dúvidas frequentes
-            </h2>
-
-            <div className="mt-6 grid gap-6 text-sm md:grid-cols-3">
-              <div>
-                <h3 className="font-medium text-[#241E19]">
-                  Como funciona a compra?
-                </h3>
-
-                <p className="mt-2 leading-relaxed text-neutral-600">
-                  Você escolhe o móvel aqui no site e clica em Ver oferta.
-                  Depois é encaminhado ao marketplace, onde confere preço,
-                  frete e condições antes de finalizar.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-medium text-[#241E19]">
-                  O site vende os móveis?
-                </h3>
-
-                <p className="mt-2 leading-relaxed text-neutral-600">
-                  Não. Somos um portal independente de curadoria. A venda, o
-                  pagamento, a entrega, a devolução e a garantia são tratados
-                  diretamente pelo vendedor no marketplace.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-medium text-[#241E19]">
-                  O preço é definitivo?
-                </h3>
-
-                <p className="mt-2 leading-relaxed text-neutral-600">
-                  Não necessariamente. Preço, frete, estoque e prazo podem
-                  mudar conforme o marketplace, o vendedor e o CEP.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* Transparência */}
-          <section className="border-t border-neutral-200/60 py-4 text-center">
-            <p className="mx-auto max-w-2xl text-xs leading-relaxed text-neutral-500">
-              <strong className="font-medium text-neutral-700">
-                Transparência:
-              </strong>{" "}
-              Somos um site independente de curadoria. Alguns links são de
-              afiliado de marketplaces e podem gerar comissão, sem custo extra
-              para você. A venda, o pagamento, a entrega e a
-              garantia são realizados pelo vendedor no marketplace.
-            </p>
-          </section>
-        </div>
+        <section className="site-container pb-4 pt-20"><div className="rounded-[1.75rem] bg-[#dff4ed] p-6 text-center sm:p-10"><p className="eyebrow">Pronto para pesquisar?</p><h2 className="mt-3 font-serif text-3xl font-medium tracking-[-0.04em] text-[#17212b] sm:text-4xl">Comece pelo cômodo que você quer transformar.</h2><Link href="#categorias" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#17212b] px-6 py-3 text-sm font-extrabold text-white transition hover:bg-[#34414d]">Explorar categorias <ArrowRight size={16} /></Link></div></section>
       </main>
     </div>
   );

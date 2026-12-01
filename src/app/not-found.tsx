@@ -96,7 +96,7 @@ export default function NotFound() {
   return (
     <>
 
-      <div className="mx-auto flex min-h-[60vh] max-w-lg flex-col items-center justify-center px-4 py-20 text-center">
+      <div className="site-container flex min-h-[65vh] max-w-2xl flex-col items-center justify-center py-20 text-center">
         {/*
           CORREÇÃO: <meta httpEquiv="status" content="404" /> removido.
           Esta tag não define o status HTTP real — é ignorada por todos os
@@ -104,13 +104,13 @@ export default function NotFound() {
           Pages (ver arquivo public/_redirects).
         */}
 
-        <p className="text-7xl font-bold tracking-tight text-stone-900" aria-hidden="true">
+        <p className="font-serif text-8xl font-medium tracking-[-0.08em] text-[#e66f51]" aria-hidden="true">
           404
         </p>
-        <h1 className="mt-4 text-2xl font-semibold text-stone-800">
+        <h1 className="section-title mt-4 text-3xl">
           Página não encontrada
         </h1>
-        <p className="mt-3 text-stone-500">
+        <p className="section-copy mt-3">
           O produto ou guia que você procura pode ter saído de linha ou mudado de endereço.
         </p>
 
@@ -119,7 +119,7 @@ export default function NotFound() {
           <Link
             href="/"
             prefetch={false}
-            className="rounded-xl bg-stone-900 px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-stone-800"
+            className="rounded-full bg-[#e66f51] px-6 py-3 text-sm font-extrabold text-white transition-all hover:-translate-y-0.5 hover:bg-[#b84b34]"
             aria-label="Voltar para a página inicial da Móveis Marília"
           >
             Voltar ao início
@@ -127,7 +127,7 @@ export default function NotFound() {
           <Link
             href="/guias"
             prefetch={false}
-            className="rounded-xl border border-stone-300 bg-white px-6 py-3 text-sm font-semibold text-stone-800 transition-all hover:bg-stone-50"
+            className="rounded-full border border-[#e5eaed] bg-white px-6 py-3 text-sm font-extrabold text-[#34414d] transition-all hover:border-[#e66f51]"
             aria-label="Ver guias de compra de Móveis em Marília"
           >
             Ver guias
@@ -135,7 +135,7 @@ export default function NotFound() {
           <Link
             href="/contato"
             prefetch={false}
-            className="rounded-xl border border-stone-300 bg-white px-6 py-3 text-sm font-semibold text-stone-800 transition-all hover:bg-stone-50"
+            className="rounded-full border border-[#e5eaed] bg-white px-6 py-3 text-sm font-extrabold text-[#34414d] transition-all hover:border-[#e66f51]"
             aria-label="Entrar em contato com a Móveis Marília"
           >
             Fale conosco
@@ -143,32 +143,32 @@ export default function NotFound() {
         </div>
 
         {/* Sugestões de busca para AEO/GEO */}
-        <div className="mt-8 border-t border-stone-200 pt-6">
-          <p className="text-xs text-stone-400">
+        <div className="mt-10 w-full border-t border-[#e5eaed] pt-6">
+          <p className="eyebrow">
             Você pode estar procurando por:
           </p>
           <div className="mt-3 flex flex-wrap justify-center gap-2">
             <Link
               href="/categoria/sofas"
-              className="rounded-full bg-stone-100 px-3 py-1.5 text-xs text-stone-600 transition-colors hover:bg-stone-200"
+              className="rounded-full border border-[#e5eaed] bg-white px-3 py-1.5 text-xs font-bold text-[#34414d] transition-colors hover:border-[#e66f51]"
             >
               Sofás em Marília
             </Link>
             <Link
               href="/categoria/cozinhas"
-              className="rounded-full bg-stone-100 px-3 py-1.5 text-xs text-stone-600 transition-colors hover:bg-stone-200"
+              className="rounded-full border border-[#e5eaed] bg-white px-3 py-1.5 text-xs font-bold text-[#34414d] transition-colors hover:border-[#e66f51]"
             >
               Cozinhas Planejadas
             </Link>
             <Link
               href="/categoria/guarda-roupas"
-              className="rounded-full bg-stone-100 px-3 py-1.5 text-xs text-stone-600 transition-colors hover:bg-stone-200"
+              className="rounded-full border border-[#e5eaed] bg-white px-3 py-1.5 text-xs font-bold text-[#34414d] transition-colors hover:border-[#e66f51]"
             >
               Guarda-roupas
             </Link>
             <Link
               href="/moveis-para-estudantes"
-              className="rounded-full bg-stone-100 px-3 py-1.5 text-xs text-stone-600 transition-colors hover:bg-stone-200"
+              className="rounded-full border border-[#e5eaed] bg-white px-3 py-1.5 text-xs font-bold text-[#34414d] transition-colors hover:border-[#e66f51]"
             >
               Móveis para Estudantes
             </Link>

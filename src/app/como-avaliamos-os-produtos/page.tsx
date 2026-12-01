@@ -3,14 +3,14 @@ import Link from "next/link";
 import { SITE } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Como avaliamos os produtos | Loja de Móveis Marília",
+  title: "Como avaliamos os produtos",
   description:
     "Entenda como analisamos móveis e eletrodomésticos antes de indicar uma oferta: medidas, materiais, montagem, avaliações, vendedor e condições de compra.",
   alternates: {
     canonical: `${SITE.url}/como-avaliamos-os-produtos`,
   },
   openGraph: {
-    title: "Como avaliamos os produtos | Loja de Móveis Marília",
+    title: "Como avaliamos os produtos",
     description:
       "Veja os critérios usados para selecionar móveis e eletrodomésticos indicados pela Loja de Móveis Marília.",
     url: `${SITE.url}/como-avaliamos-os-produtos`,

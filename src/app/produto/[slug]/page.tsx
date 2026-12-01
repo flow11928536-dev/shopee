@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const pageUrl = `${SITE.url}/produto/${product.slug}`;
   const productImage = product.displayImage || product.imageFile || FALLBACK_IMAGE;
-  const baseTitle = product.seoTitle || `${product.name} | Loja de Móveis Marília`;
+  const baseTitle = product.seoTitle || `${product.name}`;
   const title = baseTitle.length > 60 ? `${baseTitle.substring(0, 57).trimEnd()}...` : baseTitle;
   const baseDescription =
     product.seoDescription ||
@@ -132,8 +132,8 @@ export default async function ProductPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
 
-      <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8" style={{ backgroundColor: "#EEEAE2" }}>
-        <nav aria-label="Breadcrumb" className="mb-5 text-xs sm:mb-8" style={{ fontFamily: FONT_MONO, color: "#918466" }}>
+      <main className="marketplace-shell py-8 sm:py-12">
+        <nav aria-label="Breadcrumb" className="site-container mb-6 text-xs sm:mb-8" style={{ fontFamily: FONT_MONO, color: "#918466" }}>
           <ol className="flex flex-wrap items-center gap-1.5 uppercase tracking-wide">
             <li><Link href="/" className="transition hover:underline" style={{ color: "#918466" }}>Início</Link></li>
             <li aria-hidden="true">/</li>
@@ -143,14 +143,14 @@ export default async function ProductPage({ params }: Props) {
           </ol>
         </nav>
 
-        <div className="overflow-hidden rounded-3xl bg-white shadow-sm" style={{ border: `1px solid ${BORDER}` }}>
+        <div className="site-container overflow-hidden rounded-[2rem] border border-[#e5eaed] bg-white shadow-[0_20px_60px_rgba(23,33,43,0.08)]" style={{ border: `1px solid ${BORDER}` }}>
           <div className="grid gap-0 md:grid-cols-2">
-            <div className="relative aspect-square overflow-hidden" style={{ backgroundColor: SURFACE }}>
+            <div className="relative aspect-square overflow-hidden bg-[var(--canvas)]">
               <Image src={productImage} alt={product.alt || product.name} fill className="object-contain p-6 sm:p-8" sizes="(max-width: 768px) 100vw, 50vw" priority />
               {product.badge && <span className="absolute right-4 top-4 rounded-full px-3 py-1 text-xs font-bold uppercase text-white shadow" style={{ backgroundColor: BRASS, fontFamily: FONT_MONO }}>{product.badge}</span>}
             </div>
 
-            <div className="flex flex-col p-6 sm:p-8">
+            <div className="flex flex-col p-6 sm:p-10">
               {product.marca && <span className="font-semibold uppercase tracking-[0.2em] sm:text-xs" style={{ fontFamily: FONT_MONO, color: "#918466" }}>{product.marca}</span>}
               <h1 className="mt-2 text-xl italic leading-snug sm:text-3xl" style={{ fontFamily: FONT_DISPLAY, color: INK }}>{product.name}</h1>
 

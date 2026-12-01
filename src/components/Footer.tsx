@@ -1,196 +1,62 @@
-"use client";
-
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { CATEGORY_LABELS, SITE, allCategories } from "@/data/products";
 
-const institutionalLinks = [
-  { href: "/geladeiras-brastemp", label: "Geladeiras" },
-  { href: "/categoria/eletrodomesticos", label: "Eletrodomésticos" },
-  { href: "/guias", label: "Guias de Compra" },
-  { href: "/moveis-para-estudantes", label: "Móveis para Estudantes" },
-  { href: "/sobre", label: "Sobre Nós" },
-  { href: "/como-avaliamos-os-produtos", label: "Como avaliamos os produtos" },
+const contentLinks = [
+  { href: "/guias", label: "Guias de compra" },
+  { href: "/comparativos", label: "Comparativos" },
+  { href: "/reviews", label: "Reviews" },
+  { href: "/como-avaliamos-os-produtos", label: "Como avaliamos" },
+  { href: "/sobre", label: "Sobre a curadoria" },
+  { href: "/politicas", label: "Políticas e transparência" },
   { href: "/contato", label: "Contato" },
-  { href: "/politicas", label: "Políticas e Transparência" },
-  { href: "/montadores/marilia", label: "Montadores em Marília" },
 ];
 
-const categoryLinks = allCategories.map((cat) => ({
-  href: `/categoria/${cat}`,
-  label: CATEGORY_LABELS[cat],
-}));
-
 export default function Footer() {
-  const pathname = usePathname();
   const whatsappLink = `https://wa.me/${SITE.whatsapp.replace(/\D/g, "")}`;
   const currentYear = new Date().getFullYear();
 
-  const isActiveLink = (href: string) => {
-    if (href === "/guias") return pathname === "/guias" || pathname.startsWith("/guia/");
-    if (href === "/sobre") return pathname === "/sobre";
-    if (href === "/moveis-para-estudantes") return pathname === "/moveis-para-estudantes";
-    if (href === "/contato") return pathname === "/contato";
-    if (href === "/politicas") return pathname === "/politicas" || pathname.startsWith("/politica/");
-    if (href === "/montadores/marilia") return pathname === "/montadores/marilia";
-    return pathname === href;
-  };
-
   return (
-    <footer className="mt-20 border-t border-stone-200 bg-stone-50" role="contentinfo">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-          {/* Coluna 1: Logo e Descrição */}
-          <div className="sm:col-span-2 lg:col-span-1">
-            <Link
-              href="/"
-              className="inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-900 focus-visible:ring-offset-2"
-              aria-label="Loja de Móveis Marília — Ir para a página inicial"
-            >
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-stone-900 text-white">
-                <svg
-                  className="h-5 w-5"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M3 10v10h4v-6h10v6h4V10L12 3z"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </span>
-              <span className="text-base font-bold tracking-tight text-stone-900">
-                Loja de Móveis Marília
-              </span>
+    <footer className="mt-20 border-t border-[#e5eaed] bg-white" role="contentinfo">
+      <div className="site-container py-14 sm:py-16">
+        <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr_1fr_1.1fr]">
+          <div>
+            <Link href="/" className="inline-flex items-center gap-2 text-[#17212b]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#17212b] text-white" aria-hidden="true">⌂</span>
+              <span className="font-serif text-lg font-semibold tracking-[-0.03em]">Loja de Móveis Marília</span>
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-stone-500">
-              Portal independente da Loja de Móveis Marília. Curadoria técnica de móveis e eletrodomésticos da Amazon, Mercado Livre e Shopee com guias especializados para ajudar você a comparar e comprar com segurança.
-            </p>
-            <div className="mt-4 flex items-center gap-3">
-              <a
-                href={whatsappLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg bg-green-600 px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-green-700"
-                aria-label="Falar no WhatsApp com Loja de Móveis Marília"
-              >
-                WhatsApp
-              </a>
-              <a
-                href={`mailto:${SITE.email}`}
-                className="rounded-lg bg-stone-200 px-3 py-1.5 text-xs font-semibold text-stone-700 transition-colors hover:bg-stone-300"
-                aria-label={`Enviar e-mail para ${SITE.email}`}
-              >
-                E-mail
-              </a>
+            <p className="mt-4 max-w-sm text-sm leading-7 text-[#6f7c86]">Portal independente de curadoria. Organizamos informações úteis para você comparar móveis e eletrodomésticos antes de abrir uma oferta no marketplace.</p>
+            <div className="mt-5 flex flex-wrap gap-2">
+              <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="rounded-full bg-[#dff4ed] px-3.5 py-2 text-xs font-extrabold text-[#276c5b] transition hover:bg-[#c9eee2]">Falar no WhatsApp</a>
+              <a href={`mailto:${SITE.email}`} className="rounded-full border border-[#d8e0e4] px-3.5 py-2 text-xs font-extrabold text-[#34414d] transition hover:border-[#e66f51]">Enviar e-mail</a>
             </div>
           </div>
 
-          {/* Coluna 2: Categorias */}
-          <nav aria-labelledby="footer-categories-heading" role="navigation">
-            <h3 id="footer-categories-heading" className="text-xs font-semibold uppercase tracking-widest text-stone-400">
-              Categorias
-            </h3>
-            <ul className="mt-4 space-y-2.5">
-              {categoryLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className={`text-sm transition-colors hover:text-stone-900 hover:underline underline-offset-4 ${
-                      isActiveLink(link.href) ? "font-semibold text-stone-900" : "text-stone-600"
-                    }`}
-                    aria-current={isActiveLink(link.href) ? "page" : undefined}
-                    aria-label={`Ver produtos de ${link.label}`}
-                  >
-                    {link.label}
-                  </Link>
-                </li>
+          <nav aria-labelledby="footer-categories">
+            <h2 id="footer-categories" className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#b84b34]">Categorias</h2>
+            <ul className="mt-4 grid grid-cols-2 gap-x-5 gap-y-3">
+              {allCategories.slice(0, 12).map((category) => (
+                <li key={category}><Link href={`/categoria/${category}`} className="text-sm text-[#6f7c86] transition hover:text-[#17212b]">{CATEGORY_LABELS[category]}</Link></li>
               ))}
             </ul>
           </nav>
 
-          {/* Coluna 3: Institucional */}
-          <nav aria-labelledby="footer-institutional-heading" role="navigation">
-            <h3 id="footer-institutional-heading" className="text-xs font-semibold uppercase tracking-widest text-stone-400">
-              Institucional
-            </h3>
-            <ul className="mt-4 space-y-2.5">
-              {institutionalLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className={`text-sm transition-colors hover:text-stone-900 hover:underline underline-offset-4 ${
-                      isActiveLink(link.href) ? "font-semibold text-stone-900" : "text-stone-600"
-                    }`}
-                    aria-current={isActiveLink(link.href) ? "page" : undefined}
-                    aria-label={link.label}
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
+          <nav aria-labelledby="footer-content">
+            <h2 id="footer-content" className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#b84b34]">Conteúdo</h2>
+            <ul className="mt-4 space-y-3">
+              {contentLinks.map((link) => <li key={link.href}><Link href={link.href} className="text-sm text-[#6f7c86] transition hover:text-[#17212b]">{link.label}</Link></li>)}
             </ul>
           </nav>
 
-          {/* Coluna 4: Atendimento - CORRIGIDO PARA SEO */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-stone-400">
-              Sobre o Portal
-            </h3>
-            <address className="mt-4 space-y-2.5 text-sm not-italic text-stone-600">
-              <p className="flex items-center gap-1.5">
-                <svg className="h-4 w-4 shrink-0 text-stone-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" strokeLinecap="round" strokeLinejoin="round" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-                Base de curadoria em {SITE.city} — {SITE.region}
-              </p>
-              <p>
-                <a href={`mailto:${SITE.email}`} className="transition-colors hover:text-stone-900 hover:underline underline-offset-4">
-                  {SITE.email}
-                </a>
-              </p>
-              <p>
-                <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-stone-900 hover:underline underline-offset-4">
-                  {SITE.whatsapp}
-                </a>
-              </p>
-              <p className="text-xs leading-relaxed text-stone-400">
-                Portal afiliado. Dúvidas sobre comparativos e guias. Venda, frete e garantia são do marketplace.
-              </p>
-            </address>
+            <h2 className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#b84b34]">Transparência</h2>
+            <p className="mt-4 text-sm leading-7 text-[#6f7c86]">Alguns links são de afiliado e podem gerar comissão para o portal, sem custo adicional para você. A venda, o pagamento, o frete, a entrega e a garantia são tratados diretamente pelo vendedor.</p>
+            <p className="mt-4 text-sm leading-7 text-[#6f7c86]">Base editorial em {SITE.city} — {SITE.region}. Atendimento: <a href={`mailto:${SITE.email}`} className="font-semibold text-[#34414d] underline decoration-[#e66f51]/40 underline-offset-4">{SITE.email}</a>.</p>
           </div>
         </div>
 
-        {/* Rodapé inferior */}
-        <div className="mt-12 border-t border-stone-200 pt-6">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-xs leading-relaxed text-stone-400">
-                <strong className="font-semibold text-stone-500">Transparência de afiliados:</strong> A Loja de Móveis Marília participa dos programas de afiliados da Amazon, do Mercado Livre e da Shopee. Ao comprar pelos nossos links, podemos receber comissão — sem custo adicional para você. Nossas recomendações são baseadas em análise de custo-benefício, reputação do vendedor e avaliações reais.
-              </p>
-            </div>
-          </div>
-          
-          <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-stone-400">
-            <span>© {currentYear} {SITE.name}. Todos os direitos reservados.</span>
-            <span className="hidden sm:inline">·</span>
-            <span>{SITE.url.replace("https://", "")}</span>
-          </div>
-          
-          <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-stone-400">
-            <a href="/sitemap.xml" className="transition-colors hover:text-stone-600 hover:underline underline-offset-4" target="_blank" rel="noopener noreferrer">Sitemap</a>
-            <span aria-hidden="true">·</span>
-            <a href="/llms.txt" className="transition-colors hover:text-stone-600 hover:underline underline-offset-4" target="_blank" rel="noopener noreferrer">llms.txt</a>
-            <span aria-hidden="true">·</span>
-            <a href="/llms-full.txt" className="transition-colors hover:text-stone-600 hover:underline underline-offset-4" target="_blank" rel="noopener noreferrer">llms-full.txt</a>
-            <span aria-hidden="true">·</span>
-            <a href="/llms-index.json" className="transition-colors hover:text-stone-600 hover:underline underline-offset-4" target="_blank" rel="noopener noreferrer">llms-index.json</a>
-          </div>
+        <div className="mt-12 flex flex-col gap-3 border-t border-[#e5eaed] pt-6 text-xs text-[#8a969e] sm:flex-row sm:items-center sm:justify-between">
+          <p>© {currentYear} {SITE.name}. Conteúdo editorial independente.</p>
+          <div className="flex gap-4"><Link href="/sitemap.xml" className="transition hover:text-[#17212b]">Sitemap</Link><Link href="/robots.txt" className="transition hover:text-[#17212b]">Robots</Link><Link href="/politicas" className="transition hover:text-[#17212b]">Políticas</Link></div>
         </div>
       </div>
     </footer>

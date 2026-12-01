@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "Conheça os fabricantes que selecionamos: Madesa, Bartira, Kappesberg, Henn, Demóbile e mais. Marcas avaliadas na prática por 27 anos montando móveis em Marília-SP.",
   alternates: { canonical: `${SITE.url}/fabricantes` },
   openGraph: {
-    title: "Fabricantes e Marcas que Recomendamos - Loja de Móveis Marília",
+    title: "Fabricantes e Marcas que Recomendamos",
     description:
       "Marcas que já montei milhares de vezes e sei que valem a pena. Curadoria técnica de Francisco Santana.",
     url: `${SITE.url}/fabricantes`,
@@ -59,7 +59,7 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "@id": `${SITE.url}/fabricantes/#webpage`,
-    name: "Fabricantes e Marcas Parceiras - Loja de Móveis Marília",
+    name: "Fabricantes e Marcas Parceiras",
     url: `${SITE.url}/fabricantes`,
     description:
       "Curadoria técnica de fabricantes de móveis baseada em 27 anos de experiência prática montando móveis.",

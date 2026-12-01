@@ -3,12 +3,12 @@ import Link from "next/link";
 import { SITE } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Comparativos de produtos | Loja de Móveis Marília",
+  title: "Comparativos de produtos",
   description:
     "Compare móveis e eletrodomésticos antes de comprar. Veja diferenças de medidas, capacidade, materiais, montagem e condições de oferta.",
   alternates: { canonical: `${SITE.url}/comparativos` },
   openGraph: {
-    title: "Comparativos de produtos | Loja de Móveis Marília",
+    title: "Comparativos de produtos",
     description:
       "Comparativos práticos para escolher móveis e eletrodomésticos com mais segurança.",
     url: `${SITE.url}/comparativos`,

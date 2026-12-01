@@ -7,7 +7,7 @@ import { SITE } from "@/data/products";
 const LAST_UPDATED = "2026-08-28";
 
 export const metadata: Metadata = {
-  title: "Guias de compra de móveis | Conteúdo especializado | Loja de Móveis Marília",
+  title: "Guias de compra de móveis | Conteúdo especializado",
   description:
     "Guias especializados sobre móveis e eletrodomésticos. Aprenda a escolher sofá, guarda-roupa, cozinha planejada, home office e muito mais, com comparativos e dicas práticas.",
   keywords: [
