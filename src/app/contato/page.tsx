@@ -3,14 +3,14 @@ import Link from "next/link";
 import { SITE } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Contato | Loja de Móveis Marília",
+  title: "Contato",
   description:
     "Fale com a Loja de Móveis Marília. Atendimento para Marília-SP e todo o Brasil por e-mail e WhatsApp. Respondemos em até 24 horas.",
   alternates: {
     canonical: `${SITE.url}/contato`,
   },
   openGraph: {
-    title: "Contato | Loja de Móveis Marília",
+    title: "Contato",
     description:
       "Fale com a Loja de Móveis Marília. Atendimento para Marília-SP e todo o Brasil por e-mail e WhatsApp.",
     url: `${SITE.url}/contato`,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contato | Loja de Móveis Marília",
+    title: "Contato",
     description: "Fale com a Loja de Móveis Marília por e-mail ou WhatsApp.",
   },
 };

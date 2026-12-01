@@ -2,94 +2,332 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --ink: #17212b;
+  --ink-soft: #34414d;
+  --muted: #6f7c86;
+  --paper: #ffffff;
+  --canvas: #f5f7f8;
+  --line: #e5eaed;
+  --brand: #e66f51;
+  --brand-dark: #b84b34;
+  --mint: #dff4ed;
+  --mint-ink: #276c5b;
+  --sand: #f6eee4;
+  --gold: #bd8a45;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    background: var(--canvas);
     -webkit-font-smoothing: antialiased;
   }
 
   body {
-    /* O Tailwind já cuida disso via className no layout, mas mantemos como fallback */
-    font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   }
 
-  /* Detalhe Premium 2026: Cor de seleção de texto */
+  a,
+  button,
+  input,
+  summary {
+    -webkit-tap-highlight-color: transparent;
+  }
+
   ::selection {
-    background-color: rgba(197, 168, 128, 0.3); /* Dourado #C5A880 com opacidade */
-    color: #1E1B18;
+    background: rgba(230, 111, 81, 0.22);
+    color: var(--ink);
   }
 
-  /* Detalhe Premium 2026: Scrollbar personalizada */
-  ::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #FAF8F5; /* Fundo creme do seu site */
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #C5A880; /* Dourado */
-    border-radius: 5px;
-    border: 2px solid #FAF8F5;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #a2845e; /* Dourado mais escuro no hover */
+  :focus-visible {
+    outline: 3px solid rgba(230, 111, 81, 0.62);
+    outline-offset: 3px;
   }
 }
 
-@layer utilities {
-  /* Animação de Scroll Reveal (Apenas CSS, leve e perfeita para SEO) */
-  @keyframes fadeUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+@layer components {
+  .site-container {
+    width: min(100% - 2rem, 1180px);
+    margin-inline: auto;
   }
 
-  .animate-fade-up {
-    opacity: 0; /* Começa invisível */
-    animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  .eyebrow {
+    color: var(--brand-dark);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    line-height: 1.2;
+    text-transform: uppercase;
   }
 
-  /* Mantivemos a fadeInUp caso use em algum componente específico */
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+  .section-title {
+    color: var(--ink);
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-size: clamp(1.85rem, 3vw, 3rem);
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
   }
 
-  .animate-fadeInUp {
-    animation: fadeInUp 0.6s ease-out both;
+  .section-copy {
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.75;
   }
 
-  /* Animação para esqueletos de carregamento (shimmer) */
-  @keyframes shimmer {
-    0% {
-      transform: translateX(-100%);
-    }
-    100% {
-      transform: translateX(100%);
-    }
+  .marketplace-shell {
+    overflow: clip;
+    background: var(--canvas);
+  }
+
+  .hero-grid {
+    display: grid;
+    gap: 2rem;
+    padding-block: clamp(2rem, 6vw, 5rem);
+  }
+
+  .hero-copy h1 {
+    max-width: 690px;
+    color: var(--ink);
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-size: clamp(2.55rem, 6vw, 5.35rem);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+    line-height: 0.98;
+  }
+
+  .hero-copy h1 em {
+    color: var(--brand);
+    font-style: normal;
+  }
+
+  .hero-media {
+    position: relative;
+    min-height: 350px;
+    overflow: hidden;
+    border-radius: 2rem;
+    background: #25343d;
+    box-shadow: 0 24px 70px rgba(23, 33, 43, 0.16);
+  }
+
+  .hero-media::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(23, 33, 43, 0) 25%, rgba(23, 33, 43, 0.88) 100%);
+    content: "";
+    pointer-events: none;
+  }
+
+  .hero-media-content {
+    position: absolute;
+    bottom: 1.15rem;
+    left: 1.15rem;
+    right: 1.15rem;
+    z-index: 1;
+    color: white;
+  }
+
+  .hero-media-content strong {
+    display: block;
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-size: clamp(1.35rem, 3vw, 2.1rem);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+
+  .signal-strip {
+    display: grid;
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 1.25rem;
+    background: var(--line);
+  }
+
+  .signal-item {
+    background: var(--paper);
+    padding: 1.15rem 1.25rem;
+  }
+
+  .signal-item strong {
+    display: block;
+    color: var(--ink);
+    font-size: 0.92rem;
+    line-height: 1.25;
+  }
+
+  .signal-item span {
+    display: block;
+    margin-top: 0.35rem;
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+
+  .category-card {
+    position: relative;
+    min-height: 215px;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    background: #dfe5e8;
+  }
+
+  .category-card::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(23, 33, 43, 0) 30%, rgba(23, 33, 43, 0.82) 100%);
+    content: "";
+  }
+
+  .category-card-content {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    z-index: 1;
+    color: white;
+  }
+
+  .category-card-content strong {
+    display: block;
+    font-size: 1.15rem;
+    line-height: 1.15;
+  }
+
+  .category-card-content span {
+    display: block;
+    margin-top: 0.3rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.78rem;
+  }
+
+  .editorial-card {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    border: 1px solid var(--line);
+    border-radius: 1.4rem;
+    background: var(--paper);
+    padding: 1.35rem;
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+  }
+
+  .editorial-card:hover {
+    border-color: rgba(230, 111, 81, 0.45);
+    box-shadow: 0 15px 35px rgba(23, 33, 43, 0.08);
+    transform: translateY(-3px);
+  }
+
+  .editorial-card h3 {
+    color: var(--ink);
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
+
+  .editorial-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.65;
+  }
+
+  .dark-panel {
+    border-radius: 2rem;
+    background: var(--ink);
+    color: white;
+  }
+
+  .dark-panel h2 {
+    color: white;
+    font-family: var(--font-fraunces), Georgia, serif;
+    font-size: clamp(1.95rem, 4vw, 3.35rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 1.03;
+  }
+
+  .dark-panel p {
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.75;
+  }
+
+  .faq-list details {
+    border-bottom: 1px solid var(--line);
+    padding-block: 1.15rem;
+  }
+
+  .faq-list details:first-child {
+    border-top: 1px solid var(--line);
+  }
+
+  .faq-list summary {
+    cursor: pointer;
+    color: var(--ink);
+    font-size: 0.95rem;
+    font-weight: 750;
+    list-style: none;
+  }
+
+  .faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-list summary::after {
+    float: right;
+    color: var(--brand);
+    content: "+";
+    font-size: 1.25rem;
+    font-weight: 400;
+  }
+
+  .faq-list details[open] summary::after {
+    content: "−";
+  }
+
+  .faq-list details p {
+    max-width: 720px;
+    margin-top: 0.75rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
   }
 }
 
-/* Acessibilidade: Respeita usuários que preferem menos movimento */
+@media (min-width: 768px) {
+  .site-container {
+    width: min(100% - 4rem, 1180px);
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.03fr) minmax(360px, 0.97fr);
+    align-items: center;
+  }
+
+  .signal-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-media {
+    min-height: 560px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }

@@ -5,7 +5,7 @@ import { products, SITE } from "@/data/products";
 import type { Product } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Melhores geladeiras Frost Free: modelos para comparar | Loja de Móveis Marília",
+  title: "Melhores geladeiras Frost Free: modelos para comparar",
   description:
     "Compare geladeiras Frost Free Brastemp, Electrolux, Consul, HQ e Samsung. Veja capacidade, configuração, avaliações e condições da oferta antes de comprar.",
   alternates: {

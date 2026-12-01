@@ -42,11 +42,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const main = MAIN_CATEGORIES.find((c) => c.slug === slug);
   if (main) {
     return {
-      title: `${main.label} em Oferta | Loja de Móveis Marília`,
+      title: `${main.label} em Oferta`,
       description: `Ofertas selecionadas de ${main.label} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
-        title: `${main.label} em Oferta | Loja de Móveis Marília`,
+        title: `${main.label} em Oferta`,
         description: `Ofertas selecionadas de ${main.label} com os melhores preços. Entrega para todo o Brasil.`,
         url: `${SITE.url}/categoria/${slug}`,
         type: "website",
@@ -67,11 +67,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const parent = MAIN_CATEGORIES.find((c) => c.slug === sub.parent);
     const parentLabel = parent ? parent.label : "";
     return {
-      title: `${sub.label} em Oferta | Loja de Móveis Marília`,
+      title: `${sub.label} em Oferta`,
       description: `Ofertas selecionadas de ${sub.label} para ${parentLabel} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
-        title: `${sub.label} em Oferta | Loja de Móveis Marília`,
+        title: `${sub.label} em Oferta`,
         description: `Ofertas selecionadas de ${sub.label} para ${parentLabel}. Entrega para todo o Brasil.`,
         url: `${SITE.url}/categoria/${slug}`,
         type: "website",
@@ -88,7 +88,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: "Categoria em Oferta | Loja de Móveis Marília",
+    title: "Categoria em Oferta",
     description: "Compare móveis e eletrodomésticos da Amazon, do Mercado Livre e da Shopee antes de comprar.",
   };
 }
@@ -182,30 +182,32 @@ export default async function CategoryPage({ params }: Props) {
         />
       ))}
 
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        <nav aria-label="Trilha de navegação" className="text-sm text-stone-500">
+      <main className="marketplace-shell py-8 sm:py-12">
+        <div className="site-container">
+        <nav aria-label="Trilha de navegação" className="text-xs font-semibold uppercase tracking-[0.12em] text-[#6f7c86]">
           <ol className="flex flex-wrap items-center gap-1.5">
-            <li><Link href="/" className="hover:text-stone-900">Início</Link></li>
+            <li><Link href="/" className="transition-colors hover:text-[#b84b34]">Início</Link></li>
             <li aria-hidden="true">/</li>
             {sub && parent && (
               <>
                 <li>
-                  <Link href={`/categoria/${parent.slug}`} className="hover:text-stone-900">
+                  <Link href={`/categoria/${parent.slug}`} className="transition-colors hover:text-[#b84b34]">
                     {parent.label}
                   </Link>
                 </li>
                 <li aria-hidden="true">/</li>
               </>
             )}
-            <li className="font-medium text-stone-700" aria-current="page">{label}</li>
+            <li className="font-extrabold text-[#17212b]" aria-current="page">{label}</li>
           </ol>
         </nav>
 
-        <header className="mt-5 max-w-2xl">
-          <h1 className="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+        <header className="mt-8 max-w-3xl">
+          <p className="eyebrow mb-3">Curadoria por ambiente</p>
+          <h1 className="section-title">
             {label} em oferta
           </h1>
-          <p className="mt-3 text-stone-500">
+          <p className="section-copy mt-4 max-w-2xl">
             {items.length} {items.length === 1 ? "produto selecionado" : "produtos selecionados"}. Compare medidas, avaliações, materiais e condições atuais antes de abrir o anúncio.
           </p>
 
@@ -227,17 +229,17 @@ export default async function CategoryPage({ params }: Props) {
           )}
         </header>
 
-        <div className="mt-6 flex flex-wrap gap-2">
+        <div className="mt-8 flex flex-wrap gap-2">
           {main && (
             <>
               {SUB_CATEGORIES.filter((s) => s.parent === main.slug).map((s) => (
                 <Link
                   key={s.slug}
                   href={`/categoria/${s.slug}`}
-                  className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+                  className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-wide transition-colors ${
                     s.slug === slug
-                      ? "bg-stone-900 text-white"
-                      : "border border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
+                      ? "bg-[#e66f51] text-white"
+                      : "border border-[#e5eaed] bg-white text-[#34414d] hover:border-[#e66f51]"
                   }`}
                 >
                   {s.label}
@@ -249,7 +251,7 @@ export default async function CategoryPage({ params }: Props) {
             <>
               <Link
                 href={`/categoria/${parent.slug}`}
-                className="rounded-full border border-stone-300 bg-white px-4 py-1.5 text-sm font-medium text-stone-700 hover:bg-stone-50"
+                className="rounded-full border border-[#e5eaed] bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-wide text-[#34414d] hover:border-[#e66f51]"
               >
                 Ver todos em {parent.label}
               </Link>
@@ -257,10 +259,10 @@ export default async function CategoryPage({ params }: Props) {
                 <Link
                   key={s.slug}
                   href={`/categoria/${s.slug}`}
-                  className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+                  className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-wide transition-colors ${
                     s.slug === slug
-                      ? "bg-stone-900 text-white"
-                      : "border border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
+                      ? "bg-[#e66f51] text-white"
+                      : "border border-[#e5eaed] bg-white text-[#34414d] hover:border-[#e66f51]"
                   }`}
                 >
                   {s.label}
@@ -270,25 +272,27 @@ export default async function CategoryPage({ params }: Props) {
           )}
         </div>
 
-        <div className="mt-8">
+        <div className="mt-10">
           <ProductGrid products={items} />
         </div>
 
-        <section className="mt-12 rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
-          <h2 className="text-xl font-semibold tracking-tight text-stone-900">
+        <section className="dark-panel mt-14 p-6 sm:p-9">
+          <p className="eyebrow !text-[#ffb39e]">Compra mais informada</p>
+          <h2 className="mt-3 text-2xl sm:text-3xl">
             Antes de comprar, confira os detalhes que mudam a escolha
           </h2>
-          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-stone-600">
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-white/70">
             Preço, estoque, frete, prazo, voltagem e condições de pagamento podem mudar no marketplace. Use as informações desta página para comparar e confirme os dados no anúncio atual antes de finalizar. Alguns links podem gerar comissão, sem custo adicional para você.
           </p>
           <Link
             href="/como-avaliamos-os-produtos"
-            className="mt-4 inline-block text-sm font-semibold text-[#8B6A43] hover:underline"
+            className="mt-5 inline-block text-sm font-extrabold text-white underline-offset-4 hover:underline"
           >
             Conheça os critérios da curadoria →
           </Link>
         </section>
-      </div>
+        </div>
+      </main>
     </>
   );
 }

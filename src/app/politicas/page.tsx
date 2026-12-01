@@ -6,7 +6,7 @@ const LAST_UPDATED = "2026-06-29";
 const PUBLISHED_DATE = "2026-06-29"; // mesma data para consistência
 
 export const metadata: Metadata = {
-  title: "Políticas e Transparência | Loja de Móveis Marília",
+  title: "Políticas e Transparência",
   description:
     "Conheça nossa política de privacidade, transparência sobre links de afiliados, termos de uso e compromisso editorial da Loja de Móveis Marília.",
   keywords: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Políticas e Transparência | Loja de Móveis Marília",
+    title: "Políticas e Transparência",
     description:
       "Conheça nossa política de privacidade, transparência sobre links de afiliados, termos de uso e compromisso editorial.",
     url: `${SITE.url}/politicas`,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Políticas e Transparência | Loja de Móveis Marília",
+    title: "Políticas e Transparência",
     description:
       "Conheça nossa política de privacidade, transparência sobre links de afiliados, termos de uso e compromisso editorial.",
     images: [`${SITE.url}/banners/og-image.jpg`],

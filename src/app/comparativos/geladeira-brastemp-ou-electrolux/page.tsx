@@ -21,7 +21,7 @@ const brastemp: Product = getRequiredProduct("bre66ak");
 const electrolux: Product = getRequiredProduct("im8b");
 
 export const metadata: Metadata = {
-  title: "Geladeira Brastemp ou Electrolux: qual escolher? | Loja de Móveis Marília",
+  title: "Geladeira Brastemp ou Electrolux: qual escolher?",
   description:
     "Compare a Geladeira Brastemp B=Smart BRE66AK e a Electrolux IM8B. Veja capacidade, configuração, tecnologias, pontos fortes e qual faz mais sentido para sua cozinha.",
   alternates: {

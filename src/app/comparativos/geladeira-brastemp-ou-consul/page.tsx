@@ -16,7 +16,7 @@ const brastemp: Product = getRequiredProduct("bre66ak");
 const consul: Product = getRequiredProduct("crm53mk");
 
 export const metadata: Metadata = {
-  title: "Geladeira Brastemp ou Consul: qual escolher? | Loja de Móveis Marília",
+  title: "Geladeira Brastemp ou Consul: qual escolher?",
   description:
     "Compare a Brastemp B=Smart BRE66AK e a Consul CRM53MK. Veja capacidade, configuração, recursos, perfil ideal e condições da oferta.",
   alternates: {
