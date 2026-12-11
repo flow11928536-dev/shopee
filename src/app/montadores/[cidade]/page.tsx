@@ -98,7 +98,7 @@ export default async function MontadorPage({ params }: Props) {
       {/* ============================================================
            HERO BANNER RESPONSIVO
            ============================================================ */}
-      <section className="relative h- sm:h- md:h- lg:h- w-full overflow-hidden">
+      <section className="relative h-[520px] sm:h-[600px] md:h-[660px] lg:h-[720px] w-full overflow-hidden">
 
         {/* Imagem de Fundo - Profissional Montando Móvel */}
         <Image
@@ -124,12 +124,12 @@ export default async function MontadorPage({ params }: Props) {
               {/* Tag Superior Mono Tech - RESPONSIVO */}
               <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                 <span
-                  className="inline-block rounded-full bg-[#C5A880]/20 px-2.5 py-1 sm:px-3 sm:py-1.5 text- sm:text- font-bold uppercase tracking-[0.2em] text-[#C5A880]"
+                  className="inline-block rounded-full bg-[#C5A880]/20 px-2.5 py-1 sm:px-3 sm:py-1.5 text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#C5A880]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
                   Verificados • {estado}
                 </span>
-                <span className="flex items-center gap-1.5 text- sm:text-xs text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
+                <span className="flex items-center gap-1.5 text-[10px] sm:text-xsxs text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
                   <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
@@ -158,7 +158,7 @@ export default async function MontadorPage({ params }: Props) {
                   <div className="text-lg sm:text-xl font-bold text-[#C5A880]" style={{ fontFamily: "var(--font-mono)" }}>
                     {Math.round(montadores.reduce((acc, m) => acc + m.experiencia, 0) / montadores.length)} anos
                   </div>
-                  <div className="text- sm:text- uppercase tracking-wider text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
+                  <div className="text-[10px] sm:text-xs uppercase tracking-wider text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
                     Experiência Média
                   </div>
                 </div>
@@ -166,7 +166,7 @@ export default async function MontadorPage({ params }: Props) {
                   <div className="text-lg sm:text-xl font-bold text-[#FAF8F5]" style={{ fontFamily: "var(--font-mono)" }}>
                     100%
                   </div>
-                  <div className="text- sm:text- uppercase tracking-wider text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
+                  <div className="text-[10px] sm:text-xs uppercase tracking-wider text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
                     Perfis Verificados
                   </div>
                 </div>
@@ -175,7 +175,7 @@ export default async function MontadorPage({ params }: Props) {
               {/* Botão de Ação RESPONSIVO */}
               <Link
                 href="#montadores"
-                className="mt-4 sm:mt-6 inline-flex w-full xs:w-auto items-center justify-center gap-2 rounded-full bg-[#C5A880] px-5 sm:px-6 py-2.5 sm:py-3 text- sm:text-xs font-semibold uppercase tracking-wider text-[#1A1614] shadow-lg transition-all duration-300 hover:bg-[#FAF8F5] hover:scale-105 active:scale-95"
+                className="mt-4 sm:mt-6 inline-flex w-full xs:w-auto items-center justify-center gap-2 rounded-full bg-[#C5A880] px-5 sm:px-6 py-2.5 sm:py-3 text-[10px] sm:text-xsxs font-semibold uppercase tracking-wider text-[#1A1614] shadow-lg transition-all duration-300 hover:bg-[#FAF8F5] hover:scale-105 active:scale-95"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 Ver profissionais
@@ -194,7 +194,7 @@ export default async function MontadorPage({ params }: Props) {
       <main id="montadores" className="mx-auto max-w-7xl px-4 py-8 sm:py-12 md:py-16 sm:px-6 lg:px-8">
         <header className="mb-6 sm:mb-10">
           <span
-            className="text- sm:text- font-bold uppercase tracking-[0.3em] text-[#C5A880]"
+            className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] text-[#C5A880]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             Curadoria Local
@@ -225,7 +225,7 @@ export default async function MontadorPage({ params }: Props) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
           <div>
             <span
-              className="text- sm:text- font-bold uppercase tracking-[0.3em] text-[#C5A880]"
+              className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] text-[#C5A880]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               Serviços Disponíveis
@@ -288,7 +288,7 @@ export default async function MontadorPage({ params }: Props) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
           <div>
             <span
-              className="text- sm:text- font-bold uppercase tracking-[0.3em] text-[#C5A880]"
+              className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] text-[#C5A880]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               Seus Direitos
@@ -331,7 +331,7 @@ export default async function MontadorPage({ params }: Props) {
       <section className="bg-[#1A1614] py-8 sm:py-12 md:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <span
-            className="text- sm:text- font-bold uppercase tracking-[0.3em] text-[#C5A880]"
+            className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] text-[#C5A880]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             Manutenção Preventiva
@@ -381,7 +381,7 @@ export default async function MontadorPage({ params }: Props) {
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-10">
             <span
-              className="text- sm:text- font-bold uppercase tracking-[0.3em] text-[#C5A880]"
+              className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] text-[#C5A880]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               Dúvidas Frequentes

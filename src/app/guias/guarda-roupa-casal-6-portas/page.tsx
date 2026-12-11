@@ -243,7 +243,7 @@ export default function GuiaGuardaRoupaPremium() {
           </nav>
 
           <div className="mb-5 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-zinc-900 px-3 py-1 text- font-semibold uppercase tracking-[0.18em] text-white">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-zinc-900 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-white">
               Guia atualizado
             </span>
             <span className="text-xs font-medium uppercase tracking-[0.18em] text-zinc-400">
@@ -334,7 +334,7 @@ export default function GuiaGuardaRoupaPremium() {
                     <span className="text-base font-bold text-zinc-900">
                       R$ {p.price}
                     </span>
-                    <span className="inline-flex items-center rounded-full bg-zinc-900 px-4 py-2 text- font-bold uppercase tracking-[0.14em] text-white transition group-hover:bg-black">
+                    <span className="inline-flex items-center rounded-full bg-zinc-900 px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] text-white transition group-hover:bg-black">
                       Ver
                     </span>
                   </span>
@@ -360,7 +360,7 @@ export default function GuiaGuardaRoupaPremium() {
               <div className="rounded-2xl border border-red-200 bg-red-50/60 p-5">
                 <div className="flex items-center justify-between">
                   <b className="text-red-900">MDP</b>
-                  <span className="text- font-bold uppercase tracking-widest text-red-600">
+                  <span className="text-xs font-bold uppercase tracking-widest text-red-600">
                     Econômico
                   </span>
                 </div>
@@ -376,7 +376,7 @@ export default function GuiaGuardaRoupaPremium() {
               <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5">
                 <div className="flex items-center justify-between">
                   <b className="text-emerald-900">100% MDF</b>
-                  <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-600 text- text-white">
+                  <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-600 text-xs text-white">
                     ✓
                   </span>
                 </div>
@@ -401,7 +401,7 @@ export default function GuiaGuardaRoupaPremium() {
             id="medida"
             className="scroll-mt-6 rounded-2xl bg-zinc-900 p-6 text-white md:p-8"
           >
-            <span className="text- font-bold uppercase tracking-[0.18em] text-zinc-400">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">
               90% das trocas são por medida errada
             </span>
             <h2 className="mt-2 text-xl font-bold tracking-tight">
@@ -533,12 +533,12 @@ export default function GuiaGuardaRoupaPremium() {
 
                     <div className="flex flex-1 flex-col p-6">
                       <div className="mb-3 flex flex-wrap gap-2">
-                        <span className="rounded-full bg-zinc-900 px-2.5 py-1 text- font-bold uppercase tracking-[0.14em] text-white">
+                        <span className="rounded-full bg-zinc-900 px-2.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-white">
                           {p.slug.includes("100-mdf")
                            ? "100% MDF"
                             : p.badge || "Mais vendido"}
                         </span>
-                        <span className="rounded-full border border-zinc-200 px-2.5 py-1 text- font-bold uppercase tracking-[0.14em] text-zinc-600">
+                        <span className="rounded-full border border-zinc-200 px-2.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-zinc-600">
                           {p.rating}★ {p.reviews}
                         </span>
                       </div>
@@ -630,7 +630,7 @@ export default function GuiaGuardaRoupaPremium() {
         <aside className="mt-10 lg:col-span-4 lg:mt-0">
           <div className="sticky top-6 space-y-4">
             <div className="rounded-2xl border border-zinc-200 bg-white p-6">
-              <p className="text- font-bold uppercase tracking-[0.18em] text-zinc-400">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">
                 Resumo rápido
               </p>
               <ul className="mt-4 space-y-3 text-sm">
@@ -654,7 +654,7 @@ export default function GuiaGuardaRoupaPremium() {
             </div>
 
             <div className="rounded-2xl border border-zinc-900 bg-zinc-900 p-6 text-white">
-              <p className="text- font-bold uppercase tracking-[0.18em] text-zinc-400">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">
                 Curadoria
               </p>
               <p className="mt-3 text-sm leading-relaxed text-zinc-200">
@@ -671,7 +671,7 @@ export default function GuiaGuardaRoupaPremium() {
             </div>
 
             <div className="rounded-2xl border border-zinc-200 bg-white p-6">
-              <p className="text- font-bold uppercase tracking-[0.18em] text-zinc-400">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-zinc-400">
                 Navegação
               </p>
               <nav className="mt-4 space-y-2 text-sm">

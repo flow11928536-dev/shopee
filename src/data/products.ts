@@ -2672,7 +2672,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   category: "ar-condicionado",
   mainCategory: "eletrodomesticos",
   name: "Ar Condicionado Split Inverter Midea Airvolution 9.000 BTUs Frio Branco 220V",
-  imageFile: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-firo.webp",
+  imageFile: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-frio.webp",
   displayImage: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-firo.webp",
   alt: "Ar Condicionado Split Inverter Midea Airvolution 9.000 BTUs Frio Branco 220V",
   rating: 4.8,
@@ -9535,7 +9535,7 @@ Sim, as dimensões de 109cm x 68cm são ideais para apartamentos.
     mainCategory: "cozinha",
     name: "Jogo de Jantar Mesa Dobrável 70x70 Imbuia Madeira macica com 4 Cadeiras",
     imageFile: "/imagens/produtos/mesa-dobravel-jantar-4-cadeiras-madeira-macica.webp",
-    displayImage: "/imagens/produtos/mesa-dobravel-jantar-4-cadeiras-madeira-macica.webp",
+    displayImage: "/imagens/mesa-dobravel-jantar-4-cadeiras-madeira-macica.webp",
     alt: "Jogo de jantar com mesa dobrável 70x70 em madeira macica imbuia e 4 cadeiras dobráveis de madeira",
     rating: 4.4,
     reviews: 1469,
@@ -16405,8 +16405,57 @@ Este é um link de afiliado. Se você comprar pelo anúncio, o site pode receber
 ]
 
 
-
  // ← ÚLTIMO PRODUTO NÃO PRECISA DE VÍRGULA
+
+
+// Dados de marketplaces mudam com frequência. Quando o catálogo local não
+// consegue comprovar que o preço original é maior que o atual e que o
+// percentual informado é compatível, não exibimos desconto artificialmente.
+// O preço atual continua disponível para filtros internos, mas a oferta deve
+// sempre ser confirmada no marketplace antes da compra.
+function normalizeProductOffer(product: Product): Product {
+  const price = product.price;
+  const originalPrice = product.originalPrice;
+  const discount = product.discount;
+  const hasComparablePrices =
+    typeof price === "number" &&
+    Number.isFinite(price) &&
+    typeof originalPrice === "number" &&
+    Number.isFinite(originalPrice) &&
+    originalPrice > price &&
+    originalPrice > 0;
+  const calculatedDiscount = hasComparablePrices
+    ? Math.round((1 - (price as number) / (originalPrice as number)) * 100)
+    : null;
+  const hasTrustedDiscount =
+    hasComparablePrices &&
+    typeof discount === "number" &&
+    discount > 0 &&
+    Math.abs(discount - (calculatedDiscount ?? 0)) <= 2;
+
+  const cleanText = (value: string) =>
+    value
+      .replace(/\s*com\s+\d+%\s+de\s+desconto/gi, "")
+      .replace(/\s*desconto\s+imperdível/gi, "")
+      .replace(/\s*com\s+entrega\s+em\s+todo\s+o\s+Brasil/gi, "")
+      .replace(/\s*com\s+frete\s+para\s+todo\s+Brasil/gi, "")
+      .replace(/\s{2,}/g, " ")
+      .trim();
+
+  return {
+    ...product,
+    originalPrice: hasTrustedDiscount ? originalPrice : null,
+    discount: hasTrustedDiscount ? calculatedDiscount : null,
+    descricao: cleanText(product.descricao),
+    seoTitle: cleanText(product.seoTitle).replace(/\s*\|\s*Oferta\s*$/i, ""),
+    seoDescription: cleanText(product.seoDescription),
+  };
+}
+
+// Normaliza na inicialização para que páginas, schemas e metadados usem a
+// mesma versão pública e não publiquem claims comerciais contraditórios.
+products.splice(0, products.length, ...products.map(normalizeProductOffer));
+
 
 
 

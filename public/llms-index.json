@@ -3,7 +3,7 @@
     "name": "Loja de Móveis Marília",
     "url": "https://www.lojademoveismarilia.com.br",
     "description": "Móveis indicados por um montador de Móveis profissional. Compare ofertas de sofás, guarda-roupas, cozinhas e racks do Mercado Livre e da Shopee, verificando medidas, materiais, avaliações, frete e condições antes de comprar.",
-    "lastUpdated": "2026-12-01T11:27:15.310Z"
+    "lastUpdated": "2026-12-11T20:57:32.965Z"
   },
   "categories": [
     {
@@ -731,6 +731,12 @@
       "description": "Análises práticas de produtos com informações para ajudar na decisão de compra."
     },
     {
+      "slug": "videos",
+      "title": "Vídeos sobre móveis e compras online",
+      "url": "https://www.lojademoveismarilia.com.br/videos",
+      "description": "Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces."
+    },
+    {
       "slug": "geladeira-brastemp-ou-electrolux",
       "title": "Geladeira Brastemp ou Electrolux",
       "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-electrolux",
@@ -805,6 +811,12 @@
       "description": "Análises práticas de produtos com informações para ajudar na decisão de compra."
     },
     {
+      "slug": "videos",
+      "title": "Vídeos sobre móveis e compras online",
+      "url": "https://www.lojademoveismarilia.com.br/videos",
+      "description": "Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces."
+    },
+    {
       "slug": "geladeira-brastemp-ou-electrolux",
       "title": "Geladeira Brastemp ou Electrolux",
       "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-electrolux",
@@ -826,10 +838,10 @@
   "statistics": {
     "totalCategories": 26,
     "totalGuides": 46,
-    "totalPages": 21,
+    "totalPages": 22,
     "totalProducts": 197,
-    "generatedAt": "2026-12-01T11:27:15.310Z",
-    "lastUpdated": "2026-12-01T11:27:15.310Z"
+    "generatedAt": "2026-12-11T20:57:32.965Z",
+    "lastUpdated": "2026-12-11T20:57:32.965Z"
   },
   "entities": {
     "materials": [

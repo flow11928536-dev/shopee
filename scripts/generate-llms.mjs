@@ -724,6 +724,12 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
         description: 'Análises práticas de produtos com informações para ajudar na decisão de compra.',
       },
       {
+        slug: 'videos',
+        title: 'Vídeos sobre móveis e compras online',
+        url: `${siteUrl}/videos`,
+        description: 'Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces.',
+      },
+      {
         slug: 'geladeira-brastemp-ou-electrolux',
         title: 'Geladeira Brastemp ou Electrolux',
         url: `${siteUrl}/comparativos/geladeira-brastemp-ou-electrolux`,
@@ -756,10 +762,13 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
 function generateSitemap(site, categories, guides, products, pages, contentLastMod) {
   const urls = [];
 
-  // Home Office permanece fora do sitemap porque a rota não é exportada
-  // como página estática no App Router atual. Os produtos continuam
-  // acessíveis pelas páginas individuais e por categorias existentes.
-  const categoriasExcluidas = new Set(['home-office', 'moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp']);
+  // FIX: 'home-office' foi removido da lista de exclusão.
+  // O llms.txt/AI Navigation do próprio site referencia
+  // `/categoria/home-office` como página real — excluí-la do sitemap
+  // a tornava invisível para crawlers que descobrem páginas via
+  // sitemap.xml. Se essa rota NÃO existir de fato no seu app router,
+  // adicione o slug de volta aqui.
+  const categoriasExcluidas = new Set(['moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp']);
 
   console.log(`📊 Gerando sitemap com ${products.length} produtos`);
   console.log(`📅 lastmod de conteúdo: ${contentLastMod}`);
@@ -924,6 +933,7 @@ async function generateFiles() {
     { slug: 'como-avaliamos-os-produtos', title: 'Como avaliamos os produtos', url: pageUrl(SITE.url, 'como-avaliamos-os-produtos'), description: 'Critérios usados para analisar móveis e eletrodomésticos antes de indicar uma oferta.' },
     { slug: 'comparativos', title: 'Comparativos de produtos', url: pageUrl(SITE.url, 'comparativos'), description: 'Comparativos práticos de móveis e eletrodomésticos para ajudar na decisão de compra.' },
     { slug: 'reviews', title: 'Reviews de móveis e eletrodomésticos', url: pageUrl(SITE.url, 'reviews'), description: 'Análises práticas de produtos com informações para ajudar na decisão de compra.' },
+    { slug: 'videos', title: 'Vídeos sobre móveis e compras online', url: pageUrl(SITE.url, 'videos'), description: 'Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces.' },
     { slug: 'geladeira-brastemp-ou-electrolux', title: 'Geladeira Brastemp ou Electrolux', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-electrolux'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B.' },
     { slug: 'melhores-geladeiras-frost-free', title: 'Melhores geladeiras Frost Free', url: pageUrl(SITE.url, 'comparativos/melhores-geladeiras-frost-free'), description: 'Seleção de geladeiras Frost Free para comparar antes da compra.' },
     { slug: 'geladeira-brastemp-ou-consul', title: 'Geladeira Brastemp ou Consul', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-consul'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK.' },
