@@ -16,6 +16,33 @@ const SAGE = "#4B5D4C";
 const SURFACE = "#F5F2EA";
 const BORDER = "#DCD3BE";
 const FALLBACK_IMAGE = "/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png";
+const UPDATED_AT = "2026-12-15";
+
+function addDays(isoDate: string, days: number) {
+  const date = new Date(`${isoDate}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
+
+function formatPrice(value: number) {
+  return value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+}
+
+function buildMetaDescription(product: {
+  name: string;
+  marca?: string;
+  seoDescription?: string;
+  caracteristicas?: string[];
+  category?: string;
+}) {
+  const source = cleanProductDescription(product.seoDescription || "")
+    .replace(/\b\d+%\s*(?:OFF|de desconto)\b/gi, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+  if (source) return source;
+  const attributes = product.caracteristicas?.slice(0, 2).join("; ");
+  return `${product.marca ? `${product.marca} — ` : ""}${product.name}. Compare ${product.category || "o produto"}${attributes ? `, incluindo ${attributes.toLowerCase()}` : ""} e confira as condições atuais no marketplace.`;
+}
 
 function getMarketplaceLabel(link: string | null | undefined, platform: string | null | undefined) {
   const value = `${link ?? ""} ${platform ?? ""}`.toLowerCase();
@@ -40,12 +67,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const pageUrl = `${SITE.url}/produto/${product.slug}`;
   const productImage = product.displayImage || product.imageFile || FALLBACK_IMAGE;
-  const baseTitle = product.seoTitle || `${product.name}`;
+  const baseTitle = (product.seoTitle || product.name)
+    .replace(/\s*\|?\s*Oferta\s*Imperdível\s*/gi, " ")
+    .replace(/\s*\|?\s*Oferta\s*$/gi, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
   const title = baseTitle.length > 60 ? `${baseTitle.substring(0, 57).trimEnd()}...` : baseTitle;
-  const baseDescription =
-    product.seoDescription ||
-    product.descricao ||
-    `Veja ${product.name}, compare avaliações e confira a oferta atual no ${product.platform || "marketplace"}.`;
+  const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
   const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;
 
@@ -68,7 +96,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url: pageUrl,
-      type: "website",
       siteName: SITE.name,
       locale: "pt_BR",
       images: [{ url: productImage, width: 800, height: 800, alt: product.alt || product.name }],
@@ -105,6 +132,27 @@ export default async function ProductPage({ params }: Props) {
     image: [productImage],
     sku: product.slug,
     brand: { "@type": "Brand", name: product.marca || SITE.name },
+    dateModified: UPDATED_AT,
+    author: {
+      "@type": "Person",
+      name: "Francisco Carlos Santana",
+      url: `${SITE.url}/sobre`,
+      jobTitle: "Montador profissional de móveis",
+      address: { "@type": "PostalAddress", addressLocality: "Marília", addressRegion: "SP", addressCountry: "BR" },
+    },
+    ...(price !== null
+      ? {
+          offers: {
+            "@type": "Offer",
+            url: pageUrl,
+            priceCurrency: "BRL",
+            price: price.toFixed(2),
+            availability: "https://schema.org/InStock",
+            priceValidUntil: addDays(UPDATED_AT, 30),
+            seller: { "@type": "Organization", name: marketplaceLabel },
+          },
+        }
+      : {}),
     ...(hasReviews
       ? {
           aggregateRating: {
@@ -130,6 +178,7 @@ export default async function ProductPage({ params }: Props) {
 
   return (
     <>
+      <head><meta property="og:type" content="product" /></head>
       {price !== null && <FbViewContent id={product.id} price={price} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
@@ -164,8 +213,18 @@ export default async function ProductPage({ params }: Props) {
                 </div>
               )}
 
+              <p className="mt-3 text-xs uppercase tracking-wide text-stone-400" style={{ fontFamily: FONT_MONO }}>Atualizado em {new Date(`${UPDATED_AT}T00:00:00Z`).toLocaleDateString("pt-BR")}</p>
+
               <div className="mt-5 rounded-2xl p-4 text-center" style={{ backgroundColor: SURFACE }}>
-                <p className="text-sm font-semibold uppercase tracking-wider" style={{ color: SAGE }}>Consulte a oferta atual</p>
+                {price !== null ? (
+                  <>
+                    <p className="text-2xl font-bold" style={{ color: INK }}>{formatPrice(price)}</p>
+                    <p className="mt-1 text-xs font-semibold uppercase tracking-wider" style={{ color: SAGE }}>Preço consultado em {new Date(`${UPDATED_AT}T00:00:00Z`).toLocaleDateString("pt-BR")}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-stone-500">O preço pode variar no anúncio.</p>
+                  </>
+                ) : (
+                  <p className="text-sm font-semibold uppercase tracking-wider" style={{ color: SAGE }}>Consulte a oferta atual</p>
+                )}
                 <p className="mt-1 text-xs leading-relaxed text-stone-500">Preço, frete, prazo, estoque e condições podem variar. Confira tudo diretamente na {marketplaceLabel}.</p>
               </div>
 
