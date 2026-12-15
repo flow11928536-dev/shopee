@@ -3,6 +3,7 @@ import type {
   ProductCategory,
   MainCategory,
 } from "../types";
+import { cleanProductDescription } from "../utils/product-text";
 
 export const SITE = {
   url: "https://www.lojademoveismarilia.com.br",
@@ -16446,7 +16447,8 @@ function normalizeProductOffer(product: Product): Product {
     ...product,
     originalPrice: hasTrustedDiscount ? originalPrice : null,
     discount: hasTrustedDiscount ? calculatedDiscount : null,
-    descricao: cleanText(product.descricao),
+    descricaoMarkdown: product.descricao,
+    descricao: cleanProductDescription(product.descricao),
     seoTitle: cleanText(product.seoTitle).replace(/\s*\|\s*Oferta\s*$/i, ""),
     seoDescription: cleanText(product.seoDescription),
   };

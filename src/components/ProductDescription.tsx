@@ -1,6 +1,7 @@
-import { isValidElement } from "react";
+import { Children, isValidElement } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { prepareProductMarkdown, removeEditorialEmoji } from "@/utils/product-text";
 
 // Paleta consistente com o resto do site
 const FONT_DISPLAY =
@@ -24,6 +25,35 @@ function StrongTag({ children }: { children?: React.ReactNode }) {
 export default function ProductDescription({ content }: { content: string }) {
   if (!content) return null;
 
+  const cleanHeadingPart = (value: React.ReactNode) =>
+    typeof value === "string" ? removeEditorialEmoji(value) : value;
+
+  const renderHeading = (children: React.ReactNode, level: 2 | 3) => {
+    const parts = Children.toArray(children);
+    const firstInlineElement = parts.findIndex((part) => isValidElement(part));
+    const headingParts = firstInlineElement > 0 ? parts.slice(0, firstInlineElement) : parts;
+    const paragraphParts = firstInlineElement > 0 ? parts.slice(firstInlineElement) : [];
+    const Heading = level === 2 ? "h2" : "h3";
+
+    return (
+      <>
+        <Heading
+          className={level === 2 ? "mb-3 mt-9 text-lg italic first:mt-0 sm:text-2xl" : "mb-2 mt-6 text-sm font-semibold uppercase tracking-wide"}
+          style={level === 2
+            ? { fontFamily: FONT_DISPLAY, color: INK, borderTop: `1px solid ${BORDER}`, paddingTop: "1.75rem" }
+            : { fontFamily: FONT_MONO, color: BRASS }}
+        >
+          {headingParts.map(cleanHeadingPart)}
+        </Heading>
+        {paragraphParts.length > 0 && (
+          <p className="mb-3 text-sm leading-relaxed text-stone-600">
+            {paragraphParts.map(cleanHeadingPart)}
+          </p>
+        )}
+      </>
+    );
+  };
+
   return (
     <div className="space-y-1">
       <ReactMarkdown
@@ -32,25 +62,9 @@ export default function ProductDescription({ content }: { content: string }) {
           // O h1 duplicaria o título do produto, que já aparece acima — não renderiza.
           h1: () => null,
 
-          h2: ({ children }) => (
-            <h2
-              className="mb-3 mt-9 text-lg italic first:mt-0 sm:text-2xl"
-              style={{
-                fontFamily: FONT_DISPLAY,
-                color: INK,
-                borderTop: `1px solid ${BORDER}`,
-                paddingTop: "1.75rem",
-              }}
-            >
-              {children}
-            </h2>
-          ),
+          h2: ({ children }) => renderHeading(children, 2),
 
-          h3: ({ children }) => (
-            <h3 className="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide" style={{ fontFamily: FONT_MONO, color: BRASS }}>
-              {children}
-            </h3>
-          ),
+          h3: ({ children }) => renderHeading(children, 3),
 
           strong: StrongTag,
 
@@ -120,7 +134,7 @@ export default function ProductDescription({ content }: { content: string }) {
           hr: () => <hr className="my-6" style={{ borderColor: BORDER }} />,
         }}
       >
-        {content}
+        {prepareProductMarkdown(content)}
       </ReactMarkdown>
     </div>
   );

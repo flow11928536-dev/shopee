@@ -6,6 +6,7 @@ import { getProductBySlug, getAllProducts, SITE, CATEGORY_LABELS } from "@/data/
 import { notasMontador } from "@/data/notas-montador";
 import ProductDescription from "@/components/ProductDescription";
 import FbViewContent from "../../../components/FbViewContent";
+import { cleanProductDescription } from "@/utils/product-text";
 
 const FONT_DISPLAY = "Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif";
 const FONT_MONO = "'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace";
@@ -45,7 +46,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     product.seoDescription ||
     product.descricao ||
     `Veja ${product.name}, compare avaliações e confira a oferta atual no ${product.platform || "marketplace"}.`;
-  const description = baseDescription.length > 155 ? `${baseDescription.substring(0, 152).trimEnd()}...` : baseDescription;
+  const cleanDescription = cleanProductDescription(baseDescription);
+  const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;
 
   return {
     title,
@@ -99,7 +101,7 @@ export default async function ProductPage({ params }: Props) {
     "@type": "Product",
     "@id": `${pageUrl}/#product`,
     name: product.name,
-    description: product.descricao || product.seoDescription || product.name,
+    description: cleanProductDescription(product.descricao || product.seoDescription || product.name),
     image: [productImage],
     sku: product.slug,
     brand: { "@type": "Brand", name: product.marca || SITE.name },
@@ -244,7 +246,7 @@ export default async function ProductPage({ params }: Props) {
           )}
 
           <div className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }}>
-            <ProductDescription content={product.descricao} />
+            <ProductDescription content={product.descricaoMarkdown || product.descricao} />
           </div>
         </div>
       </main>

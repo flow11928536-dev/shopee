@@ -77,6 +77,8 @@ export interface Product {
   keywords: string[];
   seoTitle: string;
   seoDescription: string;
+  /** Markdown original usado apenas para a apresentação editorial server-side. */
+  descricaoMarkdown?: string;
 
   // ✅ CAMPOS OPCIONAIS (já existentes)
   caracteristicas?: string[];
