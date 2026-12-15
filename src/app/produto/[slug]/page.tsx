@@ -32,16 +32,25 @@ function formatPrice(value: number) {
 function buildMetaDescription(product: {
   name: string;
   marca?: string;
-  descricao?: string;
   seoDescription?: string;
+  descricao?: string;
   caracteristicas?: string[];
   category?: string;
 }) {
-  const source = cleanProductDescription([product.name, product.marca, product.descricao, product.seoDescription, ...(product.caracteristicas || [])].filter(Boolean).join(". "))
+  const source = cleanProductDescription(product.seoDescription || [product.name, product.marca, ...(product.caracteristicas || [])].filter(Boolean).join(". "))
+    .replace(/\b\d+%\s*(?:OFF|de desconto)\b/gi, "")
     .replace(/\s*([.!?])\s*(?:\.|$)/g, "$1")
     .replace(/\s{2,}/g, " ")
     .trim();
-  return source || `${product.name}. Confira os dados disponíveis e as condições atuais no marketplace.`;
+  if (source.length <= 155) return source;
+  const words = source.split(/\s+/);
+  let result = "";
+  for (const word of words) {
+    const next = result ? `${result} ${word}` : word;
+    if (next.length > 152) break;
+    result = next;
+  }
+  return `${result.replace(/[,:;\s]+$/, "")}...`;
 }
 
 function getMarketplaceLabel(link: string | null | undefined, platform: string | null | undefined) {

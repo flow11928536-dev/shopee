@@ -11,6 +11,7 @@ export function prepareProductMarkdown(value: string | null | undefined): string
     .replace(/\s+(\d+[.)] )/g, "\n$1")
     // Descrições antigas juntavam o título e o corpo na mesma linha.
     .replace(/(#{2,3}\s*(?:📌\s*)?(?:Introdução|Principais Benefícios|Especificações Técnicas|Conclusão))\s+/giu, "$1\n")
+    .replace(/(#{2,3}\s*(?:📌\s*)?Conclusão)\s+A\s+/giu, "$1\n")
     .trim();
 
   // Em benefícios compactados, cada rótulo terminado por dois-pontos vira item próprio.
