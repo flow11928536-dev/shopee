@@ -33,6 +33,7 @@ export function cleanProductDescription(value: string | null | undefined): strin
 
   return prepareProductMarkdown(value)
     .replace(/```[\s\S]*?```/g, " ")
+    .replace(/^\s{0,3}#{1,6}\s*(?:📌\s*)?(Introdução|Principais Benefícios|Especificações Técnicas|Conclusão)\s*/gimu, "$1. ")
     .replace(/^\s{0,3}#{1,6}\s*/gm, "")
     .replace(/(?<=[A-Za-zÀ-ÿ0-9])\s+(?=(?:Introdução|Principais Benefícios|Especificações Técnicas|Conclusão)\b)/giu, ". ")
     .replace(/^\s{0,3}(?:[-*+] |\d+[.)] )/gm, "")
