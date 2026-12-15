@@ -91,8 +91,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .replace(/\s*\|?\s*Oferta\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
     .trim();
-  const titleSuffix = " | Curadoria e comparação";
-  const title = `${baseTitle.substring(0, 60 - titleSuffix.length).trimEnd()}${titleSuffix}`;
+  const title = baseTitle.length > 60 ? `${baseTitle.substring(0, 57).trimEnd()}...` : baseTitle;
   const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
   const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;
