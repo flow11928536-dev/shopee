@@ -16414,6 +16414,14 @@ Este é um link de afiliado. Se você comprar pelo anúncio, o site pode receber
 // percentual informado é compatível, não exibimos desconto artificialmente.
 // O preço atual continua disponível para filtros internos, mas a oferta deve
 // sempre ser confirmada no marketplace antes da compra.
+function buildCatalogDescription(product: Product): string {
+  const category = CATEGORY_LABELS[product.category] || product.category;
+  const brand = product.marca || "não informado";
+  const price = typeof product.price === "number" ? product.price.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) : "não informado";
+  const attributes = product.caracteristicas?.length ? product.caracteristicas.slice(0, 3).join(", ") : "não informado";
+  return `## Para quem serve\n\nO produto **${product.name}** pertence à categoria ${category} e pode ser considerado por quem procura esse tipo de item para a casa. A marca registrada no catálogo é ${brand}. O registro não informa um perfil de uso mais específico; essa decisão deve partir do espaço disponível e da necessidade que você pretende resolver.\n\n## O que resolve\n\nA proposta descrita pelo próprio cadastro é oferecer uma opção de ${category.toLowerCase()} para comparação antes da compra. O preço registrado é ${price}. Os atributos técnicos disponíveis no catálogo são: ${attributes}. Quando uma medida, material, ferragem ou capacidade não aparece nesses dados, ela deve ser tratada como **não informado** e conferida no anúncio.\n\n## Ponto de atenção\n\nO catálogo não informa todos os dados necessários para uma decisão técnica completa neste registro. Confira medidas, material, tipo de encaixe, ferragens, necessidade de duas pessoas, pontos de fragilidade, voltagem quando aplicável, frete, prazo, garantia e condições do vendedor diretamente no anúncio. O preço e a disponibilidade podem variar.\n\n## Alternativa\n\nUse os produtos relacionados desta mesma família para comparar nome, marca, preço e os atributos que estiverem preenchidos. Não há, neste registro, informação suficiente para afirmar que uma alternativa é melhor sem consultar suas especificações.`;
+}
+
 function normalizeProductOffer(product: Product): Product {
   const price = product.price;
   const originalPrice = product.originalPrice;
@@ -16443,12 +16451,13 @@ function normalizeProductOffer(product: Product): Product {
       .replace(/\s{2,}/g, " ")
       .trim();
 
+  const sourceDescription = product.descricao?.trim() ? product.descricao : buildCatalogDescription(product);
   return {
     ...product,
     originalPrice: hasTrustedDiscount ? originalPrice : null,
     discount: hasTrustedDiscount ? calculatedDiscount : null,
-    descricaoMarkdown: product.descricao,
-    descricao: cleanProductDescription(product.descricao),
+    descricaoMarkdown: sourceDescription,
+    descricao: cleanProductDescription(sourceDescription),
     seoTitle: cleanText(product.seoTitle).replace(/\s*\|\s*Oferta\s*$/i, ""),
     seoDescription: cleanText(product.seoDescription),
   };
