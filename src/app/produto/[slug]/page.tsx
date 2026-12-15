@@ -37,8 +37,11 @@ function buildMetaDescription(product: {
   caracteristicas?: string[];
   category?: string;
 }) {
-  const source = cleanProductDescription(product.seoDescription || [product.name, product.marca, ...(product.caracteristicas || [])].filter(Boolean).join(". "))
+  const rawSource = product.seoDescription || [product.name, product.marca, ...(product.caracteristicas || [])].filter(Boolean).join(". ");
+  const source = cleanProductDescription(rawSource.replace(/\s\+\s/g, " __PLUS__ "))
+    .replace(/__PLUS__/g, "+")
     .replace(/\b\d+%\s*(?:OFF|de desconto)\b/gi, "")
+    .replace(/\.\s*e\s+frete/gi, ". Frete")
     .replace(/\s*([.!?])\s*(?:\.|$)/g, "$1")
     .replace(/\s{2,}/g, " ")
     .trim();
