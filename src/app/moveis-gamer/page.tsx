@@ -275,7 +275,7 @@ function BotaoCompra({
     <a
       href={linkComUtm}
       target="_blank"
-      rel="noopener noreferrer sponsored"
+      rel="sponsored nofollow noopener noreferrer"
       className={`flex-1 flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-bold uppercase tracking-wide text-white transition-all hover:scale-105 ${cor}`}
       style={{ clipPath: "polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)" }}
       aria-label={`Comprar na ${plataforma}`}

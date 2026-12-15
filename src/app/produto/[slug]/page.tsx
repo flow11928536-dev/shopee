@@ -17,13 +17,6 @@ const SAGE = "#4B5D4C";
 const SURFACE = "#F5F2EA";
 const BORDER = "#DCD3BE";
 const FALLBACK_IMAGE = "/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png";
-const UPDATED_AT = "2026-12-15";
-
-function addDays(isoDate: string, days: number) {
-  const date = new Date(`${isoDate}T00:00:00Z`);
-  date.setUTCDate(date.getUTCDate() + days);
-  return date.toISOString().slice(0, 10);
-}
 
 function formatPrice(value: number) {
   return value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -185,7 +178,6 @@ export default async function ProductPage({ params }: Props) {
     image: [productImage],
     sku: product.slug,
     brand: { "@type": "Brand", name: product.marca || SITE.name },
-    dateModified: UPDATED_AT,
     ...(price !== null
       ? {
           offers: {
@@ -193,8 +185,6 @@ export default async function ProductPage({ params }: Props) {
             url: pageUrl,
             priceCurrency: "BRL",
             price: price.toFixed(2),
-            availability: "https://schema.org/InStock",
-            priceValidUntil: addDays(UPDATED_AT, 30),
             seller: { "@type": "Organization", name: marketplaceLabel },
           },
         }
@@ -259,13 +249,13 @@ export default async function ProductPage({ params }: Props) {
                 </div>
               )}
 
-              <p className="mt-3 text-xs uppercase tracking-wide text-stone-400" style={{ fontFamily: FONT_MONO }}>Atualizado em {new Date(`${UPDATED_AT}T00:00:00Z`).toLocaleDateString("pt-BR")}</p>
+              <p className="mt-3 text-xs uppercase tracking-wide text-stone-400" style={{ fontFamily: FONT_MONO }}>Confirme os dados atuais no anúncio antes de comprar</p>
 
               <div className="mt-5 rounded-2xl p-4 text-center" style={{ backgroundColor: SURFACE }}>
                 {price !== null ? (
                   <>
                     <p className="text-2xl font-bold" style={{ color: INK }}>{formatPrice(price)}</p>
-                    <p className="mt-1 text-xs font-semibold uppercase tracking-wider" style={{ color: SAGE }}>Preço consultado em {new Date(`${UPDATED_AT}T00:00:00Z`).toLocaleDateString("pt-BR")}</p>
+                    <p className="mt-1 text-xs font-semibold uppercase tracking-wider" style={{ color: SAGE }}>Preço de referência do catálogo</p>
                     <p className="mt-1 text-xs leading-relaxed text-stone-500">O preço pode variar no anúncio.</p>
                   </>
                 ) : (
@@ -369,10 +359,10 @@ export default async function ProductPage({ params }: Props) {
                   </>
                 ) : (
                   <>
-                    <h2 className="text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Defeito conhecido ou risco a investigar</h2>
-                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Não há, neste registro, uma ocorrência confirmada de defeito em <strong>{product.name}</strong>. O risco prático é finalizar sem conferir medidas, compatibilidade, montagem e as condições atuais do anúncio.</p>
-                    <h2 className="mt-6 text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Como reduzir a incerteza</h2>
-                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Compare este item com produtos da mesma família e confirme no marketplace os dados que estiverem ausentes. Avaliações e preço podem mudar, por isso a decisão deve considerar a versão atual da oferta.</p>
+                    <h2 className="text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>O que conferir antes de comprar</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Compare as medidas, o material, a montagem e as condições atuais do anúncio. Esta página não transforma informação ausente em especificação presumida.</p>
+                    <h2 className="mt-6 text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Perguntas que ficam para o anúncio</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Confirme a compatibilidade com o ambiente, os itens incluídos e as regras de entrega e garantia na oferta atual.</p>
                   </>
                 )}
               </section>

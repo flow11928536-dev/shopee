@@ -42,7 +42,7 @@ const jsonLd = [
     name: "Francisco Carlos Santana",
     jobTitle: "Especialista em Móveis e Montador Profissional",
     description: "Montador de Móveis com 27 anos de experiência, ex-Casas Bahia e Ponto Frio. Já montou milhares de Móveis em Marília e região.",
-    image: `${SITE.url}/foto-francisco.jpg`,
+    image: `${SITE.url}/montadores/francisco-marilia.jpg`,
     url: `${SITE.url}/sobre`,
     sameAs: [
       // "https://www.facebook.com/seu.perfil",

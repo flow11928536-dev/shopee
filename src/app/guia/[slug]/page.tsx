@@ -575,7 +575,7 @@ export default async function GuidePage({ params }: Props) {
             <a
               href={ctaProduct.affiliateLink}
               target="_blank"
-              rel="sponsored noopener noreferrer"
+              rel="sponsored nofollow noopener noreferrer"
               className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 text-base font-bold text-stone-900 shadow-lg transition-all hover:-translate-y-0.5 hover:bg-stone-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-stone-900"
               aria-label={`Ver oferta atual de ${ctaProduct.name}`}
             >

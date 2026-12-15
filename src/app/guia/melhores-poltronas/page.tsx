@@ -183,7 +183,7 @@ function ProductReviewCard({ product, verdict, pros, cons, bestFor }: {
               <a
                 href={product.affiliateLink}
                 target="_blank"
-                rel="sponsored noopener noreferrer"
+                rel="sponsored nofollow noopener noreferrer"
                 data-product-slug={product.slug}
                 data-product-name={product.name}
                 className="inline-flex min-h-12 items-center justify-center rounded-full px-5 py-3 text-center text-sm font-bold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9C7A3C]"
