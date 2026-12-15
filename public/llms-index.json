@@ -3,43 +3,9 @@
     "name": "Loja de Móveis Marília",
     "url": "https://www.lojademoveismarilia.com.br",
     "description": "Móveis indicados por um montador de Móveis profissional. Compare ofertas de sofás, guarda-roupas, cozinhas e racks do Mercado Livre e da Shopee, verificando medidas, materiais, avaliações, frete e condições antes de comprar.",
-    "lastUpdated": "2026-12-11T20:57:32.965Z"
+    "lastUpdated": "2026-12-15T18:42:11.717Z"
   },
   "categories": [
-    {
-      "slug": "paineis",
-      "label": "Painéis e Racks",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/paineis",
-      "description": "Encontre as melhores ofertas de Painéis e Racks com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 5
-    },
-    {
-      "slug": "racks",
-      "label": "Racks",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/racks",
-      "description": "Encontre as melhores ofertas de Racks com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 8
-    },
-    {
-      "slug": "sofas",
-      "label": "Sofás",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/sofas",
-      "description": "Encontre as melhores ofertas de Sofás com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [
-        "melhores-sofas-retrateis-2026"
-      ],
-      "productCount": 15
-    },
-    {
-      "slug": "mesas",
-      "label": "Mesas",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/mesas",
-      "description": "Encontre as melhores ofertas de Mesas com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 20
-    },
     {
       "slug": "guarda-roupas",
       "label": "Guarda-Roupas",
@@ -49,62 +15,6 @@
         "melhores-guarda-roupas-casal-baratos"
       ],
       "productCount": 52
-    },
-    {
-      "slug": "quartos",
-      "label": "Quartos",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/quartos",
-      "description": "Encontre as melhores ofertas de Quartos com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 24
-    },
-    {
-      "slug": "comodas",
-      "label": "Cômodas",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/comodas",
-      "description": "Encontre as melhores ofertas de Cômodas com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 5
-    },
-    {
-      "slug": "cabeceiras",
-      "label": "Cabeceiras",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/cabeceiras",
-      "description": "Encontre as melhores ofertas de Cabeceiras com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 7
-    },
-    {
-      "slug": "penteadeiras",
-      "label": "Penteadeiras",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/penteadeiras",
-      "description": "Encontre as melhores ofertas de Penteadeiras com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 5
-    },
-    {
-      "slug": "sapateiras",
-      "label": "Sapateiras",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/sapateiras",
-      "description": "Encontre as melhores ofertas de Sapateiras com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 1
-    },
-    {
-      "slug": "poltronas",
-      "label": "Poltronas",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/poltronas",
-      "description": "Encontre as melhores ofertas de Poltronas com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 4
-    },
-    {
-      "slug": "banquetas",
-      "label": "Banquetas",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/banquetas",
-      "description": "Encontre as melhores ofertas de Banquetas com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 2
     },
     {
       "slug": "cozinhas",
@@ -117,23 +27,109 @@
       "productCount": 16
     },
     {
-      "slug": "home-office",
-      "label": "Home Office",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/home-office",
-      "description": "Encontre as melhores ofertas de Home Office com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [
-        "moveis-home-office-barato"
-      ],
-      "productCount": 25
+      "slug": "mesas",
+      "label": "Mesas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/mesas",
+      "description": "Encontre as melhores ofertas de Mesas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 20
     },
     {
-      "slug": "area-externa",
-      "label": "Área Externa",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/area-externa",
-      "description": "Encontre as melhores ofertas de Área Externa com preços competitivos e frete para todo Brasil.",
+      "slug": "paineis",
+      "label": "Painéis e Racks",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/paineis",
+      "description": "Encontre as melhores ofertas de Painéis e Racks com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "quartos",
+      "label": "Quartos",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/quartos",
+      "description": "Encontre as melhores ofertas de Quartos com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 24
+    },
+    {
+      "slug": "microondas",
+      "label": "Micro-ondas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/microondas",
+      "description": "Encontre as melhores ofertas de Micro-ondas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 5
+    },
+    {
+      "slug": "liquidificadores",
+      "label": "Liquidificadores",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/liquidificadores",
+      "description": "Encontre as melhores ofertas de Liquidificadores com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 6
+    },
+    {
+      "slug": "air-fryers",
+      "label": "Air Fryers",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/air-fryers",
+      "description": "Encontre as melhores ofertas de Air Fryers com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 1
+    },
+    {
+      "slug": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos",
+      "description": "Encontre as melhores ofertas de Eletrodomésticos com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 28
+    },
+    {
+      "slug": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/ar-condicionado",
+      "description": "Encontre as melhores ofertas de Ar Condicionado com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 3
+    },
+    {
+      "slug": "sofas",
+      "label": "Sofás",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/sofas",
+      "description": "Encontre as melhores ofertas de Sofás com preços competitivos e frete para todo Brasil.",
       "relatedGuides": [
-        "moveis-area-externa"
+        "melhores-sofas-retrateis-2026"
       ],
+      "productCount": 15
+    },
+    {
+      "slug": "racks",
+      "label": "Racks",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/racks",
+      "description": "Encontre as melhores ofertas de Racks com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 8
+    },
+    {
+      "slug": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/geladeiras",
+      "description": "Encontre as melhores ofertas de Geladeiras e Refrigeradores com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 11
+    },
+    {
+      "slug": "cabeceiras",
+      "label": "Cabeceiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/cabeceiras",
+      "description": "Encontre as melhores ofertas de Cabeceiras com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
+      "productCount": 7
+    },
+    {
+      "slug": "comodas",
+      "label": "Cômodas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/comodas",
+      "description": "Encontre as melhores ofertas de Cômodas com preços competitivos e frete para todo Brasil.",
+      "relatedGuides": [],
       "productCount": 5
     },
     {
@@ -145,22 +141,6 @@
       "productCount": 5
     },
     {
-      "slug": "moveis-para-estudantes",
-      "label": "Móveis para Estudantes",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/moveis-para-estudantes",
-      "description": "Encontre as melhores ofertas de Móveis para Estudantes com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 4
-    },
-    {
-      "slug": "moveis-para-bebe",
-      "label": "Móveis para Bebê",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/moveis-para-bebe",
-      "description": "Encontre as melhores ofertas de Móveis para Bebê com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 8
-    },
-    {
       "slug": "gamer",
       "label": "Móveis Gamer",
       "url": "https://www.lojademoveismarilia.com.br/categoria/gamer",
@@ -169,60 +149,36 @@
       "productCount": 24
     },
     {
-      "slug": "mdf-mdp",
-      "label": "MDF e MDP",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/mdf-mdp",
-      "description": "Encontre as melhores ofertas de MDF e MDP com preços competitivos e frete para todo Brasil.",
+      "slug": "penteadeiras",
+      "label": "Penteadeiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/penteadeiras",
+      "description": "Encontre as melhores ofertas de Penteadeiras com preços competitivos e frete para todo Brasil.",
       "relatedGuides": [],
       "productCount": 5
     },
     {
-      "slug": "eletrodomesticos",
-      "label": "Eletrodomésticos",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos",
-      "description": "Encontre as melhores ofertas de Eletrodomésticos com preços competitivos e frete para todo Brasil.",
+      "slug": "poltronas",
+      "label": "Poltronas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/poltronas",
+      "description": "Encontre as melhores ofertas de Poltronas com preços competitivos e frete para todo Brasil.",
       "relatedGuides": [],
-      "productCount": 28
+      "productCount": 4
     },
     {
-      "slug": "liquidificadores",
-      "label": "Liquidificadores",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/liquidificadores",
-      "description": "Encontre as melhores ofertas de Liquidificadores com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 6
-    },
-    {
-      "slug": "microondas",
-      "label": "Micro-ondas",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/microondas",
-      "description": "Encontre as melhores ofertas de Micro-ondas com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 5
-    },
-    {
-      "slug": "geladeiras",
-      "label": "Geladeiras e Refrigeradores",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/geladeiras",
-      "description": "Encontre as melhores ofertas de Geladeiras e Refrigeradores com preços competitivos e frete para todo Brasil.",
-      "relatedGuides": [],
-      "productCount": 11
-    },
-    {
-      "slug": "air-fryers",
-      "label": "Air Fryers",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/air-fryers",
-      "description": "Encontre as melhores ofertas de Air Fryers com preços competitivos e frete para todo Brasil.",
+      "slug": "sapateiras",
+      "label": "Sapateiras",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/sapateiras",
+      "description": "Encontre as melhores ofertas de Sapateiras com preços competitivos e frete para todo Brasil.",
       "relatedGuides": [],
       "productCount": 1
     },
     {
-      "slug": "ar-condicionado",
-      "label": "Ar Condicionado",
-      "url": "https://www.lojademoveismarilia.com.br/categoria/ar-condicionado",
-      "description": "Encontre as melhores ofertas de Ar Condicionado com preços competitivos e frete para todo Brasil.",
+      "slug": "banquetas",
+      "label": "Banquetas",
+      "url": "https://www.lojademoveismarilia.com.br/categoria/banquetas",
+      "description": "Encontre as melhores ofertas de Banquetas com preços competitivos e frete para todo Brasil.",
       "relatedGuides": [],
-      "productCount": 3
+      "productCount": 2
     }
   ],
   "guides": [
@@ -836,12 +792,12 @@
     }
   ],
   "statistics": {
-    "totalCategories": 26,
+    "totalCategories": 21,
     "totalGuides": 46,
     "totalPages": 22,
     "totalProducts": 197,
-    "generatedAt": "2026-12-11T20:57:32.965Z",
-    "lastUpdated": "2026-12-11T20:57:32.965Z"
+    "generatedAt": "2026-12-15T18:42:11.717Z",
+    "lastUpdated": "2026-12-15T18:42:11.717Z"
   },
   "entities": {
     "materials": [
@@ -1075,6 +1031,61 @@
   },
   "searchIntents": [
     {
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "searchTerms": [
+        "comprar Guarda-Roupas",
+        "melhor Guarda-Roupas",
+        "Guarda-Roupas barato",
+        "Guarda-Roupas preço",
+        "como escolher Guarda-Roupas",
+        "dicas de Guarda-Roupas",
+        "Guarda-Roupas para apartamento pequeno",
+        "Guarda-Roupas sob medida",
+        "o que é Guarda-Roupas",
+        "qual o melhor Guarda-Roupas"
+      ],
+      "relatedGuides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ]
+    },
+    {
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "searchTerms": [
+        "comprar Cozinhas",
+        "melhor Cozinhas",
+        "Cozinhas barato",
+        "Cozinhas preço",
+        "como escolher Cozinhas",
+        "dicas de Cozinhas",
+        "Cozinhas para apartamento pequeno",
+        "Cozinhas sob medida",
+        "o que é Cozinhas",
+        "qual o melhor Cozinhas"
+      ],
+      "relatedGuides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ]
+    },
+    {
+      "category": "mesas",
+      "label": "Mesas",
+      "searchTerms": [
+        "comprar Mesas",
+        "melhor Mesas",
+        "Mesas barato",
+        "Mesas preço",
+        "como escolher Mesas",
+        "dicas de Mesas",
+        "Mesas para apartamento pequeno",
+        "Mesas sob medida",
+        "o que é Mesas",
+        "qual o melhor Mesas"
+      ],
+      "relatedGuides": []
+    },
+    {
       "category": "paineis",
       "label": "Painéis e Racks",
       "searchTerms": [
@@ -1092,19 +1103,104 @@
       "relatedGuides": []
     },
     {
-      "category": "racks",
-      "label": "Racks",
+      "category": "quartos",
+      "label": "Quartos",
       "searchTerms": [
-        "comprar Racks",
-        "melhor Racks",
-        "Racks barato",
-        "Racks preço",
-        "como escolher Racks",
-        "dicas de Racks",
-        "Racks para apartamento pequeno",
-        "Racks sob medida",
-        "o que é Racks",
-        "qual o melhor Racks"
+        "comprar Quartos",
+        "melhor Quartos",
+        "Quartos barato",
+        "Quartos preço",
+        "como escolher Quartos",
+        "dicas de Quartos",
+        "Quartos para apartamento pequeno",
+        "Quartos sob medida",
+        "o que é Quartos",
+        "qual o melhor Quartos"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "searchTerms": [
+        "comprar Micro-ondas",
+        "melhor Micro-ondas",
+        "Micro-ondas barato",
+        "Micro-ondas preço",
+        "como escolher Micro-ondas",
+        "dicas de Micro-ondas",
+        "Micro-ondas para apartamento pequeno",
+        "Micro-ondas sob medida",
+        "o que é Micro-ondas",
+        "qual o melhor Micro-ondas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "searchTerms": [
+        "comprar Liquidificadores",
+        "melhor Liquidificadores",
+        "Liquidificadores barato",
+        "Liquidificadores preço",
+        "como escolher Liquidificadores",
+        "dicas de Liquidificadores",
+        "Liquidificadores para apartamento pequeno",
+        "Liquidificadores sob medida",
+        "o que é Liquidificadores",
+        "qual o melhor Liquidificadores"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "searchTerms": [
+        "comprar Air Fryers",
+        "melhor Air Fryers",
+        "Air Fryers barato",
+        "Air Fryers preço",
+        "como escolher Air Fryers",
+        "dicas de Air Fryers",
+        "Air Fryers para apartamento pequeno",
+        "Air Fryers sob medida",
+        "o que é Air Fryers",
+        "qual o melhor Air Fryers"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "searchTerms": [
+        "comprar Eletrodomésticos",
+        "melhor Eletrodomésticos",
+        "Eletrodomésticos barato",
+        "Eletrodomésticos preço",
+        "como escolher Eletrodomésticos",
+        "dicas de Eletrodomésticos",
+        "Eletrodomésticos para apartamento pequeno",
+        "Eletrodomésticos sob medida",
+        "o que é Eletrodomésticos",
+        "qual o melhor Eletrodomésticos"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "searchTerms": [
+        "comprar Ar Condicionado",
+        "melhor Ar Condicionado",
+        "Ar Condicionado barato",
+        "Ar Condicionado preço",
+        "como escolher Ar Condicionado",
+        "dicas de Ar Condicionado",
+        "Ar Condicionado para apartamento pequeno",
+        "Ar Condicionado sob medida",
+        "o que é Ar Condicionado",
+        "qual o melhor Ar Condicionado"
       ],
       "relatedGuides": []
     },
@@ -1128,350 +1224,19 @@
       ]
     },
     {
-      "category": "mesas",
-      "label": "Mesas",
+      "category": "racks",
+      "label": "Racks",
       "searchTerms": [
-        "comprar Mesas",
-        "melhor Mesas",
-        "Mesas barato",
-        "Mesas preço",
-        "como escolher Mesas",
-        "dicas de Mesas",
-        "Mesas para apartamento pequeno",
-        "Mesas sob medida",
-        "o que é Mesas",
-        "qual o melhor Mesas"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "guarda-roupas",
-      "label": "Guarda-Roupas",
-      "searchTerms": [
-        "comprar Guarda-Roupas",
-        "melhor Guarda-Roupas",
-        "Guarda-Roupas barato",
-        "Guarda-Roupas preço",
-        "como escolher Guarda-Roupas",
-        "dicas de Guarda-Roupas",
-        "Guarda-Roupas para apartamento pequeno",
-        "Guarda-Roupas sob medida",
-        "o que é Guarda-Roupas",
-        "qual o melhor Guarda-Roupas"
-      ],
-      "relatedGuides": [
-        "melhores-guarda-roupas-casal-baratos"
-      ]
-    },
-    {
-      "category": "quartos",
-      "label": "Quartos",
-      "searchTerms": [
-        "comprar Quartos",
-        "melhor Quartos",
-        "Quartos barato",
-        "Quartos preço",
-        "como escolher Quartos",
-        "dicas de Quartos",
-        "Quartos para apartamento pequeno",
-        "Quartos sob medida",
-        "o que é Quartos",
-        "qual o melhor Quartos"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "comodas",
-      "label": "Cômodas",
-      "searchTerms": [
-        "comprar Cômodas",
-        "melhor Cômodas",
-        "Cômodas barato",
-        "Cômodas preço",
-        "como escolher Cômodas",
-        "dicas de Cômodas",
-        "Cômodas para apartamento pequeno",
-        "Cômodas sob medida",
-        "o que é Cômodas",
-        "qual o melhor Cômodas"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "cabeceiras",
-      "label": "Cabeceiras",
-      "searchTerms": [
-        "comprar Cabeceiras",
-        "melhor Cabeceiras",
-        "Cabeceiras barato",
-        "Cabeceiras preço",
-        "como escolher Cabeceiras",
-        "dicas de Cabeceiras",
-        "Cabeceiras para apartamento pequeno",
-        "Cabeceiras sob medida",
-        "o que é Cabeceiras",
-        "qual o melhor Cabeceiras"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "penteadeiras",
-      "label": "Penteadeiras",
-      "searchTerms": [
-        "comprar Penteadeiras",
-        "melhor Penteadeiras",
-        "Penteadeiras barato",
-        "Penteadeiras preço",
-        "como escolher Penteadeiras",
-        "dicas de Penteadeiras",
-        "Penteadeiras para apartamento pequeno",
-        "Penteadeiras sob medida",
-        "o que é Penteadeiras",
-        "qual o melhor Penteadeiras"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "sapateiras",
-      "label": "Sapateiras",
-      "searchTerms": [
-        "comprar Sapateiras",
-        "melhor Sapateiras",
-        "Sapateiras barato",
-        "Sapateiras preço",
-        "como escolher Sapateiras",
-        "dicas de Sapateiras",
-        "Sapateiras para apartamento pequeno",
-        "Sapateiras sob medida",
-        "o que é Sapateiras",
-        "qual o melhor Sapateiras"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "poltronas",
-      "label": "Poltronas",
-      "searchTerms": [
-        "comprar Poltronas",
-        "melhor Poltronas",
-        "Poltronas barato",
-        "Poltronas preço",
-        "como escolher Poltronas",
-        "dicas de Poltronas",
-        "Poltronas para apartamento pequeno",
-        "Poltronas sob medida",
-        "o que é Poltronas",
-        "qual o melhor Poltronas"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "banquetas",
-      "label": "Banquetas",
-      "searchTerms": [
-        "comprar Banquetas",
-        "melhor Banquetas",
-        "Banquetas barato",
-        "Banquetas preço",
-        "como escolher Banquetas",
-        "dicas de Banquetas",
-        "Banquetas para apartamento pequeno",
-        "Banquetas sob medida",
-        "o que é Banquetas",
-        "qual o melhor Banquetas"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "cozinhas",
-      "label": "Cozinhas",
-      "searchTerms": [
-        "comprar Cozinhas",
-        "melhor Cozinhas",
-        "Cozinhas barato",
-        "Cozinhas preço",
-        "como escolher Cozinhas",
-        "dicas de Cozinhas",
-        "Cozinhas para apartamento pequeno",
-        "Cozinhas sob medida",
-        "o que é Cozinhas",
-        "qual o melhor Cozinhas"
-      ],
-      "relatedGuides": [
-        "melhores-cozinhas-moduladas-baratas"
-      ]
-    },
-    {
-      "category": "home-office",
-      "label": "Home Office",
-      "searchTerms": [
-        "comprar Home Office",
-        "melhor Home Office",
-        "Home Office barato",
-        "Home Office preço",
-        "como escolher Home Office",
-        "dicas de Home Office",
-        "Home Office para apartamento pequeno",
-        "Home Office sob medida",
-        "o que é Home Office",
-        "qual o melhor Home Office"
-      ],
-      "relatedGuides": [
-        "moveis-home-office-barato"
-      ]
-    },
-    {
-      "category": "area-externa",
-      "label": "Área Externa",
-      "searchTerms": [
-        "comprar Área Externa",
-        "melhor Área Externa",
-        "Área Externa barato",
-        "Área Externa preço",
-        "como escolher Área Externa",
-        "dicas de Área Externa",
-        "Área Externa para apartamento pequeno",
-        "Área Externa sob medida",
-        "o que é Área Externa",
-        "qual o melhor Área Externa"
-      ],
-      "relatedGuides": [
-        "moveis-area-externa"
-      ]
-    },
-    {
-      "category": "cadeiras",
-      "label": "Cadeiras",
-      "searchTerms": [
-        "comprar Cadeiras",
-        "melhor Cadeiras",
-        "Cadeiras barato",
-        "Cadeiras preço",
-        "como escolher Cadeiras",
-        "dicas de Cadeiras",
-        "Cadeiras para apartamento pequeno",
-        "Cadeiras sob medida",
-        "o que é Cadeiras",
-        "qual o melhor Cadeiras"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "moveis-para-estudantes",
-      "label": "Móveis para Estudantes",
-      "searchTerms": [
-        "comprar Móveis para Estudantes",
-        "melhor Móveis para Estudantes",
-        "Móveis para Estudantes barato",
-        "Móveis para Estudantes preço",
-        "como escolher Móveis para Estudantes",
-        "dicas de Móveis para Estudantes",
-        "Móveis para Estudantes para apartamento pequeno",
-        "Móveis para Estudantes sob medida",
-        "o que é Móveis para Estudantes",
-        "qual o melhor Móveis para Estudantes"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "moveis-para-bebe",
-      "label": "Móveis para Bebê",
-      "searchTerms": [
-        "comprar Móveis para Bebê",
-        "melhor Móveis para Bebê",
-        "Móveis para Bebê barato",
-        "Móveis para Bebê preço",
-        "como escolher Móveis para Bebê",
-        "dicas de Móveis para Bebê",
-        "Móveis para Bebê para apartamento pequeno",
-        "Móveis para Bebê sob medida",
-        "o que é Móveis para Bebê",
-        "qual o melhor Móveis para Bebê"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "gamer",
-      "label": "Móveis Gamer",
-      "searchTerms": [
-        "comprar Móveis Gamer",
-        "melhor Móveis Gamer",
-        "Móveis Gamer barato",
-        "Móveis Gamer preço",
-        "como escolher Móveis Gamer",
-        "dicas de Móveis Gamer",
-        "Móveis Gamer para apartamento pequeno",
-        "Móveis Gamer sob medida",
-        "o que é Móveis Gamer",
-        "qual o melhor Móveis Gamer"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "mdf-mdp",
-      "label": "MDF e MDP",
-      "searchTerms": [
-        "comprar MDF e MDP",
-        "melhor MDF e MDP",
-        "MDF e MDP barato",
-        "MDF e MDP preço",
-        "como escolher MDF e MDP",
-        "dicas de MDF e MDP",
-        "MDF e MDP para apartamento pequeno",
-        "MDF e MDP sob medida",
-        "o que é MDF e MDP",
-        "qual o melhor MDF e MDP"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "eletrodomesticos",
-      "label": "Eletrodomésticos",
-      "searchTerms": [
-        "comprar Eletrodomésticos",
-        "melhor Eletrodomésticos",
-        "Eletrodomésticos barato",
-        "Eletrodomésticos preço",
-        "como escolher Eletrodomésticos",
-        "dicas de Eletrodomésticos",
-        "Eletrodomésticos para apartamento pequeno",
-        "Eletrodomésticos sob medida",
-        "o que é Eletrodomésticos",
-        "qual o melhor Eletrodomésticos"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "liquidificadores",
-      "label": "Liquidificadores",
-      "searchTerms": [
-        "comprar Liquidificadores",
-        "melhor Liquidificadores",
-        "Liquidificadores barato",
-        "Liquidificadores preço",
-        "como escolher Liquidificadores",
-        "dicas de Liquidificadores",
-        "Liquidificadores para apartamento pequeno",
-        "Liquidificadores sob medida",
-        "o que é Liquidificadores",
-        "qual o melhor Liquidificadores"
-      ],
-      "relatedGuides": []
-    },
-    {
-      "category": "microondas",
-      "label": "Micro-ondas",
-      "searchTerms": [
-        "comprar Micro-ondas",
-        "melhor Micro-ondas",
-        "Micro-ondas barato",
-        "Micro-ondas preço",
-        "como escolher Micro-ondas",
-        "dicas de Micro-ondas",
-        "Micro-ondas para apartamento pequeno",
-        "Micro-ondas sob medida",
-        "o que é Micro-ondas",
-        "qual o melhor Micro-ondas"
+        "comprar Racks",
+        "melhor Racks",
+        "Racks barato",
+        "Racks preço",
+        "como escolher Racks",
+        "dicas de Racks",
+        "Racks para apartamento pequeno",
+        "Racks sob medida",
+        "o que é Racks",
+        "qual o melhor Racks"
       ],
       "relatedGuides": []
     },
@@ -1493,36 +1258,138 @@
       "relatedGuides": []
     },
     {
-      "category": "air-fryers",
-      "label": "Air Fryers",
+      "category": "cabeceiras",
+      "label": "Cabeceiras",
       "searchTerms": [
-        "comprar Air Fryers",
-        "melhor Air Fryers",
-        "Air Fryers barato",
-        "Air Fryers preço",
-        "como escolher Air Fryers",
-        "dicas de Air Fryers",
-        "Air Fryers para apartamento pequeno",
-        "Air Fryers sob medida",
-        "o que é Air Fryers",
-        "qual o melhor Air Fryers"
+        "comprar Cabeceiras",
+        "melhor Cabeceiras",
+        "Cabeceiras barato",
+        "Cabeceiras preço",
+        "como escolher Cabeceiras",
+        "dicas de Cabeceiras",
+        "Cabeceiras para apartamento pequeno",
+        "Cabeceiras sob medida",
+        "o que é Cabeceiras",
+        "qual o melhor Cabeceiras"
       ],
       "relatedGuides": []
     },
     {
-      "category": "ar-condicionado",
-      "label": "Ar Condicionado",
+      "category": "comodas",
+      "label": "Cômodas",
       "searchTerms": [
-        "comprar Ar Condicionado",
-        "melhor Ar Condicionado",
-        "Ar Condicionado barato",
-        "Ar Condicionado preço",
-        "como escolher Ar Condicionado",
-        "dicas de Ar Condicionado",
-        "Ar Condicionado para apartamento pequeno",
-        "Ar Condicionado sob medida",
-        "o que é Ar Condicionado",
-        "qual o melhor Ar Condicionado"
+        "comprar Cômodas",
+        "melhor Cômodas",
+        "Cômodas barato",
+        "Cômodas preço",
+        "como escolher Cômodas",
+        "dicas de Cômodas",
+        "Cômodas para apartamento pequeno",
+        "Cômodas sob medida",
+        "o que é Cômodas",
+        "qual o melhor Cômodas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "cadeiras",
+      "label": "Cadeiras",
+      "searchTerms": [
+        "comprar Cadeiras",
+        "melhor Cadeiras",
+        "Cadeiras barato",
+        "Cadeiras preço",
+        "como escolher Cadeiras",
+        "dicas de Cadeiras",
+        "Cadeiras para apartamento pequeno",
+        "Cadeiras sob medida",
+        "o que é Cadeiras",
+        "qual o melhor Cadeiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "gamer",
+      "label": "Móveis Gamer",
+      "searchTerms": [
+        "comprar Móveis Gamer",
+        "melhor Móveis Gamer",
+        "Móveis Gamer barato",
+        "Móveis Gamer preço",
+        "como escolher Móveis Gamer",
+        "dicas de Móveis Gamer",
+        "Móveis Gamer para apartamento pequeno",
+        "Móveis Gamer sob medida",
+        "o que é Móveis Gamer",
+        "qual o melhor Móveis Gamer"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
+      "searchTerms": [
+        "comprar Penteadeiras",
+        "melhor Penteadeiras",
+        "Penteadeiras barato",
+        "Penteadeiras preço",
+        "como escolher Penteadeiras",
+        "dicas de Penteadeiras",
+        "Penteadeiras para apartamento pequeno",
+        "Penteadeiras sob medida",
+        "o que é Penteadeiras",
+        "qual o melhor Penteadeiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "poltronas",
+      "label": "Poltronas",
+      "searchTerms": [
+        "comprar Poltronas",
+        "melhor Poltronas",
+        "Poltronas barato",
+        "Poltronas preço",
+        "como escolher Poltronas",
+        "dicas de Poltronas",
+        "Poltronas para apartamento pequeno",
+        "Poltronas sob medida",
+        "o que é Poltronas",
+        "qual o melhor Poltronas"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "sapateiras",
+      "label": "Sapateiras",
+      "searchTerms": [
+        "comprar Sapateiras",
+        "melhor Sapateiras",
+        "Sapateiras barato",
+        "Sapateiras preço",
+        "como escolher Sapateiras",
+        "dicas de Sapateiras",
+        "Sapateiras para apartamento pequeno",
+        "Sapateiras sob medida",
+        "o que é Sapateiras",
+        "qual o melhor Sapateiras"
+      ],
+      "relatedGuides": []
+    },
+    {
+      "category": "banquetas",
+      "label": "Banquetas",
+      "searchTerms": [
+        "comprar Banquetas",
+        "melhor Banquetas",
+        "Banquetas barato",
+        "Banquetas preço",
+        "como escolher Banquetas",
+        "dicas de Banquetas",
+        "Banquetas para apartamento pequeno",
+        "Banquetas sob medida",
+        "o que é Banquetas",
+        "qual o melhor Banquetas"
       ],
       "relatedGuides": []
     },
@@ -2219,6 +2086,38 @@
   ],
   "contentClusters": [
     {
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "guides": [
+        "melhores-guarda-roupas-casal-baratos"
+      ],
+      "guideTitles": [
+        "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "guides": [
+        "melhores-cozinhas-moduladas-baratas"
+      ],
+      "guideTitles": [
+        "Melhores Cozinhas Moduladas Baratas para Apartamento"
+      ],
+      "count": 1,
+      "depth": "médio"
+    },
+    {
+      "category": "mesas",
+      "label": "Mesas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
       "category": "paineis",
       "label": "Painéis e Racks",
       "guides": [],
@@ -2227,8 +2126,48 @@
       "depth": "baixo"
     },
     {
-      "category": "racks",
-      "label": "Racks",
+      "category": "quartos",
+      "label": "Quartos",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
       "guides": [],
       "guideTitles": [],
       "count": 0,
@@ -2247,176 +2186,8 @@
       "depth": "médio"
     },
     {
-      "category": "mesas",
-      "label": "Mesas",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "guarda-roupas",
-      "label": "Guarda-Roupas",
-      "guides": [
-        "melhores-guarda-roupas-casal-baratos"
-      ],
-      "guideTitles": [
-        "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026"
-      ],
-      "count": 1,
-      "depth": "médio"
-    },
-    {
-      "category": "quartos",
-      "label": "Quartos",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "comodas",
-      "label": "Cômodas",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "cabeceiras",
-      "label": "Cabeceiras",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "penteadeiras",
-      "label": "Penteadeiras",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "sapateiras",
-      "label": "Sapateiras",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "poltronas",
-      "label": "Poltronas",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "banquetas",
-      "label": "Banquetas",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "cozinhas",
-      "label": "Cozinhas",
-      "guides": [
-        "melhores-cozinhas-moduladas-baratas"
-      ],
-      "guideTitles": [
-        "Melhores Cozinhas Moduladas Baratas para Apartamento"
-      ],
-      "count": 1,
-      "depth": "médio"
-    },
-    {
-      "category": "home-office",
-      "label": "Home Office",
-      "guides": [
-        "moveis-home-office-barato"
-      ],
-      "guideTitles": [
-        "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco"
-      ],
-      "count": 1,
-      "depth": "médio"
-    },
-    {
-      "category": "area-externa",
-      "label": "Área Externa",
-      "guides": [
-        "moveis-area-externa"
-      ],
-      "guideTitles": [
-        "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo"
-      ],
-      "count": 1,
-      "depth": "médio"
-    },
-    {
-      "category": "cadeiras",
-      "label": "Cadeiras",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "moveis-para-estudantes",
-      "label": "Móveis para Estudantes",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "moveis-para-bebe",
-      "label": "Móveis para Bebê",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "gamer",
-      "label": "Móveis Gamer",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "mdf-mdp",
-      "label": "MDF e MDP",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "eletrodomesticos",
-      "label": "Eletrodomésticos",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "liquidificadores",
-      "label": "Liquidificadores",
-      "guides": [],
-      "guideTitles": [],
-      "count": 0,
-      "depth": "baixo"
-    },
-    {
-      "category": "microondas",
-      "label": "Micro-ondas",
+      "category": "racks",
+      "label": "Racks",
       "guides": [],
       "guideTitles": [],
       "count": 0,
@@ -2431,16 +2202,64 @@
       "depth": "baixo"
     },
     {
-      "category": "air-fryers",
-      "label": "Air Fryers",
+      "category": "cabeceiras",
+      "label": "Cabeceiras",
       "guides": [],
       "guideTitles": [],
       "count": 0,
       "depth": "baixo"
     },
     {
-      "category": "ar-condicionado",
-      "label": "Ar Condicionado",
+      "category": "comodas",
+      "label": "Cômodas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "cadeiras",
+      "label": "Cadeiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "gamer",
+      "label": "Móveis Gamer",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "poltronas",
+      "label": "Poltronas",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "sapateiras",
+      "label": "Sapateiras",
+      "guides": [],
+      "guideTitles": [],
+      "count": 0,
+      "depth": "baixo"
+    },
+    {
+      "category": "banquetas",
+      "label": "Banquetas",
       "guides": [],
       "guideTitles": [],
       "count": 0,
@@ -2448,6 +2267,36 @@
     }
   ],
   "contentOpportunities": [
+    {
+      "type": "thin-content",
+      "category": "guarda-roupas",
+      "label": "Guarda-Roupas",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Guarda-Roupas para ambientes pequenos' ou 'Guia de manutenção de Guarda-Roupas'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "thin-content",
+      "category": "cozinhas",
+      "label": "Cozinhas",
+      "gap": "Poucos guias (apenas 1)",
+      "impact": "médio",
+      "suggestion": "Expandir conteúdo com guias específicos como 'Cozinhas para ambientes pequenos' ou 'Guia de manutenção de Cozinhas'",
+      "estimatedEffort": "baixo",
+      "priority": "média"
+    },
+    {
+      "type": "missing-guide",
+      "category": "mesas",
+      "label": "Mesas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Mesas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
     {
       "type": "missing-guide",
       "category": "paineis",
@@ -2460,11 +2309,61 @@
     },
     {
       "type": "missing-guide",
-      "category": "racks",
-      "label": "Racks",
+      "category": "quartos",
+      "label": "Quartos",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Racks' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Quartos' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "microondas",
+      "label": "Micro-ondas",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Micro-ondas' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "liquidificadores",
+      "label": "Liquidificadores",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Liquidificadores' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "air-fryers",
+      "label": "Air Fryers",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Air Fryers' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "eletrodomesticos",
+      "label": "Eletrodomésticos",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Eletrodomésticos' abordando tipos, materiais, preços e dicas de compra",
+      "estimatedEffort": "médio",
+      "priority": "alta"
+    },
+    {
+      "type": "missing-guide",
+      "category": "ar-condicionado",
+      "label": "Ar Condicionado",
+      "gap": "Sem guias",
+      "impact": "alto",
+      "suggestion": "Criar guia definitivo sobre 'Ar Condicionado' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
@@ -2480,41 +2379,21 @@
     },
     {
       "type": "missing-guide",
-      "category": "mesas",
-      "label": "Mesas",
+      "category": "racks",
+      "label": "Racks",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Mesas' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "thin-content",
-      "category": "guarda-roupas",
-      "label": "Guarda-Roupas",
-      "gap": "Poucos guias (apenas 1)",
-      "impact": "médio",
-      "suggestion": "Expandir conteúdo com guias específicos como 'Guarda-Roupas para ambientes pequenos' ou 'Guia de manutenção de Guarda-Roupas'",
-      "estimatedEffort": "baixo",
-      "priority": "média"
-    },
-    {
-      "type": "missing-guide",
-      "category": "quartos",
-      "label": "Quartos",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Quartos' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Racks' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
     {
       "type": "missing-guide",
-      "category": "comodas",
-      "label": "Cômodas",
+      "category": "geladeiras",
+      "label": "Geladeiras e Refrigeradores",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Cômodas' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Geladeiras e Refrigeradores' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
@@ -2530,63 +2409,13 @@
     },
     {
       "type": "missing-guide",
-      "category": "penteadeiras",
-      "label": "Penteadeiras",
+      "category": "comodas",
+      "label": "Cômodas",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Penteadeiras' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Cômodas' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
-    },
-    {
-      "type": "missing-guide",
-      "category": "sapateiras",
-      "label": "Sapateiras",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Sapateiras' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "missing-guide",
-      "category": "poltronas",
-      "label": "Poltronas",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Poltronas' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "missing-guide",
-      "category": "banquetas",
-      "label": "Banquetas",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Banquetas' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "thin-content",
-      "category": "cozinhas",
-      "label": "Cozinhas",
-      "gap": "Poucos guias (apenas 1)",
-      "impact": "médio",
-      "suggestion": "Expandir conteúdo com guias específicos como 'Cozinhas para ambientes pequenos' ou 'Guia de manutenção de Cozinhas'",
-      "estimatedEffort": "baixo",
-      "priority": "média"
-    },
-    {
-      "type": "thin-content",
-      "category": "home-office",
-      "label": "Home Office",
-      "gap": "Poucos guias (apenas 1)",
-      "impact": "médio",
-      "suggestion": "Expandir conteúdo com guias específicos como 'Home Office para ambientes pequenos' ou 'Guia de manutenção de Home Office'",
-      "estimatedEffort": "baixo",
-      "priority": "média"
     },
     {
       "type": "missing-guide",
@@ -2610,61 +2439,41 @@
     },
     {
       "type": "missing-guide",
-      "category": "eletrodomesticos",
-      "label": "Eletrodomésticos",
+      "category": "penteadeiras",
+      "label": "Penteadeiras",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Eletrodomésticos' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Penteadeiras' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
     {
       "type": "missing-guide",
-      "category": "liquidificadores",
-      "label": "Liquidificadores",
+      "category": "poltronas",
+      "label": "Poltronas",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Liquidificadores' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Poltronas' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
     {
       "type": "missing-guide",
-      "category": "microondas",
-      "label": "Micro-ondas",
+      "category": "sapateiras",
+      "label": "Sapateiras",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Micro-ondas' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Sapateiras' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },
     {
       "type": "missing-guide",
-      "category": "geladeiras",
-      "label": "Geladeiras e Refrigeradores",
+      "category": "banquetas",
+      "label": "Banquetas",
       "gap": "Sem guias",
       "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Geladeiras e Refrigeradores' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "missing-guide",
-      "category": "air-fryers",
-      "label": "Air Fryers",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Air Fryers' abordando tipos, materiais, preços e dicas de compra",
-      "estimatedEffort": "médio",
-      "priority": "alta"
-    },
-    {
-      "type": "missing-guide",
-      "category": "ar-condicionado",
-      "label": "Ar Condicionado",
-      "gap": "Sem guias",
-      "impact": "alto",
-      "suggestion": "Criar guia definitivo sobre 'Ar Condicionado' abordando tipos, materiais, preços e dicas de compra",
+      "suggestion": "Criar guia definitivo sobre 'Banquetas' abordando tipos, materiais, preços e dicas de compra",
       "estimatedEffort": "médio",
       "priority": "alta"
     },

@@ -762,13 +762,8 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
 function generateSitemap(site, categories, guides, products, pages, contentLastMod) {
   const urls = [];
 
-  // FIX: 'home-office' foi removido da lista de exclusão.
-  // O llms.txt/AI Navigation do próprio site referencia
-  // `/categoria/home-office` como página real — excluí-la do sitemap
-  // a tornava invisível para crawlers que descobrem páginas via
-  // sitemap.xml. Se essa rota NÃO existir de fato no seu app router,
-  // adicione o slug de volta aqui.
   const categoriasExcluidas = new Set(['moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp']);
+  const guiasExcluidos = new Set(['mesas']);
 
   console.log(`📊 Gerando sitemap com ${products.length} produtos`);
   console.log(`📅 lastmod de conteúdo: ${contentLastMod}`);
@@ -786,8 +781,8 @@ function generateSitemap(site, categories, guides, products, pages, contentLastM
   }
 
   for (const g of guides) {
-    if (categoriasExcluidas.has(g.slug)) {
-      console.log(`   ⏭ Pulando guia que conflita com categoria: ${g.slug}`);
+    if (categoriasExcluidas.has(g.slug) || guiasExcluidos.has(g.slug)) {
+      console.log(`   ⏭ Pulando guia sem página indexável própria: ${g.slug}`);
       continue;
     }
     urls.push({ loc: guideUrl(site.url, g.slug), lastmod: contentLastMod, changefreq: 'monthly', priority: '0.8' });
@@ -869,7 +864,7 @@ function generateRobotsTxt(site ) {
 // CARREGAMENTO DE DADOS
 // ============================================================
 async function loadData() {
-  const { SITE, uniqueCategories: allCategories, CATEGORY_LABELS, products } = await import('../src/data/products.ts');
+  const { SITE, allCategories, CATEGORY_LABELS, products } = await import('../src/data/products.ts');
   const { getAllGuidesMeta } = await import('../src/data/guides.ts');
   const guides = getAllGuidesMeta();
 

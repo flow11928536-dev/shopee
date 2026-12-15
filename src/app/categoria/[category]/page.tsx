@@ -108,6 +108,12 @@ export default async function CategoryPage({ params }: Props) {
 
   if (main) {
     label = main.label;
+    const categorySlugs = [
+      main.slug,
+      ...SUB_CATEGORIES
+        .filter((category) => category.parent === main.slug)
+        .map((category) => category.slug),
+    ];
     items = products.filter((p) => {
       const productCategories = [
         p.category,
@@ -115,7 +121,9 @@ export default async function CategoryPage({ params }: Props) {
         ...(p.categories ?? []),
       ].filter(Boolean);
 
-      return productCategories.includes(main.slug as ProductCategory);
+      return categorySlugs.some((category) =>
+        productCategories.includes(category as ProductCategory),
+      );
     });
   } else if (sub) {
     label = sub.label;

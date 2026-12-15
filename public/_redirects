@@ -1,6 +1,11 @@
 # REDIRECIONAMENTOS 301 - GERADOS PELA AUDITORIA DO GOOGLE SEARCH CONSOLE
 
 # ============================================================
+# URLs editoriais legadas
+# ============================================================
+/guia/mesas /guias/como-escolher-mesa 301
+
+# ============================================================
 # URLs de PRODUTOS (de /confirmar-estoque/ para /produto/.../)
 # ============================================================
 /confirmar-estoque/quarto-de-bebe-com-comoda-4-gavetas-e-bero-minicama-4-em-1 /produto/quarto-de-bebe-com-comoda-4-gavetas-e-berco-minicama-4-em-1/ 301

@@ -82,9 +82,6 @@ export const metadata: Metadata = {
     description: 'Compare dados disponíveis, critérios de montagem e pontos de atenção antes de comprar.',
     images: [`${SITE.url}/banners/og-image.jpg`],
   },
-  alternates: {
-    canonical: '/',
-  },
   other: {
     "theme-color": "#1A1614",
   },
