@@ -74,7 +74,7 @@ Resultados observados:
 | Sitemap sem soft 404 | Nenhuma URL do sitemap apontou para título 404 | Auditoria Python pós-build | `out/` | Não |
 | 404 | Sem canonical | Contagem de tags canonical igual a zero | `out/404.html` | Não |
 | Links afiliados | Sem mudança na fonte e sem rel incompleto detectado | Auditoria de HTML | HTML exportado | Não |
-| Renderização representativa | Home, categoria, produto, guia, institucional, robots e sitemap públicos responderam HTTP 200 no domínio atual antes do push | `curl -LksS` | `https://www.lojademoveismarilia.com.br` | Repetir após deploy |
+| Renderização representativa | Home, categoria, produto, guia, institucional, robots e sitemap públicos responderam HTTP 200 após o deploy | `curl -ksS` | `https://www.lojademoveismarilia.com.br` | Não |
 
 A auditoria de HTML encontrou apenas artefatos internos gerados pelo Next dentro de diretórios de imagens e o documento estático do redirect legado. Esses arquivos não são URLs do sitemap. O documento `/guia/mesas` deixa de ser uma URL indexável e recebe redirect no Cloudflare Pages.
 
@@ -95,7 +95,25 @@ Os cinco últimos arquivos públicos foram regenerados pelo script existente dur
 
 ## Deploy e limites desta etapa
 
-O GitHub está autenticado para `flow11928536-dev`. O push para `main` ainda precisa ser concluído nesta execução. A execução do workflow do Cloudflare Pages e a validação pública posterior só poderão ser declaradas depois de observar o resultado do deploy.
+O commit `e5e3111ec2ddad2d474030ca86b1cf277adf1981` foi enviado para `main` e para `audit-reconstruction-2026` no repositório `https://github.com/flow11928536-dev/shopee`. O domínio público refletiu as mudanças após a propagação do Cloudflare Pages.
+
+Validações públicas feitas depois do push:
+
+| URL | Resultado | Evidência |
+|---|---|---|
+| `/` | HTTP 200 | Title e canonical da home |
+| `/categoria/sofas` | HTTP 200 | Title, H1 e canonical próprios |
+| `/categoria/cantinho-que-toda-mulher-merece` | HTTP 200 | Title editorial da categoria |
+| `/produto/geladeira-brastemp-b-smart-frost-free-inverse-500-litros-bre66ak` | HTTP 200 | Title, robots index/follow e canonical próprio |
+| `/produto/sofa-sem-caixa-retratil-2m-soft-petit-boucle-cinza-escuro-cama-inbox` | HTTP 200 | Title, robots index/follow e canonical próprio |
+| `/guias/como-escolher-mesa` | HTTP 200 | Title, robots index/follow e canonical próprio |
+| `/sobre` | HTTP 200 | Title e canonical próprios |
+| `/robots.txt` | HTTP 200 | Conteúdo textual servido |
+| `/sitemap.xml` | HTTP 200 | 282 URLs; sem `categoria/home-office` e sem `guia/mesas` |
+| `/guia/mesas` | HTTP 301 | `Location: /guias/como-escolher-mesa` |
+| `/rota-inexistente-2026` | HTTP 404 | `noindex` e sem canonical |
+
+Não foi feita solicitação de indexação, inspeção de URL no Search Console ou envio de sitemap ao Search Console.
 
 Não foi feita solicitação de indexação, inspeção de URL no Search Console ou envio de sitemap ao Search Console.
 
@@ -104,7 +122,6 @@ Não foi possível provar nesta sessão:
 - dados de cliques, impressões, CTR, posições e cobertura do Search Console;
 - Core Web Vitals de campo;
 - resultado de Lighthouse no domínio publicado;
-- execução e estado do workflow no Cloudflare Pages;
 - status atual de preços, estoque, frete, prazo, garantia ou disponibilidade nos marketplaces;
 - validade editorial de alegações de experiência pessoal que não estejam documentadas no catálogo.
 
