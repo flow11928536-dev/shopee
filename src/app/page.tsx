@@ -44,7 +44,7 @@ function getApplianceProducts() {
 
 export const metadata: Metadata = {
   title: "Móveis para comprar online com mais segurança",
-  description: "Compare móveis e eletrodomésticos por medidas, materiais, avaliações e contexto de uso antes de abrir a oferta atual no marketplace.",
+  description: "Compare móveis e eletrodomésticos pelos dados disponíveis, pontos de atenção e contexto de uso antes de abrir a oferta atual no marketplace.",
   keywords: ["móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "eletrodomésticos", "móveis para casa"],
   alternates: { canonical: SITE.url },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
@@ -52,12 +52,12 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE.url,
     title: "Móveis para comprar online com mais segurança",
-    description: "Uma curadoria independente para comparar móveis, medidas, materiais e condições antes do checkout.",
+    description: "Uma curadoria independente para comparar os dados disponíveis, os pontos de atenção e as condições antes do checkout.",
     siteName: SITE.name,
     locale: "pt_BR",
     images: [{ url: `${SITE.url}${HERO_IMAGE}`, width: 1568, height: 672, alt: "Ambiente com móveis selecionados pela Loja de Móveis Marília" }],
   },
-  twitter: { card: "summary_large_image", title: "Móveis para comprar online com mais segurança", description: "Compare antes de abrir a oferta atual.", images: [`${SITE.url}${HERO_IMAGE}`] },
+  twitter: { card: "summary_large_image", title: "Móveis para comprar online com mais segurança", description: "Compare os dados disponíveis antes de abrir a oferta atual.", images: [`${SITE.url}${HERO_IMAGE}`] },
 };
 
 const faqSchema = {
@@ -89,7 +89,7 @@ export default function HomePage() {
           <div className="hero-copy">
             <p className="eyebrow">Curadoria independente · compra informada</p>
             <h1 id="home-title" className="mt-4">Escolha o móvel certo. <em>Compre no lugar certo.</em></h1>
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Compare medidas, materiais, avaliações e pontos de atenção antes de sair daqui para a oferta atual na Amazon, no Mercado Livre ou na Shopee.</p>
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Compare os dados disponíveis, os pontos de atenção e o contexto de uso antes de sair daqui para a oferta atual na Amazon, no Mercado Livre ou na Shopee.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver escolhas em destaque <ArrowRight size={17} /></Link>
               <Link href="#categorias" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#ccd6db] bg-white px-6 text-sm font-extrabold text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Escolher por ambiente</Link>
@@ -115,7 +115,7 @@ export default function HomePage() {
           <div className="signal-strip">
             <div className="signal-item"><strong>{catalogCount} itens organizados</strong><span>Catálogo editorial por ambiente, tipo e intenção de compra.</span></div>
             <div className="signal-item"><strong>{linkedCount} ofertas para conferir</strong><span>Links direcionam ao anúncio atual, sem promessa de preço fixo.</span></div>
-            <div className="signal-item"><strong>Contexto antes do clique</strong><span>Medidas, materiais, avaliações e limitações em primeiro plano.</span></div>
+            <div className="signal-item"><strong>Contexto antes do clique</strong><span>Dados disponíveis, limitações e o que ainda precisa ser conferido.</span></div>
           </div>
         </section>
 

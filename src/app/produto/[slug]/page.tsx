@@ -86,12 +86,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const pageUrl = `${SITE.url}/produto/${product.slug}`;
   const productImage = product.displayImage || product.imageFile || FALLBACK_IMAGE;
-  const baseTitle = (product.seoTitle || product.name)
+  const baseTitle = (product.name || product.seoTitle || "Produto")
     .replace(/\s*\|?\s*Oferta\s*Imperdível\s*/gi, " ")
     .replace(/\s*\|?\s*Oferta\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
     .trim();
-  const title = baseTitle.length > 60 ? `${baseTitle.substring(0, 57).trimEnd()}...` : baseTitle;
+  const titleSuffix = " | Curadoria e comparação";
+  const title = `${baseTitle.substring(0, 60 - titleSuffix.length).trimEnd()}${titleSuffix}`;
   const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
   const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;

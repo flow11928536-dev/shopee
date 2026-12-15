@@ -43,10 +43,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: "Loja de Móveis Marília | Móveis indicados por um montador profissional",
-    template: "%s | Loja de Móveis Marília",
+    template: "%s | Curadoria e comparação",
   },
   description:
-    "Móveis indicados por um montador profissional, com atenção a montagem, medidas e uso. Compare ofertas na Amazon, no Mercado Livre e na Shopee. Confirme preço, frete e prazo no marketplace.",
+    "Curadoria de móveis e eletrodomésticos com dados disponíveis, pontos de atenção e orientação de conferência. Compare ofertas na Amazon, no Mercado Livre e na Shopee.",
   robots: {
     index: true,
     follow: true,
@@ -63,8 +63,8 @@ export const metadata: Metadata = {
     siteName: "Loja de Móveis Marília",
     locale: "pt_BR",
     url: SITE.url,
-    title: "Loja de Móveis Marília | Móveis indicados por um montador profissional",
-    description: "Móveis indicados por um montador profissional. Compare ofertas na Amazon, no Mercado Livre e na Shopee e confirme as condições diretamente no marketplace.",
+    title: "Loja de Móveis Marília | Curadoria de móveis e eletrodomésticos",
+    description: "Compare os dados disponíveis, os pontos de atenção e as condições atuais de móveis e eletrodomésticos antes de abrir o anúncio.",
     images: [
       {
         url: `${SITE.url}/banners/og-image.jpg`,
@@ -78,8 +78,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Loja de Móveis Marília | Móveis indicados por montador profissional',
-    description: 'Compare móveis selecionados por critérios de montagem, medidas, materiais e avaliações antes de comprar.',
+    title: 'Loja de Móveis Marília | Curadoria de móveis e eletrodomésticos',
+    description: 'Compare dados disponíveis, critérios de montagem e pontos de atenção antes de comprar.',
     images: [`${SITE.url}/banners/og-image.jpg`],
   },
   alternates: {
@@ -109,7 +109,7 @@ const organizationSchema = {
   name: "Loja de Móveis Marília",
   url: SITE.url,
   logo: `${SITE.url}/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png`,
-  description: "Portal independente de curadoria de móveis. Os produtos são indicados por um montador profissional, considerando montagem, materiais, medidas, avaliações e custo-benefício; alguns links podem gerar comissão sem custo adicional para o comprador.",
+  description: "Portal independente de curadoria de móveis e eletrodomésticos. Os produtos são organizados pelos dados disponíveis e por pontos de atenção; alguns links podem gerar comissão sem custo adicional para o comprador.",
   sameAs: ["https://www.youtube.com/@lojademoveismarilia"],
   areaServed: {
     "@type": "Country",
@@ -123,7 +123,7 @@ const websiteSchema = {
   "@id": `${SITE.url}/#website`,
   name: "Loja de Móveis Marília",
   url: SITE.url,
-  description: "Móveis indicados por um montador profissional. Compare ofertas na Amazon, no Mercado Livre e na Shopee e confirme as condições diretamente no marketplace.",
+  description: "Compare dados disponíveis e pontos de atenção de móveis e eletrodomésticos antes de confirmar as condições no marketplace.",
   inLanguage: "pt-BR",
   publisher: {
     "@id": `${SITE.url}/#organization`,
