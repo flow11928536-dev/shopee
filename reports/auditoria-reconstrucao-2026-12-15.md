@@ -36,7 +36,7 @@ O diagnóstico estático identificou:
 | Canonical de 404 | Herdava o canonical da home | 404 continha canonical para a raiz | `src/app/layout.tsx`, `src/app/not-found.tsx` | Corrigido |
 | Guia legado | `/guia/mesas` não produzia página indexável no export | Documento sem H1 e sem canonical próprio | `src/app/guia/mesas/page.tsx` | Redirecionamento Cloudflare adicionado |
 | Links afiliados | Nenhuma alteração direta detectada na fonte de produtos | `git diff -- src/data/products.ts` vazio | `src/data/products.ts` | Não |
-| Search Console | Não acessado | Não há dados da propriedade nesta sessão | Search Console | Sim |
+| Search Console | Consultado na propriedade de domínio | Dados reais de cobertura, sitemap, inspeção e desempenho registrados abaixo | `sc-domain:lojademoveismarilia.com.br` | Monitoramento contínuo |
 | Core Web Vitals reais | Não verificáveis neste ambiente | Dependem do domínio, CDN e dados de campo | Domínio público | Sim |
 | Cloudflare Pages | Não verificável antes do push | Não há conector Cloudflare disponível nesta sessão | Cloudflare Pages | Sim |
 
@@ -113,11 +113,42 @@ Validações públicas feitas depois do push:
 | `/guia/mesas` | HTTP 301 | `Location: /guias/como-escolher-mesa` |
 | `/rota-inexistente-2026` | HTTP 404 | `noindex` e sem canonical |
 
-Não foi feita solicitação de indexação, inspeção de URL no Search Console ou envio de sitemap ao Search Console.
+Não foi feita solicitação de indexação, teste de URL ao vivo, envio, reenvio ou alteração de sitemap no Search Console. A consulta foi somente de leitura.
+
+## Evidências do Google Search Console
+
+Em 15 de dezembro de 2026 foi consultada a propriedade de domínio `sc-domain:lojademoveismarilia.com.br`, que cobre os protocolos e subdomínios do domínio. O período de desempenho abaixo é de 1º de novembro a 12 de dezembro de 2026, busca Web, estado `final`; portanto, não inclui necessariamente os últimos dois ou três dias.
+
+### Sitemap
+
+O Search Console mostra o sitemap principal `https://www.lojademoveismarilia.com.br/sitemap.xml` como baixado sem erros e sem avisos em 11 de dezembro, com 283 URLs reportadas e 0 URLs indexadas no registro do sitemap. Esse contador é inconsistente com as inspeções individuais que retornam páginas indexadas e deve ser tratado como atraso ou estado de processamento do relatório, não como prova de que o domínio inteiro está fora do índice. Também há um registro histórico para a versão sem `www`, com 281 URLs, igualmente sem erros.
+
+O sitemap atualmente servido publicamente pela versão corrigida contém 282 URLs, conforme validação pós-deploy. O Search Console ainda não mostra esse número novo porque a submissão registrada é anterior à publicação; não foi feito reenvio automático, conforme autorizado.
+
+### Inspeções representativas
+
+| URL | Resultado no índice | Evidência principal |
+|---|---|---|
+| `/` | Enviada e indexada | Fetch bem-sucedido, robots permitido, canonical do usuário e do Google iguais, último crawl em 13/12 |
+| `/categoria/sofas` | Enviada e indexada | Fetch bem-sucedido, canonical correto, resultado de breadcrumb detectado |
+| `/produto/geladeira-brastemp-b-smart-frost-free-inverse-500-litros-bre66ak` | Enviada e indexada | Fetch bem-sucedido, canonical correto, snippets de produto e avaliação detectados |
+| `/guias/como-escolher-mesa` | Google não reconhece o URL | Não há ainda versão indexada registrada; isso é atraso de descoberta, não bloqueio por robots observado nesta inspeção |
+| `/sobre` | Enviada e indexada | Fetch bem-sucedido, canonical correto, breadcrumb detectado |
+| `/categoria/cantinho-que-toda-mulher-merece` | Excluída pela tag `noindex` no último crawl registrado em 02/12 | O HTML público atual e o build corrigido entregam `index, follow`; o Search Console ainda não recrawleou essa correção |
+
+Links para os relatórios individuais estão disponíveis nos resultados da consulta do Search Console e devem ser usados com a opção “Testar URL ativa” quando o proprietário quiser confirmar a versão recém-publicada. Essa ação não foi executada automaticamente.
+
+### Desempenho orgânico observado
+
+No período final consultado, o site registrou 159 cliques, 19.712 impressões, CTR média de 0,81% e posição média de 9,14. As páginas com maior exposição incluíram `/guia/por-que-moveis-estalam` (4.552 impressões, posição 6,49), `/comparativos/geladeira-brastemp-ou-consul` (2.487 impressões, posição 10,18), `/guia/moveis-shopee-sao-bons` (2.461 impressões, posição 6,22), `/categoria/sofas` (1.256 impressões, posição 8,69) e a home (991 impressões, posição 8,91).
+
+Isso prova que o domínio já aparece na busca e recebe cliques; não prova estabilidade futura, cobertura integral das 282 URLs, aprovação de todas as páginas pelo Google ou ausência de risco editorial. A queda recente da posição média para aproximadamente 10–12 em alguns dias de dezembro também recomenda acompanhamento, mas não caracteriza penalidade por si só.
+
+As consultas incluem termos locais e de intenção compatível com o projeto, como “loja de moveis marilia”, “loja de sofa em marilia”, “moveis marilia” e “sofa marilia”. Também há impressões para guias informacionais e comparativos, o que indica que o Google não está tratando o domínio apenas como um conjunto de links afiliados.
 
 Não foi possível provar nesta sessão:
 
-- dados de cliques, impressões, CTR, posições e cobertura do Search Console;
+- cobertura integral de todas as URLs do sitemap no Search Console, porque os contadores do sitemap ainda estão em processamento;
 - Core Web Vitals de campo;
 - resultado de Lighthouse no domínio publicado;
 - status atual de preços, estoque, frete, prazo, garantia ou disponibilidade nos marketplaces;
