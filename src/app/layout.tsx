@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: "Loja de Móveis Marília | Móveis indicados por um montador profissional",
-    template: "%s | Curadoria e comparação",
+    template: "%s | Comparação",
   },
   description:
     "Curadoria de móveis e eletrodomésticos com dados disponíveis, pontos de atenção e orientação de conferência. Compare ofertas na Amazon, no Mercado Livre e na Shopee.",

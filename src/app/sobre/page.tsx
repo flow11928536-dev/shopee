@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { SITE } from "@/data/products";
 
-const LAST_UPDATED = "2026-08-28"; // FIXO! Não usa new Date() senão o Google acha que muda todo dia
+const LAST_UPDATED = "2026-12-15"; // FIXO! Não usa new Date() senão o Google acha que muda todo dia
 
 export const metadata: Metadata = {
   title: "Sobre Francisco Santana - 27 Anos Montando Móveis | Móveis Marília",
@@ -143,7 +143,7 @@ export default function AboutPage() {
           <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
             <h3 className="font-semibold text-amber-900">Modelo de afiliado - Transparência total</h3>
             <p className="mt-2 text-sm text-amber-800">
-              Participo dos programas do <strong>Mercado Livre e Shopee</strong>. Se você comprar pelo meu link, ganho uma comissão pequena <strong>sem pagar nada a mais</strong>. Isso mantém o site no ar. Se o produto for ruim, não recomendo, mesmo com comissão alta.
+              Participo dos programas do <strong>Amazon, Mercado Livre e Shopee</strong>. Se você comprar pelo meu link, ganho uma comissão pequena <strong>sem pagar nada a mais</strong>. Isso mantém o site no ar. Se o produto for ruim, não recomendo, mesmo com comissão alta.
             </p>
           </section>
 

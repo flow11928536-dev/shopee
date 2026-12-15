@@ -84,7 +84,7 @@ export default function Header() {
       <div className="border-b border-[#E8E1D8] bg-[#201B17] text-[#F8F3EB]">
         <div className="mx-auto flex min-h-8 max-w-7xl items-center justify-center px-4 text-center">
           <p className="text-[9px] font-semibold uppercase tracking-[0.16em] text-[#E8D3B2] sm:text-[10px]">
-            Curadoria de móveis para comprar melhor
+            Curadoria de produtos para comprar melhor
             <span className="mx-2 hidden text-white/30 sm:inline">•</span>
             <span className="hidden font-normal normal-case tracking-normal text-white/65 sm:inline">
               Compare ofertas na Amazon, no Mercado Livre e na Shopee

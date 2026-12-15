@@ -32,17 +32,16 @@ function formatPrice(value: number) {
 function buildMetaDescription(product: {
   name: string;
   marca?: string;
+  descricao?: string;
   seoDescription?: string;
   caracteristicas?: string[];
   category?: string;
 }) {
-  const source = cleanProductDescription(product.seoDescription || "")
-    .replace(/\b\d+%\s*(?:OFF|de desconto)\b/gi, "")
+  const source = cleanProductDescription([product.name, product.marca, product.descricao, product.seoDescription, ...(product.caracteristicas || [])].filter(Boolean).join(". "))
+    .replace(/\s*([.!?])\s*(?:\.|$)/g, "$1")
     .replace(/\s{2,}/g, " ")
     .trim();
-  if (source) return source;
-  const attributes = product.caracteristicas?.slice(0, 2).join("; ");
-  return `${product.marca ? `${product.marca} — ` : ""}${product.name}. Compare ${product.category || "o produto"}${attributes ? `, incluindo ${attributes.toLowerCase()}` : ""} e confira as condições atuais no marketplace.`;
+  return source || `${product.name}. Confira os dados disponíveis e as condições atuais no marketplace.`;
 }
 
 function getMarketplaceLabel(link: string | null | undefined, platform: string | null | undefined) {
@@ -68,7 +67,7 @@ function getInternalGuide(product: { category: string }) {
     const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
     return (terms[product.category] || [product.category]).some((term) => text.includes(term));
   });
-  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: "/guias", title: "Guias de compra e comparação" };
+  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${product.category}` };
 }
 
 function getPriorityEditorialVariant(product: { slug: string }) {
@@ -102,7 +101,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .replace(/\s*\|?\s*Oferta\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
     .trim();
-  const title = baseTitle.length > 60 ? `${baseTitle.substring(0, 57).trimEnd()}...` : baseTitle;
+  const titleBudget = 60 - " | Comparação".length;
+  const title = baseTitle.length <= titleBudget ? baseTitle : baseTitle.split(/\s+/).reduce((out, word) => {
+    const next = out ? `${out} ${word}` : word;
+    return next.length <= titleBudget ? next : out;
+  }, "");
   const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
   const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;
@@ -154,9 +157,9 @@ export default async function ProductPage({ params }: Props) {
   const marketplaceLabel = getMarketplaceLabel(product.affiliateLink, product.platform);
   const sameCategoryProducts = getAllProducts().filter((candidate) => candidate.slug !== product.slug && candidate.category === product.category);
   const relatedProducts = sameCategoryProducts.slice(0, 4);
-  const sameFamily = (candidate: typeof product) => candidate.slug !== product.slug && (candidate.category === product.category || candidate.mainCategory === product.mainCategory);
   const comparableProducts = getAllProducts()
-    .filter((candidate) => sameFamily(candidate) && price !== null && typeof candidate.price === "number" && candidate.price >= price * 0.6 && candidate.price <= price * 1.4)
+    .filter((candidate) => candidate.slug !== product.slug && candidate.category === product.category && candidate.marca && product.marca && candidate.marca !== product.marca && price !== null && typeof candidate.price === "number" && candidate.price >= price * 0.6 && candidate.price <= price * 1.4)
+    .sort((a, b) => Math.abs((a.price || 0) - price!) - Math.abs((b.price || 0) - price!))
     .slice(0, 3);
   const relevantGuide = getInternalGuide(product);
   const priorityEditorialVariant = getPriorityEditorialVariant(product);

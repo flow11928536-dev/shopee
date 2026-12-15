@@ -173,7 +173,7 @@ export default function Footer() {
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-xs leading-relaxed text-stone-400">
-                <strong className="font-semibold text-stone-500">Transparência de afiliados:</strong> A Loja de Móveis Marília participa dos programas de afiliados da Amazon, do Mercado Livre e da Shopee. Ao comprar pelos nossos links, podemos receber comissão — sem custo adicional para você. Nossas recomendações são baseadas em análise de custo-benefício, reputação do vendedor e avaliações reais.
+                <strong className="font-semibold text-stone-500">Transparência de afiliados:</strong> A Loja de Móveis Marília participa dos programas de afiliados da Amazon, do Mercado Livre e da Shopee. Ao comprar pelos nossos links, podemos receber comissão — sem custo adicional para você. Nossas recomendações são baseadas em análise de custo-benefício, reputação do vendedor e dados disponíveis. Conteúdo editorial revisado em 15/12/2026.
               </p>
             </div>
           </div>
