@@ -137,7 +137,9 @@ export default async function ProductPage({ params }: Props) {
       "@type": "Person",
       name: "Francisco Carlos Santana",
       url: `${SITE.url}/sobre`,
+      image: `${SITE.url}/montadores/francisco-marilia.jpg`,
       jobTitle: "Montador profissional de móveis",
+      experience: "27 anos de experiência",
       address: { "@type": "PostalAddress", addressLocality: "Marília", addressRegion: "SP", addressCountry: "BR" },
     },
     ...(price !== null
@@ -306,6 +308,22 @@ export default async function ProductPage({ params }: Props) {
 
           <div className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }}>
             <ProductDescription content={product.descricaoMarkdown || product.descricao} />
+          </div>
+
+          <div className="border-t p-6 sm:p-8" style={{ borderColor: BORDER, backgroundColor: "#FAF8F3" }}>
+            <div className="flex items-center gap-4">
+              <Image
+                src="/montadores/francisco-marilia.jpg"
+                alt="Francisco Carlos Santana, montador de móveis em Marília"
+                width={64}
+                height={64}
+                className="h-16 w-16 rounded-full object-cover"
+              />
+              <div>
+                <p className="text-sm font-semibold" style={{ color: INK }}>Analisado por Francisco Carlos Santana, montador de móveis há 27 anos em Marília/SP.</p>
+                <Link href="/sobre" className="mt-1 inline-block text-xs font-semibold uppercase tracking-wider hover:underline" style={{ color: BRASS }}>Conheça o autor e os critérios técnicos →</Link>
+              </div>
+            </div>
           </div>
         </div>
       </main>
