@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { getProductBySlug, getAllProducts, SITE, CATEGORY_LABELS } from "@/data/products";
+import { getAllGuidesMeta } from "@/data/guides";
 import { notasMontador } from "@/data/notas-montador";
 import ProductDescription from "@/components/ProductDescription";
 import FbViewContent from "../../../components/FbViewContent";
@@ -50,6 +51,24 @@ function getMarketplaceLabel(link: string | null | undefined, platform: string |
   if (value.includes("shopee")) return "Shopee";
   if (value.includes("mercadolivre") || value.includes("mercadolibre")) return "Mercado Livre";
   return platform || "marketplace";
+}
+
+function getInternalGuide(product: { category: string }) {
+  const terms: Record<string, string[]> = {
+    "air-fryers": ["air fryer", "air-fryer"],
+    "guarda-roupas": ["guarda-roupa"],
+    cozinhas: ["cozinha"],
+    sofas: ["sofá"],
+    mesas: ["mesa"],
+    paineis: ["painel"],
+    "home-office": ["home office", "apartamento pequeno"],
+    eletrodomesticos: ["eletrodoméstico", "comprar"],
+  };
+  const match = getAllGuidesMeta().find((guide) => {
+    const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
+    return (terms[product.category] || [product.category]).some((term) => text.includes(term));
+  });
+  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: "/guias", title: "Guias de compra e comparação" };
 }
 
 interface Props {
@@ -122,6 +141,12 @@ export default async function ProductPage({ params }: Props) {
   const categorySlug = product.category || "moveis";
   const categoryLabel = CATEGORY_LABELS[product.category] || product.category || "Móveis";
   const marketplaceLabel = getMarketplaceLabel(product.affiliateLink, product.platform);
+  const sameFamily = (candidate: typeof product) => candidate.slug !== product.slug && (candidate.category === product.category || candidate.mainCategory === product.mainCategory);
+  const relatedProducts = getAllProducts().filter(sameFamily).slice(0, 4);
+  const comparableProducts = getAllProducts()
+    .filter((candidate) => sameFamily(candidate) && price !== null && typeof candidate.price === "number" && candidate.price >= price * 0.6 && candidate.price <= price * 1.4)
+    .slice(0, 3);
+  const relevantGuide = getInternalGuide(product);
 
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -325,6 +350,29 @@ export default async function ProductPage({ params }: Props) {
               </div>
             </div>
           </div>
+
+          {relatedProducts.length > 0 && (
+            <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="related-products-title">
+              <h2 id="related-products-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Produtos relacionados</h2>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {relatedProducts.map((related) => <Link key={related.slug} href={`/produto/${related.slug}`} className="rounded-xl border p-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow" style={{ borderColor: BORDER, color: INK }}>{related.name}</Link>)}
+              </div>
+            </section>
+          )}
+
+          {comparableProducts.length > 0 && (
+            <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="compare-products-title">
+              <h2 id="compare-products-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Compare com</h2>
+              <div className="mt-3 flex flex-wrap gap-3">
+                {comparableProducts.map((candidate) => <Link key={candidate.slug} href={`/produto/${candidate.slug}`} className="rounded-full border px-4 py-2 text-sm hover:bg-stone-50" style={{ borderColor: BORDER, color: INK }}>{candidate.name}</Link>)}
+              </div>
+            </section>
+          )}
+
+          <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="guide-link-title">
+            <h2 id="guide-link-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Leia antes de comprar</h2>
+            <Link href={relevantGuide.href} className="mt-3 inline-block text-sm font-semibold hover:underline" style={{ color: BRASS }}>{relevantGuide.title} →</Link>
+          </section>
         </div>
       </main>
     </>
