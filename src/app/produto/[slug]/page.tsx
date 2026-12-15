@@ -71,6 +71,17 @@ function getInternalGuide(product: { category: string }) {
   return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: "/guias", title: "Guias de compra e comparação" };
 }
 
+function getPriorityEditorialVariant(product: { slug: string }) {
+  const priority = getAllProducts()
+    .slice()
+    .sort((a, b) => (b.reviews || 0) - (a.reviews || 0) || (b.rating || 0) - (a.rating || 0))
+    .slice(0, 30)
+    .some((candidate) => candidate.slug === product.slug);
+  if (!priority) return null;
+  const index = [...product.slug].reduce((sum, character) => sum + character.charCodeAt(0), 0) % 3;
+  return index;
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }
@@ -141,12 +152,14 @@ export default async function ProductPage({ params }: Props) {
   const categorySlug = product.category || "moveis";
   const categoryLabel = CATEGORY_LABELS[product.category] || product.category || "Móveis";
   const marketplaceLabel = getMarketplaceLabel(product.affiliateLink, product.platform);
+  const sameCategoryProducts = getAllProducts().filter((candidate) => candidate.slug !== product.slug && candidate.category === product.category);
+  const relatedProducts = sameCategoryProducts.slice(0, 4);
   const sameFamily = (candidate: typeof product) => candidate.slug !== product.slug && (candidate.category === product.category || candidate.mainCategory === product.mainCategory);
-  const relatedProducts = getAllProducts().filter(sameFamily).slice(0, 4);
   const comparableProducts = getAllProducts()
     .filter((candidate) => sameFamily(candidate) && price !== null && typeof candidate.price === "number" && candidate.price >= price * 0.6 && candidate.price <= price * 1.4)
     .slice(0, 3);
   const relevantGuide = getInternalGuide(product);
+  const priorityEditorialVariant = getPriorityEditorialVariant(product);
 
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -158,15 +171,6 @@ export default async function ProductPage({ params }: Props) {
     sku: product.slug,
     brand: { "@type": "Brand", name: product.marca || SITE.name },
     dateModified: UPDATED_AT,
-    author: {
-      "@type": "Person",
-      name: "Francisco Carlos Santana",
-      url: `${SITE.url}/sobre`,
-      image: `${SITE.url}/montadores/francisco-marilia.jpg`,
-      jobTitle: "Montador profissional de móveis",
-      experience: "27 anos de experiência",
-      address: { "@type": "PostalAddress", addressLocality: "Marília", addressRegion: "SP", addressCountry: "BR" },
-    },
     ...(price !== null
       ? {
           offers: {
@@ -332,6 +336,32 @@ export default async function ProductPage({ params }: Props) {
           )}
 
           <div className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }}>
+            {priorityEditorialVariant !== null && (
+              <section className="mb-8 rounded-2xl border p-5" style={{ borderColor: BORDER, backgroundColor: SURFACE }} aria-label="Leitura editorial prioritária">
+                {priorityEditorialVariant === 0 ? (
+                  <>
+                    <h2 className="text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Para quem este produto não serve</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">O cadastro de <strong>{product.name}</strong> não informa todos os dados necessários para qualquer ambiente ou rotina. Se medidas, material, capacidade, voltagem ou instalação forem decisivos, confirme esses campos no anúncio antes de considerar a compra.</p>
+                    <h2 className="mt-6 text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>O limite da informação disponível</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">A página permite comparar o nome, a marca, o preço, a categoria e os atributos preenchidos. O que não aparece no registro permanece não informado; não é tratado como uma característica presumida.</p>
+                  </>
+                ) : priorityEditorialVariant === 1 ? (
+                  <>
+                    <h2 className="text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Compare o material antes do preço</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Para comparar <strong>{product.name}</strong>, comece pelo material, acabamento e medidas efetivamente publicados. O preço e a aparência ajudam na triagem, mas não substituem a ficha técnica do anúncio.</p>
+                    <h2 className="mt-6 text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>O que ainda precisa ser conferido</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Confira os campos que não aparecem no cadastro, além de frete, prazo, vendedor, garantia e condições de entrega. Esta página não completa lacunas com especificações inventadas.</p>
+                  </>
+                ) : (
+                  <>
+                    <h2 className="text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Defeito conhecido ou risco a investigar</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Não há, neste registro, uma ocorrência confirmada de defeito em <strong>{product.name}</strong>. O risco prático é finalizar sem conferir medidas, compatibilidade, montagem e as condições atuais do anúncio.</p>
+                    <h2 className="mt-6 text-lg font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Como reduzir a incerteza</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-stone-600">Compare este item com produtos da mesma família e confirme no marketplace os dados que estiverem ausentes. Avaliações e preço podem mudar, por isso a decisão deve considerar a versão atual da oferta.</p>
+                  </>
+                )}
+              </section>
+            )}
             <ProductDescription content={product.descricaoMarkdown || product.descricao} />
           </div>
 
@@ -353,7 +383,7 @@ export default async function ProductPage({ params }: Props) {
 
           {relatedProducts.length > 0 && (
             <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="related-products-title">
-              <h2 id="related-products-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Produtos relacionados</h2>
+              <h2 id="related-products-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Produtos da mesma categoria</h2>
               <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {relatedProducts.map((related) => <Link key={related.slug} href={`/produto/${related.slug}`} className="rounded-xl border p-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow" style={{ borderColor: BORDER, color: INK }}>{related.name}</Link>)}
               </div>

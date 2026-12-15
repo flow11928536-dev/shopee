@@ -18,6 +18,7 @@ function StrongTag({ children }: { children?: React.ReactNode }) {
   return (
     <strong className="font-semibold" style={{ color: INK }}>
       {children}
+      {" "}
     </strong>
   );
 }
