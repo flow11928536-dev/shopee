@@ -115,8 +115,6 @@ Validações públicas feitas depois do push:
 
 Não foi feita solicitação de indexação, inspeção de URL no Search Console ou envio de sitemap ao Search Console.
 
-Não foi feita solicitação de indexação, inspeção de URL no Search Console ou envio de sitemap ao Search Console.
-
 Não foi possível provar nesta sessão:
 
 - dados de cliques, impressões, CTR, posições e cobertura do Search Console;
