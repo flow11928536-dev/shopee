@@ -101,6 +101,16 @@
   },
   {
     "type": "thin-content",
+    "category": "home-office",
+    "label": "Home Office",
+    "gap": "Poucos guias (apenas 1)",
+    "impact": "médio",
+    "suggestion": "Expandir conteúdo com guias específicos como 'Home Office para ambientes pequenos' ou 'Guia de manutenção de Home Office'",
+    "estimatedEffort": "baixo",
+    "priority": "média"
+  },
+  {
+    "type": "thin-content",
     "category": "sofas",
     "label": "Sofás",
     "gap": "Poucos guias (apenas 1)",

@@ -16611,7 +16611,6 @@ export const getProductsBySlugs = (
 const EXCLUDED_FROM_CATEGORY = [
   "area-externa",
   "mdf-mdp",
-  "home-office",
 ];
 
 export const allCategorySlugs = Array.from(

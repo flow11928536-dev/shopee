@@ -20,6 +20,7 @@
 - [Air Fryers](https://www.lojademoveismarilia.com.br/categoria/air-fryers): Encontre as melhores ofertas de Air Fryers com preços competitivos e frete para todo Brasil.
 - [Eletrodomésticos](https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos): Encontre as melhores ofertas de Eletrodomésticos com preços competitivos e frete para todo Brasil.
 - [Ar Condicionado](https://www.lojademoveismarilia.com.br/categoria/ar-condicionado): Encontre as melhores ofertas de Ar Condicionado com preços competitivos e frete para todo Brasil.
+- [Home Office](https://www.lojademoveismarilia.com.br/categoria/home-office): Encontre as melhores ofertas de Home Office com preços competitivos e frete para todo Brasil.
 - [Sofás](https://www.lojademoveismarilia.com.br/categoria/sofas): Encontre as melhores ofertas de Sofás com preços competitivos e frete para todo Brasil.
 - [Racks](https://www.lojademoveismarilia.com.br/categoria/racks): Encontre as melhores ofertas de Racks com preços competitivos e frete para todo Brasil.
 - [Geladeiras e Refrigeradores](https://www.lojademoveismarilia.com.br/categoria/geladeiras): Encontre as melhores ofertas de Geladeiras e Refrigeradores com preços competitivos e frete para todo Brasil.
@@ -177,6 +178,15 @@ FAQ:
 - **Onde comprar Ar Condicionado com bom preço?** No www.lojademoveismarilia.com.br você encontra ofertas de ar condicionado do Mercado Livre e da Shopee, com curadoria por preço e frete.
 - **Como escolher o Ar Condicionado ideal?** Os materiais mais comuns são mdf, mdp, vidro. A escolha depende do ambiente e do uso pretendido.
 
+### Home Office
+URL: https://www.lojademoveismarilia.com.br/categoria/home-office
+Guias:
+- Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco
+FAQ:
+- **Qual é o melhor Home Office para comprar?** Depende do seu orçamento e necessidades — consulte nossos guias especializados para comparações detalhadas.
+- **Onde comprar Home Office com bom preço?** No www.lojademoveismarilia.com.br você encontra ofertas de home office do Mercado Livre e da Shopee, com curadoria por preço e frete.
+- **Como escolher o Home Office ideal?** Os materiais mais comuns são mdf, mdp, vidro. A escolha depende do ambiente e do uso pretendido.
+
 ### Sofás
 URL: https://www.lojademoveismarilia.com.br/categoria/sofas
 Guias:
@@ -276,4 +286,4 @@ FAQ:
 - **Onde comprar Banquetas com bom preço?** No www.lojademoveismarilia.com.br você encontra ofertas de banquetas do Mercado Livre e da Shopee, com curadoria por preço e frete.
 - **Como escolher o Banquetas ideal?** Os materiais mais comuns são mdf, mdp, vidro. A escolha depende do ambiente e do uso pretendido.
 
-Última atualização: 2026-12-15T18:42:11.717Z
+Última atualização: 2026-12-15T19:37:05.827Z
