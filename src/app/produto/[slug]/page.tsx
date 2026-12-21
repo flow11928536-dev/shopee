@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { getProductBySlug, getAllProducts, SITE, CATEGORY_LABELS } from "@/data/products";
+import { getAllGuidesMeta } from "@/data/guides";
 import { notasMontador } from "@/data/notas-montador";
 import ProductDescription from "@/components/ProductDescription";
 import FbViewContent from "../../../components/FbViewContent";
@@ -56,39 +57,34 @@ function getMarketplaceLabel(link: string | null | undefined, platform: string |
   return platform || "marketplace";
 }
 
-// Guia canônico por categoria do produto (link interno direto, sem redirect)
-const CATEGORY_GUIDE: Record<string, { href: string; title: string }> = {
-  "guarda-roupas": { href: "/guia/como-escolher-guarda-roupa-ideal", title: "Como escolher o guarda-roupa ideal" },
-  cozinhas: { href: "/guia/moveis-cozinha-pequena", title: "Móveis para cozinha pequena" },
-  sofas: { href: "/guia/sofa-retratil-vale-a-pena", title: "Sofá retrátil vale a pena?" },
-  mesas: { href: "/guias/como-escolher-mesa", title: "Como escolher mesa de jantar" },
-  paineis: { href: "/guia/guia-instalacao-painel-tv", title: "Como instalar painel de TV" },
-  "home-office": { href: "/guia/moveis-home-office-barato", title: "Móveis para home office barato" },
-  comodas: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
-  quartos: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
-  cadeiras: { href: "/guia/moveis-home-office-barato", title: "Móveis para home office barato" },
-  poltronas: { href: "/guia/melhores-poltronas", title: "Melhores poltronas para sala" },
-  penteadeiras: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
-  sapateiras: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
-  banquetas: { href: "/guias/como-escolher-mesa", title: "Como escolher mesa de jantar" },
-  cabeceiras: { href: "/guia/colchao-cama-box-densidade", title: "Colchão e cama box: densidade e base" },
-  gamer: { href: "/moveis-gamer", title: "Móveis gamer" },
-  "air-fryers": { href: "/guia/duvidas-frequentes-air-fryer", title: "Dúvidas frequentes sobre air fryer" },
-  geladeiras: { href: "/comparativos/melhores-geladeiras-frost-free", title: "Melhores geladeiras frost free" },
-  eletrodomesticos: { href: "/comparativos", title: "Comparativos de eletrodomésticos" },
-  microondas: { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
-  liquidificadores: { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
-  "ar-condicionado": { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
-  "area-externa": { href: "/guia/moveis-area-externa", title: "Móveis para área externa" },
-};
-
 function getInternalGuide(product: { category: string }) {
-  return (
-    CATEGORY_GUIDE[product.category] ?? {
-      href: `/categoria/${product.category}`,
-      title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}`,
-    }
-  );
+  const terms: Record<string, string[]> = {
+    "air-fryers": ["air fryer", "air-fryer"],
+    "guarda-roupas": ["guarda-roupa"],
+    cozinhas: ["cozinha"],
+    sofas: ["sofá"],
+    mesas: ["mesa"],
+    paineis: ["painel"],
+    "home-office": ["home office", "apartamento pequeno"],
+    eletrodomesticos: ["eletrodoméstico", "comprar"],
+    comodas: ["guarda-roupa", "quarto"],
+    quartos: ["quarto"],
+    cadeiras: ["home office", "apartamento pequeno"],
+    poltronas: ["sofá"],
+    penteadeiras: ["quarto"],
+    sapateiras: ["quarto", "apartamento pequeno"],
+    banquetas: ["cozinha"],
+    cabeceiras: ["quarto"],
+    geladeiras: ["cozinha"],
+    microondas: ["cozinha"],
+    liquidificadores: ["cozinha"],
+    "ar-condicionado": ["apartamento pequeno"],
+  };
+  const match = getAllGuidesMeta().find((guide) => {
+    const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
+    return (terms[product.category] || [product.category]).some((term) => text.includes(term));
+  });
+  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}` };
 }
 
 function getPriorityEditorialVariant(product: { slug: string }) {
@@ -125,30 +121,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // O template do layout acrescenta " | Loja de Móveis Marília".
   // Corta por palavra inteira e nunca termina em hífen, preposição ou conjunção.
   const titleBudget = 65 - " | Loja de Móveis Marília".length;
-  const truncated = (() => {
-    if (baseTitle.length <= titleBudget) return baseTitle;
-    let acc = "";
-    for (const word of baseTitle.split(" ")) {
-      const next = acc ? `${acc} ${word}` : word;
-      if (next.length > titleBudget) break;
-      acc = next;
-    }
-    return acc;
-  })();
-  const titleTokens = truncated.split(" ");
-  if (/^[0-9]+$/.test(titleTokens[titleTokens.length - 1] || "")) titleTokens.pop();
-  const title = titleTokens.join(" ")
+  const truncated = baseTitle.length <= titleBudget ? baseTitle : baseTitle.split(/\s+/).reduce((out, word) => {
+    const next = out ? `${out} ${word}` : word;
+    return next.length <= titleBudget ? next : out;
+  }, "");
+  const title = truncated
     .replace(/[\s\-–—,:;|]+$/, "")
     .replace(/\s+(de|da|do|das|dos|com|para|por|em|e|a|o)$/i, "")
     .replace(/[\s\-–—,:;|]+$/, "");
   const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
-  const marketplace = getMarketplaceLabel(product.affiliateLink, product.platform);
-  const proof = product.rating && product.reviews
-    ? ` Nota ${product.rating.toLocaleString("pt-BR", { minimumFractionDigits: 1 })} em ${product.reviews.toLocaleString("pt-BR")} avaliações na ${marketplace}.`
-    : ` Veja a oferta atual na ${marketplace}.`;
-  const enriched = cleanDescription.length + proof.length <= 158 ? `${cleanDescription.replace(/[.!?\s]+$/, "")}.${proof}` : cleanDescription;
-  const description = enriched.length > 155 ? `${enriched.substring(0, 152).trimEnd()}...` : enriched;
+  const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;
 
   return {
     title,
@@ -196,9 +179,7 @@ export default async function ProductPage({ params }: Props) {
   const categoryLabel = CATEGORY_LABELS[product.category] || product.category || "Móveis";
   const marketplaceLabel = getMarketplaceLabel(product.affiliateLink, product.platform);
   const sameCategoryProducts = getAllProducts().filter((candidate) => candidate.slug !== product.slug && candidate.category === product.category);
-  const relatedProducts = [...sameCategoryProducts]
-    .sort((a, b) => (b.rating || 0) * Math.log10((b.reviews || 0) + 10) - (a.rating || 0) * Math.log10((a.reviews || 0) + 10))
-    .slice(0, 4);
+  const relatedProducts = sameCategoryProducts.slice(0, 4);
   const comparableProducts = getAllProducts()
     .filter((candidate) => candidate.slug !== product.slug && candidate.category === product.category && candidate.marca && product.marca && candidate.marca !== product.marca && price !== null && typeof candidate.price === "number" && candidate.price >= price * 0.6 && candidate.price <= price * 1.4)
     .sort((a, b) => Math.abs((a.price || 0) - price!) - Math.abs((b.price || 0) - price!))
@@ -239,27 +220,6 @@ export default async function ProductPage({ params }: Props) {
       : {}),
   };
 
-  const faqItems = [
-    {
-      question: "O preço desta página é o preço final?",
-      answer: `Não necessariamente: o valor exibido é o preço de referência do catálogo. Preço, frete, prazo e estoque mudam no anúncio da ${marketplaceLabel} — confirme tudo antes de finalizar a compra.`,
-    },
-    {
-      question: "A montagem está inclusa?",
-      answer: "Depende do anúncio: em marketplaces, o comum é o preço ser só do móvel, com montagem contratada à parte. Em Marília e região, indicamos montadores parceiros — veja a página de montadores indicados.",
-    },
-    {
-      question: "Como sei se este móvel cabe no meu ambiente?",
-      answer: "Meça o espaço do cômodo e o caminho de entrega (porta, corredor, escada ou elevador) e compare com as medidas completas do anúncio, incluindo a maior caixa. Em caso de dúvida na escolha, chame no WhatsApp do site.",
-    },
-  ];
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": `${pageUrl}/#faq`,
-    mainEntity: faqItems.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })),
-  };
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -273,10 +233,9 @@ export default async function ProductPage({ params }: Props) {
   return (
     <>
       <head><meta property="og:type" content="product" /></head>
-      {price !== null && <FbViewContent id={product.id} price={price} />}
+      {price !== null && <FbViewContent id={product.slug} price={price} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
 
       <main className="marketplace-shell py-8 sm:py-12">
         <nav aria-label="Breadcrumb" className="site-container mb-6 text-xs sm:mb-8" style={{ fontFamily: FONT_MONO, color: "#918466" }}>
@@ -350,15 +309,6 @@ export default async function ProductPage({ params }: Props) {
                 </p>
               )}
               <p className="mt-2 text-center text-xs leading-relaxed text-stone-400">Você será encaminhado à {marketplaceLabel} para consultar o preço e concluir a compra.</p>
-              <a
-                href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Olá! Vim pelo site e tenho dúvida para escolher este móvel: ${product.name}`)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full border px-6 py-3 text-sm font-bold transition hover:bg-stone-50"
-                style={{ borderColor: BORDER, color: INK }}
-              >
-                Dúvida na escolha? Pergunte no WhatsApp
-              </a>
               <Link href="/" className="mt-3 text-center text-xs uppercase tracking-wide hover:underline" style={{ fontFamily: FONT_MONO, color: "#918466" }}>← Continuar comprando</Link>
             </div>
           </div>
@@ -442,13 +392,13 @@ export default async function ProductPage({ params }: Props) {
             <div className="flex items-center gap-4">
               <Image
                 src="/montadores/francisco-marilia.jpg"
-                alt="Francisco Carlos Santana, curador da Loja de Móveis Marília"
+                alt="Francisco Carlos Santana, montador de móveis em Marília"
                 width={64}
                 height={64}
                 className="h-16 w-16 rounded-full object-cover"
               />
               <div>
-                <p className="text-sm font-semibold" style={{ color: INK }}>Curadoria de Francisco Carlos Santana, que montou móveis por 27 anos em Marília/SP e hoje indica móveis e montadores parceiros.</p>
+                <p className="text-sm font-semibold" style={{ color: INK }}>Analisado por Francisco Carlos Santana, montador de móveis há 27 anos em Marília/SP.</p>
                 <Link href="/sobre" className="mt-1 inline-block text-xs font-semibold uppercase tracking-wider hover:underline" style={{ color: BRASS }}>Conheça o autor e os critérios técnicos →</Link>
               </div>
             </div>
@@ -458,15 +408,7 @@ export default async function ProductPage({ params }: Props) {
             <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="related-products-title">
               <h2 id="related-products-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Produtos da mesma categoria</h2>
               <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                {relatedProducts.map((related) => (
-                  <Link key={related.slug} href={`/produto/${related.slug}`} className="rounded-xl border p-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow" style={{ borderColor: BORDER, color: INK }}>
-                    {related.name}
-                    <span className="mt-2 block text-xs font-normal text-stone-500">
-                      {related.rating ? `Nota ${related.rating.toLocaleString("pt-BR", { minimumFractionDigits: 1 })} (${(related.reviews || 0).toLocaleString("pt-BR")} avaliações)` : "Sem avaliação no catálogo"}
-                      {typeof related.price === "number" ? ` · ${formatPrice(related.price)} (referência)` : ""}
-                    </span>
-                  </Link>
-                ))}
+                {relatedProducts.map((related) => <Link key={related.slug} href={`/produto/${related.slug}`} className="rounded-xl border p-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow" style={{ borderColor: BORDER, color: INK }}>{related.name}</Link>)}
               </div>
             </section>
           )}
@@ -479,22 +421,6 @@ export default async function ProductPage({ params }: Props) {
               </div>
             </section>
           )}
-
-          <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="product-faq-title">
-            <h2 id="product-faq-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Perguntas antes de comprar</h2>
-            <div className="mt-4 space-y-3">
-              {faqItems.map((item) => (
-                <details key={item.question} className="rounded-xl border p-4" style={{ borderColor: BORDER }}>
-                  <summary className="cursor-pointer text-sm font-bold" style={{ color: INK }}>{item.question}</summary>
-                  <p className="mt-2 text-sm leading-relaxed text-stone-600">{item.answer}</p>
-                </details>
-              ))}
-            </div>
-            <p className="mt-5 rounded-2xl p-4 text-sm leading-relaxed" style={{ backgroundColor: SURFACE, color: "#4A4238" }}>
-              Comprou e precisa montar em Marília ou região? Francisco não atende mais montagem pessoalmente, mas indica profissionais parceiros:{" "}
-              <Link href="/montadores/marilia" className="font-bold hover:underline" style={{ color: BRASS }}>ver montadores indicados →</Link>
-            </p>
-          </section>
 
           <section className="border-t p-6 sm:p-8" style={{ borderColor: BORDER }} aria-labelledby="guide-link-title">
             <h2 id="guide-link-title" className="text-xl font-bold" style={{ fontFamily: FONT_DISPLAY, color: INK }}>Leia antes de comprar</h2>
