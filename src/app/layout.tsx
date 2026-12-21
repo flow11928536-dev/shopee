@@ -235,7 +235,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 try {
                   var hostname = new URL(url, window.location.href).hostname.toLowerCase();
                   if (hostname.includes('shopee')) return 'shopee';
-                  if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre')) return 'mercado_livre';
+                  if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre') || hostname === 'meli.la') return 'mercado_livre';
+                  if (hostname.includes('amazon')) return 'amazon';
                   return null;
                 } catch (error) {
                   return null;
