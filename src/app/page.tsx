@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
-import { CATEGORY_LABELS, SITE, products } from "@/data/products";
+import { ELETRO_CATEGORIES, SITE, products } from "@/data/products";
 
 const HERO_IMAGE = "/banners/banner-meio.jpg";
 
@@ -13,12 +13,13 @@ const categorySpots = [
   { slug: "cozinhas", label: "Cozinhas", note: "módulos e praticidade", image: "/banners/cozinhas.avif" },
   { slug: "paineis", label: "Painéis e racks", note: "uma sala mais leve", image: "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp" },
   { slug: "quartos", label: "Quartos", note: "conjuntos completos", image: "/banners/quarto-completo_desk-400px.avif" },
-  { slug: "eletrodomesticos", label: "Eletrodomésticos", note: "compare antes de investir", image: "/banners/geladeira-barata.webp" },
+  { slug: "mesas", label: "Mesas", note: "jantar sem aperto", image: "/banners/COMO-ESCOLHER-MESA-DE-JANTAR.jpeg" },
 ];
 
 const editorialLinks = [
   { href: "/guias/sofa-retratil-sala-pequena", tag: "Sala", title: "Como escolher um sofá para sala pequena", copy: "Medidas, circulação e os pontos que realmente mudam o conforto." },
   { href: "/guia/mdf-vs-mdp-diferenca", tag: "Materiais", title: "MDF ou MDP: qual faz sentido?", copy: "Uma explicação direta para comparar acabamento, resistência e custo." },
+  { href: "/guia/entrega-montagem-moveis", tag: "Montagem", title: "Entrega e montagem sem dor de cabeça", copy: "O que conferir antes, durante e depois para o móvel novo não virar problema." },
   { href: "/como-avaliamos-os-produtos", tag: "Método", title: "O que conferimos antes de recomendar", copy: "Conheça os critérios usados para organizar as análises do catálogo." },
 ];
 
@@ -29,17 +30,27 @@ const faqItems = [
 ];
 
 function getFeaturedProducts() {
-  return products
-    .filter((product) => Boolean(product.affiliateLink && product.displayImage))
-    .sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0))
-    .slice(0, 4);
-}
-
-function getApplianceProducts() {
-  return products
-    .filter((product) => Boolean(product.affiliateLink && product.displayImage) && (product.mainCategory === "eletrodomesticos" || product.category === "eletrodomesticos"))
-    .sort((a, b) => (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0))
-    .slice(0, 3);
+  const ranked = products
+    .filter(
+      (product) =>
+        Boolean(product.affiliateLink && product.displayImage) &&
+        !ELETRO_CATEGORIES.includes(product.category) &&
+        product.mainCategory !== "eletrodomesticos",
+    )
+    .sort(
+      (a, b) =>
+        (b.rating || 0) * Math.log10((b.reviews || 0) + 10) -
+        (a.rating || 0) * Math.log10((a.reviews || 0) + 10),
+    );
+  const seenCategories = new Set<string>();
+  const featured = [];
+  for (const product of ranked) {
+    if (seenCategories.has(product.category)) continue;
+    seenCategories.add(product.category);
+    featured.push(product);
+    if (featured.length === 4) break;
+  }
+  return featured;
 }
 
 export const metadata: Metadata = {
@@ -75,7 +86,6 @@ const itemListSchema = {
 
 export default function HomePage() {
   const featuredProducts = getFeaturedProducts();
-  const applianceProducts = getApplianceProducts();
   const catalogCount = products.length;
   const linkedCount = products.filter((product) => Boolean(product.affiliateLink)).length;
 
@@ -127,7 +137,7 @@ export default function HomePage() {
           <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {categorySpots.map((category) => (
               <Link key={category.slug} href={`/categoria/${category.slug}`} className="category-card group" aria-label={`Ver ${category.label}`}>
-                <Image src={category.image} alt="" fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                <Image src={category.image} alt={`${category.label} — ${category.note}`} fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw" className="object-cover transition duration-500 group-hover:scale-105" />
                 <span className="category-card-content"><strong>{category.label}</strong><span>{category.note}</span></span>
               </Link>
             ))}
@@ -157,10 +167,10 @@ export default function HomePage() {
 
         <section className="site-container pt-20" aria-labelledby="editorial-title">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"><div><p className="eyebrow">Conteúdo que ajuda</p><h2 id="editorial-title" className="section-title mt-3">Antes de comprar, leia o essencial.</h2></div><Link href="/guias" className="inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Abrir hub de guias <ArrowRight size={15} /></Link></div>
-          <div className="mt-7 grid gap-4 md:grid-cols-3">{editorialLinks.map((card) => <Link key={card.href} href={card.href} className="editorial-card"><span className="eyebrow">{card.tag}</span><h3 className="mt-5">{card.title}</h3><p className="mt-3">{card.copy}</p><span className="mt-auto pt-7 text-sm font-extrabold text-[#b84b34]">Ler conteúdo <ArrowRight size={14} className="ml-1 inline" /></span></Link>)}</div>
+          <div className="mt-7 grid gap-4 md:grid-cols-2 lg:grid-cols-4">{editorialLinks.map((card) => <Link key={card.href} href={card.href} className="editorial-card"><span className="eyebrow">{card.tag}</span><h3 className="mt-5">{card.title}</h3><p className="mt-3">{card.copy}</p><span className="mt-auto pt-7 text-sm font-extrabold text-[#b84b34]">Ler conteúdo <ArrowRight size={14} className="ml-1 inline" /></span></Link>)}</div>
         </section>
 
-        {applianceProducts.length > 0 && <section className="site-container pt-20" aria-labelledby="appliance-title"><div className="rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9"><div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"><div><p className="eyebrow">Compra de maior valor</p><h2 id="appliance-title" className="section-title mt-3">Eletrodomésticos pedem mais conferência.</h2><p className="section-copy mt-3 max-w-2xl">Capacidade, voltagem, dimensões, assistência e caminho de instalação podem mudar completamente a escolha. Compare com calma.</p></div><Link href="/categoria/eletrodomesticos" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#17212b] px-5 py-3 text-sm font-extrabold text-white transition hover:bg-[#34414d]">Ver eletro <ArrowRight size={15} /></Link></div><div className="mt-7 grid gap-5 md:grid-cols-3">{applianceProducts.map((product) => <ProductCard key={`appliance-${product.id}`} {...product} />)}</div></div></section>}
+        <section className="site-container pt-20" aria-labelledby="montador-title"><div className="rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9"><div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"><div><p className="eyebrow">Serviço local em Marília-SP</p><h2 id="montador-title" className="section-title mt-3">Comprou o móvel? A montagem faz diferença.</h2><p className="section-copy mt-3 max-w-2xl">Francisco Carlos Santana monta móveis em Marília-SP há 27 anos. Móvel bem nivelado, fixado e ajustado dura mais, não estala e não entorta porta. Veja como pedir orçamento e o que enviar para agilizar.</p></div><Link href="/montadores/marilia" className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#17212b] px-5 py-3 text-sm font-extrabold text-white transition hover:bg-[#34414d]">Montadores em Marília <ArrowRight size={15} /></Link></div></div></section>
 
         <section className="site-container pt-20" aria-labelledby="how-title"><div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr]"><div><p className="eyebrow">Como funciona</p><h2 id="how-title" className="section-title mt-3">Três passos antes do checkout.</h2><p className="section-copy mt-4 max-w-md">A jornada é simples: informação primeiro, oferta depois.</p></div><div className="grid gap-3 sm:grid-cols-3"><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">01</span><h3 className="mt-5 font-extrabold text-[#17212b]">Escolha o ambiente</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Comece por uma categoria ou por um guia de compra.</p></div><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">02</span><h3 className="mt-5 font-extrabold text-[#17212b]">Leia a análise</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Confira medidas, avaliações, contexto e limitações.</p></div><div className="rounded-2xl border border-[#e5eaed] bg-white p-5"><span className="font-mono text-3xl font-bold text-[#e66f51]">03</span><h3 className="mt-5 font-extrabold text-[#17212b]">Confira a oferta</h3><p className="mt-2 text-sm leading-6 text-[#6f7c86]">Valide preço, frete, estoque e condições no anúncio atual.</p></div></div></div></section>
 

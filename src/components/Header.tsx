@@ -5,37 +5,26 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ArrowUpRight } from "lucide-react";
-import { CATEGORY_LABELS, allCategories } from "@/data/products";
+import { CATEGORY_LABELS, furnitureCategories } from "@/data/products";
 
-const catsComGuia = [
-  "guarda-roupas",
-  "cozinhas",
-  "paineis",
-  "sofas",
-  "home-office",
-  "area-externa",
-  "quartos",
-  "mesas",
-  "gamer",
-];
+// Guia canônico por categoria do menu (link interno direto, sem redirect)
+const CATEGORY_GUIDE_HREF: Record<string, string> = {
+  "guarda-roupas": "/guia/como-escolher-guarda-roupa-ideal",
+  sofas: "/guia/sofa-retratil-vale-a-pena",
+  cozinhas: "/guia/moveis-cozinha-pequena",
+  paineis: "/guia/guia-instalacao-painel-tv",
+  quartos: "/guia/moveis-quarto-casal",
+  mesas: "/guias/como-escolher-mesa",
+};
 
-const navCats = allCategories
-  .filter(
-    (category) =>
-      ![
-        "eletrodomesticos",
-        "microondas",
-        "eletro",
-        "ar-condicionado",
-      ].includes(category as string),
-  )
-  .slice(0, 6);
+// Menu principal só com móveis: eletrodomésticos ficam fora da navegação.
+const navCats = furnitureCategories.slice(0, 6);
 
 const moreLinks = [
-  { href: "/geladeiras-brastemp", label: "Geladeiras" },
   { href: "/guias", label: "Guias de Compra" },
+  { href: "/montadores/marilia", label: "Montadores em Marília" },
   { href: "/videos", label: "Vídeos" },
-  { href: "/categoria/eletrodomesticos", label: "Eletrodomésticos" },
+  { href: "/moveis-baratos", label: "Móveis Baratos" },
   { href: "/fabricantes", label: "Fabricantes" },
   { href: "/moveis-para-estudantes", label: "Móveis para Estudantes" },
   { href: "/sobre", label: "Sobre Nós" },
@@ -231,13 +220,9 @@ export default function Header() {
 
                         <div className="my-1.5 h-px bg-[#EEE7DE]" />
 
-                        {catsComGuia.includes(category as string) && (
+                        {CATEGORY_GUIDE_HREF[category] && (
                           <Link
-                            href={
-                              category === "mesas"
-                                ? "/guias/como-escolher-mesa"
-                                : `/guia/${category}`
-                            }
+                            href={CATEGORY_GUIDE_HREF[category]}
                             className="block rounded-xl px-4 py-2.5 text-xs text-[#655C53] transition hover:bg-[#F7F3EE] hover:text-[#241E19]"
                           >
                             Guia: como escolher
@@ -332,7 +317,7 @@ export default function Header() {
                 </p>
 
                 <p className="mt-1 text-sm leading-relaxed text-[#4F463D]">
-                  Compare móveis e eletrodomésticos e encontre ofertas na Amazon, no
+                  Compare móveis indicados por um montador e encontre ofertas na Amazon, no
                   Mercado Livre e na Shopee.
                 </p>
 

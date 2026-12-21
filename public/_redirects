@@ -80,3 +80,29 @@
 /confirmar-estoque/paineis /categoria/paineis/ 301
 /guia /guias/ 301
 /ofertas/ / 301
+
+# ============================================================
+# ETAPA 2 (2026-12-21): guias fundidos -> URL canônica
+# ============================================================
+/guia/moveis-varanda-jardim /guia/moveis-area-externa 301
+/guia/melhores-sofas-retrateis-2026 /guias/sofa-retratil-sala-pequena 301
+/guia/sofa-retratil-ou-reclinavel /guia/sofa-retratil-vale-a-pena 301
+/guia/sofa-de-canto-ou-sofa-retratil /guia/sofa-retratil-vale-a-pena 301
+/guia/sofa-custo-beneficio /guia/sofa-retratil-vale-a-pena 301
+/guia/cozinha-modulada-pequena-vale-a-pena /guia/moveis-cozinha-pequena 301
+/guia/conjunto-sala-de-jantar /guias/como-escolher-mesa 301
+/guia/melhor-air-fryer-2026 /guia/duvidas-frequentes-air-fryer 301
+/guia/guarda-roupa-mdf-mdp /guia/guarda-roupa-casal-mdf-ou-mdp 301
+/guia/como-comprar-moveis-casas-bahia /guia/melhores-lojas-moveis-online 301
+/guia/como-comprar-moveis-ojas-100 /guia/melhores-lojas-moveis-online 301
+/guia/moveis-outlet-pequenos-defeitos /guia/melhores-lojas-moveis-online 301
+/guia/moveis-frete-gratis-entrega-rapida /guia/melhores-lojas-moveis-online 301
+/guia/lojas-moveis-sao-paulo /guia/melhores-lojas-moveis-online 301
+/guia/lojas-moveis-curitiba /guia/melhores-lojas-moveis-online 301
+/guia/quanto-custa-moveis-planejados /guia/moveis-planejados-vs-modulados 301
+/guia/como-pintar-moveis-madeira /guia/como-restaurar-moveis-madeira 301
+/guia/como-envelopar-moveis /guia/como-restaurar-moveis-madeira 301
+/guia/como-limpar-moveis-mdf-mdp /guia/como-limpar-moveis-madeira 301
+/guia/colchao-cama-box /guia/colchao-cama-box-densidade 301
+/guia/quarto-montessoriano /guia/moveis-quarto-infantil 301
+/categoria/racks /categoria/paineis 301

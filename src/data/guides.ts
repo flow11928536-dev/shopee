@@ -7,11 +7,11 @@ import type { Guide, GuideBlock, FaqItem, ProductCategory } from "../types";
 
 /** Mapeamento de cômodo -> categorias de cross-sell (lógica nativa) */
 export const CROSS_SELL: Record<string, ProductCategory[]> = {
-  cozinha: ["cozinhas", "eletrodomesticos"],
+  cozinha: ["cozinhas", "mesas"],
   sala: ["paineis", "sofas"],
   quarto: ["quartos", "guarda-roupas"],
   "area-externa": ["area-externa"],
-  "home-office": ["home-office"],
+  "home-office": ["home-office", "cadeiras"],
 };
 
 /** Lista de slugs por cluster — base do generateStaticParams */
@@ -23,76 +23,48 @@ export const GUIDE_CLUSTERS: { cluster: number; titulo: string; slugs: string[] 
     cluster: 1,
     titulo: "Guias de compra por ambiente e tipo de móvel",
     slugs: [
-      "moveis-area-externa",
-      "moveis-planejados-vs-modulados",
-      "moveis-home-office-barato",
       "moveis-cozinha-pequena",
-      "moveis-varanda-jardim",
+      "melhores-cozinhas-moduladas-baratas",
+      "sofa-retratil-vale-a-pena",
+      "como-escolher-guarda-roupa-ideal",
+      "melhores-guarda-roupas-casal-baratos",
+      "guarda-roupa-casal-mdf-ou-mdp",
       "moveis-quarto-casal",
       "moveis-quarto-infantil",
-      "sofa-retratil-vale-a-pena",
-      "melhores-sofas-retrateis-2026",
-      "sofa-retratil-ou-reclinavel",
-      "sofa-de-canto-ou-sofa-retratil",
-      "guarda-roupa-casal-mdf-ou-mdp",
-      "melhores-guarda-roupas-casal-baratos",
-      "como-escolher-guarda-roupa-ideal",
-      "cozinha-modulada-pequena-vale-a-pena",
-      "melhores-cozinhas-moduladas-baratas",
+      "moveis-home-office-barato",
       "como-escolher-moveis-apartamento-pequeno",
-      "conjunto-sala-de-jantar",
-      "melhor-air-fryer-2026",
-      "duvidas-frequentes-air-fryer",      
+      "moveis-planejados-vs-modulados",
+      "moveis-area-externa",
+      "duvidas-frequentes-air-fryer",
     ],
   },
   {
     cluster: 2,
-    titulo: "Dúvidas, cuidados e manutenção",
+    titulo: "Materiais, montagem, cuidados e manutenção",
     slugs: [
-      "por-que-moveis-estalam",
-      "como-envelopar-moveis",
       "mdf-vs-mdp-diferenca",
-      "como-restaurar-moveis-madeira",
-      "como-pintar-moveis-madeira",
-      "guia-instalacao-painel-tv",
-      // ⬇️ SLUGS ADICIONADOS PARA CORRIGIR OS 404
-      "guarda-roupa-mdf-mdp",
-      "como-comprar-moveis-casas-bahia",
+      "tipos-madeira-para-moveis",
       "entrega-montagem-moveis",
+      "guia-instalacao-painel-tv",
+      "por-que-moveis-estalam",
       "como-limpar-moveis-madeira",
-      "sofa-custo-beneficio",
+      "como-restaurar-moveis-madeira",
       "colchao-cama-box-densidade",
-      "moveis-shopee-sao-bons",
-      "como-comprar-moveis-ojas-100",
-      "como-limpar-moveis-mdf-mdp",
-      //"limpar-moveis-mdf-mdp",//
-      "colchao-cama-box",
-
     ],
   },
   {
     cluster: 3,
-    titulo: "Comparação de Lojas",
+    titulo: "Comprar móveis online com segurança",
     slugs: [
       "melhores-lojas-moveis-online",
-      "moveis-outlet-pequenos-defeitos",
-      "moveis-frete-gratis-entrega-rapida",
+      "moveis-shopee-sao-bons",
+      "moveis-usados-perto-de-mim",
     ],
   },
   {
     cluster: 4,
-    titulo: "Comprar móveis na sua cidade",
-    slugs: ["moveis-usados-perto-de-mim", "lojas-moveis-sao-paulo", "lojas-moveis-curitiba"],
-  },
-  {
-    cluster: 5,
-    titulo: "Materiais, preços e ideias para a casa",
-    slugs: [
-      "tipos-madeira-para-moveis",
-      "quanto-custa-moveis-planejados",
-      "moveis-de-pallet-como-fazer",
-      "moveis-industriais-sala",
-    ],
+    titulo: "Ideias e estilo para a casa",
+    slugs: ["moveis-de-pallet-como-fazer", "moveis-industriais-sala"],
   },
 ];
 export const ALL_GUIDE_SLUGS: string[] = GUIDE_CLUSTERS.flatMap((c) => c.slugs);
@@ -117,7 +89,7 @@ const guiaCozinhaPequena: Guide = {
   seoTitle: "Móveis para Cozinha Pequena: Guia Completo 2026",
   seoDescription:
     "Guia honesto de móveis para cozinha pequena: como medir, organizar na vertical, escolher armários compactos e os eletrodomésticos certos.",
-  ctaSlug: "cozinha-compacta-madesa-glamy",
+  ctaSlug: "cozinha-compacta-pop-com-armario-balcao-e-tampo-branco-madesa",
   blocks: [
     {
       type: "text",
@@ -153,16 +125,6 @@ const guiaCozinhaPequena: Guide = {
       ],
     },
     {
-      type: "grid",
-      title: "Eletrodomésticos que Cabem na Cozinha Pequena",
-      subtitle: "Geladeira, micro-ondas e air fryer compactos para completar a cozinha",
-      slugs: [
-        "geladeira-frost-free-frost-360l",
-        "micro-ondas-30l-espelhado",
-        "airfryer-fritadeira-eletrica-5l",
-      ],
-    },
-    {
       type: "text",
       heading: "Materiais: MDP, MDF e o que esperar de cada um",
       level: 2,
@@ -181,7 +143,7 @@ const guiaCozinhaPequena: Guide = {
       type: "grid",
       title: "Aproveite Também",
       subtitle: "Soluções de organização e apoio para liberar a bancada",
-      slugs: ["armario-aereo-cozinha-3-portas", "fogao-5-bocas-mesa-vidro"],
+      slugs: ["armario-de-cozinha-de-parede-5-portas-2-gavetas-mx-moveis-marrocos-off-white", "conjunto-sala-jantar-mesa-madeira-4-cadeiras-talita-madesa-rustic-crema-perola"],
     },
     {
       type: "text",
@@ -191,12 +153,12 @@ const guiaCozinhaPequena: Guide = {
         "Para facilitar sua decisão, montei uma tabela rápida cruzando a metragem da cozinha com o tipo de conjunto que melhor se encaixa. Use como ponto de partida e ajuste conforme suas medidas reais.",
       ],
       table: {
-        headers: ["Tamanho da cozinha", "Conjunto ideal", "Nº de portas", "Faixa de preço"],
+        headers: ["Tamanho da cozinha", "Conjunto ideal", "Nº de portas", "O que conferir"],
         rows: [
-          ["Até 4 m²", "Cozinha compacta 1 peça", "8 a 11 portas", "R$ 600 – R$ 1.000"],
-          ["4 a 7 m²", "Compacta + aéreo extra", "11 a 14 portas", "R$ 1.000 – R$ 1.600"],
-          ["7 a 10 m²", "Modulada em L", "14 a 18 portas", "R$ 1.600 – R$ 2.800"],
-          ["Acima de 10 m²", "Modulada + ilha", "18+ portas", "R$ 2.800+"],
+          ["Até 4 m²", "Cozinha compacta 1 peça", "8 a 11 portas", "Tampo e cuba inclusos?"],
+          ["4 a 7 m²", "Compacta + aéreo extra", "11 a 14 portas", "Altura livre para o aéreo"],
+          ["7 a 10 m²", "Modulada em L", "14 a 18 portas", "Canto: porta abre sem bater?"],
+          ["Acima de 10 m²", "Modulada + ilha", "18+ portas", "Circulação ao redor da ilha"],
         ],
       },
     },
@@ -210,7 +172,22 @@ const guiaCozinhaPequena: Guide = {
       type: "grid",
       title: "Melhor Custo-Benefício",
       subtitle: "Nossa seleção campeã de avaliações para cozinha pequena",
-      slugs: ["cozinha-compacta-madesa-glamy", "armario-aereo-cozinha-3-portas"],
+      slugs: ["cozinha-compacta-pop-com-armario-balcao-e-tampo-branco-madesa", "armario-de-cozinha-de-parede-5-portas-2-gavetas-mx-moveis-marrocos-off-white"],
+    },
+    {
+      type: "text",
+      heading: "Cozinha modulada em espaço pequeno: quando vale a pena",
+      level: 2,
+      paragraphs: [
+        "A modulada vale a pena quando a parede é reta e as medidas dos módulos fecham com folga pequena. O ponto que o montador confere primeiro é o esquadro: parede fora de esquadro faz o módulo encostar em cima e abrir fresta embaixo, e nenhum ajuste de dobradiça corrige isso por completo.",
+        "Antes de fechar, confira também onde ficam ponto de água, esgoto e tomada em relação aos módulos. Módulo de pia desalinhado com o ponto hidráulico vira gambiarra de mangueira, e aéreo sobre o fogão precisa respeitar a altura de segurança indicada pelo fabricante do eletrodoméstico.",
+      ],
+      bullets: [
+        "Meça a parede em três alturas: rodapé, meio e topo. Parede torta muda a escolha do módulo.",
+        "Confira se tampo, cuba e válvula estão inclusos ou são vendidos à parte.",
+        "Veja a espessura das chapas e o tipo de corrediça: gaveta de cozinha carrega peso todo dia.",
+        "Deixe folga para abrir portas e gavetas sem bater em geladeira, fogão ou parede lateral.",
+      ],
     },
     {
       type: "text",
@@ -237,7 +214,7 @@ const guiaCozinhaPequena: Guide = {
     {
       question: "Quanto custa mobiliar uma cozinha pequena?",
       answer:
-        "Uma cozinha compacta de qualidade custa entre R$ 600 e R$ 1.600. Somando geladeira, fogão e micro-ondas, o investimento total fica em torno de R$ 3.000 a R$ 5.000.",
+        "Depende do número de módulos, do material e do que está incluso (tampo, cuba, ferragens). Compare o conjunto completo — móvel, frete e montagem — e não só o preço do anúncio, que muda com promoções.",
     },
     {
       question: "Vale a pena cozinha planejada ou modulada para espaço pequeno?",
@@ -268,6 +245,8 @@ interface GuideSeed {
   callout: { variant: "dica" | "alerta"; title: string; text: string };
   sub3: { heading: string; paragraphs: string[] };
   faq: FaqItem[];
+  extra?: { heading: string; paragraphs: string[]; bullets?: string[] }[];
+  table?: { headers: string[]; rows: string[][] };
   grid1Cat: ProductCategory;
   bestSlugs: string[];
   videoUrl?: string;
@@ -348,6 +327,15 @@ const genericFaq = (keyword: string): FaqItem[] => [
 
 const SEEDS: Record<string, GuideSeed> = {
   "moveis-area-externa": {
+    extra: [
+      {
+        heading: "Varanda e jardim: o que muda na escolha",
+        paragraphs: [
+          "Em varanda de apartamento, o limite é a passagem: conjunto que bloqueia a porta de correr vira obstáculo diário. Prefira peças dobráveis ou empilháveis e confira se o piso tem desnível ou ralo no caminho das pernas do móvel.",
+          "No jardim, o inimigo é o contato permanente com umidade do solo. Pés com ponteira plástica ou metálica, madeira tratada e tecido removível para lavar aumentam muito a vida útil. Guarde almofadas em local seco: espuma que fica úmida mofa por dentro antes de aparecer por fora.",
+        ],
+      },
+    ],
     keyword: "móveis para área externa",
     h1: "Móveis para Área Externa: Como Escolher Peças Resistentes ao Tempo",
     intro:
@@ -355,9 +343,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.externa,
     heroAlt: "Área externa moderna com móveis resistentes ao tempo",
     cross: CROSS_SELL["area-externa"],
-    ctaSlug: "conjunto-mesa-cadeiras-area-externa",
+    ctaSlug: "conjunto-mesa-ripada-4-cadeiras-aluminio-area-externa-salinas",
     grid1Cat: "area-externa",
-    bestSlugs: ["conjunto-mesa-cadeiras-area-externa"],
+    bestSlugs: ["conjunto-mesa-ripada-4-cadeiras-aluminio-area-externa-salinas"],
     sub1: {
       heading: "Quais materiais resistem ao sol e à chuva",
       paragraphs: [
@@ -391,6 +379,10 @@ const SEEDS: Record<string, GuideSeed> = {
     faq: genericFaq("móveis para área externa"),
   },
  "moveis-home-office-barato": {
+    extra: [{ heading: "Medidas e montagem que evitam dor nas costas", paragraphs: [
+      "Home office barato não precisa ser desconfortável: o que protege o corpo é a relação entre altura da mesa, altura da cadeira e posição da tela. Mesa alta demais levanta os ombros; cadeira sem regulagem deixa o pé pendurado ou o joelho acima do quadril. Se o orçamento é curto, priorize a cadeira com regulagem e apoio lombar e economize na mesa, que pode ser simples e firme.",
+      "Na montagem, confira a firmeza das pernas e o travamento do tampo: mesa que balança ao digitar cansa mais que mesa simples. Passe os cabos por trás com um organizador simples e deixe a tomada acessível sem arrastar o móvel."],
+      bullets: ["Tampo com profundidade suficiente para monitor e teclado sem apertar os punhos.", "Cadeira com rodízio adequado ao piso: rodízio duro risca piso de madeira.", "Iluminação lateral à tela, nunca atrás dela, para não forçar a vista."] }],
     keyword: "móveis para home office barato",
     h1: "Móveis para Home Office Barato: Monte um Escritório Produtivo Gastando Pouco",
     intro:
@@ -398,11 +390,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.office,
     heroAlt: "Home office compacto e organizado com escrivaninha e cadeira",
     cross: CROSS_SELL["home-office"],
-    ctaSlug: "escrivaninha-home-office-gavetas",
+    ctaSlug: "escrivaninha-de-ferro-90cm-jomatri-am90-dourado-branco-mesa-estudos",
     grid1Cat: "home-office",
-    bestSlugs: ["escrivaninha-home-office-gavetas", "cadeira-gamer-ergonomica-reclinavel"],
-    videoUrl: "COLOQUE_O_LINK_DO_SEU_VIDEO_DE_MESA_AQUI",
-    videoTitle: "Guia Prático: Como Escolher a Mesa Certa para Home Office",
+    bestSlugs: ["escrivaninha-de-ferro-90cm-jomatri-am90-dourado-branco-mesa-estudos", "cadeira-escritorio-ergonomica-luvinco-g500-cinza-200kg-lombar"],
     sub1: {
       heading: "O essencial: mesa e cadeira certas",
       paragraphs: [
@@ -434,6 +424,10 @@ const SEEDS: Record<string, GuideSeed> = {
     faq: genericFaq("móveis para home office barato"),
   },
   "moveis-quarto-casal": {
+    extra: [{ heading: "O que o montador confere no quarto de casal", paragraphs: [
+      "Quarto de casal falha por circulação, não por falta de móvel bonito. Deixe passagem livre dos dois lados da cama, espaço para abrir portas e gavetas do guarda-roupa sem bater na cama e um ponto de tomada acessível de cada lado. Guarda-roupa de porta de correr resolve quarto estreito, mas confira o trilho: porta que descarrilha é a queixa mais comum desse sistema.",
+      "Na montagem, guarda-roupa alto precisa de fixação na parede e nivelamento cuidadoso: piso desnivelado faz a porta abrir sozinha e força as dobradiças. Cabeceira fixada na parede libera a base box e evita o vão onde o travesseiro cai."],
+      bullets: ["Meça o quarto com a cama no lugar antes de escolher a largura do guarda-roupa.", "Confira a profundidade útil: cabide de adulto precisa de cerca de 55 cm para não amassar a roupa.", "Gaveta com corrediça telescópica aguenta mais peso e abre por inteiro."] }],
     keyword: "móveis para quarto de casal",
     h1: "Móveis para Quarto de Casal: Conforto, Espaço e Organização",
     intro:
@@ -441,9 +435,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.quartocasal,
     heroAlt: "Quarto de casal moderno com guarda-roupa embutido e cama confortável",
     cross: CROSS_SELL["quarto"],
-    ctaSlug: "guarda-roupa-casal-6-portas-mdp",
+    ctaSlug: "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white",
     grid1Cat: "guarda-roupas",
-    bestSlugs: ["guarda-roupa-casal-6-portas-mdp", "cama-box-bau-casal-bicama"],
+    bestSlugs: ["guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white", "cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white"],
     videoUrl: "https://www.youtube.com/embed/FAHI1scB6u4?si=yIAiRdln9keip9J2",
     videoTitle: "Como Escolher o Guarda-Roupa Ideal para o Quarto de Casal",
     sub1: {
@@ -477,6 +471,9 @@ const SEEDS: Record<string, GuideSeed> = {
     faq: genericFaq("móveis para quarto de casal"),
   },
   "moveis-industriais-sala": {
+    extra: [{ heading: "Peso, fixação e segurança no estilo industrial", paragraphs: [
+      "Móvel industrial costuma juntar aço e madeira maciça ou chapa grossa: é pesado. Confira se o piso aguenta o peso concentrado nos pés, use feltro ou ponteira para não riscar e planeje a entrega — peça pesada em escada estreita vira problema antes de virar decoração.",
+      "Prateleira industrial suspensa exige fixação em parede sólida com bucha adequada; em parede oca, o suporte precisa alcançar a estrutura. E confira o acabamento do metal: solda malfeita e ponta viva de ferro são defeitos comuns em peça barata desse estilo."] }],
     keyword: "móveis industriais para sala",
     h1: "Móveis Industriais para Sala: Estilo Urbano com Aço e Madeira",
     intro:
@@ -484,9 +481,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.sala2,
     heroAlt: "Sala de estar com móveis de estilo industrial em madeira e metal",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
+    ctaSlug: "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off",
     grid1Cat: "paineis",
-    bestSlugs: ["painel-rack-tv-65-polegadas", "sofa-retratil-3-lugares-suede"],
+    bestSlugs: ["rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off", "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai"],
     sub1: {
       heading: "Os pilares do estilo industrial",
       paragraphs: [
@@ -518,6 +515,10 @@ const SEEDS: Record<string, GuideSeed> = {
     faq: genericFaq("móveis industriais para sala"),
   },
   "mdf-vs-mdp-diferenca": {
+    extra: [{ heading: "Como identificar o material no anúncio e na peça", paragraphs: [
+      "Anúncio sério declara o material por parte do móvel: estrutura, portas e gavetas podem ser de chapas diferentes no mesmo produto. Desconfie de descrição que só diz madeira sem especificar. Na peça, o MDP mostra partículas maiores no miolo onde a fita de borda falta; o MDF tem miolo uniforme e fino.",
+      "Para o montador, a diferença prática aparece no parafuso: o MDF segura a rosca com mais firmeza e aceita usinagem e pintura; o MDP pede cuidado para não espanar e sofre mais com umidade nas bordas. Nenhum dos dois é ruim por si só — o erro é pagar preço de MDF por móvel de MDP, ou exigir do MDP o acabamento que só o MDF entrega."],
+      bullets: ["Confira a espessura das chapas: prateleira longa e fina empena com peso.", "Fita de borda bem colada protege os dois materiais da umidade.", "Em cozinha e banheiro, a vedação das bordas importa mais que o nome da chapa."] }],
     keyword: "diferença entre MDF e MDP",
     h1: "MDF vs MDP: a Diferença que Define a Durabilidade dos Seus Móveis",
     intro:
@@ -525,9 +526,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.cozinha,
     heroAlt: "Comparação de painéis de madeira MDF e MDP usados em móveis",
     cross: CROSS_SELL["cozinha"],
-    ctaSlug: "guarda-roupa-casal-6-portas-mdp",
+    ctaSlug: "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white",
     grid1Cat: "guarda-roupas",
-    bestSlugs: ["guarda-roupa-casal-6-portas-mdp", "cozinha-compacta-madesa-glamy"],
+    bestSlugs: ["guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white", "cozinha-compacta-pop-com-armario-balcao-e-tampo-branco-madesa"],
     sub1: {
       heading: "Como cada material é fabricado",
       paragraphs: [
@@ -561,15 +562,24 @@ const SEEDS: Record<string, GuideSeed> = {
   // Cole este bloco DENTRO do objeto SEEDS (após as seeds existentes):
 
   "moveis-planejados-vs-modulados": {
+    extra: [
+      {
+        heading: "Quanto custa: como comparar sem cair em promessa de preço",
+        paragraphs: [
+          "Não existe tabela única de planejados: o valor muda com material, ferragens, região e acabamento. A forma honesta de comparar é pedir orçamentos com o mesmo desenho e a mesma lista de ferragens, e somar tudo o que fica fora da proposta — bancada, cuba, eletros, instalação elétrica e hidráulica.",
+          "No modulado, o custo total é mais previsível: some os módulos, o frete e a montagem. É essa previsibilidade, mais que o preço de etiqueta, que costuma decidir a favor do modulado em ambientes retos e padronizados.",
+        ],
+      },
+    ],
     keyword: "móveis planejados vs modulados",
     h1: "Móveis Planejados vs Modulados: Qual Vale Mais a Pena?",
     intro: "Na hora de mobiliar a casa, a dúvida entre planejado e modulado aparece cedo. Os dois têm vantagens reais — o segredo está em entender qual se encaixa no seu orçamento, espaço e estilo de vida. Aqui você vai ver as diferenças de forma clara e objetiva para não errar na escolha.",
     heroImage: IMG.planejados,
     heroAlt: "Sala com móveis modulados modernos em tons neutros",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "guarda-roupa-casal-6-portas-mdp",
+    ctaSlug: "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white",
     grid1Cat: "guarda-roupas",
-    bestSlugs: ["guarda-roupa-casal-6-portas-mdp", "painel-rack-tv-65-polegadas"],
+    bestSlugs: ["guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
     sub1: {
       heading: "O que são móveis planejados e como funcionam",
       paragraphs: [
@@ -625,208 +635,9 @@ const SEEDS: Record<string, GuideSeed> = {
       },
     ],
   },
-  "conjunto-sala-de-jantar": {
-    keyword: "conjunto sala de jantar",
-    h1: "Conjunto Sala de Jantar: Como Escolher o Melhor Modelo para Sua Casa",
-    intro: "Escolher o conjunto de sala de jantar certo é essencial para criar um ambiente acolhedor e funcional. Com tantas opções de materiais, cores e tamanhos, a decisão pode ser confusa. Este guia vai te ajudar a entender o que considerar antes de comprar, desde o espaço disponível até o material mais adequado para seu estilo de vida.",
-    heroImage: "/banners/COMO-ESCOLHER-MESA-DE-JANTAR.jpeg",
-    heroAlt: "Conjunto sala de jantar moderno com mesa de madeira e 6 cadeiras",
-    cross: ["cozinhas", "eletrodomesticos"],
-    ctaSlug: "conjunto-sala-de-jantar-bahamas-madesa-mesa-tampo-de-madeira-6-cadeiras-rustic-preto",
-    grid1Cat: "cozinhas",
-    bestSlugs: [
-        "conjunto-sala-de-jantar-bahamas-madesa-mesa-tampo-de-madeira-6-cadeiras-rustic-preto",
-        "conjunto-sala-jantar-jaine-madesa-mesa-tampo-de-madeira-com-6-cadeiras",
-        "conjunto-sala-de-jantar-mesa-tampo-de-vidro-4-cadeiras-rustic-cinza-silver-anaju-madesa",
-        "conjunto-sala-de-jantar-talita-madesa-mesa-tampo-madeira-4-cadeiras-rustic-preto"
-    ],
-    sub1: {
-        heading: "Como escolher o conjunto de sala de jantar ideal",
-        paragraphs: [
-            "Antes de comprar, considere o tamanho do ambiente. Meça o espaço disponível e deixe pelo menos 60 cm de circulação ao redor da mesa. Isso garante que as pessoas possam se sentar e circular confortavelmente.",
-            "Pense no número de pessoas que usarão a mesa diariamente. Uma mesa para 4 pessoas é ideal para famílias pequenas, enquanto mesas para 6 ou mais são melhores para quem recebe visitas com frequência.",
-            "O material é outro fator crucial. Mesas de madeira macica são duráveis e atemporais, mas exigem manutenção. Mesas com tampo de vidro são elegantes e fáceis de limpar, mas podem ser menos resistentes a riscos. MDF e MDP oferecem bom custo-benefício e variedade de acabamentos."
-        ],
-        bullets: [
-            "Medir o espaço disponível",
-            "Definir o número de lugares",
-            "Escolher o material adequado",
-            "Avaliar o estilo de decoração",
-            "Verificar a qualidade das ferragens"
-        ]
-    },
-    sub2: {
-        heading: "Materiais e acabamentos: qual escolher?",
-        paragraphs: [
-            "As mesas de jantar podem ser feitas de diversos materiais. A madeira macica (como freijó, pinus ou ipê) é a mais durável e oferece um visual rústico ou clássico. Já as mesas com tampo de MDF ou MDP são mais acessíveis e têm acabamento liso, ideais para estilos modernos e minimalistas.",
-            "O tampo de vidro temperado é uma opção sofisticada e fácil de limpar, mas é importante verificar a espessura e a qualidade do vidro para garantir segurança. As cadeiras podem ser estofadas, de madeira ou metal, combinando com o estilo da mesa.",
-            "Cores neutras como branco, preto e tons de madeira são curingas e combinam com qualquer decoração. Cores mais ousadas podem ser usadas para dar personalidade ao ambiente."
-        ]
-    },
-    callout: {
-        variant: "dica",
-        title: "💡 Dica para espaços pequenos",
-        text: "Se você tem uma sala de jantar compacta, prefira mesas retangulares ou redondas com pés centrais, que permitem melhor circulação. Mesas com cadeiras que podem ser guardadas embaixo da mesa economizam espaço."
-    },
-    sub3: {
-        heading: "Comparativo de conjuntos de sala de jantar",
-        paragraphs: [
-            "Para ajudar na sua decisão, selecionamos os melhores conjuntos de sala de jantar disponíveis, com diferentes materiais, capacidades e faixas de preço. Compare as opções e escolha a que melhor se adapta ao seu orçamento e estilo."
-        ]
-    },
-    faq: [
-        {
-            question: "Qual o tamanho ideal de mesa para 4 pessoas?",
-            answer: "Uma mesa retangular de 120 cm x 80 cm é suficiente para 4 pessoas com conforto. Para 6 pessoas, o ideal é uma mesa de 160 cm x 90 cm."
-        },
-        {
-            question: "Mesa de madeira macica ou MDF: qual é melhor?",
-            answer: "A madeira macica é mais durável e resistente, mas tem preço mais alto. O MDF é mais acessível e oferece ótimo acabamento, sendo ideal para quem busca custo-benefício."
-        },
-        {
-            question: "Como limpar um tampo de vidro?",
-            answer: "Use um pano macio e produtos específicos para vidro. Evite esponjas abrasivas que podem riscar a superfície."
-        },
-        {
-            question: "Qual a altura ideal para uma mesa de jantar?",
-            answer: "A altura padrão de uma mesa de jantar é de 75 cm, que é confortável para a maioria das pessoas."
-        },
-        {
-            question: "Posso misturar cores e estilos de cadeiras?",
-            answer: "Sim! Misturar cadeiras de cores ou estilos diferentes pode criar um visual eclético e interessante, desde que haja um elemento de unidade entre elas (como o material ou a altura)."
-        }
-    ]
-},
-  "rack-painel-tv-medidas": {
-  keyword: "rack painel tv medidas",
-  h1: "Rack e Painel para TV: Medidas e Altura Ideal para Cada Tamanho de Tela",
-  intro: "Escolher o rack ou painel para TV na medida certa é essencial para garantir estabilidade, ergonomia e um visual harmônico na sala. Neste guia, você descobre as medidas ideais para cada polegada de tela e como calcular a altura perfeita.",
-  heroImage: "/imagens/produtos/rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off.webp",
-  heroAlt: "Rack e painel para TV com medidas ideais e design moderno",
-  cross: CROSS_SELL["sala"],
-  ctaSlug: "painel-rack-tv-65-polegadas",
-  grid1Cat: "paineis",
-  bestSlugs: ["painel-rack-tv-65-polegadas", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
-  sub1: {
-    heading: "Medidas ideais para cada tamanho de TV",
-    paragraphs: [
-      "A regra de ouro para escolher o rack ou painel certo é: o móvel deve ser pelo menos 10% mais largo que a TV. Isso garante equilíbrio visual e estabilidade. Para uma TV de 55 polegadas (largura aproximada de 122 cm), o rack ideal tem entre 135 cm e 160 cm de largura.",
-      "A altura do rack também é crucial. O centro da tela deve ficar na altura dos olhos de quem está sentado – cerca de 110 a 120 cm do chão. Isso significa que um rack com altura entre 45 e 55 cm é o mais adequado para a maioria das salas.",
-    ],
-    bullets: [
-      "TV 43\" → rack de 120-140 cm de largura",
-      "TV 50\" → rack de 140-160 cm de largura",
-      "TV 55\" → rack de 150-180 cm de largura",
-      "TV 65\" → rack de 180-220 cm de largura",
-      "Altura do rack: 45-55 cm do chão",
-    ],
-  },
-  sub2: {
-    heading: "Painel de parede vs rack no chão: qual escolher?",
-    paragraphs: [
-      "O painel de parede é ideal para salas pequenas, pois libera espaço no chão e dá sensação de amplitude. Já o rack no chão oferece mais espaço para organizar aparelhos (receptor, videogame, soundbar) e é mais fácil de instalar.",
-      "Se você optar por painel de parede, verifique se ele suporta o peso da TV (consulte a capacidade de carga) e se tem espaço para os equipamentos que você pretende colocar.",
-    ],
-  },
-  callout: {
-    variant: "dica",
-    title: "💡 Dica de ouro",
-    text: "Antes de comprar, meça a largura da sua TV e o espaço disponível na parede ou no móvel. Deixe pelo menos 10 cm de folga de cada lado para circulação de ar e facilidade na instalação.",
-  },
-  sub3: {
-    heading: "Comparativo de modelos por tamanho de TV",
-    paragraphs: [
-      "Confira abaixo os melhores racks e painéis para cada tamanho de tela, com as medidas ideais e faixa de preço.",
-    ],
-  },
-  faq: [
-    {
-      question: "Qual a altura ideal para instalar o painel de TV?",
-      answer: "A altura ideal é aquela em que o centro da tela fica na linha dos olhos de quem está sentado – cerca de 110 a 120 cm do chão. Para calcular, meça a altura do seu sofá e ajuste o suporte ou rack conforme necessário.",
-    },
-    {
-      question: "Qual a largura mínima do rack para uma TV de 55 polegadas?",
-      answer: "O rack deve ter no mínimo 135 cm de largura para uma TV de 55\" (122 cm de largura). O ideal é que o móvel seja 10-20% mais largo que a TV para equilíbrio visual.",
-    },
-    {
-      question: "Painel de parede ou rack: qual é mais seguro?",
-      answer: "Ambos são seguros se instalados corretamente. O painel de parede exige fixação em estrutura sólida (alvenaria ou montantes de aço). O rack no chão é mais fácil de instalar, mas ocupa espaço no ambiente.",
-    },
-    {
-      question: "Posso usar um rack menor que a TV?",
-      answer: "Não é recomendado. Um rack menor que a TV fica visualmente desproporcional e pode comprometer a estabilidade. Prefira sempre um móvel com largura igual ou superior à da TV.",
-    },
-    {
-      question: "Qual a profundidade ideal para um rack de TV?",
-      answer: "A profundidade mínima é de 35 cm para acomodar a base da TV e os cabos. Para TVs com pés centrais, verifique a profundidade da base antes de comprar.",
-    },
-  ],
-},
-  "moveis-varanda-jardim": {
-    keyword: "móveis para varanda e jardim",
-    h1: "Móveis para Varanda e Jardim: Guia Completo para Montar o Espaço Externo",
-    intro: "Varanda e jardim bem equipados viram um cômodo a mais — e às vezes o favorito da casa. Mas nem todo móvel aguenta sol, chuva e umidade. Neste guia você descobre quais materiais funcionam de verdade no ambiente externo e como montar um espaço bonito sem gastar mais do que precisa.",
-    heroImage: IMG.externa2,
-    heroAlt: "Conjunto de mesa e cadeiras em varanda externa com jardim ao fundo",
-    cross: CROSS_SELL["area-externa"],
-    ctaSlug: "conjunto-mesa-cadeiras-area-externa",
-    grid1Cat: "area-externa",
-    bestSlugs: ["conjunto-mesa-cadeiras-area-externa", "sofa-retratil-3-lugares-suede"],
-    sub1: {
-      heading: "Quais materiais resistem ao ambiente externo",
-      paragraphs: [
-        "O maior erro ao mobiliar varanda ou jardim é comprar qualquer móvel achando que vai durar. Madeira de lei (teca, cumaru, jatobá), alumínio, ferro com pintura eletrostática e fibra sintética são os materiais que realmente aguentam exposição ao tempo.",
-        "Madeiras como pinus e eucalipto precisam de tratamento anual com verniz ou selador para não rachar e apodrecer. O alumínio é o mais prático: não enferruja, é leve e praticamente não exige manutenção além de uma limpeza com água e sabão neutro de tempos em tempos.",
-        "A fibra sintética (aquela trama que parece rattan) é excelente para sofás e poltronas externas — não desfia com a chuva e aguenta o sol sem desbotar por muitos anos se for de boa procedência.",
-      ],
-      bullets: [
-        "Alumínio: sem ferrugem, leve, fácil de limpar",
-        "Madeira de lei: durável, exige tratamento anual",
-        "Fibra sintética: ótima para sofás e poltronas externas",
-        "Ferro com pintura eletrostática: robusto, exige retoques ocasionais",
-      ],
-    },
-    sub2: {
-      heading: "Como escolher o tamanho certo para o seu espaço externo",
-      paragraphs: [
-        "Antes de comprar, meça o espaço disponível e desconte pelo menos 60 cm de circulação em cada lado da mesa ou sofá. Uma varanda de 3m x 2m comporta confortavelmente uma mesa para 4 pessoas com cadeiras, mas fica apertada se você tentar colocar também um sofá.",
-        "Para jardins maiores, pense em zonas: área de refeições separada da área de descanso. Uma boa pergola ou tenda de sombreamento ajuda a definir os espaços e protege os móveis do sol direto, aumentando bastante a vida útil deles.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Cuidado",
-      text: "Tecidos de almofadas externos precisam ser específicos para área externa (look for 'outdoor fabric'). Almofadas comuns mofam em poucas semanas se ficarem expostas à umidade.",
-    },
-    sub3: {
-      heading: "Os melhores conjuntos para varanda e jardim",
-      paragraphs: [
-        "Separamos os conjuntos com melhor custo-benefício para quem quer montar um espaço externo bonito e funcional sem complicação. Todos os produtos abaixo são adequados para uso em área semi-coberta ou jardim.",
-      ],
-    },
-    faq: [
-      {
-        question: "Móveis de plástico são ruins para área externa?",
-        answer: "Não necessariamente. O polipropileno de alta qualidade (como o usado em cadeiras empilháveis de boa marca) é resistente ao sol e à chuva. O problema são os plásticos de baixa qualidade que ficam quebradiços após 1-2 anos de exposição UV.",
-      },
-      {
-        question: "Como proteger móveis de madeira no jardim?",
-        answer: "Aplique verniz marítimo ou óleo de teca a cada 6-12 meses, dependendo da exposição. Antes de aplicar, lixe levemente a superfície para o produto aderir melhor. Em época de chuva intensa, cubra ou guarde os móveis se possível.",
-      },
-      {
-        question: "Qual a diferença entre móvel para área coberta e área descoberta?",
-        answer: "Área coberta aceita mais opções de material, inclusive madeiras mais porosas como pinus tratado. Área totalmente descoberta pede materiais mais resistentes como alumínio, ferro eletrostático ou madeiras densas. O fabricante geralmente indica no produto.",
-      },
-      {
-        question: "Posso usar tapete na varanda externa?",
-        answer: "Sim, mas use tapetes próprios para área externa feitos de sisal, polipropileno ou PVC trançado. Tapetes comuns mofam rapidamente. Mesmo os externos devem ser secos após chuvas fortes.",
-      },
-      {
-        question: "Como limpar móveis de fibra sintética?",
-        answer: "Passe um pano úmido com água e sabão neutro. Para sujeira mais profunda nas tramas, use uma escovinha de dentes macia com a mesma solução. Enxágue com água limpa e deixe secar à sombra. Evite produtos abrasivos e cloro.",
-      },
-    ],
-  },
+
+
+
 
   "moveis-quarto-infantil": {
     keyword: "móveis para quarto infantil",
@@ -835,9 +646,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.quartoinfantil,
     heroAlt: "Quarto infantil organizado com cama, guarda-roupa e espaço de estudo",
     cross: CROSS_SELL["quarto"],
-    ctaSlug: "cama-box-bau-casal-bicama",
+    ctaSlug: "cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white",
     grid1Cat: "quartos",
-    bestSlugs: ["cama-box-bau-casal-bicama", "guarda-roupa-casal-6-portas-mdp"],
+    bestSlugs: ["cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white", "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white"],
     sub1: {
       heading: "Segurança em primeiro lugar: o que avaliar nos móveis infantis",
       paragraphs: [
@@ -901,9 +712,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.estalam,
     heroAlt: "Quarto escuro com armário de madeira iluminado levemente",
     cross: CROSS_SELL["quarto"],
-    ctaSlug: "guarda-roupa-casal-6-portas-mdp",
+    ctaSlug: "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white",
     grid1Cat: "quartos",
-    bestSlugs: ["guarda-roupa-casal-6-portas-mdp", "cama-box-bau-casal-bicama"],
+    bestSlugs: ["guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white", "cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white"],
     sub1: {
       heading: "A física por trás do estalo: dilatação e contração térmica",
       paragraphs: [
@@ -960,82 +771,32 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "como-envelopar-moveis": {
-    keyword: "como envelopar móveis passo a passo",
-    h1: "Como Envelopar Móveis: Passo a Passo Completo para Renovar Sem Pintar",
-    intro: "Envelopar móvel é uma das formas mais baratas e rápidas de renovar um armário, mesa ou porta de cozinha sem precisar de marceneiro ou tinta. Com adesivo vinílico, paciência e as técnicas certas, o resultado parece profissional — e você mesmo consegue fazer em casa.",
-    heroImage: IMG.envelopar,
-    heroAlt: "Armário de cozinha envelopado em cinza fosco com aspecto renovado",
-    cross: CROSS_SELL["cozinha"],
-    ctaSlug: "cozinha-compacta-madesa-glamy",
-    grid1Cat: "cozinhas",
-    bestSlugs: ["cozinha-compacta-madesa-glamy", "armario-aereo-cozinha-3-portas"],
-    sub1: {
-      heading: "O que você precisa para envelopar móveis em casa",
-      paragraphs: [
-        "O material básico é o adesivo vinílico, vendido em rolos de 45cm ou 60cm de largura em papelarias, lojas de construção e no e-commerce. Prefira os com espessura de 0,08mm ou mais — os ultra-finos amassam fácil durante a aplicação.",
-        "Além do adesivo, você vai precisar de: régua metálica, estilete com lâmina nova, espátula de plástico (ou cartão velho), pano limpo e seco e, de preferência, um secador de cabelo para ajudar nas curvas e bordas.",
-        "Para superfícies com textura (como MDP com ranhuras), escolha adesivos mais espessos que disfarçam melhor as imperfeições. Superfícies lisas e sem danos aceitam qualquer espessura.",
-      ],
-      bullets: [
-        "Adesivo vinílico (0,08mm ou mais)",
-        "Estilete com lâmina nova e régua metálica",
-        "Espátula de plástico para alisar bolhas",
-        "Secador de cabelo para curvas e cantos",
-      ],
-    },
-    sub2: {
-      heading: "Passo a passo da aplicação",
-      paragraphs: [
-        "Primeiro, limpe bem a superfície com álcool 70% e deixe secar completamente — qualquer resíduo de gordura vai soltar o adesivo em poucos dias. Retire maçanetas, puxadores e dobradiças se possível. Meça e corte o adesivo com folga de 2-3 cm em cada lado.",
-        "Retire o papel protetor aos poucos (nunca de uma vez) e vá colando e alisando com a espátula da parte central para as bordas, sempre expulsando o ar. Use o secador nos cantos para o adesivo se moldar. No final, apare o excesso com o estilete rente à borda usando a régua como guia.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica",
-      text: "Se aparecer bolha pequena depois de pronta, fure com um alfinete, aperte devagar expulsando o ar e alise com o dedo. Bolhas grandes precisam ser retiradas, realinhadas e reaplicadas.",
-    },
-    sub3: {
-      heading: "Vale mais envelopar ou comprar móvel novo?",
-      paragraphs: [
-        "Envelopar compensa quando a estrutura do móvel está em bom estado — apenas a aparência está desgastada. Se o MDF estiver inchado por umidade, portas tortas ou ferragens quebradas, a conta pode não fechar e vale mais investir em um móvel novo.",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual adesivo é melhor para envelopar móveis?",
-        answer: "Para uso geral, adesivos vinílicos com 0,08mm a 0,12mm de espessura funcionam bem. Nas cozinhas, prefira versões lavável e resistente ao calor. Marcas como 3M e Alltak têm boa reputação, mas versões mais acessíveis de papelarias também servem para quem está aprendendo.",
-      },
-      {
-        question: "Quanto tempo dura o envelopamento?",
-        answer: "Com aplicação correta e superfície bem preparada, entre 3 e 7 anos em ambientes internos. Em cozinhas com muito vapor e calor, a durabilidade cai para 2-4 anos. A qualidade do adesivo e a limpeza prévia da superfície são os fatores que mais influenciam.",
-      },
-      {
-        question: "Dá para envelopar cima de outro adesivo?",
-        answer: "Não é recomendado. O ideal é remover o adesivo antigo antes de aplicar o novo. Use secador para aquecer e uma espátula para soltar. Se deixar sobreposto, fica com relevo e o novo adesivo não adere bem nas bordas.",
-      },
-      {
-        question: "Envelopar móvel perde a garantia?",
-        answer: "Depende do fabricante. Alguns consideram que qualquer modificação visual cancela a garantia. Se o móvel estiver na garantia, verifique os termos antes de envelopar — principalmente em casos de defeito estrutural onde você possa precisar acionar o fabricante.",
-      },
-      {
-        question: "Posso envelopar qualquer superficie?",
-        answer: "Funciona bem em MDF, MDP, madeira lisa, vidro, azulejo liso e metal. Não funciona bem em superfícies com textura grossa, madeiras muito porosas sem tratamento, ou qualquer superfície com sujeira ou gordura. Paredes também aceitam adesivos, mas precisam de adesivos específicos para alvenaria.",
-      },
-    ],
-  },
+
 
   "como-restaurar-moveis-madeira": {
+    extra: [
+      {
+        heading: "Pintar ou envelopar: quando cada caminho faz sentido",
+        paragraphs: [
+          "Pintura é o caminho quando a superfície está íntegra e você quer mudar a cor de forma durável: lixar, corrigir imperfeições, aplicar fundo e pintar em camadas finas. Pular o fundo em MDF e MDP faz a tinta marcar a emenda das chapas e descascar nas bordas.",
+          "O envelopamento com adesivo vinílico resolve rápido e sem sujeira, e é reversível — bom para móvel alugado ou mudança temporária. Ele não corrige superfície estufada, lascada ou com umidade: o adesivo copia o defeito e descola onde há pó ou gordura. Limpe, desengordure e teste um pedaço escondido antes de envelopar a peça inteira.",
+        ],
+        bullets: [
+          "Borda é o ponto fraco dos dois métodos: reforce com fita de borda nova ou acabamento caprichado.",
+          "Desmonte portas e gavetas para pintar ou envelopar: o resultado fica uniforme e sem escorrimento.",
+          "Respeite o tempo de cura da tinta antes de remontar e usar o móvel.",
+        ],
+      },
+    ],
     keyword: "como restaurar móveis de madeira",
     h1: "Como Restaurar Móveis de Madeira: Do Arranhado ao Acabamento Novo",
     intro: "Uma cadeira com verniz gasto, uma mesa riscada ou um armário com manchas não precisam ir para o lixo. Restaurar móveis de madeira é mais simples do que parece — e o resultado final, quando bem feito, é melhor do que o original. Veja como fazer com as ferramentas certas.",
     heroImage: IMG.arranhados,
     heroAlt: "Sala com móvel de madeira macica restaurado com acabamento natural",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-retratil-3-lugares-suede",
+    ctaSlug: "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
     grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "painel-rack-tv-65-polegadas"],
+    bestSlugs: ["sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
     sub1: {
       heading: "Avaliando o estado do móvel antes de começar",
       paragraphs: [
@@ -1092,73 +853,25 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "como-pintar-moveis-madeira": {
-    keyword: "como pintar móveis de madeira",
-    h1: "Como Pintar Móveis de Madeira: Guia Completo para um Acabamento Profissional",
-    intro: "Pintar um móvel parece simples, mas pequenos erros na preparação fazem toda a diferença entre um resultado durável e uma tinta que descasca em 6 meses. Aqui está o passo a passo que os marceneiros usam — adaptado para quem vai fazer em casa.",
-    heroImage: IMG.pintar,
-    heroAlt: "Móvel de madeira recém pintado de branco em sala moderna",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
-    grid1Cat: "paineis",
-    bestSlugs: ["painel-rack-tv-65-polegadas", "sofa-retratil-3-lugares-suede"],
-    sub1: {
-      heading: "Preparação: a etapa mais importante",
-      paragraphs: [
-        "Noventa por cento do resultado final vem da preparação. Comece limpando o móvel com álcool 70% para remover gordura, poeira e qualquer resíduo. Depois lixe com lixa 150 para criar microporosidade — sem isso a tinta simplesmente não adere.",
-        "Se o móvel já estiver pintado, você precisa lixar até criar rugosidade suficiente (não precisa tirar toda a tinta antiga, só criar aderência). Se tiver partes soltas ou peeling, retire tudo e aplique massa corrida ou massa para madeira para nivelar antes de pintar.",
-        "Aplique uma demão de selador ou fundo preparador compatível com a tinta que você vai usar. Essa camada é o que garante a aderência e a durabilidade do acabamento final — não pule essa etapa.",
-      ],
-      bullets: [
-        "Limpar com álcool 70% antes de tudo",
-        "Lixar com lixa 150 para criar aderência",
-        "Aplicar fundo preparador antes da tinta",
-        "Aguardar secagem completa entre camadas",
-      ],
-    },
-    sub2: {
-      heading: "Escolhendo a tinta certa para cada tipo de móvel",
-      paragraphs: [
-        "Para móveis internos, tinta esmalte à base de água é a escolha mais prática: fácil de aplicar, seca rápido e o cheiro some em poucas horas. Para móveis com muito uso (mesas, cadeiras de cozinha), tinta esmalte sintético (à base de solvente) é mais resistente ao arranhão, mas precisa de boa ventilação durante a aplicação.",
-        "Tintas chalk paint (tinta de giz) vieram na moda e têm vantagem de aderência — algumas dispensam o lixamento e o fundo. Mas precisam de cera de acabamento por cima para proteger, caso contrário mancham com facilidade. São ótimas para o visual rústico e vintage.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Cuidado",
-      text: "Nunca aplique tinta em camada grossa tentando cobrir em uma passada. Duas ou três camadas finas sempre dão resultado melhor e mais durável que uma camada grossa que amassa e escorre.",
-    },
-    sub3: {
-      heading: "Ferramentas: rolo, pincel ou pistola?",
-      paragraphs: [
-        "Para superfícies planas grandes (portas de armário, tampo de mesa), rolo de espuma de pequenos poros deixa o acabamento mais uniforme. Para detalhes, molduras e partes curvas, use pincel de cerdas macias. A pistola dá acabamento mais profissional, mas exige prática e é difícil de limpar.",
-      ],
-    },
-    faq: [
-      {
-        question: "Precisa lixar móvel de MDF antes de pintar?",
-        answer: "Sim, mas com moderação. Uma passagem leve com lixa 180 para criar aderência é suficiente. Cuidado para não lixar demais nas bordas — o MDF tem uma camada fina de revestimento e se você lixar demais ela levanta e deixa a borda com aspecto de esponja.",
-      },
-      {
-        question: "Quantas demãos de tinta são necessárias?",
-        answer: "Geralmente 2 a 3 demãos. A primeira cobre as imperfeições e mostra onde falta. A segunda nivela. A terceira (quando necessária) dá acabamento final. Sempre espere a secagem completa entre as demãos — consulte o prazo indicado na lata da tinta.",
-      },
-      {
-        question: "Qual a diferença entre esmalte e latex para móveis?",
-        answer: "Esmalte tem acabamento mais duro e resistente — melhor para móveis com uso intenso. Latex é mais fácil de aplicar e tem mais opção de cores, mas o acabamento é menos resistente a arranhões. Para móveis decorativos ou partes internas de armário, latex atende bem.",
-      },
-      {
-        question: "Como evitar que a tinta de móvel descasque?",
-        answer: "Preparação é tudo: limpar, lixar e usar fundo preparador. Além disso, evite usar o móvel antes de curar completamente — mesmo quando seca ao toque, a tinta leva 7-14 dias para atingir a dureza final (cura química). Evite água e atrito nesse período.",
-      },
-      {
-        question: "Posso pintar móvel de MDF com tinta de parede?",
-        answer: "Não é o ideal. Tinta de parede é mais porosa e menos resistente ao desgaste. Para móveis, use esmalte ou tinta específica para madeira/MDF. Se usar tinta de parede por necessidade, aplique pelo menos 3 demãos e proteja com verniz por cima.",
-      },
-    ],
-  },
+
 
   "melhores-lojas-moveis-online": {
+    extra: [
+      {
+        heading: "Outlet, pequenos defeitos e frete grátis: onde mora o risco",
+        paragraphs: [
+          "Móvel de outlet ou com pequeno defeito pode ser ótima compra quando o defeito é estético e está descrito com foto. O risco aparece quando o anúncio não diz onde está o defeito: trinca em ponto de parafuso, corrediça empenada ou chapa estufada comprometem a montagem e não têm conserto simples. Peça foto do defeito antes de fechar e confirme se a troca continua valendo.",
+          "Frete grátis também merece leitura: confira se vale para o seu CEP, qual é o prazo real e se a entrega é até a portaria ou dentro do imóvel. Móvel grande entregue só na calçada pode custar mais em carreto e ajudante do que a economia do frete.",
+          "Loja física ou online, o critério é o mesmo em qualquer cidade: reputação verificável, descrição completa com medidas e material, política de troca clara e canal de atendimento que responde. Preço muito abaixo de todos os concorrentes, sem explicação, é sinal de alerta — não de oportunidade.",
+        ],
+        bullets: [
+          "Some o custo total: móvel + frete + montagem + eventual carreto.",
+          "Guarde print do anúncio com medidas, material e prazo prometidos.",
+          "Confira voltagem e dimensões de eletrodomésticos antes do checkout.",
+          "Desconfie de pagamento fora da plataforma: é onde o golpe acontece.",
+        ],
+      },
+    ],
     keyword: "melhores lojas de móveis online",
     h1: "Melhores Lojas de Móveis Online em 2026: Onde Comprar com Segurança",
     intro: "Comprar móvel online ainda gera insegurança em muita gente — e com razão, já que errar em tamanho ou qualidade é problema chato de resolver. Mas hoje as grandes lojas têm políticas de troca claras e entrega rastreável. Veja quais são as mais confiáveis e o que observar antes de fechar o pedido.",
@@ -1167,9 +880,9 @@ const SEEDS: Record<string, GuideSeed> = {
     cross: CROSS_SELL["sala"],
     videoUrl: "https://www.youtube.com/embed/vMsyFy2-BSU?si=thtr5nPVx5OxFwGG",
     videoTitle: "COMO ESCOLHER MESAS NA SHOPEE, MESAS INDICADAS POR UM MONTADOR",
-    ctaSlug: "sofa-retratil-3-lugares-suede",
+    ctaSlug: "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
     grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "painel-rack-tv-65-polegadas"],
+    bestSlugs: ["sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
     sub1: {
       heading: "O que avaliar antes de comprar móvel em qualquer loja online",
       paragraphs: [
@@ -1226,137 +939,9 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "moveis-outlet-pequenos-defeitos": {
-    keyword: "móveis outlet com pequenos defeitos",
-    h1: "Móveis Outlet com Pequenos Defeitos: Vale a Pena Comprar?",
-    intro: "Móveis outlet são aqueles que têm algum defeito estético — um arranhão, uma peça com cor ligeiramente diferente, embalagem avariada — e são vendidos com desconto de 30% a 60%. Para quem sabe o que está comprando, é um negócio excelente. Para quem não presta atenção, pode virar dor de cabeça.",
-    heroImage: IMG.outlet,
-    heroAlt: "Loja outlet de móveis com peças em exposição com descontos",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-retratil-3-lugares-suede",
-    grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "cama-box-bau-casal-bicama"],
-    sub1: {
-      heading: "Quais defeitos são aceitáveis e quais devem fazer você desistir",
-      paragraphs: [
-        "Defeitos aceitáveis: arranhões superficiais no revestimento (que você pode cobrir com adesivo ou massa para madeira), embalagem amassada (não indica problema no produto), pequenas diferenças de tonalidade entre peças, ou riscos em partes internas não visíveis do móvel.",
-        "Defeitos que devem fazer você desistir: MDF inchado por umidade (não tem conserto), estrutura torta ou empenada (portas e gavetas nunca vão fechar direito), ferragens quebradas ou ausentes sem peças de reposição disponíveis, e qualquer dano estrutural que comprometa a funcionalidade.",
-        "Peça para ver o defeito antes de comprar e avalie você mesmo se consegue conviver com ele — não confie só na descrição 'pequeno arranhão na lateral'.",
-      ],
-      bullets: [
-        "✅ Arranhão superficial no revestimento",
-        "✅ Embalagem avariada, produto intacto",
-        "❌ MDF inchado ou mofo visível",
-        "❌ Estrutura empenada ou deformada",
-      ],
-    },
-    sub2: {
-      heading: "Como e onde encontrar móveis outlet de qualidade",
-      paragraphs: [
-        "Fabricantes como Madesa, Móveis Lopas e Ceval têm lojas outlet próprias nas cidades onde estão os centros de distribuição. Shopee e Mercado Livre também têm seção de outlet com avaliações de compradores reais. Em grupos de Facebook locais, você encontra liquidações de lojas fechando estoque.",
-        "Online, filtre por 'outlet', 'defeito estético' ou 'vitrine'. Leia os comentários de quem já comprou para entender o nível real do defeito. Comprar sem ver sempre tem mais risco, então prefira vendedores que mandam fotos detalhadas do defeito específico antes de fechar a compra.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica",
-      text: "Em lojas outlet físicas, vá sem pressa e com a planta do seu espaço em mãos. Os melhores produtos somem rápido — mas comprar no impulso sem medir leva ao problema clássico de 'não cabe na sala'.",
-    },
-    sub3: {
-      heading: "Economize sem abrir mão da qualidade",
-      paragraphs: [
-        "Mesmo sem outlet, temos ótimas opções de custo-benefício que valem cada centavo. Confira abaixo as peças mais vendidas com melhor relação preço/qualidade.",
-      ],
-    },
-    faq: [
-      {
-        question: "Móvel outlet tem garantia?",
-        answer: "Depende da loja e do defeito. Defeitos estruturais que aparecerem após a compra (mesmo em outlet) são cobertos pela garantia legal de 90 dias para produtos duráveis. Mas o defeito estético que motivou o desconto não é coberto. Peça a descrição por escrito do defeito no momento da compra.",
-      },
-      {
-        question: "Como consertar arranhão em móvel de MDF?",
-        answer: "Para arranhões superficiais, mass corrida de madeira na cor do móvel + lixar fino + verniz resolve bem. Para riscos menores, canetas retocadoras de madeira (vendidas em lojas de acabamento) disfarçam rápido. A cor exata pode ser difícil de acertar, então teste antes em área escondida.",
-      },
-      {
-        question: "Vale comprar sofá outlet?",
-        answer: "Só se você puder ver pessoalmente antes. Sofás têm muito mais variáveis que móveis de madeira: firmeza da espuma, resistência do tecido, estrutura interna. Um sofá outlet de boa marca pode ser excelente; um de marca desconhecida pode ter defeito que vai incomodar por anos.",
-      },
-      {
-        question: "Qual a diferença de outlet físico e online?",
-        answer: "No outlet físico você vê exatamente o que está comprando. Online, você depende das fotos e da descrição do vendedor. Prefira comprar outlet online apenas de plataformas com proteção ao comprador e de vendedores com histórico de avaliações detalhadas sobre o produto.",
-      },
-      {
-        question: "Outlets de fábrica têm preços melhores que lojas?",
-        answer: "Em geral sim, mas a diferença varia. O maior benefício do outlet de fábrica é a certeza da procedência e do defeito real — você está comprando diretamente de quem fabricou. Compare com o preço de e-commerce antes de ir, pois às vezes a diferença é menor do que parece.",
-      },
-    ],
-  },
 
-  "moveis-frete-gratis-entrega-rapida": {
-    keyword: "móveis com frete grátis e entrega rápida",
-    h1: "Móveis com Frete Grátis e Entrega Rápida: Como Encontrar e Não Cair em Armadilha",
-    intro: "Frete grátis em móvel parece ótimo — até você ler as letras miúdas e descobrir que só vale para capital ou que o 'grátis' foi embutido no preço. Veja como realmente economizar no frete de móveis e quais lojas têm entrega rápida de verdade.",
-    heroImage: IMG.freteGratis,
-    heroAlt: "Entregador com caixa grande de móvel em frente a apartamento",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
-    grid1Cat: "paineis",
-    bestSlugs: ["painel-rack-tv-65-polegadas", "sofa-retratil-3-lugares-suede"],
-    sub1: {
-      heading: "Como funciona o frete de móveis grandes na prática",
-      paragraphs: [
-        "Móveis grandes são transportados por transportadoras especializadas, não pelos Correios. Isso significa que o prazo de entrega varia bastante — de 5 dias úteis para capitais próximas ao centro de distribuição a 20-30 dias para regiões Norte e Nordeste.",
-        "O 'frete grátis' geralmente tem condições: valor mínimo do pedido (normalmente R$ 500-800), restrição geográfica (só para algumas cidades ou estados) ou entrega apenas na calçada — sem subida de escada ou montagem incluída.",
-        "Para não ter surpresa, sempre calcule o frete no carrinho antes de confirmar o endereço de destino. O preço final com frete pago pode ser menor do que parece 'grátis' em uma loja cara.",
-      ],
-      bullets: [
-        "Frete grátis geralmente tem valor mínimo de compra",
-        "Entrega 'na porta' vs 'no cômodo' — verifique o que está incluso",
-        "Prazo real: 7-20 dias úteis na maioria dos casos",
-        "Montagem costuma ser cobrada separado",
-      ],
-    },
-    sub2: {
-      heading: "Marketplaces com entrega mais rápida para móveis",
-      paragraphs: [
-        "Shopee, Mercado Livre e Amazon têm centros de distribuição em várias regiões, o que acelera a entrega para capitais e cidades grandes. Para interior, o prazo costuma ser maior. Produtos com o selo 'Fulfillment' ou 'Envio Pelo Mercado Livre' costumam ser mais rápidos porque saem do estoque próprio da plataforma.",
-        "Lojas próprias de fabricantes costumam ser mais lentas na entrega, pois operam com estoque único. A vantagem é o atendimento pós-venda mais especializado. Para urgência, marketplace ganha; para peças grandes de uma cozinha completa onde você quer suporte do fabricante, loja própria pode valer mais.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Cuidado",
-      text: "Sempre fotografe o volume antes de assinar o comprovante de entrega. Se a caixa estiver amassada ou com sinais de dano, registre na nota do entregador antes de assinar — isso facilita muito qualquer reclamação posterior.",
-    },
-    sub3: {
-      heading: "Produtos disponíveis com frete rápido",
-      paragraphs: [
-        "Os produtos abaixo estão disponíveis para entrega rápida na maioria das regiões. Calcule o frete com seu CEP antes de finalizar o pedido.",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual loja de móveis online tem entrega mais rápida?",
-        answer: "Depende da sua região. Geralmente Mercado Livre e Shopee têm prazos menores para capitais e cidades grandes por conta da rede de centros de distribuição. Para cidades menores, a diferença entre lojas diminui e o prazo médio fica em 10-15 dias úteis de qualquer forma.",
-      },
-      {
-        question: "Posso rastrear entrega de móvel comprado online?",
-        answer: "Sim. Todas as grandes lojas e marketplaces fornecem código de rastreio. Móveis entregues por transportadoras (não Correios) têm rastreio no site da própria transportadora. Se não receber o código após 2-3 dias úteis da compra, entre em contato com a loja.",
-      },
-      {
-        question: "O que acontece se o móvel não couber na entrega?",
-        answer: "A entrega padrão na maioria dos casos é 'ao nível da rua' ou no térreo do prédio. Se você mora em andar alto sem elevador, negocie com a loja antes de comprar ou contrate um serviço de carregadores separado. Algumas lojas cobram taxa de 'entrega no cômodo' que inclui subir escadas.",
-      },
-      {
-        question: "Como funciona devolução de móvel grande comprado online?",
-        answer: "Dentro do prazo de 7 dias de arrependimento, a loja é obrigada a retirar o produto no mesmo endereço de entrega sem custo para você. Fora desse prazo, para defeito coberto pela garantia, a loja agenda retirada. O processo costuma levar de 7 a 15 dias para o produto retornar.",
-      },
-      {
-        question: "Vale pagar taxa de montagem ou fazer você mesmo?",
-        answer: "Para móveis simples (estantes, racks, escrivaninhas), o manual é suficiente e a montagem leva 1-2 horas. Para cozinhas completas, guarda-roupas grandes ou qualquer coisa com mais de 30 peças, o serviço de montagem (R$ 100-250) economiza muito tempo e erro. Um erro na montagem pode danificar o MDF.",
-      },
-    ],
-  },
+
+
 
   "moveis-usados-perto-de-mim": {
     keyword: "móveis usados perto de mim",
@@ -1365,9 +950,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.usados,
     heroAlt: "Sala com mix de móveis antigos restaurados e modernos",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-retratil-3-lugares-suede",
+    ctaSlug: "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
     grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "guarda-roupa-casal-6-portas-mdp"],
+    bestSlugs: ["sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai", "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white"],
     sub1: {
       heading: "Onde encontrar móveis usados de qualidade na sua região",
       paragraphs: [
@@ -1424,137 +1009,9 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "lojas-moveis-sao-paulo": {
-    keyword: "lojas de móveis em São Paulo",
-    h1: "Lojas de Móveis em São Paulo: Os Melhores Endereços e Como Economizar",
-    intro: "São Paulo tem desde as grandes redes com preços competitivos até brechós especializados em peças de design. Saber onde ir dependendo do que você procura faz toda a diferença na hora de mobiliar a casa sem pagar mais do que precisa.",
-    heroImage: IMG.saoPaulo,
-    heroAlt: "Showroom de loja de móveis moderna em São Paulo",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-retratil-3-lugares-suede",
-    grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "painel-rack-tv-65-polegadas"],
-    sub1: {
-      heading: "Os principais polos de móveis em São Paulo",
-      paragraphs: [
-        "O Largo do Arouche e a Rua Teodoro Sampaio (Pinheiros) são conhecidos por lojas de design e móveis autorais — preços altos, qualidade elevada. Para quem quer custo-benefício, a Zona Leste (especialmente o corredor do Brás ao Belém) concentra lojas de fabricantes e distribuidores com preços muito mais em conta.",
-        "O Bairro do Limão e Santo André têm fabricantes diretos de móveis planejados onde você consegue projeto, fabricação e instalação por preços bem abaixo das grandes marcas. Vale pesquisar marceneiros locais — muitos têm showrooms pequenos mas qualidade de produção excelente.",
-        "Para móveis populares e de pronta-entrega, as grandes redes (Tok&Stok, MadeiraMadeira, Leroy Merlin, Casas Bahia) têm lojas espalhadas por toda a cidade. Fique de olho nas promoções sazonais — Dia dos Namorados, Natal e Black Friday costumam ter os maiores descontos.",
-      ],
-      bullets: [
-        "Teodoro Sampaio (Pinheiros): design e decoração premium",
-        "Zona Leste: fabricantes diretos com melhor preço",
-        "Bairro do Limão / Santo André: marcenarias locais com bom custo",
-        "Grandes redes: promoções sazonais com até 40% off",
-      ],
-    },
-    sub2: {
-      heading: "Como economizar comprando em São Paulo",
-      paragraphs: [
-        "Evite comprar no centro de SP sem pesquisar antes — os preços de rua nem sempre batem os de e-commerce, especialmente em peças padronizadas. Compare o preço do produto que você viu na loja com o online antes de fechar. Muitas lojas físicas em São Paulo igualam o preço online se você mostrar a oferta.",
-        "Feiras de decoração como a Casa Cor e o Salão do Móvel trazem novidades, mas os melhores preços aparecem no estoque de fim de exposição — peças piloto são vendidas com desconto significativo ao final de cada evento.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica",
-      text: "Se você compra online mesmo, considerar lojas com centro de distribuição em SP garante fretes mais baratos e prazos de entrega menores para toda a Grande São Paulo.",
-    },
-    sub3: {
-      heading: "Compre online com a segurança de grandes marcas",
-      paragraphs: [
-        "Você não precisa sair de casa para ter acesso às melhores marcas. Os produtos abaixo têm entrega rápida para São Paulo e toda a Grande SP.",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual a melhor região de São Paulo para comprar móveis baratos?",
-        answer: "A Zona Leste, especialmente o corredor do Brás até o Tatuapé, tem forte concentração de lojas de móveis populares e fabricantes diretos. O ABC Paulista (Santo André, São Bernardo, São Caetano) também tem boa oferta de fabricantes de móveis com preços de fábrica.",
-      },
-      {
-        question: "Tem feira de móveis em São Paulo?",
-        answer: "O Salão Internacional do Móvel de São Paulo acontece anualmente no Expo Center Norte e é o maior evento do setor no Brasil. A Casa Cor, embora focada em decoração, também apresenta tendências de mobiliário. Ambos têm datas variáveis — verifique o calendário atual.",
-      },
-      {
-        question: "Vale a pena comprar móvel planejado em São Paulo?",
-        answer: "São Paulo tem enorme oferta de marceneiros e empresas de planejados, o que gera concorrência e preços melhores que no interior. Peça pelo menos 3 orçamentos com plantas baixas e especificações técnicas iguais para comparar de forma justa.",
-      },
-      {
-        question: "Onde encontrar móveis vintage em São Paulo?",
-        answer: "A Rua Cardeal Arcoverde em Pinheiros e o corredor de brechós da Rua Bento Freitas no Centro têm boa oferta de móveis antigos e vintage. O Mercado das Pulgas no Bom Retiro (quando ocorre) também é ótimo para achados raros.",
-      },
-      {
-        question: "Como funciona entrega de móvel grande em apartamento em SP?",
-        answer: "Confirme com a loja se a entrega inclui subida para o andar. Muitas transportadoras entregam apenas no térreo ou hall do prédio. Avise o condomínio com antecedência sobre dia e horário. Em prédios antigos sem elevador, negocie o serviço de entrega no cômodo antes de comprar.",
-      },
-    ],
-  },
 
-  "lojas-moveis-curitiba": {
-    keyword: "lojas de móveis em Curitiba",
-    h1: "Lojas de Móveis em Curitiba: Onde Comprar e Como Economizar",
-    intro: "Curitiba tem uma tradição forte em marcenaria de qualidade — herança da colonização europeia que se reflete tanto nas marcas locais quanto no gosto refinado dos curitibanos por móveis com acabamento apurado. Veja onde encontrar as melhores opções.",
-    heroImage: IMG.curitiba,
-    heroAlt: "Sala com móveis de qualidade em estilo contemporâneo curitibano",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "guarda-roupa-casal-6-portas-mdp",
-    grid1Cat: "guarda-roupas",
-    bestSlugs: ["guarda-roupa-casal-6-portas-mdp", "cama-box-bau-casal-bicama"],
-    sub1: {
-      heading: "Os principais polos de móveis em Curitiba",
-      paragraphs: [
-        "A Avenida República Argentina no bairro Água Verde concentra lojas de móveis de todos os perfis — de populares a premium — em um corredor de poucos quilômetros, facilitando a comparação de preços. O Batel e o Bigorrilho têm lojas de design e decoração com peças exclusivas.",
-        "Para móveis planejados e marcenaria, Araucária e São José dos Pinhais (cidades da Grande Curitiba) têm polo industrial forte com fabricantes que vendem direto, muitas vezes a 30-40% menos que as marcas de showroom da capital.",
-        "O Shopping Curitiba e o Pátio Batel têm lojas das grandes redes nacionais, úteis para quem quer ver o produto pessoalmente antes de comprar ou precisa de atendimento padronizado. Os preços raramente batem os de e-commerce, mas o acesso ao produto físico tem valor.",
-      ],
-      bullets: [
-        "Av. República Argentina (Água Verde): maior polo de lojas",
-        "Batel e Bigorrilho: design premium",
-        "Araucária / SJP: fabricantes diretos mais baratos",
-        "Shoppings: grandes redes para comparar produtos",
-      ],
-    },
-    sub2: {
-      heading: "O que considerar ao comprar em Curitiba",
-      paragraphs: [
-        "O clima frio e úmido de Curitiba faz diferença na escolha dos materiais. MDF de boa qualidade resiste bem ao frio, mas em ambientes muito úmidos (porão, garagem, lavanderias sem ventilação) pode inchar. Prefira móveis com tratamento de borda em toda a extensão e pés de plástico ou metal — pés direto no piso frio e úmido encurtam a vida útil.",
-        "No inverno curitibano, o uso de aquecedor dentro de casa cria variação brusca de temperatura e umidade. Isso faz móveis novos estalem mais nos primeiros meses — é normal e não indica defeito.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica",
-      text: "Em Curitiba, comprar online de marcas com centro de distribuição no Paraná (como Madesa, sediada em Bento Gonçalves/RS com depósito no PR) costuma ter frete mais rápido e mais barato que de SP.",
-    },
-    sub3: {
-      heading: "As melhores opções com entrega rápida para Curitiba",
-      paragraphs: [
-        "Os produtos abaixo têm disponibilidade e entrega para Curitiba e Grande Curitiba com bons prazos. Calcule o frete com seu CEP antes de finalizar.",
-      ],
-    },
-    faq: [
-      {
-        question: "Quais bairros de Curitiba têm mais lojas de móveis?",
-        answer: "Água Verde (Av. República Argentina), Batel, Bigorrilho e o centro. Para móveis mais populares e em quantidade, o corredor da Av. República Argentina é o mais indicado para comparar preços em um mesmo passeio.",
-      },
-      {
-        question: "Onde comprar móveis planejados baratos em Curitiba?",
-        answer: "Além dos fabricantes diretos em Araucária e SJP, vale pesquisar marceneiros locais com showroom — muitos atuam por indicação e têm preços 30-40% menores que as grandes marcas. Peça referências de trabalhos anteriores e visite um projeto pronto antes de assinar.",
-      },
-      {
-        question: "Vale a pena comprar móvel online para entregar em Curitiba?",
-        answer: "Sim. Curitiba é bem servida por transportadoras e os principais CDs nacionais têm depósito na região Sul. Prazos de 5-10 dias úteis para a maioria das peças são comuns. Compare sempre o preço final com frete — às vezes loja local fisica bate o online após calcular o frete.",
-      },
-      {
-        question: "Tem IKEA ou loja similar em Curitiba?",
-        answer: "Não há IKEA em Curitiba (a IKEA no Brasil opera apenas em SP e RJ). Alternativas locais com proposta similar de móveis modulados acessíveis: Tok&Stok, Etna e MadeiraMadeira têm lojas ou entrega rápida para Curitiba.",
-      },
-      {
-        question: "Como o clima de Curitiba afeta móveis de madeira?",
-        answer: "O frio seco do inverno e a umidade do outono/primavera causam mais dilatação e contração do que em cidades mais estáveis. Isso faz estalos serem mais frequentes. Manter a umidade do ambiente relativamente estável (40-60% de umidade relativa) com umidificador no inverno ajuda a preservar os móveis.",
-      },
-    ],
-  },
+
+
 
   "tipos-madeira-para-moveis": {
     keyword: "tipos de madeira para móveis",
@@ -1563,9 +1020,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.madeiras,
     heroAlt: "Detalhe de acabamento em madeira macica com veio natural visível",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
+    ctaSlug: "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off",
     grid1Cat: "paineis",
-    bestSlugs: ["painel-rack-tv-65-polegadas", "guarda-roupa-casal-6-portas-mdp"],
+    bestSlugs: ["rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off", "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white"],
     sub1: {
       heading: "MDF e MDP: os mais usados no mercado",
       paragraphs: [
@@ -1622,71 +1079,7 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "quanto-custa-moveis-planejados": {
-    keyword: "quanto custam móveis planejados",
-    h1: "Quanto Custam Móveis Planejados em 2026: Tabela de Preços por Cômodo",
-    intro: "O preço de móveis planejados varia muito — e a falta de informação clara faz muita gente pagar mais do que deveria ou fechar contrato sem entender o que está incluído. Aqui você encontra uma referência realista de valores por cômodo para se preparar antes de pedir orçamento.",
-    heroImage: IMG.planejados,
-    heroAlt: "Cozinha planejada completa em estilo moderno com acabamento em cinza",
-    cross: CROSS_SELL["cozinha"],
-    ctaSlug: "cozinha-compacta-madesa-glamy",
-    grid1Cat: "cozinhas",
-    bestSlugs: ["cozinha-compacta-madesa-glamy", "armario-aereo-cozinha-3-portas"],
-    sub1: {
-      heading: "Tabela de preços por cômodo (valores de referência 2026)",
-      paragraphs: [
-        "Os preços variam por região, tamanho do cômodo, material escolhido (MDF nacional vs importado) e marca da empresa. Os valores abaixo são médias práticas para orientação — peça sempre 3 orçamentos antes de decidir.",
-        "Cozinha planejada completa (padrão): R$ 8.000 a R$ 20.000. Cozinha premium (marcas de alto padrão): R$ 20.000 a R$ 60.000+. Quarto casal com guarda-roupa e cabeceira: R$ 5.000 a R$ 15.000. Sala de estar com painel e estante: R$ 3.000 a R$ 10.000. Home office completo: R$ 3.500 a R$ 8.000.",
-        "O maior impacto no preço costuma ser a escolha do perfil das portas (liso, com friso, com vidro) e o sistema de abertura (dobradiças simples vs soft-close). Soft-close em todos os módulos pode adicionar R$ 1.000 a R$ 3.000 no total.",
-      ],
-      bullets: [
-        "Cozinha padrão: R$ 8k–20k",
-        "Quarto casal completo: R$ 5k–15k",
-        "Sala com painel e rack: R$ 3k–10k",
-        "Home office: R$ 3,5k–8k",
-      ],
-    },
-    sub2: {
-      heading: "O que está incluído (e o que costuma não estar)",
-      paragraphs: [
-        "Orçamentos de planejados geralmente incluem projeto, fabricação e instalação. O que frequentemente fica de fora: mão de obra de elétrica ou hidráulica para adequação do espaço, eletrodomésticos (mesmo que apareçam no renderizado), nichos de alvenaria e qualquer acabamento de gesso ou revestimento de parede.",
-        "Confirme sempre: o orçamento inclui visita técnica antes da fabricação? Há garantia de ajuste pós-instalação (para portas e gavetas)? O prazo é garantido em contrato? Multa por atraso existe? Essas perguntas evitam surpresas desagradáveis.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Cuidado",
-      text: "Desconfie de orçamentos 40%+ abaixo da média de mercado. Frequentemente envolvem MDF mais fino (15mm em vez de 18mm), ferragens sem garantia ou projeto que omite módulos importantes.",
-    },
-    sub3: {
-      heading: "Alternativa inteligente: modulados de qualidade",
-      paragraphs: [
-        "Se o orçamento não cabe em planejados, os modulados de boa marca chegam muito próximo em aparência por uma fração do preço. Confira abaixo as melhores opções.",
-      ],
-    },
-    faq: [
-      {
-        question: "Vale a pena fazer móveis planejados em toda a casa de uma vez?",
-        answer: "Financeiramente pode valer — algumas empresas dão desconto significativo para projetos completos. Mas cuidado: fazer tudo junto é um investimento alto com prazo longo. Se algo não ficar como esperado, a frustração é maior. Muita gente prefere fazer por etapas, começando pela cozinha ou quarto principal.",
-      },
-      {
-        question: "Quanto tempo dura um projeto de móveis planejados?",
-        answer: "Da visita técnica à instalação: entre 45 e 90 dias na maioria das empresas. Fatores que estendem o prazo: demanda alta da empresa, atraso na aprovação do projeto pelo cliente e necessidade de adequação elétrica ou hidráulica prévia no espaço.",
-      },
-      {
-        question: "Como financiar móveis planejados?",
-        answer: "As próprias marcenarias oferecem parcelamento direto, geralmente em 10-18x com juros. Cartão de crédito parcelado e crediário das lojas são outras opções. Crédito consignado (para servidores) e empréstimo pessoal com taxa menor que cartão podem ser melhores dependendo do valor total.",
-      },
-      {
-        question: "Posso levar os planejados se mudar de casa?",
-        answer: "Tecnicamente sim, mas na prática é muito difícil e geralmente não compensa. Os módulos são fabricados para aquele espaço específico e raramente encaixam em outro. A desmontagem pode danificar o material e a reinstalação sai quase tão cara quanto fazer novos modulados.",
-      },
-      {
-        question: "Qual a diferença de preço entre planejado premium e popular?",
-        answer: "A diferença pode ser de 3x a 5x pelo mesmo cômodo. O que justifica o premium: MDF importado mais denso, ferragens alemãs (Hettich, Blum) com 10-20 anos de garantia, acabamentos exclusivos e serviço de projeto mais elaborado. Para uso cotidiano, o popular de boa marca atende bem.",
-      },
-    ],
-  },
+
 
   "moveis-de-pallet-como-fazer": {
     keyword: "móveis de pallet como fazer",
@@ -1695,9 +1088,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.externa3,
     heroAlt: "Sofá de pallet em área externa com almofadas coloridas e mesa de centro",
     cross: CROSS_SELL["area-externa"],
-    ctaSlug: "conjunto-mesa-cadeiras-area-externa",
+    ctaSlug: "conjunto-mesa-ripada-4-cadeiras-aluminio-area-externa-salinas",
     grid1Cat: "area-externa",
-    bestSlugs: ["conjunto-mesa-cadeiras-area-externa", "sofa-retratil-3-lugares-suede"],
+    bestSlugs: ["conjunto-mesa-ripada-4-cadeiras-aluminio-area-externa-salinas", "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai"],
     sub1: {
       heading: "A questão da segurança dos pallets: isso importa muito",
       paragraphs: [
@@ -1762,9 +1155,9 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.comoInstalar,
     heroAlt: "Painel de TV instalado na parede da sala com fios escondidos e organização",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
+    ctaSlug: "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off",
     grid1Cat: "paineis",
-    bestSlugs: ["painel-rack-tv-65-polegadas", "sofa-retratil-3-lugares-suede"],
+    bestSlugs: ["rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off", "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai"],
     sub1: {
       heading: "Altura padrão de TV e distância ideal por tamanho de tela",
       paragraphs: [
@@ -1823,16 +1216,31 @@ const SEEDS: Record<string, GuideSeed> = {
   },
 
   "sofa-retratil-vale-a-pena": {
+    extra: [
+      {
+        heading: "Retrátil, reclinável ou de canto: qual formato serve para a sua sala",
+        paragraphs: [
+          "Retrátil e reclinável resolvem problemas diferentes. O assento retrátil desliza para a frente e vira quase uma cama; o encosto reclinável muda o ângulo das costas sem ocupar mais chão. Quem quer deitar para ver filme ganha mais com o retrátil; quem sente dor nas costas sentado costuma preferir o reclinável. Muitos modelos juntam os dois, mas cada mecanismo a mais é um ponto de folga e manutenção.",
+          "O sofá de canto (com chaise) entrega lugar para esticar as pernas sem mecanismo nenhum, o que o torna mais simples e durável. O preço é fixar o layout da sala: a chaise ocupa sempre o mesmo lado, então confira se o lado da chaise combina com a posição da TV e da porta antes de comprar.",
+        ],
+        bullets: [
+          "Meça a sala com o assento aberto: retrátil fechado cabe, aberto pode travar a passagem.",
+          "Teste a folga do mecanismo nas avaliações: trilho que range e assento que desce sozinho são queixas comuns.",
+          "Confira a densidade da espuma e se o assento tem molas: é o que separa conforto de afundamento em poucos meses.",
+          "Custo-benefício real é preço dividido por anos de uso: estrutura de madeira maciça e tecido resistente pesam mais que um desconto pontual.",
+        ],
+      },
+    ],
     keyword: "sofá retrátil vale a pena",
     h1: "Sofá Retrátil Vale a Pena? Veja Prós e Contras Antes de Comprar",
     intro: "O sofá retrátil é uma das opções mais procuradas por quem quer conforto e funcionalidade. Mas será que compensa o investimento? Antes de comprar, entenda os prós e contras reais – sem exageros – para decidir se esse modelo é o ideal para sua sala.",
     heroImage: IMG.sofaretratil,
     heroAlt: "Sofá retrátil moderno em sala de estar com pessoas relaxando",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
+    ctaSlug: "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
     grid1Cat: "sofas",
     bestSlugs: [
-      "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
+      "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
       "sofa-modular-evo-270m-chaise-direita-creme-cama-inbox",
     ],
     sub1: {
@@ -1892,212 +1300,11 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "melhores-sofas-retrateis-2026": {
-    keyword: "melhores sofás retráteis 2026",
-    h1: "Melhores Sofás Retráteis para Apartamento Pequeno em 2026",
-    intro: "Apartamento pequeno exige móveis inteligentes, e o sofá retrátil é um dos campeões de vendas quando o assunto é otimizar espaço. Em 2026, os modelos mais procurados combinam design compacto, mecanismo suave e acabamento premium. Veja nossa seleção dos melhores para não errar na compra.",
-    heroImage: IMG.retrateisPQ,
-    heroAlt: "Sofá retrátil compacto em apartamento moderno com decoração minimalista",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-    grid1Cat: "sofas",
-    bestSlugs: [
-      "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-      "sofa-modular-evo-270m-chaise-direita-creme-cama-inbox",
-    ],
-    sub1: {
-      heading: "O que procurar em um sofá retrátil para espaço pequeno",
-      paragraphs: [
-        "Em apartamentos compactos, cada centímetro conta. Por isso, o sofá retrátil ideal deve ter mecanismo de acionamento que não exija muito recuo da parede – modelos com sistema 'zero wall' são os mais indicados. Além disso, prefira dimensões reduzidas: largura entre 180 e 220 cm, profundidade de assento de 50 a 55 cm e altura de braço baixa para não 'comer' espaço visual.",
-        "Outro fator importante é o revestimento. Em áreas pequenas, cores claras (bege, cinza claro, off-white) ajudam a ampliar a sensação de espaço. Tecidos com tratamento anti-manchas (como suede ou couro sintético) facilitam a limpeza em ambientes com pouco espaço para manobrar.",
-        "Por fim, avalie a funcionalidade extra: modelos com porta-copos embutido, gaveta ou baú para armazenamento são diferenciais valiosos em apartamentos menores, onde cada móvel precisa servir a mais de uma função.",
-      ],
-      bullets: [
-        "Mecanismo 'zero wall' – recuo mínimo da parede",
-        "Dimensões compactas: largura até 220 cm",
-        "Cores claras para sensação de amplitude",
-        "Revestimento anti-manchas e fácil limpeza",
-      ],
-    },
-    sub2: {
-      heading: "Os melhores modelos de 2026 – análise rápida",
-      paragraphs: [
-        "O mercado de 2026 trouxe sofás retráteis com tecnologia de embalagem a vácuo (Boost Tech), que facilitam o transporte e a montagem em apartamentos com elevador pequeno. Modelos como o Evo da Cama inBox e o Dominique da Yescasa lideram as vendas por aliar conforto, design e custo-benefício.",
-        "A tendência também é o sofá modular, que permite adicionar ou remover módulos conforme a necessidade. Isso é perfeito para quem mora em apartamento pequeno e quer um móvel que acompanhe as mudanças de fase da família.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica de quem mora em apartamento",
-      text: "Antes de comprar, confira se o sofá cabe no elevador e nas portas do seu prédio. Modelos com tecnologia a vácuo (Boost Tech) são enviados em caixas compactas e resolvem esse problema.",
-    },
-    sub3: {
-      heading: "Comparativo entre os principais modelos",
-      paragraphs: [
-        "Separamos os três modelos mais vendidos em 2026 com seus diferenciais e faixa de preço. Use esta tabela para decidir qual se encaixa melhor no seu orçamento e espaço.",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual o melhor sofá retrátil para apartamento pequeno em 2026?",
-        answer: "O modelo Evo da Cama inBox e o Dominique da Yescasa são os mais bem avaliados por aliar conforto, design e mecanismo que exige pouco recuo da parede. Ambos têm versões compactas (a partir de 2,40m) e revestimentos variados.",
-      },
-      {
-        question: "Sofá retrátil com baú compensa em apartamento pequeno?",
-        answer: "Com certeza. O espaço extra para guardar cobertores, travesseiros ou itens de temporada é um diferencial que vale o investimento em ambientes com pouco armazenamento.",
-      },
-      {
-        question: "Qual a vida útil de um sofá retrátil de boa qualidade?",
-        answer: "Com manutenção básica (lubrificação do mecanismo, limpeza regular e rotação de almofadas), um sofá retrátil de boa marca dura de 8 a 15 anos. As molas ensacadas e a espuma de alta densidade garantem maior durabilidade.",
-      },
-      {
-        question: "Preciso de montagem profissional para sofá retrátil?",
-        answer: "A maioria dos modelos acompanha manual de montagem e pode ser instalada por uma pessoa em cerca de 2 horas. Para sofás modulares com encaixes mais complexos, vale contratar um profissional (custo médio de R$ 100-200) para garantir a estabilidade do mecanismo.",
-      },
-      {
-        question: "Posso usar sofá retrátil como cama de visitas?",
-        answer: "Sim, desde que o modelo tenha sistema de abertura que deixe a superfície plana e o assento tenha espuma de densidade D28 ou superior. Alguns modelos vêm com colchão extra incluso, proporcionando conforto comparável a uma cama box.",
-      },
-    ],
-  },
 
-  "sofa-retratil-ou-reclinavel": {
-    keyword: "sofá retrátil ou reclinável",
-    h1: "Sofá Retrátil ou Reclinável: Qual Escolher para Sua Sala?",
-    intro: "Sofá retrátil e sofá reclinável são termos que muitas vezes se confundem, mas têm diferenças importantes. A escolha certa depende do espaço disponível, do orçamento e da forma como você pretende usar o móvel. Vamos direto ao ponto: entenda as diferenças e decida qual modelo faz mais sentido para você.",
-    heroImage: IMG.sofaretratil,
-    heroAlt: "Comparação entre sofá retrátil e reclinável lado a lado",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-    grid1Cat: "sofas",
-    bestSlugs: [
-      "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-      "sofa-modular-evo-270m-chaise-direita-creme-cama-inbox",
-    ],
-    sub1: {
-      heading: "Diferenças fundamentais: retrátil vs reclinável",
-      paragraphs: [
-        "O sofá retrátil geralmente tem o encosto e o apoio para os pés que se movem simultaneamente, com um mecanismo que desliza o assento para frente enquanto o encosto reclina. Já o sofá reclinável tem um mecanismo separado: apenas o apoio para os pés se levanta, enquanto o encosto permanece fixo (ou reclina de forma independente).",
-        "Na prática, o retrátil oferece uma posição mais horizontal, quase como uma cama, enquanto o reclinável é mais parecido com uma poltrona de avião – confortável, mas com inclinação limitada. O retrátil exige mais espaço atrás do sofá (para o encosto recuar), enquanto o reclinável precisa apenas de espaço na frente (para o apoio das pernas).",
-        "Em termos de preço, os retráteis costumam ser mais caros por causa da complexidade do mecanismo. Os reclináveis são mais acessíveis e ocupam menos espaço, sendo ideais para salas compactas.",
-      ],
-      bullets: [
-        "Retrátil: encosto + apoio para pés se movem juntos – posição mais horizontal",
-        "Reclinável: apenas apoio para pés se levanta – inclinação limitada",
-        "Retrátil: exige recuo da parede (30-50 cm)",
-        "Reclinável: exige espaço na frente (50-70 cm)",
-      ],
-    },
-    sub2: {
-      heading: "Qual escolher conforme seu espaço e rotina",
-      paragraphs: [
-        "Se você tem uma sala ampla e gosta de deitar para assistir TV ou tirar uma soneca, o sofá retrátil é a melhor opção. Ele transforma o ambiente em um verdadeiro espaço de descanso. Já se seu apartamento é pequeno e você quer apenas um apoio extra para as pernas enquanto lê ou trabalha no notebook, o reclinável atende bem e ocupa menos espaço.",
-        "Para quem tem crianças ou pets, o reclinável pode ser mais seguro, pois o mecanismo é mais simples e há menos peças móveis que podem prender dedinhos ou patas. Já o retrátil, se bem escolhido, também é seguro com sistemas de acionamento suave e travas de segurança.",
-      ],
-    },
-    callout: {
-      variant: "dica",
-      title: "💡 Dica de compra",
-      text: "Experimente os dois modelos em uma loja física antes de decidir. A sensação de conforto varia muito de pessoa para pessoa, e o que é ótimo para um pode não ser para outro. Preste atenção na altura do encosto e na profundidade do assento.",
-    },
-    sub3: {
-      heading: "Tabela comparativa rápida",
-      paragraphs: [
-        "Resumo das principais diferenças para você escolher em segundos:",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual a principal diferença entre sofá retrátil e reclinável?",
-        answer: "O retrátil move encosto e apoio para os pés juntos, criando uma posição quase horizontal. O reclinável levanta apenas o apoio para os pés, mantendo o encosto fixo (ou com leve inclinação). O retrátil exige mais espaço atrás, o reclinável exige espaço na frente.",
-      },
-      {
-        question: "Qual modelo é mais confortável para dormir?",
-        answer: "O sofá retrátil, pois permite que você fique completamente deitado. O reclinável deixa o corpo em uma posição semi-sentada, que pode ser desconfortável para dormir por longos períodos.",
-      },
-      {
-        question: "Qual ocupa menos espaço em um apartamento pequeno?",
-        answer: "O reclinável, pois não precisa de recuo da parede. Modelos retráteis com sistema 'zero wall' também existem, mas costumam ser mais caros.",
-      },
-      {
-        question: "Qual é mais durável?",
-        answer: "Depende da qualidade do mecanismo. Retráteis de marcas renomadas com ferragens de aço e engrenagens banhadas a níquel duram décadas. Reclináveis com sistemas de mola simples também têm boa durabilidade, mas podem perder a tensão com o tempo.",
-      },
-      {
-        question: "Posso ter ambos os mecanismos no mesmo sofá?",
-        answer: "Sim, alguns modelos high-end oferecem retrátil com função reclinável independente para cada lugar. São os chamados 'sofas multifuncionais', mas custam significativamente mais.",
-      },
-    ],
-  },
 
-  "sofa-de-canto-ou-sofa-retratil": {
-    keyword: "sofá de canto ou sofá retrátil",
-    h1: "Sofá de Canto ou Sofá Retrátil: Qual Ocupa Menos Espaço?",
-    intro: "A escolha entre sofá de canto e sofá retrátil é uma das dúvidas mais comuns na hora de mobiliar a sala. Ambos são funcionais, mas o que realmente ocupa menos espaço e se adapta melhor a ambientes compactos? A resposta não é tão simples – depende do formato da sua sala e da sua rotina. Vamos descomplicar.",
-    heroImage: IMG.sofadecanto,
-    heroAlt: "Comparação entre sofá de canto e sofá retrátil em salas de tamanhos diferentes",
-    cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-    grid1Cat: "sofas",
-    bestSlugs: [
-      "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
-      "sofa-modular-evo-270m-chaise-direita-creme-cama-inbox",
-    ],
-    sub1: {
-      heading: "Como cada modelo ocupa o espaço da sala",
-      paragraphs: [
-        "O sofá de canto otimiza o aproveitamento do ângulo da sala, criando um espaço de convivência integrado. Ele ocupa menos área total porque 'abraça' a parede, liberando o centro do ambiente. Porém, a chaise (parte mais longa) pode ser um obstáculo se a sala for muito estreita.",
-        "O sofá retrátil, por sua vez, ocupa o espaço equivalente a um sofá reto comum, mas precisa de uma área adicional atrás para reclinar (geralmente 30-50 cm). Isso significa que, para uma mesma largura de parede, o retrátil pode 'comer' mais profundidade da sala quando aberto.",
-        "Na prática, um sofá de canto de 3 lugares com chaise à direita ocupa cerca de 2,8m x 2,0m (largura x profundidade). Um sofá retrátil de 3 lugares ocupa 2,2m x 0,9m (fechado) e 2,2m x 1,4m (aberto). O canto ocupa mais área no chão, mas aproveita melhor as paredes.",
-      ],
-      bullets: [
-        "Sofá de canto: aproveita ângulos, libera centro, ocupa mais área de chão.",
-        "Sofá retrátil: ocupa espaço linear, precisa de recuo para abrir.",
-        "Em salas quadradas, o canto é mais eficiente.",
-        "Em salas retangulares estreitas, o retrátil pode ser melhor.",
-      ],
-    },
-    sub2: {
-      heading: "Qual se adapta melhor a apartamentos pequenos",
-      paragraphs: [
-        "Para apartamentos com sala integrada à cozinha (planta aberta), o sofá de canto funciona muito bem, pois delimita visualmente a área de estar sem usar divisórias. Já em salas separadas e mais longas do que largas, o sofá retrátil é mais indicado, pois se alinha com a parede e não atrapalha a circulação.",
-        "Outro ponto: o sofá de canto acomoda mais pessoas (em média 5-6 lugares) no mesmo espaço que um retrátil de 3 lugares. Se você recebe visitas com frequência, o canto é mais vantajoso. Se prioriza o conforto individual e o descanso, o retrátil ganha.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Meça antes de comprar",
-      text: "Desenhe a planta da sala no papel e marque as dimensões do sofá que você deseja. Inclua o espaço de circulação (mínimo 60 cm) para garantir que o ambiente não fique apertado. Muitas pessoas compram o sofá e depois percebem que não sobra espaço para passar.",
-    },
-    sub3: {
-      heading: "Quando optar por um modelo ou outro",
-      paragraphs: [
-        "Use esta tabela para decidir com base no formato da sua sala e no uso que você pretende dar ao móvel.",
-      ],
-    },
-    faq: [
-      {
-        question: "Qual sofá ocupa menos espaço: de canto ou retrátil?",
-        answer: "Em termos de área de chão, o sofá de canto ocupa mais, mas aproveita melhor as paredes. O retrátil ocupa menos área quando fechado, mas precisa de recuo para abrir. A escolha depende do formato da sua sala.",
-      },
-      {
-        question: "Posso ter um sofá de canto retrátil?",
-        answer: "Sim, existem modelos de sofá de canto com chaise retrátil. Eles combinam as duas funcionalidades, mas ocupam ainda mais espaço e são mais caros. Indicados para salas amplas.",
-      },
-      {
-        question: "Qual é mais confortável para assistir TV?",
-        answer: "O sofá retrátil, pois permite reclinar o encosto e elevar as pernas. O sofá de canto é mais estático, mas a chaise pode servir como apoio para as pernas, oferecendo um conforto semelhante.",
-      },
-      {
-        question: "Qual modelo é melhor para sala com home office?",
-        answer: "Se a sala também é usada como escritório, o sofá retrátil é mais versátil – você pode reclinar durante uma pausa ou até mesmo usar como cama para um descanso rápido. O canto ocupa muito espaço e pode dificultar a circulação em ambientes multifuncionais.",
-      },
-      {
-        question: "Qual modelo combina com decoração moderna?",
-        answer: "Ambos combinam, desde que o design seja contemporâneo. Sofás de canto com linhas retas e pés metálicos são muito usados em decoração minimalista. Sofás retráteis com revestimento em couro ou suede também têm apelo moderno.",
-      },
-    ],
-  },
+
+
+
 
   "guarda-roupa-casal-mdf-ou-mdp": {
     keyword: "guarda-roupa casal MDF ou MDP",
@@ -2309,77 +1516,7 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
 
-  "cozinha-modulada-pequena-vale-a-pena": {
-    keyword: "cozinha modulada pequena vale a pena",
-    h1: "Cozinha Modulada Pequena Vale a Pena? Veja Antes de Comprar",
-    intro: "Cozinha modulada pequena é uma das melhores soluções para apartamentos compactos, mas nem todo mundo sabe se realmente compensa em comparação com uma cozinha planejada. Neste guia, você descobre as vantagens reais, os cuidados na compra e quando a modulada é a escolha certa para a sua casa.",
-    heroImage: IMG.cozinha2,
-    heroAlt: "Cozinha modulada pequena em apartamento com armários brancos",
-    cross: CROSS_SELL["cozinha"],
-    ctaSlug: "cozinha-compacta-pop-com-armario-balcao-e-tampo-branco-madesa",
-    grid1Cat: "cozinhas",
-    bestSlugs: [
-      "cozinha-compacta-pop-com-armario-balcao-e-tampo-branco-madesa",
-      "cozinha-completa-madesa-reims-310001-com-armario-e-balcao-preto",
-      "armario-de-cozinha-compacta-229cm-rustic-emilly-pop-madesa",
-    ],
-    sub1: {
-      heading: "Vantagens da cozinha modulada pequena",
-      paragraphs: [
-        "A principal vantagem é o preço. Enquanto uma cozinha planejada custa de R$ 8.000 a R$ 20.000, uma modulada de qualidade fica entre R$ 600 e R$ 2.000. A diferença é brutal e, para a maioria dos apartamentos, a modulada atende perfeitamente.",
-        "Outro ponto: a modulada é pronta e chega em poucos dias. Não há projeto, aprovação nem espera de semanas. Você monta em casa com o manual e, em poucas horas, tem sua cozinha funcionando. Isso é ideal para quem precisa mobiliar o apartamento rapidamente.",
-        "Além disso, a modulada é modular (literalmente). Você pode começar com um conjunto básico e adicionar módulos depois, conforme o orçamento permitir. É uma flexibilidade que a cozinha planejada não oferece.",
-      ],
-      bullets: [
-        "Preço muito mais acessível que a planejada.",
-        "Entrega rápida (dias, não semanas).",
-        "Montagem fácil (manual incluso).",
-        "Modular: você pode expandir aos poucos.",
-      ],
-    },
-    sub2: {
-      heading: "Desvantagens e cuidados na hora de comprar",
-      paragraphs: [
-        "A modulada é feita em medidas padrão – se sua cozinha tem uma parede de 2,10m e o módulo padrão tem 2,15m, você terá que adaptar (com um nicho, por exemplo). Em cozinhas com formatos irregulares, a modulada pode deixar vãos que acumulam sujeira e prejudicam a estética.",
-        "Outro cuidado: a qualidade do material. Modelos muito baratos podem ter MDP de 12mm (fino) e ferragens de plástico que duram pouco. Prefira marcas conhecidas (Madesa, Zanzini, Aramóveis) e verifique a espessura (15-18mm) e o tipo de acabamento (BP texturizado ou pintura UV).",
-        "Em cozinhas com alta umidade (lado da pia, área externa), a modulada pode ser menos resistente que a planejada, que usa MDF com vedação extra. Nesses casos, vale investir em uma planejada ou em uma modulada com proteção especial.",
-      ],
-    },
-    callout: {
-      variant: "alerta",
-      title: "⚠️ Cuidado com o encaixe",
-      text: "Antes de comprar, meça a parede exata e confira as dimensões do módulo que você vai comprar. Se sobrar um vão de 5-10 cm, você pode preencher com uma prateleira ou um carrinho auxiliar, mas vãos maiores ficam feios e acumulam sujeira.",
-    },
-    sub3: {
-      heading: "Quando compensa e quando não compensa",
-      paragraphs: [
-        "A cozinha modulada compensa para a maioria dos apartamentos com cozinhas retangulares ou quadradas, com medidas que se encaixam nos padrões do mercado. Ela não compensa em cozinhas com paredes inclinadas, muitos pilares ou que precisam de aproveitamento máximo de cada centímetro (ex: cozinhas com menos de 3m²).",
-        "Se você planeja morar no imóvel por muitos anos e quer um acabamento de alto padrão, a planejada pode ser o caminho. Para aluguel ou para quem quer um custo baixo, a modulada é imbatível.",
-      ],
-    },
-    faq: [
-      {
-        question: "Cozinha modulada pequena é resistente para uso diário?",
-        answer: "Sim, desde que seja de MDP 15-18mm com ferragens metálicas. Marcas como Madesa e Zanzini têm boa reputação. Cozinhas moduladas de qualidade duram de 10 a 15 anos com os cuidados adequados.",
-      },
-      {
-        question: "Qual a diferença de preço entre modulada e planejada?",
-        answer: "A modulada custa de R$ 600 a R$ 2.000, enquanto a planejada fica entre R$ 8.000 e R$ 20.000. A diferença é de cerca de 5 a 10 vezes.",
-      },
-      {
-        question: "Posso combinar modulada com eletrodomésticos que já tenho?",
-        answer: "Sim, desde que as medidas do eletrodoméstico sejam compatíveis com os espaços do módulo (ex: nicho para micro-ondas, espaço para geladeira). Verifique as especificações antes de comprar.",
-      },
-      {
-        question: "Vale a pena cozinha modulada em apartamento alugado?",
-        answer: "Com certeza. Como você pode levar os módulos quando se mudar, o investimento não fica perdido. Além disso, o custo é baixo o suficiente para compensar em qualquer prazo.",
-      },
-      {
-        question: "Como limpar e conservar uma cozinha modulada?",
-        answer: "Use pano úmido com água e sabão neutro. Evite produtos abrasivos e água em excesso. Seque bem as superfícies, especialmente ao redor da pia. Aplique cera líquida para MDF a cada 6 meses nas portas para manter o brilho e proteger contra umidade.",
-      },
-    ],
-  },
+
 
   "melhores-cozinhas-moduladas-baratas": {
     keyword: "melhores cozinhas moduladas baratas",
@@ -2458,10 +1595,10 @@ const SEEDS: Record<string, GuideSeed> = {
     heroImage: IMG.apartamentopequeno,
     heroAlt: "Apartamento pequeno decorado com móveis funcionais e otimizados",
     cross: CROSS_SELL["sala"],
-    ctaSlug: "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
+    ctaSlug: "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
     grid1Cat: "sofas",
     bestSlugs: [
-      "sofa-canto-chaise-modulado-dominique-6-lugares-linho-bege-320cm-yescasa",
+      "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai",
       "escrivaninha-mesa-giratoria-3-gavetas-home-office-branco",
       "guarda-roupa-solteiro-madesa-denver-2-portas-de-correr-preto",
     ],
@@ -2524,6 +1661,15 @@ const SEEDS: Record<string, GuideSeed> = {
   },
   
   "duvidas-frequentes-air-fryer": {
+    extra: [
+      {
+        heading: "Como escolher a capacidade sem errar",
+        paragraphs: [
+          "Capacidade se escolhe pelo número de pessoas e pelo tipo de preparo, não pelo maior número da caixa. Cesto pequeno demais obriga a fazer duas levas; grande demais ocupa bancada e consome mais energia para pouca comida. Confira também a altura interna útil: é ela que decide se uma peça inteira cabe sem encostar na resistência.",
+          "Antes de fechar, meça o espaço na bancada com folga para a saída de ar quente atrás e acima do aparelho, e confirme a voltagem da sua tomada. Air fryer é eletrodoméstico de alta potência: tomada fraca ou extensão fina esquenta e desarma o disjuntor.",
+        ],
+      },
+    ],
   keyword: "duvidas frequentes air fryer",
   h1: "Dúvidas Frequentes sobre Air Fryer: Segurança, Limpeza, Consumo e Mais",
   intro: "Air fryer é segura, econômica e fácil de limpar — mas muitas dúvidas surgem: enferruja? Pode usar papel alumínio? Gasta muita luz? Reunimos as perguntas mais comuns que recebemos e respondemos de forma direta, com base em quem usa todos os dias.",
@@ -2531,7 +1677,7 @@ const SEEDS: Record<string, GuideSeed> = {
   heroAlt: "Dúvidas frequentes sobre air fryer - segurança, limpeza, consumo",
   cross: ["eletrodomesticos"],
   ctaSlug: "fritadeira-eletrica-mondial-oven-12l-preta",
-  grid1Cat: "eletrodomesticos",
+  grid1Cat: "air-fryers",
   bestSlugs: ["fritadeira-eletrica-mondial-oven-12l-preta"],
   sub1: {
     heading: "Air fryer faz mal à saúde?",
@@ -2671,7 +1817,189 @@ const SEEDS: Record<string, GuideSeed> = {
         answer: "Verifique cinco pontos: 1) Selo Shopee Mall ou Preferencial, 2) Taxa de resposta acima de 90%, 3) Mais de 1.000 vendas concluídas, 4) Avaliações recentes com fotos de clientes reais, 5) Loja ativa há mais de 1 ano. Vendedores que atendem todos esses critérios têm baixíssima taxa de problemas. Desconfie de lojas novas com preços muito abaixo da média do mercado."
       }
     ]
-  }
+  },
+  "entrega-montagem-moveis": {
+    keyword: "entrega e montagem de móveis",
+    h1: "Entrega e Montagem de Móveis: o que Conferir Antes, Durante e Depois",
+    intro:
+      "A maior parte dos problemas com móvel novo não nasce no móvel: nasce na entrega apressada e na montagem sem conferência. Veja o roteiro que evita dor de cabeça.",
+    heroImage: IMG.online,
+    heroAlt: "Caixas de móveis prontas para entrega e montagem em um ambiente residencial",
+    cross: CROSS_SELL["quarto"],
+    ctaSlug: "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white",
+    grid1Cat: "guarda-roupas",
+    bestSlugs: ["guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
+    sub1: {
+      heading: "Antes da entrega: caminho, medidas e acesso",
+      paragraphs: [
+        "Meça o caminho inteiro que a caixa vai fazer: portão, escada, elevador, corredor e a porta do cômodo. Caixa de guarda-roupa e tampo de mesa são as peças que mais travam em curva de escada. Se a entrega for só até a portaria, combine antes quem sobe e quanto isso custa.",
+        "Confira também o que o anúncio promete: montagem inclusa ou à parte, prazo contado em dias úteis ou corridos e o que acontece se uma peça vier avariada. Essas três linhas da descrição valem mais que qualquer desconto.",
+      ],
+      bullets: [
+        "Meça porta e elevador com a caixa maior do conjunto em mente, não com o móvel montado.",
+        "Deixe o cômodo livre e o piso protegido antes da chegada da equipe.",
+        "Separe o manual e confira a lista de peças e ferragens antes de começar a montagem.",
+        "Fotografe avarias na caixa ainda fechada: é a prova mais simples para troca.",
+      ],
+    },
+    sub2: {
+      heading: "Durante a montagem: o que o montador confere",
+      paragraphs: [
+        "Montagem bem-feita começa pelo esquadro: móvel montado fora de esquadro entorta porta, trava gaveta e estala com o tempo. Depois vêm o nivelamento no piso, o aperto das ferragens sem espanar a chapa e o ajuste fino de dobradiças e corrediças.",
+        "Em guarda-roupa alto, painel de TV e aéreo de cozinha, a fixação na parede não é opcional: é item de segurança, principalmente em casa com criança. Confira se a parede aguenta a bucha indicada — parede oca e drywall pedem fixação própria.",
+      ],
+    },
+    callout: {
+      variant: "alerta",
+      title: "⚠️ Não assine a entrega sem conferir",
+      text: "Assinatura de recebimento costuma encerrar a reclamação por avaria visível. Abra ou pelo menos inspecione as caixas, conte os volumes e anote qualquer dano no comprovante antes de assinar.",
+    },
+    sub3: {
+      heading: "Depois de montado: ajustes da primeira semana",
+      paragraphs: [
+        "Nos primeiros dias, portas e gavetas assentam: um pequeno reajuste de dobradiça resolve a maioria dos desalinhamentos. Reaperte parafusos estruturais após a primeira semana de uso e observe se o móvel balança — balanço indica piso desnivelado ou falta de fixação, não defeito do material.",
+      ],
+    },
+    faq: [
+      {
+        question: "A montagem está inclusa na compra online?",
+        answer: "Depende do anúncio: marketplaces costumam vender só o móvel, com montagem contratada à parte; lojas de móveis podem incluir. Confira na descrição e no fechamento do pedido, não na foto do anúncio.",
+      },
+      {
+        question: "O que fazer se uma peça vier quebrada ou faltando?",
+        answer: "Não monte com peça avariada. Fotografe a caixa e a peça, guarde a nota e abra a reclamação no canal da loja ou do marketplace dentro do prazo. Montar mesmo assim pode ser interpretado como aceitação do produto.",
+      },
+      {
+        question: "Preciso fixar guarda-roupa e painel na parede?",
+        answer: "Sim, principalmente peças altas e estreitas. A fixação evita tombamento e mantém o móvel no esquadro. Use a ferragem indicada para o tipo da sua parede.",
+      },
+      {
+        question: "Quem mora em Marília pode contratar montagem local?",
+        answer: "Sim. Francisco Carlos Santana monta móveis em Marília-SP; veja a página de montadores em Marília para entender como pedir orçamento e quais informações enviar.",
+      },
+    ],
+  },
+  "como-limpar-moveis-madeira": {
+    keyword: "como limpar móveis de madeira, MDF e MDP",
+    h1: "Como Limpar Móveis de Madeira, MDF e MDP sem Estragar o Acabamento",
+    intro:
+      "Limpeza errada estraga mais móvel que o uso diário. O método muda conforme o material: madeira maciça, MDF e MDP pedem cuidados diferentes.",
+    heroImage: IMG.arranhados,
+    heroAlt: "Mão limpando a superfície de um móvel de madeira com pano macio",
+    cross: CROSS_SELL["sala"],
+    ctaSlug: "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off",
+    grid1Cat: "paineis",
+    bestSlugs: ["rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off", "sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai"],
+    sub1: {
+      heading: "Regra geral: pouca água, pano macio, nada abrasivo",
+      paragraphs: [
+        "Para a limpeza do dia a dia, pano macio levemente umedecido em água resolve quase tudo. Excesso de água é o maior inimigo de MDF e MDP: ela entra pelas bordas e emendas, estufa a chapa e o dano não tem volta. Seque em seguida com pano seco, sempre.",
+        "Evite esponja áspera, palha de aço e produtos com solvente forte ou cloro. Eles removem o brilho do revestimento e deixam a superfície fosca de forma irregular — dano que só some com repintura.",
+      ],
+      bullets: [
+        "Teste qualquer produto novo num canto escondido do móvel.",
+        "Limpe no sentido do veio da madeira, sem esfregar em círculos com força.",
+        "Gordura de cozinha sai com detergente neutro bem diluído, aplicado no pano, nunca direto no móvel.",
+        "Mancha de copo molhado: trate rápido, antes que a umidade entre no acabamento.",
+      ],
+    },
+    sub2: {
+      heading: "MDF e MDP: atenção redobrada nas bordas",
+      paragraphs: [
+        "O revestimento das faces de MDF e MDP é resistente, mas a borda é o ponto fraco: fita de borda descolando ou lascada deixa o miolo exposto, e qualquer água que entrar ali incha a chapa. Ao limpar, passe o pano quase seco nas bordas e nunca deixe pano molhado apoiado sobre o móvel.",
+        "Se a fita de borda começou a soltar, cole de volta o quanto antes com cola de contato ou chame um marceneiro: borda aberta é porta de entrada para umidade e cupim.",
+      ],
+    },
+    callout: {
+      variant: "dica",
+      title: "💡 Dica de montador",
+      text: "Aproveite a limpeza para conferir parafusos, dobradiças e corrediças. Reaperto a cada seis meses evita porta caída, gaveta torta e aquele estalo que aparece com o tempo.",
+    },
+    sub3: {
+      heading: "Madeira maciça: nutrir sem encharcar",
+      paragraphs: [
+        "Madeira maciça aceita cera ou óleo próprio para madeira, aplicados em camada fina e lustrados depois de secos. O objetivo é repor a proteção da superfície, não criar uma camada grossa que gruda poeira. Em madeira já envernizada, cera em pasta ocasional basta; óleo é para madeira crua ou encerada.",
+      ],
+    },
+    faq: [
+      {
+        question: "Posso limpar móvel de MDF com pano molhado?",
+        answer: "Com pano bem torcido, quase seco, sim. Pano encharcado e água acumulada nas bordas estufam a chapa. Seque logo em seguida.",
+      },
+      {
+        question: "Qual produto tira gordura de armário de cozinha sem estragar?",
+        answer: "Detergente neutro diluído em água, aplicado com pano macio e enxaguado com pano úmido limpo. Evite desengordurante forte e esponja abrasiva sobre o revestimento.",
+      },
+      {
+        question: "Como tirar mancha branca de copo em mesa de madeira?",
+        answer: "Mancha recente costuma sair com pano seco e calor suave ou produto específico para madeira. Se a mancha já entrou no verniz, pode exigir lixamento e novo acabamento localizado.",
+      },
+      {
+        question: "Vinagre e bicarbonato servem para limpar móveis?",
+        answer: "Com cautela: vinagre é ácido e pode foscar acabamentos se usado puro ou com frequência. Para rotina, água e detergente neutro são mais seguros.",
+      },
+    ],
+  },
+  "colchao-cama-box-densidade": {
+    keyword: "colchão cama box e densidade da espuma",
+    h1: "Colchão e Cama Box: Densidade da Espuma, Base e o que Conferir",
+    intro:
+      "Densidade não é sinônimo de conforto: ela indica quanto material há na espuma e para qual faixa de peso o colchão foi projetado. Entenda antes de comprar.",
+    heroImage: IMG.quartocasal,
+    heroAlt: "Quarto de casal com cama box arrumada e cabeceira",
+    cross: CROSS_SELL["quarto"],
+    ctaSlug: "cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white",
+    grid1Cat: "cabeceiras",
+    bestSlugs: ["cabeceira-cama-box-casal-305cm-2-mesas-innova-gelius-off-white", "guarda-roupa-casal-franca-6-portas-2-gavetas-mdp-cinamomo-off-white"],
+    sub1: {
+      heading: "O que a densidade realmente significa",
+      paragraphs: [
+        "A densidade (D23, D28, D33, D45) mede a quantidade de matéria-prima por metro cúbico de espuma. Densidade maior suporta mais peso sem deformar, mas também tende a ser mais firme. Escolher densidade acima da faixa indicada para o seu peso deixa a cama dura; abaixo, a espuma cede e forma a famosa cova em poucos meses.",
+        "Confira no anúncio a faixa de peso por pessoa indicada pelo fabricante e compare com quem vai dormir na cama — em casal, vale a pessoa mais pesada. Colchão de molas segue outra lógica: importam o tipo de mola, a camada de conforto e o suporte de peso declarado.",
+      ],
+      bullets: [
+        "Confira a medida exata: box e colchão precisam ser do mesmo padrão (solteiro, casal, queen, king).",
+        "Altura total do conjunto muda a facilidade de deitar e levantar, principalmente para idosos.",
+        "Base box com baú ganha armazenamento, mas o mecanismo e a ventilação do colchão merecem conferência.",
+        "Protetor impermeável respirável prolonga a vida útil e protege a garantia.",
+      ],
+    },
+    sub2: {
+      heading: "Base box: estrutura que ninguém vê, mas sente",
+      paragraphs: [
+        "A base sustenta o colchão e influencia o conforto: estrado frágil ou espaçado demais faz o colchão trabalhar torto e encurta a vida dele. Confira material da estrutura, número de pés e se a base é bipartida — em prédio com elevador pequeno, base inteira de queen ou king pode simplesmente não subir.",
+      ],
+    },
+    callout: {
+      variant: "alerta",
+      title: "⚠️ Confira a medida da porta e do elevador",
+      text: "Colchão e base box são peças rígidas e grandes. Meça porta, corredor e elevador antes de comprar; forçar a passagem rasga o tecido e pode anular a troca.",
+    },
+    sub3: {
+      heading: "Erros comuns de compra",
+      paragraphs: [
+        "Comprar pela firmeza da loja sem considerar peso e posição de dormir, ignorar a altura total do conjunto e esquecer o custo do protetor e da cabeceira são os erros mais frequentes. Some o conjunto completo antes de decidir.",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual densidade de colchão é melhor?",
+        answer: "A indicada para a sua faixa de peso pelo fabricante. Densidade maior não é melhor para todo mundo: ela muda firmeza e suporte. Confira a tabela do modelo escolhido.",
+      },
+      {
+        question: "Cama box com baú vale a pena?",
+        answer: "Vale quando falta espaço de armazenamento e o mecanismo é de qualidade. Confira a facilidade de abrir com o colchão em cima e a ventilação interna do baú.",
+      },
+      {
+        question: "Posso usar colchão de casal em base queen?",
+        answer: "Não é recomendado: sobra base nas laterais, o colchão desliza e o suporte fica irregular. Use sempre o mesmo padrão de medida nos dois.",
+      },
+      {
+        question: "Preciso de cabeceira para cama box?",
+        answer: "Não é obrigatório, mas a cabeceira protege a parede, melhora o apoio para ler e assistir TV e completa o quarto. Confira a fixação: na parede ou na própria base.",
+      },
+    ],
+  },
 };
 
 
@@ -2685,9 +2013,9 @@ const defaultSeed = (slug: string): GuideSeed => {
     heroImage: IMG.apartamentopequeno,
     heroAlt: `Ambiente decorado ilustrando ${keyword}`,
     cross: CROSS_SELL["sala"],
-    ctaSlug: "painel-rack-tv-65-polegadas",
+    ctaSlug: "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off",
     grid1Cat: "sofas",
-    bestSlugs: ["sofa-retratil-3-lugares-suede", "painel-rack-tv-65-polegadas"],
+    bestSlugs: ["sofa-retratil-reclinavel-180m-molas-livia-suede-cappuccino-adonai", "rack-painel-tv-90-polegadas-mdf-3-gavetas-branco-off"],
     sub1: {
       heading: `O que considerar sobre ${keyword}`,
       paragraphs: [
@@ -2721,19 +2049,8 @@ const defaultSeed = (slug: string): GuideSeed => {
 };
 
 const buildFromSeed = (slug: string, seed: GuideSeed): Guide => {
-  const comodo = seed.cross[0];
+  const crossCat = seed.cross.find((c) => c !== seed.grid1Cat);
   const blocks: GuideBlock[] = [
-    {
-      type: "text",
-      paragraphs: [seed.intro, seed.sub1.paragraphs[0]],
-    },
-    {
-      type: "grid",
-      title: "Destaques Selecionados",
-      subtitle: "As opções principais para o seu projeto",
-      category: seed.grid1Cat,
-      limit: 2,
-    },
     {
       type: "text",
       heading: seed.sub1.heading,
@@ -2743,9 +2060,9 @@ const buildFromSeed = (slug: string, seed: GuideSeed): Guide => {
     },
     {
       type: "grid",
-      title: "Combina Muito Bem",
-      subtitle: "Itens que combinam com a sua escolha",
-      category: "cozinhas",
+      title: "Modelos do catálogo para comparar",
+      subtitle: "Produtos reais da curadoria, com avaliação do marketplace",
+      category: seed.grid1Cat,
       limit: 3,
     },
     {
@@ -2760,46 +2077,45 @@ const buildFromSeed = (slug: string, seed: GuideSeed): Guide => {
       title: seed.callout.title,
       text: seed.callout.text,
     },
-    {
-      type: "grid",
-      title: "Aproveite Também",
-      subtitle: "Ofertas complementares que vão bem com a sua escolha",
-      category: comodo,
-      limit: 4,
-    },
+    ...(crossCat
+      ? [
+          {
+            type: "grid" as const,
+            title: "Combina com o ambiente",
+            subtitle: "Peças que completam o mesmo cômodo",
+            category: crossCat,
+            limit: 3,
+          },
+        ]
+      : []),
     {
       type: "text",
       heading: seed.sub3.heading,
       level: 2,
       paragraphs: seed.sub3.paragraphs,
-      table: {
-        headers: ["Critério", "Opção econômica", "Opção premium"],
-        rows: [
-          ["Material", "MDP 15 mm", "MDF 18 mm"],
-          ["Acabamento", "BP padrão", "BP texturizado / laca"],
-          ["Durabilidade", "Boa para uso diário", "Alta, longo prazo"],
-          ["Faixa de preço", "Mais acessível", "Investimento maior"],
-        ],
-        
-      },
+      ...(seed.table ? { table: seed.table } : {}),
     },
+    ...(seed.extra ?? []).map((section) => ({
+      type: "text" as const,
+      heading: section.heading,
+      level: 2 as const,
+      paragraphs: section.paragraphs,
+      bullets: section.bullets,
+    })),
     {
       type: "grid",
-      title: "Melhor Custo-Benefício",
-      subtitle: "Nossa seleção campeã de avaliações",
+      title: "Para olhar primeiro",
+      subtitle: "Seleção da curadoria para começar a comparação",
       slugs: seed.bestSlugs,
     },
-    
   ];
-  // Injeta o vídeo automaticamente logo após o primeiro bloco de texto se ele existir
   if (seed.videoUrl) {
     blocks.splice(1, 0, {
       type: "video",
       videoUrl: seed.videoUrl,
-      title: seed.videoTitle
+      title: seed.videoTitle,
     });
   }
-  
 
   return {
     slug,

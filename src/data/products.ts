@@ -42,15 +42,13 @@ export const MAIN_CATEGORIES = [
 // ============================================================
 export const SUB_CATEGORIES = [
   { slug: "guarda-roupas", label: "Guarda-Roupas", parent: "quarto" },
-  { slug: "paineis", label: "Painéis", parent: "sala" },
-  { slug: "racks", label: "Racks", parent: "sala" },
+  { slug: "paineis", label: "Painéis e Racks", parent: "sala" },
   { slug: "comodas", label: "Cômodas", parent: "quarto" },
   { slug: "mesas", label: "Mesas", parent: "sala" },
   { slug: "cadeiras", label: "Cadeiras", parent: "escritorio" },
   { slug: "sofas", label: "Sofás", parent: "sala" },
   { slug: "cozinhas", label: "Cozinhas", parent: "cozinha" },
   { slug: "quartos", label: "Quartos", parent: "quarto" },
-  { slug: "eletrodomesticos", label: "Eletrodomésticos", parent: "eletrodomesticos" },
   { slug: "home-office", label: "Home Office", parent: "escritorio" },
   { slug: "cabeceiras", label: "Cabeceiras", parent: "quarto" },
   { slug: "gamer", label: "Móveis Gamer", parent: "escritorio" },
@@ -136,7 +134,7 @@ export const products: Product[] = [
   rating: 4.8,
   reviews: 1234,
   discount: 35,
-  price: 1.07171,
+  price: null, // TODO(dono): preço estava 1.07171 (escala errada); confirmar valor real
   originalPrice: 1299.9,
   badge: "",
   platform: "Shopee",
@@ -2408,7 +2406,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   {
     id: "p-imp-029",
     slug: "comoda-grecia-8-gavetas-com-corredicas-telescopicas-multiuso-para-quarto-mdp-mdf",
-    category: "quartos",
+    category: "comodas",
     categories: ["moveis-para-bebe"],
     mainCategory: "quarto",
     name: "Cômoda Grécia 8 Gavetas com Corrediças Telescópicas Multiuso para Quarto MDP/MDF",
@@ -2877,7 +2875,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
 {
   id: "p-imp-050",
   slug: "guarda-roupa-solteiro-madesa-denver-2-portas-de-correr-preto",
-  category: "home-office",
+  category: "guarda-roupas",
   mainCategory: "quarto",
   name: "Guarda-roupa Solteiro Madesa Denver 2 Portas De Correr Preto 10946E",
   imageFile: "/imagens/produtos/guarda-roupa-solteiro-madesa-denver-2-portas-de-correr-preto-117cm-205cm-quarto-organizacao.webp",
@@ -2900,7 +2898,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
 {
   id: "p-imp-051",
   slug: "guarda-roupa-solteiro-roma-2-portas-correr-2-gavetas-espelho",
-  category: "home-office",
+  category: "guarda-roupas",
   mainCategory: "quarto",
   name: "Guarda Roupa Solteiro Roma 2 Portas Correr 2 Gavetas com Espelho Ônix",
   imageFile: "/imagens/produtos/guarda-roupa-solteiro-roma-2-portas-de-correr-2-gavetas-com-espelho-114cm-200cm-quarto-organizacao.webp",
@@ -3232,7 +3230,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
 {
   id: "p-imp-060",
   slug: "penteadeira-oliart-princesa-com-espelho-3-gavetas-porta-joias",
-  category: "quartos",
+  category: "penteadeiras",
   mainCategory: "quarto",
   name: "Penteadeira Oliart Princesa com Espelho e Porta Joias 3 Gavetas 108cm Branco",
   imageFile: "/imagens/produtos/penteadeira-oliart-princesa-com-espelho-3-gavetas-porta-joias-108x129cm-branco-mdf.webp",
@@ -8635,7 +8633,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
   {
     id: "p-imp-101",
     slug: "rack-aparador-turim-160cm-branco-mdf-mdp-ate-65-polegadas-bechara",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack Aparador Turim 160cm Branco MDF/MDP para TV até 65\" - Móveis Bechara",
     imageFile: "/imagens/produtos/rack-aparador-turim-160cm-branco-mdf-mdp-65-polegadas-bechara.webp",
@@ -8696,7 +8694,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos e o contato
   {
     id: "p-imp-102",
     slug: "rack-com-painel-florida-175cm-preto-multimoveis-ate-65-polegadas",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack com Painel Florida 175cm Preto Multimóveis para TV até 65 Polegadas",
     imageFile: "/imagens/produtos/rack-com-painel-florida-175cm-preto-multimoveis-65-polegadas.webp",
@@ -8756,7 +8754,7 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
   {
     id: "p-imp-103",
     slug: "rack-com-painel-liverpool-200cm-pinho-off-white-yescasa-ate-75-polegadas-led",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack com Painel Liverpool 200cm Pinho/Off White com LED para TV até 75\" - Yescasa",
     imageFile: "/imagens/produtos/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
@@ -8815,7 +8813,7 @@ Recomenda-se limpar com pano seco para retirada do pó. Evite o uso de produtos 
   {
     id: "p-imp-104",
     slug: "rack-caemmun-new-oscar-com-painel-180cm-freijo-off-white",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack Caemmun New Oscar com Painel 1,8m Cor Freijó/Off White",
     imageFile: "/imagens/produtos/rack-caemmun-new-oscar-com-painel-180cm-freijo-off-white.webp",
@@ -8874,7 +8872,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
   {
     id: "p-imp-105",
     slug: "rack-tv-130cm-modular-mdf-preto-amadeirado-berlin-by-house",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack TV 130cm Modular MDF Puxador Cava Preto/Amadeirado Berlin - By House",
     imageFile: "/imagens/produtos/rack-tv-130cm-modular-mdf-preto-amadeirado-berlin-by-house.webp",
@@ -8933,7 +8931,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
   {
     id: "p-imp-106",
     slug: "rack-bancada-fortaleza-220cm-4-portas-freijo-colibri-ate-75-polegadas",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack Bancada Fortaleza 220cm 4 Portas Freijó Colibri para TV até 75 Polegadas",
     imageFile: "/imagens/produtos/rack-bancada-fortaleza-220cm-4-portas-freijo-colibri-75-polegadas.webp",
@@ -8994,7 +8992,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
   {
     id: "p-imp-107",
     slug: "rack-ripado-valencia-220cm-2-portas-naturalle-mavaular-ate-85-polegadas",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack Ripado Valência 220cm 2 Portas Naturalle Mavaular para TV até 85 Polegadas",
     imageFile: "/imagens/produtos/rack-ripado-valencia-220cm-2-portas-naturalle-mavaular-85-polegadas.webp",
@@ -9054,7 +9052,7 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
   {
     id: "p-imp-108",
     slug: "rack-nobre-209cm-led-pes-vidro-off-white-gelius-ate-85-polegadas",
-    category: "racks",
+    category: "paineis",
     mainCategory: "sala",
     name: "Rack Nobre 209cm com LED e Pés de Vidro Off White/Naturale Gelius para TV até 85\"",
     imageFile: "/imagens/produtos/rack-nobre-209cm-led-pes-vidro-off-white-gelius-85-polegadas.webp",
@@ -12334,7 +12332,7 @@ Alavancas sob o apoio do braço ajustam altura e inclinação.
   {
     id: "p-imp-036",
     slug: "penteadeira-camarim-sky-1-gaveta-albatroz",
-    category: "comodas",
+    category: "penteadeiras",
     mainCategory: "quarto",
     name: "Penteadeira Camarim Sky 1 Gaveta com Espelho LED Albatroz Móveis",
     imageFile: "/imagens/produtos/penteadeira-camarim-sky-1-gaveta-albatroz.webp",
@@ -12674,7 +12672,7 @@ Sim, é ideal para apartamentos com organização vertical.
   {
   id: "p-imp-159",
   slug: "penteadeira-escrivaninha-canto-star-espelho-organizadora-136cm-branco-liberty",
-  category: "quartos",
+  category: "penteadeiras",
   mainCategory: "quarto",
   name: "Penteadeira e Escrivaninha de Canto Star 136cm com Espelho Organizadora Branco Liberty Móveis",
   imageFile: "/imagens/produtos/penteadeira-escrivaninha-canto-star-espelho-organizadora-136cm-branco-frente.webp",
@@ -12757,7 +12755,7 @@ Se você buscou por **penteadeira de canto**, **penteadeira e escrivaninha de ca
 {
   id: "p-imp-160",
   slug: "penteadeira-suspensa-kelan-60cm-branca-1-gaveta-multifuncional-parede",
-  category: "quartos",
+  category: "penteadeiras",
   mainCategory: "quarto",
   name: "Penteadeira Suspensa Kelan 60cm Branca 1 Gaveta Multifuncional Parede",
   imageFile: "/imagens/produtos/penteadeira-suspensa-kelan-60cm-branca-1-gaveta-frente.webp",
@@ -13953,7 +13951,7 @@ Se você procura um conjunto de poltronas confortáveis, bonitas e versáteis, o
 {
   id: "p-imp-170",
   slug: "kit-2-cadeiras-lua-courino-courissimo-base-metalica-dourada",
-  category: "poltronas",
+  category: "cadeiras",
   categories: ["home-office", "cadeiras"],
   mainCategory: "sala",
   name: "Kit com 2 Cadeiras Lua em Courino com Base Metálica Dourada",
@@ -16636,6 +16634,45 @@ export const allCategories = Array.from(
 ).filter(
   (cat: ProductCategory) =>
     !EXCLUDED_FROM_CATEGORY.includes(cat),
+);
+
+// Eletrodomésticos: páginas seguem acessíveis e indexáveis, mas fora da
+// navegação principal, da home e do destaque do rodapé (site é de móveis).
+export const ELETRO_CATEGORIES: ProductCategory[] = [
+  "eletrodomesticos",
+  "geladeiras",
+  "microondas",
+  "liquidificadores",
+  "air-fryers",
+  "ar-condicionado",
+];
+
+// Categorias finas (1-2 produtos): acessíveis, mas fora de menu, rodapé e
+// sitemap, com noindex, até o catálogo crescer.
+export const THIN_CATEGORIES: ProductCategory[] = [
+  "air-fryers",
+  "sapateiras",
+  "banquetas",
+];
+
+// Ordem editorial das categorias (móveis primeiro) para menu/rodapé/sitemap.
+const CATEGORY_ORDER: ProductCategory[] = [
+  "guarda-roupas", "sofas", "cozinhas", "paineis", "quartos", "mesas",
+  "home-office", "comodas", "cabeceiras", "penteadeiras", "poltronas",
+  "cadeiras", "gamer", "geladeiras", "microondas", "liquidificadores",
+  "ar-condicionado", "eletrodomesticos", "air-fryers", "sapateiras",
+  "banquetas",
+];
+
+export const orderedCategories: ProductCategory[] = [
+  ...CATEGORY_ORDER.filter((cat) => allCategories.includes(cat)),
+  ...allCategories.filter((cat) => !CATEGORY_ORDER.includes(cat)),
+];
+
+// Categorias de móveis para navegação principal e rodapé.
+export const furnitureCategories: ProductCategory[] = orderedCategories.filter(
+  (cat) =>
+    !ELETRO_CATEGORIES.includes(cat) && !THIN_CATEGORIES.includes(cat),
 );
 
 export const formatBRL = (

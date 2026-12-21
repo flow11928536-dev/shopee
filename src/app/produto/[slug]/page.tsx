@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { getProductBySlug, getAllProducts, SITE, CATEGORY_LABELS } from "@/data/products";
-import { getAllGuidesMeta } from "@/data/guides";
 import { notasMontador } from "@/data/notas-montador";
 import ProductDescription from "@/components/ProductDescription";
 import FbViewContent from "../../../components/FbViewContent";
@@ -57,34 +56,39 @@ function getMarketplaceLabel(link: string | null | undefined, platform: string |
   return platform || "marketplace";
 }
 
+// Guia canônico por categoria do produto (link interno direto, sem redirect)
+const CATEGORY_GUIDE: Record<string, { href: string; title: string }> = {
+  "guarda-roupas": { href: "/guia/como-escolher-guarda-roupa-ideal", title: "Como escolher o guarda-roupa ideal" },
+  cozinhas: { href: "/guia/moveis-cozinha-pequena", title: "Móveis para cozinha pequena" },
+  sofas: { href: "/guia/sofa-retratil-vale-a-pena", title: "Sofá retrátil vale a pena?" },
+  mesas: { href: "/guias/como-escolher-mesa", title: "Como escolher mesa de jantar" },
+  paineis: { href: "/guia/guia-instalacao-painel-tv", title: "Como instalar painel de TV" },
+  "home-office": { href: "/guia/moveis-home-office-barato", title: "Móveis para home office barato" },
+  comodas: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
+  quartos: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
+  cadeiras: { href: "/guia/moveis-home-office-barato", title: "Móveis para home office barato" },
+  poltronas: { href: "/guia/melhores-poltronas", title: "Melhores poltronas para sala" },
+  penteadeiras: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
+  sapateiras: { href: "/guia/moveis-quarto-casal", title: "Móveis para quarto de casal" },
+  banquetas: { href: "/guias/como-escolher-mesa", title: "Como escolher mesa de jantar" },
+  cabeceiras: { href: "/guia/colchao-cama-box-densidade", title: "Colchão e cama box: densidade e base" },
+  gamer: { href: "/moveis-gamer", title: "Móveis gamer" },
+  "air-fryers": { href: "/guia/duvidas-frequentes-air-fryer", title: "Dúvidas frequentes sobre air fryer" },
+  geladeiras: { href: "/comparativos/melhores-geladeiras-frost-free", title: "Melhores geladeiras frost free" },
+  eletrodomesticos: { href: "/comparativos", title: "Comparativos de eletrodomésticos" },
+  microondas: { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
+  liquidificadores: { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
+  "ar-condicionado": { href: "/categoria/eletrodomesticos", title: "Eletrodomésticos" },
+  "area-externa": { href: "/guia/moveis-area-externa", title: "Móveis para área externa" },
+};
+
 function getInternalGuide(product: { category: string }) {
-  const terms: Record<string, string[]> = {
-    "air-fryers": ["air fryer", "air-fryer"],
-    "guarda-roupas": ["guarda-roupa"],
-    cozinhas: ["cozinha"],
-    sofas: ["sofá"],
-    mesas: ["mesa"],
-    paineis: ["painel"],
-    "home-office": ["home office", "apartamento pequeno"],
-    eletrodomesticos: ["eletrodoméstico", "comprar"],
-    comodas: ["guarda-roupa", "quarto"],
-    quartos: ["quarto"],
-    cadeiras: ["home office", "apartamento pequeno"],
-    poltronas: ["sofá"],
-    penteadeiras: ["quarto"],
-    sapateiras: ["quarto", "apartamento pequeno"],
-    banquetas: ["cozinha"],
-    cabeceiras: ["quarto"],
-    geladeiras: ["cozinha"],
-    microondas: ["cozinha"],
-    liquidificadores: ["cozinha"],
-    "ar-condicionado": ["apartamento pequeno"],
-  };
-  const match = getAllGuidesMeta().find((guide) => {
-    const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
-    return (terms[product.category] || [product.category]).some((term) => text.includes(term));
-  });
-  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}` };
+  return (
+    CATEGORY_GUIDE[product.category] ?? {
+      href: `/categoria/${product.category}`,
+      title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}`,
+    }
+  );
 }
 
 function getPriorityEditorialVariant(product: { slug: string }) {

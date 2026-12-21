@@ -303,6 +303,7 @@ export default async function GuidePage({ params }: Props) {
   const ctaProduct = getProductBySlug(guide.ctaSlug);
   const relatedGuides: RelatedGuide[] = getAllGuidesMeta()
     .filter((related) => related.slug !== guide.slug)
+    .sort((a, b) => Number(b.cluster === guide.cluster) - Number(a.cluster === guide.cluster))
     .slice(0, 3)
     .map((related) => getGuide(related.slug))
     .filter((related): related is NonNullable<ReturnType<typeof getGuide>> => Boolean(related))
