@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const fabricante = getFabricanteBySlug(slug);
   if (!fabricante) {
-    return { title: "Fabricante não encontrado | Móveis Marília" };
+    return { title: "Fabricante não encontrado" };
   }
 
   return {
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: `${fabricante.desc} Confira os produtos ${fabricante.nome} selecionados pela nossa curadoria técnica.`,
     alternates: { canonical: `${SITE.url}/fabricantes/${fabricante.slug}` },
     openGraph: {
-      title: `Móveis ${fabricante.nome} | Loja de Móveis Marília`,
+      title: `Móveis ${fabricante.nome}`,
       description: fabricante.desc,
       url: `${SITE.url}/fabricantes/${fabricante.slug}`,
       type: "website",

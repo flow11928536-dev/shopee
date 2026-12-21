@@ -28,7 +28,7 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fabricantes e Marcas Parceiras | Móveis Marília - Curadoria Técnica",
+  title: "Fabricantes e marcas de móveis",
   description:
     "Conheça os fabricantes que selecionamos: Madesa, Bartira, Kappesberg, Henn, Demóbile e mais. Marcas avaliadas na prática por 27 anos montando móveis em Marília-SP.",
   alternates: { canonical: `${SITE.url}/fabricantes` },

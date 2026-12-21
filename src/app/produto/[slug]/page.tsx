@@ -67,12 +67,24 @@ function getInternalGuide(product: { category: string }) {
     paineis: ["painel"],
     "home-office": ["home office", "apartamento pequeno"],
     eletrodomesticos: ["eletrodoméstico", "comprar"],
+    comodas: ["guarda-roupa", "quarto"],
+    quartos: ["quarto"],
+    cadeiras: ["home office", "apartamento pequeno"],
+    poltronas: ["sofá"],
+    penteadeiras: ["quarto"],
+    sapateiras: ["quarto", "apartamento pequeno"],
+    banquetas: ["cozinha"],
+    cabeceiras: ["quarto"],
+    geladeiras: ["cozinha"],
+    microondas: ["cozinha"],
+    liquidificadores: ["cozinha"],
+    "ar-condicionado": ["apartamento pequeno"],
   };
   const match = getAllGuidesMeta().find((guide) => {
     const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
     return (terms[product.category] || [product.category]).some((term) => text.includes(term));
   });
-  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${product.category}` };
+  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}` };
 }
 
 function getPriorityEditorialVariant(product: { slug: string }) {
@@ -106,11 +118,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .replace(/\s*\|?\s*Oferta\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
     .trim();
-  const titleBudget = 60 - " | Comparação".length;
-  const title = baseTitle.length <= titleBudget ? baseTitle : baseTitle.split(/\s+/).reduce((out, word) => {
+  // O template do layout acrescenta " | Loja de Móveis Marília".
+  // Corta por palavra inteira e nunca termina em hífen, preposição ou conjunção.
+  const titleBudget = 65 - " | Loja de Móveis Marília".length;
+  const truncated = baseTitle.length <= titleBudget ? baseTitle : baseTitle.split(/\s+/).reduce((out, word) => {
     const next = out ? `${out} ${word}` : word;
     return next.length <= titleBudget ? next : out;
   }, "");
+  const title = truncated
+    .replace(/[\s\-–—,:;|]+$/, "")
+    .replace(/\s+(de|da|do|das|dos|com|para|por|em|e|a|o)$/i, "")
+    .replace(/[\s\-–—,:;|]+$/, "");
   const baseDescription = buildMetaDescription(product);
   const cleanDescription = cleanProductDescription(baseDescription);
   const description = cleanDescription.length > 155 ? `${cleanDescription.substring(0, 152).trimEnd()}...` : cleanDescription;

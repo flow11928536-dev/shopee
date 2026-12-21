@@ -24,7 +24,7 @@ export const montadoresPorCidade: Record<string, Montador[]> = {
       whatsapp: "551499603-3296",
       experiencia: 27,
       biografia:
-        "Com 26 anos de experiência em montagem de móveis, Francisco Carlos Santana é um dos profissionais mais experientes de Marília e região. Sua trajetória inclui passagens pelas maiores redes varejistas do Brasil.",
+        "Com 27 anos de experiência em montagem de móveis, Francisco Carlos Santana é um dos profissionais mais experientes de Marília e região. Sua trajetória inclui passagens pelas maiores redes varejistas do Brasil.",
       tiposMoveis: [
         "Guarda-roupa",
         "Cama box",

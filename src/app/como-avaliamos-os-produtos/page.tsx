@@ -43,7 +43,7 @@ const criteria = [
   {
     number: "04",
     title: "Avaliações de compradores",
-    text: "Observamos a nota, a quantidade de avaliações e os comentários disponíveis. Uma nota isolada não conta toda a história; procuramos padrões que se repetem entre os compradores.",
+    text: "A nota exibida nas páginas é a nota do marketplace, sempre acompanhada da quantidade de avaliações que a sustenta — pode ser dezenas ou milhares, conforme o anúncio. Uma nota isolada não conta toda a história: quanto menor a quantidade, mais cautela; procuramos padrões que se repetem entre os compradores.",
   },
   {
     number: "05",
@@ -116,7 +116,7 @@ export default function ComoAvaliamosOsProdutosPage() {
       />
 
       <section className="border-b border-[#E5DDD3] bg-[#F1E9DE]">
-        <div className="mx-auto max-w-5xl px-5 py-12 sm:px-8 md:py-20">
+        <div className="mx-auto max-w-5xl scroll-mt-40 px-5 pb-12 pt-24 sm:px-8 md:pb-20 md:pt-28">
           <nav aria-label="Breadcrumb" className="mb-8 text-xs text-[#817466]">
             <Link href="/" className="hover:text-[#8B6A43] hover:underline">
               Início

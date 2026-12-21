@@ -60,35 +60,6 @@ function countWords(value) {
 }
 
 // ============================================================
-// lastmod BASEADO NO CONTEÚDO REAL (não na data do build)
-// ============================================================
-// FIX 3 (original): já existia para categorias/guias/produtos.
-// FIX aplicado agora: a home também usa esse valor — antes ela usava
-// `today`, que muda a cada build/deploy mesmo sem alteração real de
-// conteúdo, o que é exatamente o problema que o comentário original
-// descrevia (Google perde confiança em lastmod que "chora lobo").
-function getDataLastMod() {
-  try {
-    const files = [
-      path.join(__dirname, '../src/data/products.ts'),
-      path.join(__dirname, '../src/data/guides.ts'),
-      path.join(__dirname, '../src/app/montadores/marilia/page.tsx'),
-      path.join(__dirname, '../src/app/geladeiras-brastemp/page.tsx'),
-      path.join(__dirname, '../src/app/como-avaliamos-os-produtos/page.tsx'),
-      path.join(__dirname, '../src/app/comparativos/page.tsx'),
-      path.join(__dirname, '../src/app/reviews/page.tsx'),
-      path.join(__dirname, '../src/app/comparativos/geladeira-brastemp-ou-electrolux/page.tsx'),
-      path.join(__dirname, '../src/app/comparativos/melhores-geladeiras-frost-free/page.tsx'),
-      path.join(__dirname, '../src/app/comparativos/geladeira-brastemp-ou-consul/page.tsx'),
-    ];
-    const mtimes = files.map((f) => fs.statSync(f).mtime.getTime());
-    return new Date(Math.max(...mtimes)).toISOString().split('T')[0];
-  } catch {
-    return TODAY;
-  }
-}
-
-// ============================================================
 // REGEX COMPILADOS UMA ÚNICA VEZ (escopo de módulo)
 // ============================================================
 // Antes: cada regex literal (/\b(...)\b/gi) era recriado a cada
@@ -536,13 +507,20 @@ function generateLlmsTxt(site, categories, guides, catGuideIndex, priceByCategor
     `# ${normalizeText(site.name)}`,
     `> ${normalizeText(site.description)}`,
     '',
+    '## Quem é',
+    '- Responsável: Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência (ex-Casas Bahia e Ponto Frio).',
+    `- Sobre o autor: ${siteUrl}/sobre`,
+    `- Montagem de móveis em Marília e região: ${siteUrl}/montadores/marilia`,
+    `- Como os produtos são avaliados: ${siteUrl}/como-avaliamos-os-produtos`,
+    '- Modelo: portal independente de curadoria; a compra acontece no marketplace (Amazon, Mercado Livre ou Shopee). Alguns links são de afiliado e podem gerar comissão sem custo adicional para o comprador.',
+    '- As notas exibidas são as notas dos marketplaces, sempre acompanhadas da quantidade de avaliações.',
+    '',
     '## Especialidades',
-    '- Móveis planejados e modulados',
+    '- Montagem de móveis em Marília-SP e região',
+    '- Guarda-roupas, cozinhas moduladas e painéis de TV',
     '- Sofás retráteis e reclináveis',
-    '- Guarda-roupas e quartos completos',
-    '- Cozinhas moduladas e eletrodomésticos',
+    '- Móveis planejados e modulados (MDF e MDP)',
     '- Home office e móveis para estudantes',
-    '- Setup gamer e móveis para gamers',
     '',
     '## Categorias',
     ...categories.map((category) => `- [${normalizeText(category.label)}](${category.url || categoryUrl(siteUrl, category.slug)}): ${getCategoryDescription(category)}`),
@@ -569,7 +547,7 @@ function generateLlmsTxt(site, categories, guides, catGuideIndex, priceByCategor
         '',
       ];
     }),
-    `Última atualização: ${NOW_ISO}`,
+    `Gerado em: ${NOW_ISO}`,
   ];
 
   return lines.join('\n');
@@ -759,25 +737,24 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
 // ============================================================
 // SITEMAP
 // ============================================================
-function generateSitemap(site, categories, guides, products, pages, contentLastMod) {
+function generateSitemap(site, categories, guides, products, pages) {
   const urls = [];
 
   const categoriasExcluidas = new Set(['moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp']);
   const guiasExcluidos = new Set(['mesas']);
 
   console.log(`📊 Gerando sitemap com ${products.length} produtos`);
-  console.log(`📅 lastmod de conteúdo: ${contentLastMod}`);
-
-  // FIX: home agora usa contentLastMod (não `today`), consistente
-  // com o resto do sitemap — evita lastmod "falso" a cada build.
-  urls.push({ loc: site.url, lastmod: contentLastMod, changefreq: 'daily', priority: '1.0' });
+  // Sem <lastmod>: os dados não têm data real de atualização por página.
+  // Data igual para tudo (ou data do build) faz o Google ignorar o campo.
+  // TODO(dono): registrar data de revisão real por guia/produto e voltar a emitir.
+  urls.push({ loc: site.url, changefreq: 'daily', priority: '1.0' });
 
   for (const cat of categories) {
     if (categoriasExcluidas.has(cat.slug)) {
       console.log(`   ⏭ Pulando categoria excluída: ${cat.slug}`);
       continue;
     }
-    urls.push({ loc: cat.url, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.9' });
+    urls.push({ loc: cat.url, changefreq: 'weekly', priority: '0.9' });
   }
 
   for (const g of guides) {
@@ -785,25 +762,25 @@ function generateSitemap(site, categories, guides, products, pages, contentLastM
       console.log(`   ⏭ Pulando guia sem página indexável própria: ${g.slug}`);
       continue;
     }
-    urls.push({ loc: guideUrl(site.url, g.slug), lastmod: contentLastMod, changefreq: 'monthly', priority: '0.8' });
+    urls.push({ loc: guideUrl(site.url, g.slug), changefreq: 'monthly', priority: '0.8' });
   }
 
   const paginasEspeciais = new Set(['moveis-gamer', 'moveis-para-bebe', 'moveis-para-estudantes']);
   for (const p of pages) {
     if (paginasEspeciais.has(p.slug)) continue;
-    urls.push({ loc: p.url, lastmod: contentLastMod, changefreq: 'monthly', priority: '0.7' });
+    urls.push({ loc: p.url, changefreq: 'monthly', priority: '0.7' });
   }
 
-  urls.push({ loc: `${site.url}/moveis-gamer`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.9' });
-  urls.push({ loc: `${site.url}/moveis-para-bebe`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/moveis-para-estudantes`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/guias`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/guias/sofa-retratil-sala-pequena`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.9' });
-  urls.push({ loc: `${site.url}/guias/guarda-roupa-casal-6-portas`, lastmod: contentLastMod, changefreq: 'weekly', priority: '0.9' });
-  urls.push({ loc: `${site.url}/montadores/marilia`, lastmod: contentLastMod, changefreq: 'monthly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/moveis-gamer`, changefreq: 'weekly', priority: '0.9' });
+  urls.push({ loc: `${site.url}/moveis-para-bebe`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/guias/sofa-retratil-sala-pequena`, changefreq: 'weekly', priority: '0.9' });
+  urls.push({ loc: `${site.url}/guias/guarda-roupa-casal-6-portas`, changefreq: 'weekly', priority: '0.9' });
+  urls.push({ loc: `${site.url}/montadores/marilia`, changefreq: 'monthly', priority: '0.8' });
 
   for (const p of products) {
-    urls.push({ loc: productUrl(site.url, p.slug), lastmod: contentLastMod, changefreq: 'weekly', priority: '0.6' });
+    urls.push({ loc: productUrl(site.url, p.slug), changefreq: 'weekly', priority: '0.6' });
   }
 
   // Dedup mantendo a prioridade mais alta
@@ -829,7 +806,6 @@ ${finalUrls
   .map(
     (u) => `  <url>
     <loc>${escapeXml(u.loc)}</loc>
-    <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`,
@@ -917,7 +893,7 @@ async function generateFiles() {
     slug: cat,
     label: CATEGORY_LABELS[cat] || cat,
     url: categoryUrl(SITE.url, cat),
-    description: `Encontre as melhores ofertas de ${CATEGORY_LABELS[cat] || cat} com preços competitivos e frete para todo Brasil.`,
+    description: `Curadoria de ${CATEGORY_LABELS[cat] || cat} indicada por Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência: compare medidas, materiais, avaliações de compradores e condições no marketplace antes de comprar.`,
   }));
 
   const pages = [
@@ -932,12 +908,11 @@ async function generateFiles() {
     { slug: 'geladeira-brastemp-ou-electrolux', title: 'Geladeira Brastemp ou Electrolux', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-electrolux'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B.' },
     { slug: 'melhores-geladeiras-frost-free', title: 'Melhores geladeiras Frost Free', url: pageUrl(SITE.url, 'comparativos/melhores-geladeiras-frost-free'), description: 'Seleção de geladeiras Frost Free para comparar antes da compra.' },
     { slug: 'geladeira-brastemp-ou-consul', title: 'Geladeira Brastemp ou Consul', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-consul'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK.' },
-    { slug: 'montadores-marilia', title: 'Montadores em Marília', url: pageUrl(SITE.url, 'montadores/marilia'), description: 'Serviço de montagem de móveis em Marília e região. Montador profissional com experiência.' },
+    { slug: 'montadores-marilia', title: 'Montadores em Marília', url: pageUrl(SITE.url, 'montadores/marilia'), description: 'Montagem de móveis em Marília-SP e região com Francisco Carlos Santana, montador com 27 anos de experiência. Orçamento pelo WhatsApp informando tipo de móvel, portas e gavetas.' },
     { slug: 'politicas', title: 'Políticas e Transparência', url: pageUrl(SITE.url, 'politicas'), description: 'Políticas de privacidade, termos de uso e transparência do site.' },
     { slug: 'contato', title: 'Contato', url: pageUrl(SITE.url, 'contato'), description: 'Entre em contato conosco por e-mail ou WhatsApp.' },
   ];
 
-  const contentLastMod = getDataLastMod();
 
   const stats = {
     totalCategories: categories.length,
@@ -971,7 +946,7 @@ async function generateFiles() {
     ),
   );
   fs.writeFileSync(path.join(publicDir, 'robots.txt'), generateRobotsTxt(SITE));
-  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), generateSitemap(SITE, categories, guides, products, pages, contentLastMod));
+  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), generateSitemap(SITE, categories, guides, products, pages));
   fs.writeFileSync(path.join(publicDir, 'content-opportunities.json'), JSON.stringify(opps, null, 2));
 
   console.log('✅ Arquivos de SEO gerados com sucesso!');

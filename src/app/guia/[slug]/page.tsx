@@ -48,14 +48,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!guide) return {};
 
   const path = `/guia/${guide.slug}`;
-  const publishedDate = (guide as unknown as Record<string, unknown>).datePublished as string || "2024-06-15";
-  const modifiedDate = (guide as unknown as Record<string, unknown>).dateModified as string || publishedDate;
-
+  // Os guias não têm data de publicação/revisão nos dados: não inventar.
+  // TODO(dono): registrar datePublished/dateModified reais por guia em src/data/guides.ts.
   const seoOverride = GUIDE_SEO_OVERRIDES[slug];
   const baseTitle = seoOverride?.title || guide.seoTitle;
   const optimizedTitle = baseTitle.length > 60
-    ? `${baseTitle.substring(0, 57).trimEnd()}...`
-    : baseTitle;
+    ? `${baseTitle.substring(0, 57).replace(/\s+\S*$/, "").replace(/[\s\-–—,;:]+$/, "")}...`
+    : baseTitle.replace(/[\s\-–—,;:]+$/, "");
 
   const baseDescription = seoOverride?.description || guide.seoDescription;
   const optimizedDescription = baseDescription.length > 155
@@ -88,9 +87,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: optimizedDescription,
       url: `${SITE.url}${path}`,
       type: "article",
-      publishedTime: publishedDate,
-      modifiedTime: modifiedDate,
-      authors: [SITE.name],
+      authors: ["Francisco Carlos Santana"],
       siteName: SITE.name,
       locale: "pt_BR",
       images: [
@@ -113,9 +110,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       site: "@moveisbrasil",
     },
     other: {
-      "article:published_time": publishedDate,
-      "article:modified_time": modifiedDate,
-      "article:author": SITE.name,
+      "article:author": "Francisco Carlos Santana",
       "article:section": guide.keyword || "Móveis",
     },
   };
@@ -318,8 +313,6 @@ export default async function GuidePage({ params }: Props) {
       intro: related.intro,
     }));
   const path = `/guia/${guide.slug}`;
-  const publishedDate = (guide as unknown as Record<string, unknown>).datePublished as string || "2024-06-15";
-  const modifiedDate = (guide as unknown as Record<string, unknown>).dateModified as string || publishedDate;
 
   const mainKeyword = guide.keyword || "Móveis";
 
@@ -338,8 +331,6 @@ export default async function GuidePage({ params }: Props) {
       },
       url: `${SITE.url}${path}`,
       inLanguage: "pt-BR",
-      datePublished: publishedDate,
-      dateModified: modifiedDate,
         author: {
       "@id": `${SITE.url}/sobre/#person`,
       name: "Francisco Carlos Santana",
@@ -433,7 +424,7 @@ export default async function GuidePage({ params }: Props) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/65 to-stone-900/40" />
         </div>
-        <div className="relative mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20 lg:py-24">
+        <div className="relative mx-auto max-w-3xl scroll-mt-40 px-4 pb-16 pt-24 sm:px-6 sm:pb-20 sm:pt-28 lg:pb-24">
           <div className="mb-4 [&_a]:text-stone-300 [&_a:hover]:text-white">
             <Breadcrumbs keyword={guide.keyword} />
           </div>
@@ -443,16 +434,13 @@ export default async function GuidePage({ params }: Props) {
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-200">
             {guide.intro}
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-4 text-xs text-stone-400">
+          <div className="mt-6 flex flex-wrap items-center gap-4 text-xs text-stone-300">
             <span>
-              Atualizado em{" "}
-              <time dateTime={modifiedDate}>
-                {new Date(modifiedDate).toLocaleDateString("pt-BR", {
-                  day: "numeric",
-                  month: "long",
-                  year: "numeric",
-                })}
-              </time>
+              Por{" "}
+              <Link href="/sobre" className="font-semibold text-white underline-offset-4 hover:underline">
+                Francisco Carlos Santana
+              </Link>
+              , montador de móveis em Marília-SP com 27 anos de experiência
             </span>
             <span aria-hidden="true">·</span>
             <span>

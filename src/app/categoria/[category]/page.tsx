@@ -12,6 +12,24 @@ import {
 } from "@/data/products";
 import type { ProductCategory, Product } from "@/types";
 import ProductGrid from "@/components/ProductGrid";
+import { getGuide } from "@/data/guides";
+
+// Guia relacionado por categoria (link interno categoria -> guia)
+const CATEGORY_GUIDE: Record<string, string> = {
+  "guarda-roupas": "como-escolher-guarda-roupa-ideal",
+  cozinhas: "moveis-cozinha-pequena",
+  sofas: "sofa-retratil-vale-a-pena",
+  paineis: "guia-instalacao-painel-tv",
+  racks: "guia-instalacao-painel-tv",
+  quartos: "moveis-quarto-casal",
+  comodas: "moveis-quarto-casal",
+  cabeceiras: "moveis-quarto-casal",
+  "home-office": "moveis-home-office-barato",
+  mesas: "conjunto-sala-de-jantar",
+  "air-fryers": "melhor-air-fryer-2026",
+  eletrodomesticos: "melhores-lojas-moveis-online",
+  geladeiras: "melhores-lojas-moveis-online",
+};
 
 interface Props {
   params: Promise<{ category: string }>;
@@ -218,6 +236,14 @@ export default async function CategoryPage({ params }: Props) {
           <p className="section-copy mt-4 max-w-2xl">
             {items.length} {items.length === 1 ? "produto selecionado" : "produtos selecionados"}. Compare medidas, avaliações, materiais e condições atuais antes de abrir o anúncio.
           </p>
+          {CATEGORY_GUIDE[slug] && getGuide(CATEGORY_GUIDE[slug]) && (
+            <p className="mt-4 text-sm text-[#6f7c86]">
+              Antes de escolher, leia o guia do montador:{" "}
+              <Link href={`/guia/${CATEGORY_GUIDE[slug]}`} className="font-extrabold text-[#b84b34] hover:underline">
+                {getGuide(CATEGORY_GUIDE[slug])!.h1} →
+              </Link>
+            </p>
+          )}
 
           {slug === "geladeiras" && (
             <div className="mt-5 flex flex-wrap gap-2">

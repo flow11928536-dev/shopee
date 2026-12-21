@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     "Assista aos vídeos da Loja de Móveis Marília sobre móveis, montagem, medidas e compras seguras em marketplaces.",
   alternates: { canonical: `${SITE.url}/videos` },
   openGraph: {
-    title: "Vídeos sobre móveis e compras online | Loja de Móveis Marília",
+    title: "Vídeos sobre móveis e compras online",
     description:
       "Vídeos com dicas práticas para escolher móveis, conferir medidas e comprar online com mais segurança.",
     url: `${SITE.url}/videos`,

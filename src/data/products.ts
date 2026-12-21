@@ -10,7 +10,7 @@ export const SITE = {
   name: "Loja de Móveis Marília",
   shortName: "Móveis Indicado Por um Montador Profissional",
   description:
-    "Móveis indicados por um montador de Móveis profissional. Compare ofertas de sofás, guarda-roupas, cozinhas e racks do Mercado Livre e da Shopee, verificando medidas, materiais, avaliações, frete e condições antes de comprar.",
+    "Curadoria de móveis de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Compare sofás, guarda-roupas, cozinhas e racks da Amazon, do Mercado Livre e da Shopee verificando medidas, materiais, avaliações, frete e condições antes de comprar. Alguns links são de afiliado e podem gerar comissão sem custo adicional.",
   whatsapp: "5514996033296",
   email: "contato@lojademoveismarilia.com.br",
   city: "Marília",
