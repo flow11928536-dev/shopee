@@ -9000,12 +9000,12 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
     alt: "Rack ripado Valência da Mavaular com 2 portas em Naturalle para TV até 85 polegadas",
     rating: 4.9,
     reviews: 184,
-    discount: 15,
-    price: 739.99,
-    originalPrice: 874.00,
+    discount: null,
+    price: 889.00,
+    originalPrice: null,
     badge: "100% MDF",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3LR9Hmt8nS",
+    affiliateLink: "https://s.shopee.com.br/6fjoDndYuz",
     descricao: `
 # Rack Ripado Valência 220cm | Mavaular
 
@@ -11935,60 +11935,60 @@ Pistão aguenta, mas a espuma D28 cede mais rápido acima de 110kg.
   },
   {
     id: "p-imp-160",
-    slug: "mesa-gamer-rgb-140cm-mancer-arcane-led-preta-mdf-18mm",
+    slug: "mesa-gamer-slim-rgb-hayom-mg1002-mousepad-120x60cm-preta",
     category: "gamer",
     mainCategory: "gamer",
-    name: "Mesa Gamer RGB 140cm Com LED Mancer Arcane Preta MDF 18mm 75kg",
-    imageFile: "/imagens/produtos/mesa-gamer-rgb-140cm-mancer-arcane-preta-frente.webp",
-    displayImage: "/imagens/produtos/mesa-gamer-rgb-140cm-mancer-arcane-preta-frente.webp",
-    alt: "Mesa gamer Mancer Arcane 140cm preta RGB MDF 18mm com LED",
-    rating: 4.7,
-    reviews: 6,
-    discount: 21,
-    price: 663.00,
-    originalPrice: 847.07,
-    badge: "MDF 18MM | RGB",
-    platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/2KDxXqW",
-    shopeeLink: "https://s.shopee.com.br/8pkndI3du5",
+    name: "Mesa Gamer Slim RGB Hayom MG1002 com Mousepad 120x60cm Preta",
+    imageFile: "https://levelprime.com.br/wp-content/uploads/2026/04/54b9e1309b854107c3e900fecbaae1a9.png",
+    displayImage: "https://levelprime.com.br/wp-content/uploads/2026/04/54b9e1309b854107c3e900fecbaae1a9.png",
+    alt: "Mesa gamer Slim RGB Hayom MG1002 preta 120x60cm com mousepad, apoio para headset e copo",
+    rating: 0,
+    reviews: 0,
+    discount: null,
+    price: 538.87,
+    originalPrice: null,
+    badge: "RGB | MOUSEPAD",
+    platform: "Shopee",
+    affiliateLink: "https://s.shopee.com.br/7Ag4oibeu6",
     descricao: `
-# Mesa Gamer RGB 140cm Mancer Arcane | Mancer
+# Mesa Gamer Slim RGB Hayom MG1002 | Hayom
 
-A Mancer Arcane é uma mesa reta 140cm com RGB integrado de 10 modos, MDF 18mm textura carbono e estrutura em aço 40x80mm. Suporta 75kg no tampo.
+A Hayom MG1002 é uma mesa gamer slim de 120x60cm em MDF preto, com iluminação RGB, mousepad incluso e apoios para headset e copo. Suporta até 60kg.
 
 ## Diferenciais
-- RGB integrado com 10 modos.
-- MDF 18mm textura carbono.
-- Estrutura em aço 40x80mm.
-- 2 passa-fios embutidos.
+- Iluminação RGB integrada.
+- Mousepad incluso.
+- Apoio para headset e para copo.
+- Tampo em MDF preto de 120x60cm.
 
 ## Especificações Técnicas
 | Especificação | Detalhe |
 | :--- | :--- |
-| **Dimensão** | 140cm x 60cm x 75cm |
-| **Tampo** | MDF 18mm textura carbono |
-| **Estrutura** | Aço 40x80mm |
-| **Capacidade** | 75kg tampo |
-| **RGB** | 10 modos |
-| **Extras** | 2 passa-fios |
+| **Marca** | Hayom |
+| **Modelo** | MG1002 |
+| **Dimensão do tampo** | 120cm x 60cm |
+| **Material** | MDF |
+| **Cor** | Preto |
+| **Capacidade** | Até 60kg |
+| **Extras** | Mousepad, apoio para headset e apoio para copo |
 
 ## Dúvidas Frequentes
-**1. Precisa comprar fita LED?**
-Não, o RGB já é integrado contornando o tampo.
+**1. O mousepad está incluso?**
+Sim, a mesa acompanha mousepad.
 
-**2. Tem gavetas?**
-Não, foco é design clean e iluminação.
+**2. Quanto peso a mesa suporta?**
+Até 60kg, conforme o anúncio.
   `,
-    marca: "Mancer",
+    marca: "Hayom",
     keywords: [
-      "mesa gamer rgb 140cm",
-      "mesa gamer mancer arcane",
-      "mesa gamer mdf 18mm",
-      "mesa gamer com passa fios",
-      "mesa gamer led integrado"
+      "mesa gamer rgb 120cm",
+      "mesa gamer hayom mg1002",
+      "mesa gamer com mousepad",
+      "mesa gamer apoio headset copo",
+      "mesa gamer mdf preta"
     ],
-    seoTitle: "Mesa Gamer RGB 140cm Mancer Arcane MDF 18mm LED 75kg",
-    seoDescription: "Mesa gamer RGB 140cm Mancer Arcane com LED 10 modos, MDF 18mm e estrutura aço 75kg. 2 passa-fios. R$ 663.",
+    seoTitle: "Mesa Gamer Slim RGB Hayom MG1002 Mousepad 120x60cm 60kg",
+    seoDescription: "Mesa gamer Slim RGB Hayom MG1002 120x60cm em MDF preto, com mousepad, apoio para headset e copo. Suporta até 60kg. R$ 538,87 na Shopee.",
   },
   {
     id: "p-imp-161",
