@@ -24,7 +24,7 @@ const editorialLinks = [
 
 const faqItems = [
   { question: "O site vende os móveis diretamente?", answer: "Não. A Loja de Móveis Marília é um portal independente de curadoria. Ao clicar em uma oferta, você vai para o marketplace ou vendedor indicado, onde a compra, o pagamento, a entrega e a garantia são tratados." },
-  { question: "Como vocês escolhem os produtos?", answer: "Organizamos os itens por categoria e usamos as informações disponíveis no catálogo, como medidas, materiais, avaliações, marca, pontos de atenção e contexto de uso. Quando há uma nota técnica do montador, ela aparece na página do produto." },
+  { question: "Como vocês escolhem os produtos?", answer: "A curadoria é de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Organizamos os itens por categoria e usamos medidas, materiais, avaliações, marca, pontos de atenção e contexto de uso. Quando há uma nota técnica do montador, ela aparece na página do produto." },
   { question: "O preço mostrado é definitivo?", answer: "Não necessariamente. Preço, frete, estoque, prazo, vendedor, voltagem e condições podem variar. Por isso, os CTAs levam ao anúncio atual para você confirmar os dados antes de finalizar." },
 ];
 
@@ -43,21 +43,21 @@ function getApplianceProducts() {
 }
 
 export const metadata: Metadata = {
-  title: "Móveis para comprar online com mais segurança",
-  description: "Compare móveis e eletrodomésticos pelos dados disponíveis, pontos de atenção e contexto de uso antes de abrir a oferta atual no marketplace.",
-  keywords: ["móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "eletrodomésticos", "móveis para casa"],
+  title: { absolute: "Montador de móveis em Marília indica móveis | Loja de Móveis Marília" },
+  description: "Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência, indica móveis para comprar online comparando medidas, materiais, avaliações e pontos de atenção.",
+  keywords: ["montador de móveis em Marília", "móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "móveis para casa"],
   alternates: { canonical: SITE.url },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
     type: "website",
     url: SITE.url,
-    title: "Móveis para comprar online com mais segurança",
-    description: "Uma curadoria independente para comparar os dados disponíveis, os pontos de atenção e as condições antes do checkout.",
+    title: "Montador de móveis em Marília indica móveis | Loja de Móveis Marília",
+    description: "Curadoria de Francisco Carlos Santana, montador em Marília-SP há 27 anos, para comparar medidas, materiais e condições antes do checkout.",
     siteName: SITE.name,
     locale: "pt_BR",
     images: [{ url: `${SITE.url}${HERO_IMAGE}`, width: 1568, height: 672, alt: "Ambiente com móveis selecionados pela Loja de Móveis Marília" }],
   },
-  twitter: { card: "summary_large_image", title: "Móveis para comprar online com mais segurança", description: "Compare os dados disponíveis antes de abrir a oferta atual.", images: [`${SITE.url}${HERO_IMAGE}`] },
+  twitter: { card: "summary_large_image", title: "Montador de móveis em Marília indica móveis | Loja de Móveis Marília", description: "Indicações de Francisco Carlos Santana, montador em Marília-SP com 27 anos de experiência.", images: [`${SITE.url}${HERO_IMAGE}`] },
 };
 
 const faqSchema = {
@@ -87,9 +87,9 @@ export default function HomePage() {
       <main>
         <section className="site-container hero-grid" aria-labelledby="home-title">
           <div className="hero-copy">
-            <p className="eyebrow">Curadoria independente · compra informada</p>
-            <h1 id="home-title" className="mt-4">Escolha o móvel certo. <em>Compre no lugar certo.</em></h1>
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Compare os dados disponíveis, os pontos de atenção e o contexto de uso antes de sair daqui para a oferta atual na Amazon, no Mercado Livre ou na Shopee.</p>
+            <p className="eyebrow">Francisco Carlos Santana · montador em Marília-SP há 27 anos</p>
+            <h1 id="home-title" className="mt-4">Móveis indicados por um <em>montador de móveis em Marília.</em></h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Sou Francisco Carlos Santana e monto móveis há 27 anos. Aqui faço a curadoria do que vale a pena comprar online — medidas, materiais, avaliações e pontos de atenção — antes de você sair para a oferta atual na Amazon, no Mercado Livre ou na Shopee. <Link href="/sobre" className="font-bold text-[#b84b34] hover:underline">Conheça o montador</Link>.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver escolhas em destaque <ArrowRight size={17} /></Link>
               <Link href="#categorias" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#ccd6db] bg-white px-6 text-sm font-extrabold text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Escolher por ambiente</Link>

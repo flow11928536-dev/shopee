@@ -21,7 +21,7 @@ export const CROSS_SELL: Record<string, ProductCategory[]> = {
 export const GUIDE_CLUSTERS: { cluster: number; titulo: string; slugs: string[] }[] = [
   {
     cluster: 1,
-    titulo: "Guias por Tipo (Conversão)",
+    titulo: "Guias de compra por ambiente e tipo de móvel",
     slugs: [
       "moveis-area-externa",
       "moveis-planejados-vs-modulados",
@@ -47,7 +47,7 @@ export const GUIDE_CLUSTERS: { cluster: number; titulo: string; slugs: string[] 
   },
   {
     cluster: 2,
-    titulo: "Dúvidas e Dicas ",
+    titulo: "Dúvidas, cuidados e manutenção",
     slugs: [
       "por-que-moveis-estalam",
       "como-envelopar-moveis",
@@ -81,12 +81,12 @@ export const GUIDE_CLUSTERS: { cluster: number; titulo: string; slugs: string[] 
   },
   {
     cluster: 4,
-    titulo: "SEO Local",
+    titulo: "Comprar móveis na sua cidade",
     slugs: ["moveis-usados-perto-de-mim", "lojas-moveis-sao-paulo", "lojas-moveis-curitiba"],
   },
   {
     cluster: 5,
-    titulo: "Evergreen Alto Volume",
+    titulo: "Materiais, preços e ideias para a casa",
     slugs: [
       "tipos-madeira-para-moveis",
       "quanto-custa-moveis-planejados",
@@ -155,7 +155,7 @@ const guiaCozinhaPequena: Guide = {
     {
       type: "grid",
       title: "Eletrodomésticos que Cabem na Cozinha Pequena",
-      subtitle: "Cross-sell inteligente: geladeira, micro-ondas e air fryer compactos",
+      subtitle: "Geladeira, micro-ondas e air fryer compactos para completar a cozinha",
       slugs: [
         "geladeira-frost-free-frost-360l",
         "micro-ondas-30l-espelhado",
@@ -2744,7 +2744,7 @@ const buildFromSeed = (slug: string, seed: GuideSeed): Guide => {
     {
       type: "grid",
       title: "Combina Muito Bem",
-      subtitle: "Cross-sell de eletrodomésticos e itens relacionados",
+      subtitle: "Itens que combinam com a sua escolha",
       category: "cozinhas",
       limit: 3,
     },
@@ -2809,7 +2809,9 @@ const buildFromSeed = (slug: string, seed: GuideSeed): Guide => {
     intro: seed.intro,
     heroImage: seed.heroImage,
     heroAlt: seed.heroAlt,
-    seoTitle: `${seed.h1.split(":")[0]} | Móveis Marília`.slice(0, 60),
+    seoTitle: seed.h1.split(":")[0].length <= 60
+      ? seed.h1.split(":")[0]
+      : seed.h1.split(":")[0].slice(0, 57).replace(/\s+\S*$/, "").replace(/[\s\-–—,;:]+$/, "") + "...",
     seoDescription: seed.intro.slice(0, 155),
     ctaSlug: seed.ctaSlug,
     blocks,

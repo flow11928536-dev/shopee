@@ -6,7 +6,7 @@ import { SITE } from "@/data/products";
 const LAST_UPDATED = "2026-12-15"; // FIXO! Não usa new Date() senão o Google acha que muda todo dia
 
 export const metadata: Metadata = {
-  title: "Sobre Francisco Santana - 27 Anos Montando Móveis | Móveis Marília",
+  title: "Sobre Francisco Carlos Santana — 27 anos montando móveis",
   description:
     "Conheça Francisco Santana, montador com 27 anos de experiência em Casas Bahia e Ponto Frio. Curadoria de Móveis baseada em milhares de montagens reais em Marília-SP.",
   alternates: {
@@ -133,7 +133,7 @@ export default function AboutPage() {
           <section>
             <h2 className="text-2xl font-semibold text-stone-900">Como eu escolho os Móveis que recomendo</h2>
             <ol className="list-decimal space-y-3 pl-6 mt-4">
-              <li><strong>Avaliações reais</strong> – Só produto com centenas de avaliações de quem comprou e montou.</li>
+              <li><strong>Avaliações reais</strong> – A nota mostrada é a do marketplace, sempre com a quantidade de avaliações ao lado. Produto com poucas avaliações pede mais cautela, e eu deixo isso visível em vez de esconder.</li>
               <li><strong>Material e ferragem</strong> – Eu olho MDF, MDP, dobradiça, corrediça. Se for fraco, eu não recomendo.</li>
               <li><strong>Facilidade de montagem</strong> – Se precisa de 3 pessoas e 5 horas, já aviso. Se é fácil, falo também.</li>
               <li><strong>Marca e pós-venda</strong> – Prefiro marca que responde quando dá defeito.</li>

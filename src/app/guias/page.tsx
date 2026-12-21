@@ -7,22 +7,22 @@ import { SITE } from "@/data/products";
 const LAST_UPDATED = "2026-08-28";
 
 export const metadata: Metadata = {
-  title: "Guias de compra de móveis | Conteúdo especializado",
+  title: "Guias de compra de móveis",
   description:
-    "Guias especializados sobre móveis e eletrodomésticos. Aprenda a escolher sofá, guarda-roupa, cozinha planejada, home office e muito mais, com comparativos e dicas práticas.",
+    "Guias de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência: sofá, guarda-roupa, cozinha, home office, materiais e montagem.",
   keywords: [
-    "guias de compra de Moveis",
-    "como escolher Moveis",
+    "guias de compra de móveis",
+    "como escolher móveis",
     "guia de sofá",
     "guia de guarda roupa",
     "guia de cozinha planejada",
     "guia de home office",
     "comparativo MDF MDP",
     "dicas de decoração",
-    "Moveis para apartamento pequeno",
-    "guia de Moveis baratos",
-    "como comprar Moveis online",
-    "guias de Moveis Brasil",
+    "móveis para apartamento pequeno",
+    "guia de móveis baratos",
+    "como comprar móveis online",
+    "montador de móveis em Marília",
   ].join(", "),
   alternates: {
     canonical: `${SITE.url}/guias`,
@@ -42,27 +42,27 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Guias de Compra de Moveis | Conteúdo Especializado | Moveis Brasil",
+    title: "Guias de compra de móveis | Loja de Móveis Marília",
     description:
-      "Guias completos para escolher Moveis com confiança. Sofás, guarda-roupas, cozinhas, home office. Comparativos, análises de materiais e dicas práticas de especialistas para todo o Brasil.",
+      "Guias completos de Francisco Carlos Santana, montador em Marília-SP há 27 anos, para escolher móveis com confiança: sofás, guarda-roupas, cozinhas e home office.",
     url: `${SITE.url}/guias`,
     type: "website",
-    siteName: "Moveis Brasil",
+    siteName: "Loja de Móveis Marília",
     locale: "pt_BR",
     images: [
       {
         url: `${SITE.url}/banners/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Guias de Compra de Moveis — Conteúdo especializado da Moveis Brasil",
+        alt: "Guias de compra de móveis — Loja de Móveis Marília",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Guias de Compra de Moveis | Conteúdo Especializado | Moveis Brasil",
+    title: "Guias de compra de móveis | Loja de Móveis Marília",
     description:
-      "Guias completos para escolher Moveis com confiança. Comparativos, análises de materiais e dicas práticas de especialistas.",
+      "Guias de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência.",
     images: [`${SITE.url}/banners/og-image.jpg`],
     creator: "@moveisbrasil",
     site: "@moveisbrasil",
@@ -77,10 +77,10 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "@id": `${SITE.url}/guias/#webpage`,
-    name: "Guias de Compra de Moveis — Conteúdo Especializado",
+    name: "Guias de compra de móveis — Loja de Móveis Marília",
     url: `${SITE.url}/guias`,
     description:
-      "Portal com guias completos para ajudar você a escolher Moveis com confiança. Sofás, guarda-roupas, cozinhas, home office e mais. Análises de materiais, comparativos e dicas práticas para todo o Brasil.",
+      "Guias de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência, para escolher sofás, guarda-roupas, cozinhas e home office com confiança.",
     inLanguage: "pt-BR",
     datePublished: "2024-01-15",
     dateModified: LAST_UPDATED,
@@ -91,9 +91,9 @@ const jsonLd = [
     },
     about: {
       "@type": "Thing",
-      name: "Guias de compra de Moveis e eletrodomésticos",
+      name: "Guias de compra de móveis e eletrodomésticos",
       description:
-        "Conteúdo especializado sobre Moveis, eletrodomésticos, decoração, dicas de compra, comparativos de materiais e avaliações de produtos.",
+        "Conteúdo sobre móveis, eletrodomésticos, materiais, montagem e avaliações de produtos, escrito por um montador profissional de Marília-SP.",
     },
     mainEntity: {
       "@type": "ItemList",
@@ -140,7 +140,7 @@ const jsonLd = [
     publisher: {
       "@type": "Organization",
       "@id": `${SITE.url}/#organization`,
-      name: "Moveis Brasil",
+      name: "Loja de Móveis Marília",
     },
   },
   {
@@ -221,11 +221,11 @@ export default function GuidesIndexPage() {
                 className="mt-4 text-3xl font-light leading-[1.1] tracking-tight text-[#FAF8F5] sm:text-4xl md:text-5xl"
                 style={{ fontFamily: "var(--font-display)" }}
               >
-                Guias de Compra de <span className="italic text-[#C5A880]">Moveis</span>
+                Guias de compra de <span className="italic text-[#C5A880]">móveis</span>
               </h1>
 
               <p className="mt-4 text-sm leading-relaxed text-[#F5F0E8]/80 sm:text-base">
-                Conteúdo técnico para escolher Moveis com inteligência. Material ideal, medidas corretas e análises honestas sobre produtos e fabricantes.
+                Guias escritos por Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Material ideal, medidas corretas e o que conferir na montagem antes de comprar.
               </p>
 
               {/* Stats Mini Cards */}
@@ -239,11 +239,16 @@ export default function GuidesIndexPage() {
                   </div>
                 </div>
                 <div className="text-xs text-[#F5F0E8]/50" style={{ fontFamily: "var(--font-mono)" }}>
-                  Atualizado em{" "}
+                  Por{" "}
+                  <Link href="/sobre" className="underline-offset-4 hover:underline">
+                    Francisco Carlos Santana
+                  </Link>
+                  , montador em Marília-SP · Atualizado em{" "}
                   {new Date(LAST_UPDATED).toLocaleDateString("pt-BR", {
                     day: "numeric",
                     month: "long",
                     year: "numeric",
+                    timeZone: "UTC",
                   })}
                 </div>
               </div>
@@ -469,7 +474,7 @@ export default function GuidesIndexPage() {
                     Não encontrou o que <span className="italic">procurava</span>?
                   </h2>
                   <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-                    Estamos sempre produzindo novos guias. Se você tem dúvidas sobre algum tema específico de Moveis ou decoração, entre em contato. Sua pergunta pode virar nosso próximo conteúdo.
+                    Estamos sempre produzindo novos guias. Se você tem dúvidas sobre algum tema específico de móveis ou decoração, entre em contato. Sua pergunta pode virar nosso próximo conteúdo.
                   </p>
                   <Link
                     href="/contato"

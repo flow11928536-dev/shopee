@@ -20,6 +20,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Compensa a barra superior + header fixos ao navegar por âncoras */
+    scroll-padding-top: 10rem;
     background: var(--canvas);
     -webkit-font-smoothing: antialiased;
   }

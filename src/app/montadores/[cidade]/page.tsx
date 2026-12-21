@@ -27,12 +27,12 @@ export async function generateMetadata({ params }: Props) {
   const estado = montadores[0].estado;
 
   return {
-    title: `Montador de Móveis em ${nomeCidade} - Profissionais Verificados`,
+    title: `Montador de móveis em ${nomeCidade}`,
     description: `Precisa de montador de móveis em ${nomeCidade}, ${estado}? Encontre profissionais confiáveis para montagem de guarda-roupa, cozinha, painel e móveis de internet.`,
     alternates: { canonical: `/montadores/${cidade}` },
     openGraph: {
       title: `Montador de Móveis Profissional em ${nomeCidade}`,
-      description: `Contate direto os melhores montadores de móveis em ${nomeCidade}. Atendimento rápido e preço justo.`,
+      description: `Fale direto com montadores de móveis em ${nomeCidade}, ${estado}, e peça orçamento pelo WhatsApp informando o tipo de móvel, portas e gavetas.`,
       url: `/montadores/${cidade}`,
       type: "website",
     },
@@ -53,7 +53,10 @@ export default async function MontadorPage({ params }: Props) {
   const faqItems = [
     {
       question: `Quanto custa o serviço de um montador de móveis em ${nomeCidade}?`,
-      answer: `O valor varia conforme a complexidade e o tamanho do móvel. Itens simples, como cabeceiras ou criados-mudos, costumam ter valores fixos menores, enquanto guarda-roupas grandes ou cozinhas completas são avaliados por número de portas e gavetas. Recomendamos falar direto com um dos profissionais listados acima pelo WhatsApp para receber um orçamento exato e gratuito.`,
+      // TODO(dono): inserir aqui as faixas de preço reais de montagem em Marília
+      // por tipo de móvel (ex.: guarda-roupa 6 portas, cozinha modulada, painel).
+      // Sem esses valores reais, a resposta explica como o orçamento é calculado.
+      answer: `Não há um preço único: o orçamento é calculado pelo tipo de móvel, pelo número de portas e gavetas, pela complexidade da montagem (fixação na parede, nivelamento, portas de correr) e pela distância até o endereço. Para receber o valor exato, envie pelo WhatsApp uma foto ou o link do anúncio do móvel, as medidas e o bairro — com isso o profissional consegue orçar sem visita. Itens simples, como cabeceiras e criados-mudos, costumam custar menos que guarda-roupas grandes e cozinhas completas.`,
     },
     {
       question: "Os montadores atendem aos finais de semana e feriados?",
@@ -127,7 +130,7 @@ export default async function MontadorPage({ params }: Props) {
                   className="inline-block rounded-full bg-[#C5A880]/20 px-2.5 py-1 sm:px-3 sm:py-1.5 text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#C5A880]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
-                  Verificados • {estado}
+                  Montadores • {nomeCidade} - {estado}
                 </span>
                 <span className="flex items-center gap-1.5 text-[10px] sm:text-xsxs text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
                   <span className="relative flex h-2 w-2">
@@ -164,10 +167,10 @@ export default async function MontadorPage({ params }: Props) {
                 </div>
                 <div className="rounded-lg bg-white/10 px-3 py-2 sm:px-4 backdrop-blur-sm border border-white/10">
                   <div className="text-lg sm:text-xl font-bold text-[#FAF8F5]" style={{ fontFamily: "var(--font-mono)" }}>
-                    100%
+                    {Math.max(...montadores.map((m) => m.raioAtendimento))} km
                   </div>
                   <div className="text-[10px] sm:text-xs uppercase tracking-wider text-[#F5F0E8]/60" style={{ fontFamily: "var(--font-mono)" }}>
-                    Perfis Verificados
+                    Raio de atendimento
                   </div>
                 </div>
               </div>
@@ -203,11 +206,15 @@ export default async function MontadorPage({ params }: Props) {
             className="mt-2 text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-[#1A1614]"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Profissionais de <span className="italic">Confiança</span> em {nomeCidade}
+            Montadores de móveis em <span className="italic">{nomeCidade}</span>
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-neutral-600 max-w-2xl">
-            Clique para ver portfólio e entrar em contato via WhatsApp.
+            Atendimento em {nomeCidade} e região, em um raio de até{" "}
+            {Math.max(...montadores.map((m) => m.raioAtendimento))} km. Clique para ver o
+            perfil e pedir orçamento via WhatsApp — envie foto ou link do móvel, medidas e bairro.
           </p>
+          {/* TODO(dono): listar os bairros de Marília atendidos e fotos reais de
+              serviços concluídos; hoje os dados só trazem cidade e raio de atendimento. */}
         </header>
 
         <MontadoresSection montadores={montadores} cidadeSlug={cidade} />
