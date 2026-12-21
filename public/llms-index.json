@@ -3,7 +3,7 @@
     "name": "Loja de Móveis Marília",
     "url": "https://www.lojademoveismarilia.com.br",
     "description": "Curadoria de móveis de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Compare sofás, guarda-roupas, cozinhas e racks da Amazon, do Mercado Livre e da Shopee verificando medidas, materiais, avaliações, frete e condições antes de comprar. Alguns links são de afiliado e podem gerar comissão sem custo adicional.",
-    "lastUpdated": "2026-12-21T14:48:52.307Z"
+    "lastUpdated": "2026-12-21T15:24:20.470Z"
   },
   "categories": [
     {
@@ -502,14 +502,14 @@
       "slug": "montadores-marilia",
       "title": "Montadores em Marília",
       "url": "https://www.lojademoveismarilia.com.br/montadores/marilia",
-      "description": "Montagem de móveis em Marília-SP e região com Francisco Carlos Santana, montador com 27 anos de experiência. Orçamento pelo WhatsApp informando tipo de móvel, portas e gavetas."
+      "description": "Montadores indicados em Marília-SP e região por Francisco Carlos Santana (27 anos de experiência em montagem; não atende mais pessoalmente). Orçamento direto com o profissional pelo WhatsApp."
     },
     {
       "slug": "sobre",
       "title": "Sobre Francisco Carlos Santana",
       "url": "https://www.lojademoveismarilia.com.br/sobre",
       "priority": "0.8",
-      "description": "Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência, responsável pela curadoria do site."
+      "description": "Francisco Carlos Santana, 27 anos de experiência em montagem de móveis, responsável pela curadoria do site; não atende mais montagem pessoalmente e indica profissionais."
     },
     {
       "slug": "fabricantes",
@@ -630,8 +630,8 @@
     "totalGuides": 26,
     "totalPages": 33,
     "totalProducts": 197,
-    "generatedAt": "2026-12-21T14:48:52.307Z",
-    "lastUpdated": "2026-12-21T14:48:52.307Z"
+    "generatedAt": "2026-12-21T15:24:20.470Z",
+    "lastUpdated": "2026-12-21T15:24:20.470Z"
   },
   "entities": {
     "materials": [

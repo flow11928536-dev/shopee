@@ -6,9 +6,9 @@ import { SITE } from "@/data/products";
 const LAST_UPDATED = "2026-12-15"; // FIXO! Não usa new Date() senão o Google acha que muda todo dia
 
 export const metadata: Metadata = {
-  title: "Sobre Francisco Carlos Santana — 27 anos montando móveis",
+  title: "Sobre Francisco Carlos Santana — 27 anos de experiência em móveis",
   description:
-    "Conheça Francisco Santana, montador com 27 anos de experiência em Casas Bahia e Ponto Frio. Curadoria de Móveis baseada em milhares de montagens reais em Marília-SP.",
+    "Conheça Francisco Santana: 27 anos montando móveis em Casas Bahia, Ponto Frio e outras redes. Hoje ele faz a curadoria da Loja de Móveis Marília e indica profissionais de montagem.",
   alternates: {
     canonical: `${SITE.url}/sobre`,
   },
@@ -30,7 +30,7 @@ const jsonLd = [
     "@id": `${SITE.url}/sobre/#webpage`,
     name: "Sobre Francisco Santana e a Loja de Móveis Marília",
     url: `${SITE.url}/sobre`,
-    description: "Curadoria independente de Móveis baseada em 27 anos de experiência prática como montador profissional.",
+    description: "Curadoria independente de móveis baseada em 27 anos de experiência prática em montagem. Francisco não atende mais montagem pessoalmente; indica profissionais.",
     isPartOf: { "@id": `${SITE.url}/#website` },
     about: { "@id": `${SITE.url}/sobre/#person` },
     primaryImageOfPage: { "@type": "ImageObject", contentUrl: `${SITE.url}/banners/og-image.jpg` },
@@ -40,8 +40,8 @@ const jsonLd = [
     "@type": "Person",
     "@id": `${SITE.url}/sobre/#person`,
     name: "Francisco Carlos Santana",
-    jobTitle: "Especialista em Móveis e Montador Profissional",
-    description: "Montador de Móveis com 27 anos de experiência, ex-Casas Bahia e Ponto Frio. Já montou milhares de Móveis em Marília e região.",
+    jobTitle: "Curador de móveis (27 anos de experiência em montagem)",
+    description: "Especialista em móveis com 27 anos de experiência em montagem, ex-Casas Bahia e Ponto Frio. Hoje faz curadoria de móveis para compra online e indica profissionais de montagem em Marília e região; não atende mais montagem pessoalmente.",
     image: `${SITE.url}/montadores/francisco-marilia.jpg`,
     url: `${SITE.url}/sobre`,
     sameAs: [
@@ -52,7 +52,7 @@ const jsonLd = [
     knowsAbout: ["Móveis", "Montagem de Móveis", "MDF", "MDP", "Guarda-roupas", "Cozinhas Planejadas", "Móveis para apartamento"],
     hasOccupation: {
       "@type": "Occupation",
-      name: "Montador de Móveis",
+      name: "Curador de móveis",
       occupationLocation: { "@type": "City", name: "Marília, SP" },
       experienceRequirements: "27 anos",
     },
@@ -106,10 +106,10 @@ export default function AboutPage() {
           </div>
           <div>
             <h1 className="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
-              Francisco Santana, 27 anos montando Móveis
+              Francisco Santana, 27 anos de experiência em móveis
             </h1>
             <p className="mt-3 text-lg text-stone-600">
-              Ex-Casas Bahia, Ponto Frio e outras grandes redes. Já montei <strong>milhares de Móveis</strong> em Marília e hoje uso essa experiência pra te dizer o que realmente vale a pena comprar.
+              Ex-Casas Bahia, Ponto Frio e outras grandes redes. Já montei <strong>milhares de móveis</strong> em Marília. Hoje não atendo mais montagem pessoalmente: uso essa experiência na curadoria deste site, pra te dizer o que realmente vale a pena comprar, e indico profissionais para a montagem.
             </p>
             <p className="mt-2 text-sm text-stone-500">Marília - SP • Desde 1997</p>
           </div>

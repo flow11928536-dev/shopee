@@ -152,7 +152,7 @@ export default async function MontadorPage({ params }: Props) {
 
               {/* Subtítulo RESPONSIVO */}
               <p className="mt-2 sm:mt-3 text-xs sm:text-sm md:text-base leading-relaxed text-[#F5F0E8]/80 max-w-xl">
-                Contato direto. Profissionais para guarda-roupas, cozinhas e painéis com garantia legal.
+                Profissionais indicados por Francisco Carlos Santana, que montou móveis por 27 anos e hoje faz a curadoria deste site. Contato direto para guarda-roupas, cozinhas e painéis.
               </p>
 
               {/* Stats Mini Cards - RESPONSIVO (Stack no mobile) */}
@@ -206,7 +206,7 @@ export default async function MontadorPage({ params }: Props) {
             className="mt-2 text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-[#1A1614]"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Montadores de móveis em <span className="italic">{nomeCidade}</span>
+            Montadores indicados em <span className="italic">{nomeCidade}</span>
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-neutral-600 max-w-2xl">
             Atendimento em {nomeCidade} e região, em um raio de até{" "}

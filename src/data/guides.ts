@@ -1875,7 +1875,7 @@ const SEEDS: Record<string, GuideSeed> = {
       },
       {
         question: "Quem mora em Marília pode contratar montagem local?",
-        answer: "Sim. Francisco Carlos Santana monta móveis em Marília-SP; veja a página de montadores em Marília para entender como pedir orçamento e quais informações enviar.",
+        answer: "Sim. Francisco Carlos Santana não atende mais montagem pessoalmente, mas indica profissionais em Marília-SP: veja a página de montadores indicados para pedir orçamento e saber quais informações enviar.",
       },
     ],
   },
