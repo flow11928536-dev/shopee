@@ -17,33 +17,8 @@ export interface Montador {
 
 export const montadoresPorCidade: Record<string, Montador[]> = {
   marilia: [
-    {
-      nome: "FRANCISCO SANTANA",
-      slug: "francisco-santana",
-      foto: "/montadores/francisco-marilia.jpg",
-      whatsapp: "551499603-3296",
-      experiencia: 27,
-      biografia:
-        "Com 27 anos de experiência em montagem de móveis, Francisco Carlos Santana é um dos profissionais mais experientes de Marília e região. Sua trajetória inclui passagens pelas maiores redes varejistas do Brasil.",
-      tiposMoveis: [
-        "Guarda-roupa",
-        "Cama box",
-        "Cozinha planejada",
-        "Estante",
-        "Rack / painel de TV",
-        "Escrivaninha",
-      ],
-      servicos: [
-        "/montadores/serviços-montadores/montador-de-guarda-roupa-em-marilia.webp",
-        "/montadores/serviços-montadores/montador-de-moveis-em-marilia.webp",
-        "/montadores/serviços-montadores/montador-de-moveis-profissional.webp",
-        "/montadores/serviços-montadores/montador-de-rack-em-marilia.webp",
-      ],
-      lojas: ["Casas Bahia", "Jonei Móveis", "Colchões Brasimac"],
-      raioAtendimento: 50,
-      cidade: "Marília",
-      estado: "SP",
-    },
+    // Francisco Carlos Santana não atende mais montagem pessoalmente:
+    // ele faz a curadoria do site e indica os profissionais abaixo.
     {
       nome: "LEANDRO DOURADO",
       slug: "leandro-dourado",

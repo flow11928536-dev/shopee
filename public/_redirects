@@ -4,6 +4,8 @@
 # URLs editoriais legadas
 # ============================================================
 /guia/mesas /guias/como-escolher-mesa 301
+/montadores/marilia/francisco-santana /sobre 301
+/montadores/marilia/francisco-santana/ /sobre 301
 
 # ============================================================
 # URLs de PRODUTOS (de /confirmar-estoque/ para /produto/.../)
