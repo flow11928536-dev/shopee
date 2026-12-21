@@ -108,3 +108,10 @@
 /guia/colchao-cama-box /guia/colchao-cama-box-densidade 301
 /guia/quarto-montessoriano /guia/moveis-quarto-infantil 301
 /categoria/racks /categoria/paineis 301
+
+# ETAPA 3 (2026-12-21): URLs com impressão no Search Console sem página
+# atual no catálogo -> categoria/guia equivalente mais próximo
+/produto/estofado-josue-3-lugares-com-caixa-e-cama-auxiliar /categoria/sofas 301
+/produto/guarda-roupa-6-portas-rio-negro /categoria/guarda-roupas 301
+/produto/rack-1-40m-2-portas-1-gaveta-com-pes-mdf /categoria/paineis 301
+/categoria/camas /guia/colchao-cama-box-densidade 301

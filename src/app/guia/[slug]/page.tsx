@@ -23,6 +23,30 @@ const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }
     title: "Por que os móveis estalam à noite? Causas e soluções",
     description: "Descubra por que os móveis estalam à noite, quando isso é normal e quais sinais indicam problema de montagem, material ou estrutura.",
   },
+  "guarda-roupa-casal-mdf-ou-mdp": {
+    title: "Guarda-roupa MDF ou MDP: qual dura mais?",
+    description: "MDF ou MDP no guarda-roupa de casal: resistência, umidade, ferragens e custo comparados por quem montou móveis por 27 anos.",
+  },
+  "sofa-retratil-vale-a-pena": {
+    title: "Sofá retrátil vale a pena? Prós e contras",
+    description: "Sofá retrátil, reclinável ou de canto: espaço com o assento aberto, espuma, mecanismo e durabilidade comparados antes de você comprar o seu.",
+  },
+  "moveis-cozinha-pequena": {
+    title: "Móveis para cozinha pequena: guia de compra",
+    description: "Como medir, aproveitar a vertical e escolher cozinha compacta ou modulada conferindo tampo, cuba, esquadro da parede e ferragens antes de comprar.",
+  },
+  "colchao-cama-box-densidade": {
+    title: "Colchão e cama box: densidade e base certas",
+    description: "Densidade da espuma por faixa de peso, base box, baú e altura do conjunto: o que conferir para não errar no colchão e na cama box.",
+  },
+  "melhores-lojas-moveis-online": {
+    title: "Onde comprar móveis online com segurança",
+    description: "Marketplace ou loja própria: troca, frete, custo total com montagem e sinais de alerta para comprar móveis online sem dor de cabeça.",
+  },
+  "mdf-vs-mdp-diferenca": {
+    title: "MDF ou MDP: qual é melhor para móveis?",
+    description: "Diferença real entre MDF e MDP em resistência, umidade, acabamento e preço, explicada por quem montou móveis por 27 anos em Marília-SP.",
+  },
   "moveis-shopee-sao-bons": {
     title: "Móveis da Shopee são bons? Como comprar com segurança",
     description: "Veja como avaliar vendedor, nota, comentários, frete, devolução e garantia antes de comprar móveis na Shopee.",

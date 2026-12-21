@@ -912,7 +912,7 @@ const SEEDS: Record<string, GuideSeed> = {
     sub3: {
       heading: "Nossas recomendações de produtos com bom custo-benefício",
       paragraphs: [
-        "Os produtos abaixo são de marcas com histórico positivo de avaliações e entrega confiável. Todos estão disponíveis com frete grátis para a maioria das regiões do Brasil.",
+        "Os produtos abaixo são exemplos da curadoria para você comparar. Frete, prazo e condições variam por vendedor e CEP: confira o custo total no anúncio antes de fechar.",
       ],
     },
     faq: [
@@ -922,7 +922,7 @@ const SEEDS: Record<string, GuideSeed> = {
       },
       {
         question: "Como funciona a montagem de móveis comprados online?",
-        answer: "A maioria dos móveis vendidos online vem com manual de montagem incluso e todas as ferragens necessárias. Algumas lojas oferecem serviço de montagem pago (geralmente R$ 80-200). Marketplaces como Shopee e Mercado Livre têm parceiros de montagem disponíveis em várias cidades.",
+        answer: "A maioria dos móveis vendidos online vem com manual e ferragens, e a montagem costuma ser contratada à parte. O valor varia por tipo de móvel e cidade: peça orçamento antes de comprar e some ao custo total. Em Marília e região, indicamos montadores parceiros.",
       },
       {
         question: "O que fazer quando o móvel chega com peça quebrada?",
@@ -930,11 +930,11 @@ const SEEDS: Record<string, GuideSeed> = {
       },
       {
         question: "Vale mais comprar em lojas físicas ou online?",
-        answer: "Para peças grandes e caras (sofás, camas), ver pessoalmente antes de comprar tem valor real. Mas os preços online costumam ser 15-30% menores. Uma estratégia comum: ver na loja física para ter referência de qualidade e comprar online da mesma marca ou similar.",
+        answer: "Para peças grandes e caras (sofás, camas), ver pessoalmente antes de comprar tem valor real. Online costuma haver mais variedade e comparação fácil de preço. Uma estratégia comum: ver na loja física para ter referência de qualidade e comparar online a mesma marca ou similar, somando frete e montagem.",
       },
       {
         question: "Como calcular o frete de móvel grande?",
-        answer: "Use o CEP de destino no site da loja antes de comprar. Móveis grandes costumam ter frete calculado por peso cúbico (volume), não só peso real. Uma cozinha completa pode ter frete de R$ 200-500 para estados mais distantes, mesmo com anúncios de 'frete grátis' (que às vezes só vale para SP).",
+        answer: "Use o CEP de destino no anúncio antes de comprar. Móveis grandes costumam ter frete calculado por volume, não só por peso. Confira se um eventual frete grátis vale para o seu CEP e se a entrega é dentro do imóvel ou só até a portaria.",
       },
     ],
   },
@@ -1230,6 +1230,19 @@ const SEEDS: Record<string, GuideSeed> = {
           "Custo-benefício real é preço dividido por anos de uso: estrutura de madeira maciça e tecido resistente pesam mais que um desconto pontual.",
         ],
       },
+      {
+        heading: "Checklist rápido antes de clicar em comprar",
+        paragraphs: [
+          "Antes de fechar, passe o anúncio por esta lista. Se algum item não estiver na descrição, pergunte ao vendedor — sofá é peça grande para descobrir o problema na entrega.",
+        ],
+        bullets: [
+          "Medidas fechado e aberto, e a menor medida para passar na porta e no corredor.",
+          "Densidade da espuma do assento e presença de molas, não só o tecido da foto.",
+          "Tecido adequado à sua rotina: casa com criança e pet pede trama resistente e fácil de limpar.",
+          "Avaliações recentes citando mecanismo, costura e prazo real de entrega.",
+          "Custo total: sofá + frete + eventual impermeabilização e montagem dos pés/módulos.",
+        ],
+      },
     ],
     keyword: "sofá retrátil vale a pena",
     h1: "Sofá Retrátil Vale a Pena? Veja Prós e Contras Antes de Comprar",
@@ -1307,6 +1320,28 @@ const SEEDS: Record<string, GuideSeed> = {
 
 
   "guarda-roupa-casal-mdf-ou-mdp": {
+    extra: [
+      {
+        heading: "Checklist de compra: o que conferir no anúncio antes de fechar",
+        paragraphs: [
+          "Material é só metade da decisão. Na prática, guarda-roupa que dá problema é o que foi comprado sem conferir profundidade, ferragem e caminho de entrega. Use a lista abaixo em qualquer anúncio, seja MDF ou MDP, e compare os modelos da curadoria com os mesmos critérios.",
+        ],
+        bullets: [
+          "Profundidade útil interna: cabide de roupa adulta pede espaço para a peça não ficar prensada na porta.",
+          "Corrediça das gavetas: telescópica abre por inteiro e aguenta mais peso que a comum de roldana.",
+          "Dobradiças com amortecimento e regulagem: porta desalinhada se corrige no parafuso, não na força.",
+          "Espessura das chapas declarada e bordas vedadas, principalmente nas peças baixas, perto do piso.",
+          "Medida da maior caixa versus porta, corredor, escada e elevador: é o erro mais caro de corrigir depois.",
+          "Fixação na parede prevista no manual: guarda-roupa alto e raso tomba se a gaveta pesada abrir de uma vez.",
+        ],
+      },
+      {
+        heading: "Para quem cada material faz sentido",
+        paragraphs: [
+          "MDP bem especificado faz sentido para quem quer o maior guarda-roupa possível pelo orçamento, com linhas retas e uso normal de casal. MDF faz sentido para quem valoriza acabamento e detalhes nas portas — ripado, friso, espelho com moldura — e pretende ficar muitos anos com o mesmo móvel. Nos dois casos, some frete e montagem ao preço antes de comparar: é o custo total que decide, não o valor da etiqueta.",
+        ],
+      },
+    ],
     keyword: "guarda-roupa casal MDF ou MDP",
     h1: "Guarda-Roupa Casal MDF ou MDP: Qual é Melhor e Mais Resistente?",
     intro: "MDF e MDP são os materiais mais usados em guarda-roupas, mas a diferença entre eles vai muito além do preço. Enquanto o MDP é o campeão de custo-benefício, o MDF se destaca pelo acabamento e durabilidade. Neste guia, você descobre qual escolher para o quarto de casal sem arrependimento.",
@@ -1941,6 +1976,22 @@ const SEEDS: Record<string, GuideSeed> = {
     ],
   },
   "colchao-cama-box-densidade": {
+    extra: [
+      {
+        heading: "Checklist antes de fechar o conjunto cama box + colchão",
+        paragraphs: [
+          "Colchão é a compra em que o anúncio menos ajuda: foto não mostra suporte. O que dá para conferir antes de pagar é a ficha técnica e o conjunto completo — base, altura, protetor e cabeceira entram na conta e no conforto.",
+        ],
+        bullets: [
+          "Faixa de peso por pessoa indicada pelo fabricante, comparada com quem realmente vai dormir na cama.",
+          "Mesmo padrão de medida na base e no colchão: casal, queen e king não são intercambiáveis.",
+          "Altura total do conjunto e facilidade de deitar e levantar para todos que usam a cama.",
+          "Base bipartida em prédio com elevador ou escada estreita; base inteira pode não subir.",
+          "Protetor impermeável respirável desde o primeiro dia: protege a espuma e a garantia.",
+          "Política de troca do vendedor para colchão: confira prazo e condições antes, não depois da primeira noite.",
+        ],
+      },
+    ],
     keyword: "colchão cama box e densidade da espuma",
     h1: "Colchão e Cama Box: Densidade da Espuma, Base e o que Conferir",
     intro:
