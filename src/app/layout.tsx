@@ -84,6 +84,7 @@ export const metadata: Metadata = {
   },
   other: {
     "theme-color": "#1A1614",
+    "facebook-domain-verification": "a56bel0tvf5eikuno4jxeqm7onhgqc",
   },
 };
 
@@ -121,7 +122,7 @@ const websiteSchema = {
   "@id": `${SITE.url}/#website`,
   name: "Loja de Móveis Marília",
   url: SITE.url,
-  description: "Móveis indicados por Francisco Carlos Santana, montador em Marília-SP com 27 anos de experiência: compare medidas, materiais e avaliações antes de confirmar as condições no marketplace.",
+  description: "Compare dados disponíveis e pontos de atenção de móveis e eletrodomésticos antes de confirmar as condições no marketplace.",
   inLanguage: "pt-BR",
   publisher: {
     "@id": `${SITE.url}/#organization`,
@@ -149,7 +150,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema).replace(/</g, "\\u003c") }}
         />
         <meta name="p:domain_verify" content="880750888dee14eafd9092943bb81f49"/>
-        {/* META PIXEL - ID 1281182230611737 */}
+        {/* META PIXEL - ID 1568286774780420 */}
         <Script id="fb-pixel" strategy="lazyOnload">
           {`
          !function(f,b,e,v,n,t,s)
@@ -160,7 +161,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             t.src=v;s=b.getElementsByTagName(e)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1281182230611737');
+            fbq('init', '1568286774780420');
             fbq('track', 'PageView');
           `}
         </Script>
@@ -235,8 +236,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 try {
                   var hostname = new URL(url, window.location.href).hostname.toLowerCase();
                   if (hostname.includes('shopee')) return 'shopee';
-                  if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre') || hostname === 'meli.la') return 'mercado_livre';
-                  if (hostname.includes('amazon')) return 'amazon';
+                  if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre')) return 'mercado_livre';
                   return null;
                 } catch (error) {
                   return null;
