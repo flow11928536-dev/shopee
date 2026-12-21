@@ -138,7 +138,7 @@ export const products: Product[] = [
   originalPrice: 1299.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7fWWhndLoP",
+  affiliateLink: "https://s.shopee.com.br/4qIA0wdhvA",
   descricao: `
 # Guarda-Roupa Casal 8 Portas com Espelho Premium
 
@@ -327,7 +327,7 @@ Aproveite o desconto de 35% e garanta já o seu Guarda-Roupa Casal 8 Portas com 
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1qYk6uPWyn",
+  affiliateLink: "https://s.shopee.com.br/4fyjodeLG9",
   descricao: `
 # Guarda-roupa Casal Ripado com Espelhos 2 Portas e 4 Gavetas Suburban Gold Espresso Móveis
 
@@ -508,7 +508,7 @@ Aproveite o desconto de 25% e garanta já o seu Guarda-roupa Suburban Gold com e
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9fHbUMBpHO",
+  affiliateLink: "https://s.shopee.com.br/5Av0PYcRFG",
   descricao: `
 # Guarda-Roupa Casal Classic 6 Portas 6 Gavetas 100% MDF - Panorama Móveis
 
@@ -690,7 +690,7 @@ Aproveite o desconto de 40% e garanta já o seu Guarda-Roupa Classic com entrega
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5VS2X3RbKn",
+  affiliateLink: "https://s.shopee.com.br/50baDFd4aF",
   descricao: `
 # Guarda-Roupa Casal Harvard 3 Portas 2 Gavetas com Espelho 100% MDF - Panorama Móveis
 
@@ -876,7 +876,7 @@ Aproveite o desconto de 30% e garanta já o seu Guarda-Roupa Harvard com entrega
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1qYkAXDuDJ",
+  affiliateLink: "https://s.shopee.com.br/BWKSMvTOK",
   descricao: `
 # Guarda-Roupa Casal Severo 6 Portas 6 Gavetas com Espelho
 
@@ -1062,7 +1062,7 @@ Aproveite o desconto de 20% e garanta já o seu Guarda-Roupa Severo com entrega 
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6L19YLB7yP",
+  affiliateLink: "https://s.shopee.com.br/9KkZNDvdVv",
   descricao: `
 # Cozinha Compacta Pop com Armário, Balcão e Tampo Branco Madesa
 
@@ -1244,7 +1244,7 @@ Aproveite o desconto de 45% e garanta já a sua Cozinha Compacta Pop com entrega
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/gMmo5B3st",
+  affiliateLink: "https://s.shopee.com.br/115RRuRMQK",
   descricao: `
 # Cozinha Completa Madesa Reims 310001 com Armário e Balcão - Preto
 
@@ -1425,7 +1425,7 @@ Aproveite o desconto de 28% e garanta já a sua Cozinha Reims com entrega em tod
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5VS2Z4B4HM",
+  affiliateLink: "https://s.shopee.com.br/1BOreDQj5N",
   descricao: `
 # Armário de Cozinha Compacta Emilly Top Madesa
 
@@ -1606,7 +1606,7 @@ Aproveite o desconto de 32% e garanta já o seu Armário Emilly Top com entrega 
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7AbXv4pDRm",
+  affiliateLink: "https://s.shopee.com.br/gSb3ISd6I",
   descricao: `
 # Armário de Cozinha Compacta Rustic Preto Emilly Top Madesa
 
@@ -1788,7 +1788,7 @@ Aproveite o desconto de 26% e garanta já o seu Armário Emilly Top Rustic com e
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6fdzyI2jHU",
+  affiliateLink: "https://s.shopee.com.br/qm1FbRzlL",
   descricao: `
 # Armário de Cozinha Compacta 229cm Rustic Emilly Pop Madesa
 
@@ -1975,7 +1975,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7VD6y4tA8d",
+    affiliateLink: "https://s.shopee.com.br/7VIvBrboTq",
     descricao: "Armário de Cozinha Completa 240 cm Suspenso Nice Madesa. Este registro pertence à categoria cozinhas e aparece associado à marca Madesa. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Madesa",
     keywords: ["cozinha suspenso", "armário nice", "cozinha 240cm"],
@@ -1998,7 +1998,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/50Vm3pgN3z",
+    affiliateLink: "https://s.shopee.com.br/7KzUzYcRop",
     descricao: "Cozinha Modulada Completa Móveis Home 100% MDF 10 Portas e 6 Gavetas. Este registro pertence à categoria cozinhas e aparece associado à marca Móveis Home. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Home",
     keywords: ["cozinha modulada", "cozinha mdf", "cozinha completa"],
@@ -2021,7 +2021,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4AweynlW63",
+  affiliateLink: "https://s.shopee.com.br/7Ag4nFd59o",
   descricao: ` # Conjunto Sala de Jantar Mesa Tampo de Vidro 4 Cadeiras Anaju Madesa ## 📌 Introdução O **Conjunto Sala de Jantar Mesa Tampo de Vidro com 4 Cadeiras Anaju da Madesa** é a escolha perfeita para quem busca unir sofisticação, modernidade e praticidade no ambiente da cozinha ou sala de jantar. Desenvolvido com materiais de alta qualidade, este conjunto é ideal para apartamentos compactos, kitnets e casas que precisam otimizar o espaço sem abrir mão de um visual elegante e contemporâneo. ## 📌 Principais Benefícios **Tampo de vidro temperado:** Além de trazer um visual leve e amplo ao ambiente, o vidro temperado é altamente resistente a impactos, fácil de limpar e não absorve odores ou manchas. **Estrutura em MDP com acabamento Rustic/Cinza/Silver:** O acabamento sofisticado e as cores neutras permitem que a mesa se integre perfeitamente a qualquer estilo de decoração, do industrial ao minimalista. **4 Cadeiras Confortáveis:** As cadeiras acompanham o mesmo padrão de acabamento da mesa, garantindo um conjunto harmonioso, com estrutura reforçada e assento confortável para o dia a dia. **Design que otimiza espaços:** Com dimensões inteligentes, este conjunto de jantar foi pensado para não atrapalhar a circulação do ambiente, sendo perfeito para áreas integradas. ## 📌 Ideal para - **Apartamentos e Kitnets:** Design compacto e leve - **Salas Integradas:** Tampo de vidro não "pesa" visualmente o ambiente - **Quem busca praticidade:** Fácil de limpar e manter - **Decoração Moderna e Industrial:** Cores Rustic e Silver combinam com o estilo ## 📌 Dúvidas Frequentes (FAQ) **1. O tampo de vidro é resistente?** Sim, o tampo é feito de vidro temperado, projetado para suportar o peso do dia a dia e resistir a impactos comuns em uso doméstico. **2. As cadeiras acompanham a mesa?** Sim, o anúncio se refere ao conjunto completo: 1 Mesa e 4 Cadeiras. **3. É fácil de montar?** Sim, o produto é enviado com manual de montagem e todas as ferragens necessárias. A montagem é simples e rápida. **4. Qual a cor exata do conjunto?** O conjunto possui o acabamento Rustic com detalhes em Cinza e Silver, proporcionando um visual moderno e sofisticado. ## 📌 Especificações Técnicas | Especificação | Detalhe | |---------------|---------| | **Tipo** | Conjunto Sala de Jantar | | **Marca** | Madesa | | **Modelo** | Anaju | | **Componentes** | 1 Mesa + 4 Cadeiras | | **Tampo da Mesa** | Vidro Temperado | | **Material da Estrutura** | MDP de alta qualidade | | **Acabamento** | Rustic / Cinza / Silver | | **Origem** | Nacional | | **Requer Montagem** | Sim | | **Garantia** | Conforme política do vendedor | ## 📌 Conclusão O **Conjunto Sala de Jantar Anaju Madesa** com tampo de vidro é a solução ideal para quem deseja um ambiente elegante, moderno e funcional. Com 38% de desconto e frete para todo o Brasil, é a oportunidade perfeita para renovar sua sala de jantar com qualidade e economia! `,
   marca: "Madesa",
   keywords: [
@@ -2053,7 +2053,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2VoR017bzT",
+    affiliateLink: "https://s.shopee.com.br/70MeawdiUn",
     descricao: "Conjunto Sala de Jantar Talita Madesa Mesa Tampo Madeira 4 Cadeiras Rustic/Preto. Este registro pertence à categoria mesas e aparece associado à marca Madesa. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Madesa",
     keywords: ["sala jantar", "mesa madeira", "conjunto talita"],
@@ -2076,7 +2076,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1LcTc0mLne",
+    affiliateLink: "https://s.shopee.com.br/6q3EOdeLpm",
     descricao: "Conjunto Sala de Jantar Bahamas Madesa Mesa Tampo de Madeira 6 Cadeiras. Este registro pertence à categoria mesas e aparece associado à marca Madesa. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Madesa",
     keywords: ["jantar 6 cadeiras", "mesa bahamas", "conjunto completo"],
@@ -2099,7 +2099,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/60OJBk1ZMZ",
+    affiliateLink: "https://s.shopee.com.br/1LiHqXYUFq",
     descricao: "Conjunto Sala Jantar Jaíne Madesa Mesa Tampo de Madeira com 6 Cadeiras. Este registro pertence à categoria mesas e aparece associado à marca Madesa. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Madesa",
     keywords: ["jantar jaine", "mesa madeira", "6 cadeiras"],
@@ -2124,7 +2124,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/5L8cPby1Ej",
+    affiliateLink: "https://s.shopee.com.br/1W1i2qXqut",
     descricao: "Painel para TV até 90 Polegadas 229x250cm Ripado com LED 3 Gavetas 100% MDF. Este registro pertence à categoria paineis e aparece associado à marca Móveis Marília. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Marília",
     keywords: ["painel tv 90", "painel ripado led", "painel mdf"],
@@ -2147,7 +2147,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 1474.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/905VwxWrMe",
+    affiliateLink: "https://s.shopee.com.br/3g6CcpPbWK",
     descricao: "Painel para TV até 90 Polegadas Impressão Ripada com LED com Gaveta 220cm 100% MDF Requinte. O Home Requinte é a peça que falta para complementar com leveza e elegância sua sala de estar. Possuindo três gavetas com corrediças telescópicas, prateleira e nicho com bordas chanfradas laqueadas e led em luz quente com difusor, esse móvel colabora para que seu ambiente se torne acolhedor e sofisticado. O produto contém ripas em imagem 3D e matéria prima 100% MDF. Estilo: Moderno. Peso (kg): 102. Garantia: 03 Meses. Altura (cm): 250. Acabamento: Pintura UV. Largura (cm): 224. Possui Vidro: Não. Possui Nichos: Não. Possui Portas: Não. Possui Gavetas: Sim. Suporta Até (kg): 50. Possui Espelhos: Não. Profundidade (cm): 34. Escala de Brilho: Fosco. Serviço Montagem: 114259443. Acabamento Ripado: Ripado Impressão 3D. Acompanha Lâmpada: Não. Origem do Produto: Nacional. Possui Iluminação: Sim. Ambiente Principal: Sala de Estar. Material Principal: MDF. Possui Prateleiras: Sim. Peso Máximo por Gaveta: 2. Tipo de Puxador da Gaveta: Embutido. Peso Máximo por Prateleira: 5. Ideal para TVs até (Polegadas): 90. Acompanha Manual de Instalação: Sim. Informações Complementares (Novo): Iluminação por fita LED. Suporte de TV Universal Incluso: Não. Marca: Gelius Móveis. Cor Flex: Não. Cor Interna: Naturale Ripado. Cor: Naturale. Cor do Produto: Naturale. Itens Inclusos: 1 Painel, Kit Ferragens e Manual de Montagem. Cor Predominante: Marrom. Linha ou Coleção: Requinte. Quantidade de Prateleiras: 01 Prateleira. PERGUNTAS FREQUENTES 1 – O produto é novo ou usado? R.: Todos os nossos produtos são novos, enviados de nossos fornecedores diretamente para as casas de nossos clientes. 2 – O produto vem montado? Se não, vocês realizam a montagem? R.: Todos nossos produtos acompanham seus respectivos manuais de montagem e instalação, que são simples e fáceis de serem seguidos, portanto não oferecemos a montagem. 3 – Vocês possuem loja física? Posso retirar meu produto em mãos? Vocês realizam pronta entrega? R.: Não trabalhamos com loja física, apenas loja virtual. Nos comprometemos em cumprir a entrega na data combinada no ato da compra e trabalhamos ao máximo para que seja entregue o quanto antes. 4 – Quanto é o valor de frete? Posso pagar o frete separadamente? R.: O valor do frete varia de acordo com o CEP de destino. Você pode calcular o valor e prazo de entrega do seu frete no simulador de entrega, abaixo das opções de pagamento, no lado direito do anúncio. 5 – Vocês entregam no Brasil inteiro? Como é feita a entrega? R.: Sim, entregamos no Brasil inteiro! A entrega é feita por nossas transportadoras parceiras. 6 – Eu tenho direito ao frete grátis pelo Mercado pontos, como faço para usar? R.: Infelizmente, não participamos do Mercado Pontos, portanto não podemos conceder tal benefício. 7 – Vocês fazem agendamento de entregas? R.: Infelizmente não, temos um prazo de entrega baseado na localização de nossos fornecedores e no CEP de destino. Nos comprometemos na entrega dentro do prazo limite. 8 – O produto acompanha Nota Fiscal? R.: Sim, os produtos são entregues com suas respectivas notas fiscais. Além disso, uma cópia da NF é enviada para você por e-mail no momento da postagem da entrega. 9 – Qual é o horário de atendimento de vocês? R.: Nosso horário de atendimento é de segunda à sexta-feira, das 8 até às 18h (exceto feriados). Garantia de fábrica: 3 meses",
     marca: "Gelius Móveis",
     keywords: [
@@ -2175,7 +2175,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2qRHQryahN",
+    affiliateLink: "https://s.shopee.com.br/3qPcp8OyBN",
     descricao: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil. Este registro pertence à categoria paineis e aparece associado à marca Linea Brasil. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Linea Brasil",
     keywords: ["painel tv 60", "painel nature", "painel off white"],
@@ -2198,7 +2198,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2qRHRI1Ht4",
+    affiliateLink: "https://s.shopee.com.br/3LTMEDQsCI",
     descricao: "Rack Painel para TV até 90 Polegadas LED 100% MDF 219cmx240cm 3 Gavetas com Rodízios Royal Requinte Branco Off. Este registro pertence à categoria paineis e aparece associado à marca Móveis Marília. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Marília",
     keywords: ["painel ripado", "painel tv 55", "painel sala"],
@@ -2221,7 +2221,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 0,
     badge: "Novidade",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9AOw9PJioe",
+    affiliateLink: "https://s.shopee.com.br/5frH0VrFyy",
     descricao: "Painel Plus para TV de até 60 polegadas (COM PÉS). Características: Estrutura em MDP de 15mm, 25mm e 40mm. Pintura com acabamento UV. 02 Portas deslizantes frisadas que se sobrepõem. Prateleiras de vidro 5mm. Espelhos. Luminária de LED. Sistema de fixação com girofix. Amplo espaço interno. Comporta TV de até 60 polegadas. *Não acompanha TV. OBJETOS DECORATIVOS NÃO ACOMPANHAM OS PRODUTOS. Dimensões: Altura 178,5 cm, Largura 200 cm, Profundidade 45,5 cm. Espaço para TV (LxA): 154 x 113 cm até 60 polegadas. Garantia: 3 meses. Montagem: Recomendamos que a montagem seja feita por um profissional. Recomendação de Limpeza: Utilize pano levemente úmido. Observações: - Nos responsabilizamos pela entrega dos produtos até onde as rodovias alcançam, entregas fluviais ou aéreas devem ser cotadas a parte - As imagens são ilustrativas, não acompanham objetos de decoração - A montagem será de responsabilidade do comprador. Não nos responsabilizamos, no ato da entrega, por subir escadas/elevadores ou transporte por guincho em apartamentos. Eventuais despesas são de responsabilidade do comprador. - Confira as dimensões do produto e certifique-se de que passará normalmente por supostos elevadores, portas, escadas e/ou corredores de sua residência.",
     marca: "",
     keywords: [
@@ -2252,7 +2252,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4qCLpLJVoF",
+    affiliateLink: "https://s.shopee.com.br/5qAhCoqce1",
     descricao: "Quarto de Bebê 3 Peças com Berço Capitonê Cômoda 4 Gavetas e Guarda Roupa 4 Portas. Este registro pertence à categoria quartos e aparece associado à marca Aquarel. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Aquarel",
     keywords: ["quarto bebê", "berço capitonê", "guarda roupa bebê"],
@@ -2276,7 +2276,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 999.9,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/LjwTHieyb",
+  affiliateLink: "https://s.shopee.com.br/5LEQbtsWew",
   descricao: "Quarto de Bebê Completo 100% MDF Cômoda Berço e Guarda Roupa Nina Branco. Este registro pertence à categoria quartos e está associado à marca Nina. O anúncio identifica um conjunto para o ambiente do bebê pelos elementos presentes no nome comercial, mas a ficha disponível não permite concluir medidas, acabamento ou itens além do que foi publicado. Antes de escolher, confira no anúncio a composição exata, as dimensões, os materiais, o que acompanha o conjunto e as orientações de montagem. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
   marca: "Nina",
   keywords: ["quarto bebê completo", "berço mdf", "cômoda bebê"],
@@ -2300,7 +2300,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8fP4OlmQPA",
+    affiliateLink: "https://s.shopee.com.br/5VXqoCrtJz",
     descricao: "Quarto Bebê Completo Berço Americano Ben 3 Em1 Guarda Roupa 4 Portas e Cômoda. Este registro pertence à categoria quartos e aparece associado à marca Ben. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Ben",
     keywords: ["berço americano", "quarto bebê", "berço 3 em 1"],
@@ -2324,7 +2324,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/gMmsEHEyK",
+    affiliateLink: "https://s.shopee.com.br/6L6xnjoidA",
     descricao: "Quarto de Bebê Completo com Guarda Roupa Uli 4 Portas Cômoda Uli 4 Gavetas. Este registro pertence à categoria quartos e aparece associado à marca Uli. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Uli",
     keywords: ["quarto bebê uli", "guarda roupa 4 portas", "cômoda 4 gavetas"],
@@ -2348,7 +2348,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2g7rG5VeMl",
+    affiliateLink: "https://s.shopee.com.br/4fyjogPrVg",
     descricao: "Quarto de Bebê Infantil Completo Encanto Multimoveis Branco. Este registro pertence à categoria quartos e aparece associado à marca Multimoveis. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Multimoveis",
     keywords: ["quarto bebê encanto", "quarto infantil", "móveis bebê branco"],
@@ -2372,7 +2372,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3g0OS4Sbj6",
+    affiliateLink: "https://s.shopee.com.br/4qIA0zPEAj",
     descricao: "Quarto de Bebê com Cômoda 4 Gavetas e Berço Minicama 4 em 1. Este registro pertence à categoria quartos e aparece associado à marca Móveis Marília. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Marília",
     keywords: ["berço minicama", "cômoda bebê", "quarto bebê"],
@@ -2396,7 +2396,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/6AhjRDiKoG",
+    affiliateLink: "https://s.shopee.com.br/50baDIOapm",
     descricao: "Cômoda de Bebê Infantil 1 Porta com Janela 4 Gavetas 100% MDF. Este registro pertence à categoria quartos e aparece associado à marca Móveis Marília. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Marília",
     keywords: ["cômoda bebê", "cômoda mdf", "cômoda infantil"],
@@ -2420,7 +2420,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3LR9CpBxnW",
+    affiliateLink: "https://s.shopee.com.br/5Av0PbNxUp",
     descricao: "Cômoda Grécia 8 Gavetas com Corrediças Telescópicas Multiuso para Quarto MDP/MDF. Este registro pertence à categoria quartos e aparece associado à marca Móveis Marília. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Móveis Marília",
     keywords: ["cômoda 8 gavetas", "cômoda grécia", "corrediças telescópicas"],
@@ -2443,7 +2443,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2g7rHDtYFn",
+    affiliateLink: "https://s.shopee.com.br/40j31SSOrc",
     descricao: "Conjunto Gabinete Banheiro Diamante 80cm MDF + Espelheira + Cuba + Tampo de Vidro. Este registro pertence à categoria quartos e aparece associado à marca Diamante. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Diamante",
     keywords: ["gabinete banheiro", "espelheira banheiro", "cuba banheiro"],
@@ -2468,7 +2468,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 879.00,
     badge: "Oferta Imperdível",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/AUuJgYeStK",
+    affiliateLink: "https://s.shopee.com.br/9fNPltoQ86",
     descricao: "Cozinha Suspensa Nanda Cinamomo Grafite – Aramóveis. Cuidadosamente projetada para otimizar o uso do espaço, tornando um ambiente funcional e agradável, a Aramóveis desenvolveu a Cozinha Nanda, com um lindo design, possui um ótimo espaço interno para lhe auxiliar em deixar tudo sempre organizado durante o dia a dia. Com visual clean, esta cozinha é perfeita para quem está procurando uma cozinha moderna e compacta. Características Técnicas: - Produzida em MDP 12 mm - Puxadores em PVC - Corrediças metálicas - Dobradiças metálicas - Acabamento fosco e verniz brilho - Resistência e durabilidade. Dimensões: Altura: 136,2 cm, Largura: 179,4 cm, Profundidade: 35 cm. OBSERVAÇÕES IMPORTANTES - Produto para uso residencial em ambiente interno, não devendo ficar exposto diretamente ao sol, calor e umidades excessivas. - Pode haver alguma diferença de tonalidade entre a imagem e o produto real, por conta do tratamento de imagens e a calibração de cores do seu monitor. - As imagens são meramente ilustrativas, não acompanham objetos de decoração e eletrônicos. - Confira as dimensões do produto e certifique-se de que passará normalmente por supostos elevadores, portas, escadas e/ou corredores de sua residência. - Não nos responsabilizamos pela montagem dos produtos.",
     marca: "Aramóveis",
     keywords: [
@@ -2498,7 +2498,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 1387.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/20vlcPyIVI",
+  affiliateLink: "https://s.shopee.com.br/9pgpyCnmn9",
   descricao: ` # Micro-ondas Philco 28L Limpa Fácil 1100W Preto PMO30P ## 📌 Introdução O **Micro-ondas Philco 28L PMO30P Limpa Fácil 1100W** é o aparelho perfeito para quem busca praticidade, economia e desempenho na cozinha. Com capacidade de 28 litros e design preto elegante, ele se adapta a qualquer ambiente e oferece o que há de melhor em tecnologia para o seu dia a dia. ## 📌 Principais Benefícios **Economia e Desempenho:** Classificação energética A e potência de 1100W, garantindo refeições aquecidas mais rápido e com menor gasto de energia. **Função Tira Odor:** Retira o cheiro forte dos alimentos entre um preparo e outro, mantendo a higiene impecável. **Manter Aquecido:** Mantém a temperatura ideal dos alimentos até o momento de consumir. **Descongela Fácil:** Ideal para descongelar carnes e alimentos de forma rápida e segura. **Pintura Limpa Fácil:** Acabamento interno que facilita a limpeza de respingos com apenas um pano úmido. ## 📌 Receitas Pré-Programadas Possui **6 receitas pré-programadas** para facilitar seu dia a dia: - Brigadeiro - Pipoca - Lasanha - Pizza - Bolo de caneca - Menu Fit Além da função **+30 segundos** e **Timer** com desligamento automático para maior comodidade. ## 📌 Especificações Técnicas - **Marca:** Philco - **Modelo:** PMO30P - **Cor:** Preto - **Tensão:** 127V ou 220V (Verificar versão) - **Potência:** 1100W - **Capacidade:** 28 Litros - **Diâmetro do Prato:** 27 cm - **Classificação Energética:** A - **Peso:** 12 kg - **Dimensões:** 28 cm (A) x 49 cm (L) x 39,5 cm (P) ## 📌 Conclusão O **Micro-ondas Philco 28L Limpa Fácil** é a escolha ideal para agilizar sua rotina na cozinha. Com 64% de desconto e entrega para todo o Brasil, garanta agora o seu! `,
   marca: "Philco",
   keywords: [
@@ -2529,7 +2529,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 857.95,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/50ZNBxdGl6",
+    affiliateLink: "https://s.shopee.com.br/gSb3MMgOO",
     descricao: "Micro-ondas Consul 20 Litros Cor Inox Espelhado com Função Descongelar - CM020BF. Facilite seu dia a dia O Micro-ondas Espelhado Consul com 20 litros de capacidade é tudo o que você precisa para tornar seu cotidiano mais prático. Receitas pré-programadas Possui seis receitas pré-programadas: arroz, vegetais, massas, peixe, pipoca e aquecer bebidas em canecas, tudo no tempo e potências ideais para cada receita. Uso Fácil Ideal para aquecer ou descongelar pratos de acordo com a quantidade. Basta selecionar a função e o peso (250g, 500g e 1kg) e pronto. +30 segundos Com a tecla +30 segundos você pode adicionar mais tempo às suas receitas em apenas um toque, sem interromper o preparo. Trava de segurança Impede que o micro-ondas seja ativado acidentalmente durante a limpeza ou em contato indesejado. Com apenas um toque você tem 6 receitas pré-programadas, agilizand seu dia a dia! Função para aquecer ou descongelar alimentos de acordo com o peso, garantindo precisão e o melhor resultado. Aviso legal • Sua eficiência energética é de A.",
     marca: "Consul",
     keywords: [
@@ -2557,7 +2557,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 459.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1BMed7vPXM",
+  affiliateLink: "https://s.shopee.com.br/qm1FfM33R",
   descricao: ` # Liquidificador COMFCASA 3 em 1 com Moedor de Café e Jarro de Vidro ## 📌 Introdução O **Liquidificador COMFCASA 3 em 1** é uma estação de trabalho multifuncional para a cozinha. Com motor de 1200W e lâminas em aço inoxidável 304, ele foi desenvolvido para preparar sucos, triturar gelo e moer grãos de café. O diferencial deste modelo é o conjunto de acessórios que o transforma em liquidificador, moedor e copo de viagem, otimizando espaço na bancada. ## 📌 Principais Benefícios e Funcionalidades - **Potência e Versatilidade:** Motor de 1200W com 2 velocidades e função Pulse, ideal para triturar ingredientes mais duros como gelo e frutas congeladas. - **Jarro em Vidro:** O copo principal de 1,5 litros é feito em vidro, material que não retém odores e facilita a higienização. - **Acessórios Inclusos:** Além do jarro principal, acompanha um copo de viagem (600ml), um recipiente multiuso (800ml) e um moedor para café e temperos (150ml). - **Função Autolimpante:** Permite limpeza rápida adicionando água morna e detergente no jarro e acionando a função Pulse. - **Design Compacto:** Estrutura com dimensões reduzidas (230 x 185 x 315 mm) e porta-fio integrado para manter a bancada organizada. ## 📌 O Que Vem na Embalagem Para garantir transparência sobre o produto, é importante destacar que a base do liquidificador conta com acabamento em aço inoxidável, enquanto os acessórios complementares (copo de viagem, recipiente multiuso e moedor) são fabricados em plástico resistente. O conjunto completo inclui: 1. Liquidificador com jarro de vidro (1,5L) 2. Moedor de café e temperos (150ml) 3. Copo de viagem (600ml) 4. Recipiente multiuso (800ml) 5. Manual de instruções ## 📌 Ideal para - Quem busca um aparelho multifuncional para economizar espaço na cozinha. - Entusiastas de café que desejam moer grãos frescos antes do preparo. - Pessoas com rotina corrida que precisam do copo de viagem para levar bebidas para o trabalho ou academia. - Preparo de smoothies, vitaminas e molhos no dia a dia. ## 📌 Dúvidas Frequentes (FAQ) **1. O liquidificador é potente o suficiente para triturar gelo?** Sim. Com 1200W de potência, lâminas em aço inoxidável 304 e a função Pulse, ele tritura gelo e frutas congeladas com eficiência. **2. O moedor serve apenas para café?** Não. O compartimento de 150ml também é indicado para moer especiarias, sementes e temperos secos. **3. Os copos e o moedor são de vidro ou plástico?** Apenas o jarro principal do liquidificador é de vidro (1,5L). O copo de viagem (600ml), o recipiente multiuso (800ml) e o moedor (150ml) são de plástico. **4. Como funciona a função autolimpante?** Para limpar o aparelho, basta adicionar água morna e detergente no jarro e acionar a função Pulse por alguns segundos. Os acessórios também são compatíveis com lava-louças. **5. Qual é a voltagem do aparelho?** O produto está disponível nas versões 110V e 220V. Verifique a voltagem no anúncio antes de finalizar a compra. ## 📌 Especificações Técnicas | Especificação | Detalhe | |---------------|---------| | **Marca** | COMFCASA | | **Potência** | 1200W | | **Capacidade do Jarro** | 1,5 Litros (Vidro) | | **Lâminas** | Aço Inoxidável 304 | | **Velocidades** | 2 + Função Pulse | | **Acessórios** | Copo viagem (600ml), Recipiente (800ml), Moedor (150ml) | | **Peso Líquido** | 2,85 kg | | **Dimensões** | 230 x 185 x 315 mm | | **Voltagem** | 110V ou 220V | | **Garantia** | Conforme política do vendedor | ## 📌 Conclusão O **Liquidificador COMFCASA 3 em 1** é uma opção prática para quem precisa de versatilidade na cozinha e quer múltiplos utensílios pagando por um único aparelho. Embora seja um produto com poucas avaliações no mercado, seu custo-benefício e a inclusão do moedor de café e copo de viagem o tornam uma alternativa interessante para rotinas dinâmicas. Aproveite o desconto de 36% e garanta o seu com entrega para todo o Brasil. `,
   marca: "COMFCASA",
   keywords: [
@@ -2590,7 +2590,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 899.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5LCDasd7pU",
+  affiliateLink: "https://s.shopee.com.br/115RRyLPiU",
   descricao: ` # Fritadeira Elétrica Mondial Oven 12L Air Fryer + Forno ## 📌 Introdução\nA **Fritadeira Elétrica Mondial Oven AFON-12L-BG** é um aparelho 2 em 1 que combina a tecnologia da Air Fryer com o espaço e a versatilidade de um forno elétrico. Com capacidade de 12 litros, ela permite assar, cozinhar e fritar sem óleo, sendo ideal para preparar grandes porções em famílias grandes. ## 📌 Principais Benefícios **Capacidade de 12 Litros:** Diferente das Air Fryers convencionais, este modelo comporta grandes porções de uma só vez, acomodando até 3 assadeiras simultaneamente. **3 Assadeiras Antiaderentes:** Acompanha 2 assadeiras perfuradas e 1 fechada, permitindo preparar 3 receitas diferentes ao mesmo tempo, economizando tempo e energia. **Painel Digital com 10 Funções:** Receitas predefinidas para batata, frango, carne, peixe, camarão, pão de queijo, pizza, bolo, legumes e a função reaquecer. Cozinhe com apenas 1 clique. **Iluminação Interna e Visor:** Porta com amplo visor de vidro e luz interna para acompanhar o preparo sem precisar abrir a porta. **Sem Óleo e Mais Saudável:** Sistema de circulação de ar quente que dispensa o uso de óleo, resultando em refeições mais saudáveis e sem cheiro de fritura na cozinha. ## 📌 Especificações Técnicas - **Marca:** Mondial - **Modelo:** AFON-12L-BG (Oven) - **Cor:** Preta - **Capacidade:** 12 Litros - **Funções Predefinidas:** 10 receitas - **Timer:** Até 90 minutos - **Controle de Temperatura:** Sim - **Acessórios Inclusos:** 3 Assadeiras antiaderentes - **Garantia:** 12 meses ## 📌 Conclusão A **Mondial Oven 12L** é a escolha definitiva para quem busca a praticidade de uma Air Fryer com a capacidade de um forno elétrico. O anúncio informa selo de "Mais Vendido"; confirme no marketplace o preço, a disponibilidade e as condições atuais antes de comprar. `,
   marca: "Mondial",
   keywords: [
@@ -2620,7 +2620,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 2059.99,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3qL6V6vUSZ",
+  affiliateLink: "https://s.shopee.com.br/115RRyugGR",
   descricao: ` # Lava-Louças Brastemp 8 Serviços Preta BLF08AE ## 📌 Introdução A **Lava-Louças Brastemp 8 Serviços (BLF08AE)** é líder de vendas no Brasil e a escolha ideal para quem busca praticidade, economia e design moderno na cozinha. Com capacidade para 8 serviços, ela remove sujeiras difíceis com alta pressão de água, poupando seu tempo e reduzindo o consumo de recursos. ## 📌 Principais Benefícios **Economia de Água e Energia:** Consome até 97 litros a menos de água por lavagem em comparação à lavagem manual, além de ter o menor consumo de energia entre os concorrentes. **Alta Performance de Limpeza:** Jatos de água em alta pressão potencializam a ação dos detergentes, removendo gorduras pesadas e alimentos queimados. **Capacidade para 8 Serviços:** Ideal para famílias de até 4 pessoas, comportando pratos, talheres e panelas do dia a dia. **Design Compacto e Elegante:** Acabamento na cor preta com dimensões otimizadas (63x51x65 cm) para se adaptar a diferentes espaços na cozinha. ## 📌 Especificações Técnicas - **Marca:** Brastemp - **Modelo:** BLF08AE - **Cor:** Preta - **Capacidade:** 8 serviços (até 4 pessoas) - **Economia de água:** Até 97 litros por ciclo vs. manual - **Dimensões:** 63 cm (A) x 51 cm (L) x 65 cm (P) - **Garantia:** 12 meses ## 📌 Conclusão A **Lava-Louças Brastemp BLF08AE** é um investimento em tempo e higiene para a sua casa. Com excelente avaliação (4.9 estrelas) e design premium, ela é a melhor custo-benefício do mercado nacional. `,
   marca: "Brastemp",
   keywords: [
@@ -2650,7 +2650,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 1623.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1qcLRBTOqC",
+  affiliateLink: "https://s.shopee.com.br/BWKSRxqxI",
   descricao: ` # Ar Condicionado Split HQ Inverter 9.000 BTUs Frio 220V ## 📌 Introdução O **Ar Condicionado Split HQ Inverter 9.000 BTUs** é projetado para oferecer conforto térmico com máxima economia de energia. Ideal para quartos, salas e escritórios de até 15m², o aparelho utiliza tecnologia Inverter de última geração, garantindo refrigeração rápida, temperatura estável e operação silenciosa. ## 📌 Principais Benefícios **Tecnologia Inverter:** O compressor ajusta a potência continuamente, evitando picos de energia. Isso resulta em consumo até 40% menor que modelos convencionais e maior durabilidade. **Operação Silenciosa:** A evaporadora emite apenas 35 dB, proporcionando noites de sono tranquilas sem ruídos incômodos. **Classe Energética A:** Consumo anual de apenas 380 kWh, garantindo economia na conta de luz. **Ar Mais Saudável:** Conta com sistema de Auto Limpeza para evitar fungos e bactérias, além de Filtro Múltiplo que retém impurezas, melhorando a qualidade do ar. **Gás R32:** Mais ecológico e com maior eficiência energética. ## 📌 Funcionalidades - Modo Turbo: Resfriamento rápido em poucos minutos. - Modo Silêncio: Operação ainda mais baixa para a noite. - Modo Desumidificação: Remove o excesso de umidade do ar. - Swing Vertical: Distribuição uniforme do ar. ## 📌 Especificações Técnicas - **Marca:** HQ - **Modelo:** VIHT9KCO3S2S13 - **Tipo:** Split Hi-Wall Inverter - **Ciclo:** Frio - **Cor:** Branca - **Voltagem:** 220V - **Capacidade:** 9.000 BTUs/h - **Classe Energética:** A - **Consumo:** 380 kWh/ano - **Área recomendada:** Até 15 m² - **Nível de Ruído:** 35 dB (Evaporadora) - **Gás Refrigerante:** R32 - **Garantia:** 12 meses ## 📌 Dúvidas Frequentes (FAQ) **1. Qual a metragem que ele atende?** É ideal para ambientes de até 15m², como quartos, salas pequenas e escritórios. **2. Ele gasta muita energia?** Não. Com tecnologia Inverter e classe A, ele consome apenas 380 kWh por ano, sendo um dos mais econômicos da categoria. **3. Este modelo é quente e frio?** Não, este modelo é exclusivamente ciclo frio. **4. Qual a voltagem?** Este modelo é exclusivo para 220V. ## 📌 Conclusão O **Ar Condicionado HQ 9.000 BTUs Inverter** é a união perfeita entre economia, silêncio e eficiência. Avaliado em 4.8 estrelas por mais de 670 clientes, é a escolha inteligente para climatizar seu ambiente com baixo custo operacional. `,
   marca: "HQ",
   keywords: [
@@ -2681,7 +2681,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 1949.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5fp40L7Zw4",
+  affiliateLink: "https://s.shopee.com.br/1CuG8yUIH",
   descricao: ` # Ar Condicionado Split Inverter Midea Airvolution 9.000 BTUs Frio ## 📌 Introdução O **Ar Condicionado Midea Airvolution 9.000 BTUs** com tecnologia Inverter é projetado para quem busca conforto térmico, economia e silêncio em ambientes de até 15m². Com design compacto e tecnologias exclusivas, ele entrega refrigeração eficiente com baixo consumo de energia. ## 📌 Principais Benefícios **Tecnologia Inverter:** Compressor que ajusta a potência continuamente, oferecendo estabilidade térmica, menor consumo de energia e maior durabilidade. **Black Fin (Anti-Corrosão):** A condensadora é 12,5x mais resistente à corrosão, sendo ideal para regiões litorâneas ou com alta umidade. **Gás R-32:** Mais ecológico e com maior eficiência energética. **Operação Silenciosa:** Projetada para funcionar com baixo nível de ruído, perfeita para quartos e home offices. ## 📌 Funcionalidades Inteligentes - **Modo Turbo:** Refrigeração ultrarrápida em até 30 segundos. - **Brisa Indireta:** Evita que o ar frio incida diretamente sobre o corpo. - **Siga-me:** O controle remoto prioriza a temperatura do ambiente onde você está. - **Autolimpeza:** Mantém o aparelho livre de fungos e bactérias. ## 📌 Especificações Técnicas - **Marca:** Midea - **Capacidade:** 9.000 BTUs (Ciclo Frio) - **Voltagem:** 220V - **Classe Energética:** D - **Consumo:** 473,9 kWh/ano - **Gás Refrigerante:** R-32 - **Área recomendada:** Até 15 m² - **Garantia:** 3 meses legal + 21 meses estendida (instalação credenciada) ## 📌 Conclusão O **Midea Airvolution** é uma excelente opção para quem busca custo-benefício, durabilidade e tecnologia em climatização. Ideal para garantir noites de sono tranquilas e ambientes de trabalho produtivos. `,
   marca: "Midea",
   keywords: [ "ar condicionado midea 9000 btus", "split inverter midea airvolution", "ar condicionado silencioso", "melhor ar condicionado custo beneficio" ],
@@ -2704,7 +2704,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 2289.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5AsnPVtrKp",
+  affiliateLink: "https://s.shopee.com.br/W9Ar3waHO",
   descricao: ` # Ar Condicionado Split Gree G-Top Inverter 9000 BTU Frio Wi-Fi ## 📌 Introdução O **Ar Condicionado Gree G-Top Inverter 9.000 BTUs** é o topo de linha da marca, focado em máxima eficiência energética (Classe A), conectividade e saúde do ar. Ideal para ambientes de 12 a 18m², ele une design sofisticado à maior garantia do mercado. ## 📌 Principais Benefícios **Maior Garantia do Mercado:** 10 anos de garantia no compressor e 5 anos nas peças funcionais. **Eficiência Energética:** Classe A no INMETRO, consumindo apenas 363 kWh por ano. **Tecnologia Wi-Fi:** Controle o ar condicionado de onde estiver pelo smartphone. **Ar Puro:** Sistema Ion Clean elimina 99,99% de fungos, bactérias e vírus. ## 📌 Funcionalidades e Proteção - **Auto Clean:** Secomponentes internos para evitar mofo. - **Blue Fin / Golden Fin:** Revestimento anticorrosão nas serpentinas, ideal para áreas litorâneas. - **Gás R32:** Mais sustentável e eficiente. ## 📌 Especificações Técnicas - **Marca:** Gree - **Modelo:** G-Top Auto Inverter - **Capacidade:** 9.000 BTUs (Ciclo Frio) - **Voltagem:** 220V - **Classe Energética:** A - **Gás Refrigerante:** R32 - **Área recomendada:** 12 a 18 m² - **Garantia:** 10 anos (compressor) / 5 anos (peças) ## 📌 Conclusão O **Gree G-Top Wi-Fi** é o investimento definitivo para quem não abre mão da melhor tecnologia, economia na conta de luz e tranquilidade a longo prazo. `,
   marca: "Gree",
   keywords: [ "ar condicionado gree 9000 btus inverter", "gree g-top auto inverter", "ar condicionado com wifi", "melhor ar condicionado custo beneficio 2025" ],
@@ -2727,7 +2727,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 408.00,
   badge: "Oferta Imperdível",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3qNPpCmdbF",
+  affiliateLink: "https://s.shopee.com.br/LpkekxDcN",
   descricao: ` # Escrivaninha Mesa Giratória com 3 Gavetas para Home Office ## 📌 Introdução A **Escrivaninha Mesa Giratória** da Móveis Bela é a escolha inteligente para quem precisa de funcionalidade e organização em espaços reduzidos. Seu design em L permite ajustar a posição da mesa conforme a necessidade do ambiente, sendo perfeita para home offices, quartos de estudante e kitnets. ## 📌 Principais Benefícios **Estrutura Giratória:** Permite dobrar a mesa para otimizar espaço quando não estiver em uso ou ajustar o ângulo para melhor ergonomia. **Organização Completa:** Conta com 3 gavetas espaçosas com corrediças suaves e prateleiras laterais para livros e materiais. **Resistência:** Fabricada em MDP de alta qualidade, suportando até 25 kg no tampo, ideal para monitores e notebooks. ## 📌 Especificações Técnicas - **Marca:** Móveis Bela - **Material:** MDP - **Cor:** Branco - **Dimensões:** 91 cm (L) x 76 cm (A) x 42 cm (P) - **Capacidade:** 25 kg - **Gavetas:** 3 - **Garantia:** 3 meses ## 📌 Conclusão Praticidade e organização em um único móvel. Com 24% OFF, esta escrivaninha é ideal para montar seu setup sem comprometer o espaço do quarto. `,
   marca: "Móveis Bela",
   keywords: [ "escrivaninha para home office", "mesa giratória com gavetas", "escrivaninha para estudante", "mesa para computador e escritório" ],
@@ -2750,7 +2750,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 670.00,
   badge: "Oferta Imperdível",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/BU7SZSlRk",
+  affiliateLink: "https://s.shopee.com.br/7fcLOF8pV2",
   descricao: ` # Escrivaninha de Canto Industrial 180cm para Home Office ## 📌 Introdução A **Escrivaninha de Canto Estilo Industrial** é projetada para maximizar o espaço de trabalho. Com formato em U e 180cm de comprimento, ela oferece uma superfície generosa para múltiplos monitores, impressoras e documentos, sendo a peça central para um home office profissional. ## 📌 Principais Benefícios **Formato em U:** Aproveita os cantos do ambiente, liberando espaço central e criando uma área de trabalho ampla e envolvente. **Design Industrial:** Combinação de MDF de alta densidade (1,2 cm) com estrutura metálica de ferro, garantindo estabilidade e suporte de até 50 kg. **Prateleiras Inclusas:** Laterais com prateleiras (13,5 x 7 cm) para organizar documentos, livros e itens de papelaria ao alcance das mãos. ## 📌 Especificações Técnicas - **Material:** MDF (1,2 cm) + Estrutura Metálica - **Cor:** Branco - **Dimensões:** 180 cm (C) x 45 cm (L) x 75 cm (A) - **Prateleiras:** 2 laterais - **Capacidade:** 50 kg - **Pés:** Ajustáveis ## 📌 Conclusão Para quem leva o trabalho a sério, esta escrivaninha oferece robustez e espaço de sobra. O estilo industrial traz um ar moderno e sofisticado para o ambiente. `,
   marca: "Perfin",
   keywords: [ "escrivaninha de canto industrial", "mesa escritório 180cm", "escrivaninha para home office", "mesa para computador e estudo" ],
@@ -2773,7 +2773,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 499.90,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/30oIpqu66Q",
+  affiliateLink: "https://s.shopee.com.br/7pvlaY8CA5",
   descricao: ` # Escrivaninha Home Office Paris 115cm com Puxador de Couro ## 📌 Introdução A **Escrivaninha Paris** da Maxi do Brasil é ideal para quem busca um móvel compacto, funcional e com visual moderno. Com 115cm de largura, ela acomoda computadores e materiais de estudo sem ocupar espaço excessivo no ambiente, sendo perfeita para quartos e home offices compactos. ## 📌 Principais Benefícios **Armário Lateral:** Possui 1 porta com prateleira interna, ideal para guardar livros, documentos e objetos discretamente. **Puxador em Couro:** Detalhe contemporâneo que agrega sofisticação e valoriza o design. **Material Resistente:** Produzida em MDF e MDP, garante durabilidade para o uso diário. ## 📌 Especificações Técnicas - **Marca:** Maxi do Brasil - **Modelo:** Paris - **Material:** MDF e MDP - **Cor:** Branco Nature - **Dimensões:** 115 cm (L) x 45 cm (P) x 71 cm (A) - **Compartimentos:** 1 Porta com prateleira interna ## 📌 Conclusão Com 64% de desconto, a mesa Paris oferece excelente custo-benefício, unindo design elegante e funcionalidade para o seu dia a dia de estudos ou trabalho. `,
   marca: "Maxi do Brasil",
   keywords: [ "escrivaninha home office 115cm", "mesa para computador com porta", "escrivaninha paris maxi do brasil", "mesa para estudos e escritório" ],
@@ -2796,7 +2796,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 235.20,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9zy3B4yED7",
+  affiliateLink: "https://s.shopee.com.br/7KzUzdA6B0",
   descricao: ` # Livreiro de Mesa Organizador 177cm Branco ## 📌 Introdução O **Livreiro de Mesa Organizador** é uma solução versátil para quartos infantis, escritórios e salas de estar. Com 177cm de altura, ele estimula a organização e permite fácil acesso a livros, revistas, brinquedos e materiais escolares. ## 📌 Principais Benefícios **Multifuncional:** Além de livros e revistas, acomoda tênis, roupas e brinquedos. **Altura Acessível:** 177cm de altura permite que crianças tenham autonomia para pegar e guardar seus pertences. **Acabamento Premium:** Chapa de alta qualidade com pintura UV, garantindo resistência a riscos e desgaste diário. ## 📌 Especificações Técnicas - **Material:** Chapa com pintura UV - **Cor:** Branco - **Dimensões:** 177 cm (A) x 53 cm (L) x 30 cm (P) - **Montagem:** Desmontado (kit e manual inclusos) ## 📌 Conclusão Um organizador prático e moderno que se adapta a qualquer ambiente. Ideal para manter o espaço arrumado e valorizar a decoração. `,
   marca: "Loja do Tesouro",
   keywords: [ "livreiro de mesa", "porta livros organizador", "estante para livros e revistas", "organizador de quarto infantil" ],
@@ -2819,7 +2819,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 267,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4LJgQkzZVw",
+  affiliateLink: "https://s.shopee.com.br/7VIvBw9Sq3",
   descricao: ` # Estante Prateleira de Aço Multiuso 6 Bandejas ## 📌 Introdução A **Estante de Aço Multiuso** é a solução definitiva para quem busca resistência e durabilidade. Com 6 bandejas reforçadas, ela é ideal para ambientes domésticos e comerciais, suportando peso considerável sem deformar. ## 📌 Principais Benefícios **Super Resistente:** Estrutura em aço com pintura eletrostática, não enferruja e é resistente a água e maresia. **Multiuso:** Ideal para cozinhas, lavanderias, escritórios, lojas e quartos. Organize livros, pastas, utensílios e ferramentas. **Estabilidade:** Acompanha sapatas de borracha para proteger o piso e garantir firmeza total. ## 📌 Especificações Técnicas - **Material:** Aço com pintura eletrostática - **Cor:** Preto - **Bandejas:** 6 - **Dimensões:** 204 cm (A) x 90 cm (L) x 26 cm (P) - **Montagem:** Desmontada (kit incluso) ## 📌 Conclusão Se você precisa de organização robusta que dure anos, esta estante de aço é a escolha perfeita. Fácil de limpar e extremamente durável. `,
   marca: "Estate",
   keywords: [ "estante de aço multiuso", "prateleira resistente 6 bandejas", "estante para livros e pastas", "organizador de escritório e quarto" ],
@@ -2842,7 +2842,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 572.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9zy3BOckAw",
+  affiliateLink: "https://s.shopee.com.br/70Meb1BMqy",
   descricao: ` # Armário Multiuso MDF 90cm para Livros e Decoração ## 📌 Introdução O **Armário Multiuso MDF** da Móveis Albergoni é a peça versátil que faltava na sua casa. Com design sofisticado e portas que protegem do pó, ele é ideal para organizar livros, roupas, documentos ou expor produtos em lojas. ## 📌 Principais Benefícios **Material Premium:** Fabricado em MDF 100% de alta qualidade, garantindo acabamento impecável e durabilidade. **Espaço Interno Versátil:** Prateleiras com medidas de 87x32x35 cm acomodam objetos de diferentes tamanhos. **Design Sofisticado:** Cores neutras que se adaptam a quartos, escritórios e salas de estar. ## 📌 Especificações Técnicas - **Marca:** Móveis Albergoni - **Material:** MDF 100% - **Cor:** Branco - **Dimensões Externas:** 90 cm (L) x 185 cm (A) x 30 cm (P) - **Sapatas Reguladoras:** Sim ## 📌 Conclusão Excelente custo-benefício para quem busca um móvel elegante e funcional. Perfeito para manter o ambiente organizado com estilo. `,
   marca: "Móveis Albergoni",
   keywords: [ "armário multiuso mdf para livros", "móveis para guardar livros e decoração", "expositor de roupas e acessórios", "armário organizador de escritório e quarto" ],
@@ -2865,7 +2865,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 468.73,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/60RuQ6UYz3",
+  affiliateLink: "https://s.shopee.com.br/115RS07PJ4",
   descricao: ` # Kit 2 Estantes para Livros Office 188cm x 121cm ## 📌 Introdução O **Kit com 2 Estantes Office** é a solução completa para bibliotecas, escritórios e home offices. Com 5 prateleiras em cada unidade (3 removíveis), este conjunto oferece amplo espaço de armazenamento e flexibilidade de organização. ## 📌 Principais Benefícios **Estrutura Robusta:** Fabricada em MDP de 15mm com pintura UV texturizada semi-fosca, suportando até 20 kg por prateleira. **Prateleiras Removíveis:** Ajuste a altura conforme a necessidade dos seus livros ou pastas. **Design Moderno:** Cor Branco TX com acabamento fosco que valoriza qualquer decoração. ## 📌 Especificações Técnicas - **Marca:** Office - **Material:** MDP com pintura UV texturizada - **Cor:** Branco TX - **Prateleiras:** 5 por estante (3 removíveis) - **Dimensões:** 188 cm (A) x 121 cm (L) - **Capacidade:** 20 kg por prateleira ## 📌 Conclusão Dupla organização e resistência. Ideal para quem precisa de espaço generoso para livros pesados, documentos e decoração. `,
   marca: "Office",
   keywords: [ "kit estante para livros com 5 prateleiras", "estante office 188cm", "organizador de biblioteca e escritório", "estante para documentos e decoração" ],
@@ -2888,7 +2888,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 799.98,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6VOAhYniVM",
+  affiliateLink: "https://s.shopee.com.br/1BOreJ6ly7",
   descricao: ` # Guarda-roupa Solteiro Madesa Denver 2 Portas de Correr ## 📌 Introdução O **Guarda-roupa Solteiro Denver da Madesa** é a solução ideal para quartos compactos, repúblicas e kitnets. Com portas de correr, ele economiza espaço abrindo, oferecendo organização completa e visual moderno na cor preta. ## 📌 Principais Benefícios **Portas de Correr:** Eliminam a necessidade de espaço extra para abertura das portas, otimizando a circulação do quarto. **Acabamento Premium:** Pintura Poliéster de 7 camadas exclusiva Madesa, protegendo contra riscos e desgaste diário. **Organização Inteligente:** Conta com cabideiro metálico de 105 cm, 2 prateleiras e 4 nichos internos. ## 📌 Especificações Técnicas - **Marca:** Madesa | Modelo: Denver 10946E - **Material:** MDP - **Cor:** Preto externo / Branco interno - **Dimensões:** 205 cm (A) x 117 cm (L) x 51 cm (P) - **Cabideiro:** 105 cm ## 📌 Conclusão Qualidade Madesa com design inteligente para espaços reduzidos. Suporta até 15 kg, ideal para a organização do dia a dia de solteiros e estudantes. `,
   marca: "Madesa",
   keywords: [ "guarda roupas solteiro madesa denver 2 portas", "guarda roupas preto com portas de correr", "moveis para quarto compacto e organizacao", "guarda roupas para estudante e apartamento" ],
@@ -2911,7 +2911,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 779.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7fa85oKNgB",
+  affiliateLink: "https://s.shopee.com.br/1CuGABDKu",
   descricao: ` # Guarda Roupa Solteiro Roma com Espelho e 2 Gavetas ## 📌 Introdução O **Guarda-Roupa Solteiro Roma** é perfeito para quem busca funcionalidade e design em espaços compactos. Com 2 portas de correr e um kit de espelhos incluso, ele oferece organização prática e ainda amplia visualmente o ambiente. ## 📌 Principais Benefícios **Portas de Correr com Deslizamento Suave:** Otimizam o espaço do quarto, dispensando área de abertura. **Kit com 4 Espelhos:** Acompanha lâminas de espelho para fixação nas portas, agregando funcionalidade e elegância. **2 Gavetas com Corrediças Metálicas:** Abertura suave e segura para organizar roupas íntimas e acessórios. ## 📌 Especificações Técnicas - **Marca:** Roma - **Material:** MDP - **Acabamento:** Touch Alto-Relevo / Alto Brilho UV - **Cor:** Ônix (Preto Fosco) - **Dimensões:** 200 cm (A) x 114 cm (L) x 45 cm (P) - **Espelho:** Kit com 4 lâminas (53,2 x 45 cm) ## 📌 Conclusão Um móvel completo que une design moderno, otimização de espaço e utilidade. O acabamento preto fosco traz sofisticação para qualquer quarto. `,
   marca: "Roma",
   keywords: [ "guarda roupa solteiro roma com espelho e 2 gavetas", "guarda roupa de correr com espelho para quarto compacto", "moveis para estudante com organizacao", "guarda roupa preto fosco com portas de correr" ],
@@ -2934,7 +2934,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 345.83,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/2qUsL3vknt",
+  affiliateLink: "https://s.shopee.com.br/BWKSTAZzx",
   descricao: ` # Armário Para Lavanderia Multiuso com Rodinhas ## 📌 Introdução O **Armário Multiuso para Lavanderia** é a solução perfeita para organizar produtos de limpeza e utensílios domésticos. Com design compacto, 4 prateleiras internas e rodinhas, ele transforma áreas de serviço e cozinhas em ambientes arrumados e funcionais. ## 📌 Principais Benefícios **Mobilidade Prática:** As rodinhas inclusas permitem mover o armário com facilidade, facilitando a limpeza do chão e o reposicionamento. **Organização Completa:** 4 prateleiras internas oferecem amplo espaço para detergentes, panos e vassouras. **Estrutura Resistente:** Fabricado em MDP de alta qualidade, suportando o peso do dia a dia. ## 📌 Especificações Técnicas - **Material:** MDP - **Cor:** Branco - **Portas:** 2 - **Prateleiras:** 4 internas - **Rodinhas:** Sim (4 inclusas) - **Profundidade:** 34 cm ## 📌 Conclusão Mantenha sua lavanderia ou cozinha impecável. Este armário oferece excelente custo-benefício e mobilidade para otimizar espaços reduzidos. `,
   marca: "Móveis Marília",
   keywords: [ "armario para lavanderia 2 portas com rodinhas", "armario multiuso para organizar produtos de limpeza", "moveis para area de servico e cozinha", "armario compacto com prateleiras e rodinhas" ],
@@ -2957,7 +2957,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 832.22,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4B0G7hSfap",
+  affiliateLink: "https://s.shopee.com.br/Lpkem9wf0",
   descricao: ` # Armário de Cozinha Completa Pop Zanzini 6 Portas e 2 Gavetas ## 📌 Introdução O **Armário de Cozinha Completa Pop da Zanzini** é a solução para organizar panelas, mantimentos e eletrodomésticos com estilo. Com design moderno nas cores Nature e Off White, ele combina funcionalidade e acabamento premium. ## 📌 Principais Benefícios **Espaço para Micro-ondas:** Conta com compartimento dedicado para acomodar o forno micro-ondas ou bebedouro. **Organização Completa:** 6 portas, 2 gavetas com corrediças metálicas e 4 prateleiras internas. **Acabamento Premium:** Estrutura em MDP 12mm com texturizado UV Verniz (fosco/brilho), resistente e sofisticado. ## 📌 Especificações Técnicas - **Marca:** Zanzini | Modelo: Pop - **Material:** MDP 12mm - **Acabamento:** Texturizado UV Verniz - **Cor:** Nature / Off White - **Dimensões:** 174 cm (A) x 120,2 cm (L) x 37,8 cm (P) - **Capacidade Total:** 35 kg ## 📌 Conclusão Renove sua cozinha com elegância e organização inteligente. O armário Pop Zanzini oferece excelente custo-benefício e qualidade comprovada. `,
   marca: "Zanzini",
   keywords: [ "armario de cozinha completa pop zanzini 6 portas 2 gavetas", "cozinha compacta com 6 portas e gavetas nature off white", "moveis para cozinha organizada e funcional", "armario mdf texturizado uv para cozinha moderna" ],
@@ -2980,7 +2980,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 0,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1Lg4kYXe9q",
+  affiliateLink: "https://s.shopee.com.br/20xydqcNw2",
   descricao: ` # Rack para TV até 50 Polegadas Acacia Venus ## 📌 Introdução O **Rack Acacia Venus** é a peça perfeita para transformar sua sala com elegância e funcionalidade. Produzido em madeira com acabamento de ótimo padrão e pés elevados estilo retrô, ele acomoda televisores de até 50 polegadas com segurança. ## 📌 Principais Benefícios **Design Moderno e Limpo:** Estrutura em madeira com 2 portas laterais na cor preta e nichos centrais com prateleira. **Facilidade de Limpeza:** Os pés elevados em estilo retrô facilitam a limpeza do chão, mantendo o ambiente impecável. **Espaço Generoso:** 1,20m de largura oferece amplo espaço para aparelhos eletrônicos, controles e objetos decorativos. ## 📌 Especificações Técnicas - **Marca:** Acacia | Modelo: Venus - **Material:** Madeira - **Cor:** Preto - **Portas:** 2 laterais - **Dimensões:** 120 cm (L) x 60 cm (A) x 34 cm (P) ## 📌 Conclusão Um rack versátil que combina com decorações clássicas e contemporâneas. Ideal para quem busca organização e estilo sem abrir mão do acabamento de qualidade. `,
   marca: "Acacia",
   keywords: [ "rack para tv ate 50 polegadas moderno com portas", "rack de madeira preto com nichos e prateleiras", "moveis para sala de estar e quarto", "rack para tv com design retrô e organizacao" ],
@@ -3004,7 +3004,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 219.32,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/2Vs28nzylM",
+  affiliateLink: "https://s.shopee.com.br/2BHOq9bkb5",
   descricao: ` # Armário Cozinha AJL Preto com Rodas e Porta Microondas ## 📌 Introdução O **Armário Cozinha AJL** é a solução versátil para espaços compactos. Compartimentado para fruteira, micro-ondas e utensílios, ele é perfeito para cozinhas, dispensas e lavanderias. O grande diferencial são as rodinhas, que facilitam a limpeza e a mobilidade. ## 📌 Principais Benefícios **Compartimento para Micro-ondas:** Espaço superior projetado para comportar o forno micro-ondas ou bebedouro. **Fruteira Integrada:** 2 compartimentos superiores abertos para armazenar frutas e legumes. **Mobilidade:** Rodízios resistentes que permitem mover o móvel com facilidade. **Design Preto Sofisticado:** Visual moderno que combina com qualquer decoração. ## 📌 Especificações Técnicas - **Marca:** AJL - **Material:** MDP - **Cor:** Preto - **Portas:** 2 - **Rodinhas:** 4 - **Dimensões:** 72 cm (A) x 92 cm (L) x 34 cm (P) ## 📌 Conclusão Praticidade e mobilidade em um só móvel. Excelente custo-benefício para organizar a cozinha sem comprometer o espaço. `,
   marca: "AJL",
   keywords: [ "armario cozinha com rodas e fruteira preto", "armario porta microondas com rodinhas", "moveis para cozinha compacta com organizacao", "armario mdf com fruteira para legumes e frutas" ],
@@ -3028,7 +3028,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 339.00,
   badge: "Oferta do Dia",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/LnXYvIrl3",
+  affiliateLink: "https://s.shopee.com.br/1gL8FEdec0",
   descricao: ` # Balcão Fruteira Isis com Cestos Metálicos 92cm ## 📌 Introdução O **Balcão Fruteira Isis** é um móvel versátil projetado para organizar a cozinha e o home office. Com design moderno e rodízios para mobilidade, ele combina 3 cestos metálicos, gavetas e um tampo robusto que suporta eletrodomésticos e objetos pesados. ## 📌 Principais Benefícios **3 Cestos Metálicos Aramados:** Ideais para organizar frutas, legumes e verduras de forma arejada. **Tampo Super Resistente:** Suporta até 20 kg, perfeito para apoiar um forno micro-ondas, galão de água ou impressora. **Mobilidade Total:** 4 rodízios inclusos para fácil locomoção e limpeza do ambiente. ## 📌 Especificações Técnicas - **Marca:** Isis - **Material:** MDP com acabamento Touch/Alto Brilho UV - **Cor:** Branco - **Portas:** 2 (1 prateleira interna) - **Gavetas:** 1 com corrediça metálica - **Cestos:** 3 metálicos - **Rodinhas:** 4 - **Capacidade do Tampo:** 20 kg - **Dimensões:** 82 cm (A) x 92 cm (L) x 37 cm (P) ## 📌 Conclusão Design inteligente e funcionalidade no mesmo móvel. Com 38% de desconto, é a escolha ideal para quem busca organização prática e elegante. `,
   marca: "Isis",
   keywords: [ "balcao fruteira com 2 portas 1 gaveta e cestos metalicos", "moveis para cozinha e home office com rodizios", "fruteira com suporte para microondas e organizacao", "balcao mdf com gaveta e portas branco 92cm" ],
@@ -3052,7 +3052,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 908.00,
   badge: "Oferta",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/8fSfUUBwtt",
+  affiliateLink: "https://s.shopee.com.br/1qeYRXd1H3",
   descricao: ` # Cama Box Conjugada Solteiro Ortopédica Sleep Prime Probel ## 📌 Introdução A **Cama Box Conjugada Solteiro Sleep Prime** da Probel foi desenvolvida para máximo conforto e praticidade. Por ser conjugada, o colchão já vem fixado à base, formando uma peça única que facilita a organização do ambiente e economiza espaço. ## 📌 Principais Benefícios **Sistema Conjugado:** Colchão e base integrados em uma única peça, dispensando a compra separada e facilitando a arrumação. **Conforto Ortopédico:** Espuma D28 de alta densidade dentro dos padrões ABNT, oferecendo suporte firme e alinhamento adequado da coluna. **Euro Pillow Top:** Camada extra de maciez que proporciona uma sensação acolhedora e confortável ao deitar. **Estrutura Resistente:** Base em madeira de reflorestamento com 6 pés plásticos de alta resistência, suportando até 110 kg. ## 📌 Especificações Técnicas - **Marca:** Probel | Modelo: Sleep Prime - **Material:** Espuma D28, Madeira, Tecido 100% poliéster - **Dimensões:** 88 cm (L) x 188 cm (P) x 49 cm (A) (com pés) - **Capacidade:** 110 kg - **Certificação:** INMETRO 000222/2025 ## 📌 Conclusão Com 49% de desconto, esta cama box conjugada é a escolha ideal para quartos de solteiro, repúblicas e kitnets, oferecendo conforto ortopédico e qualidade Probel. `,
   marca: "Probel",
   keywords: [ "cama box conjugada solteiro ortopedica sleep prime", "cama box com espuma d28 para conforto e saude", "moveis para quarto de estudante e apartamento", "cama solteiro 88x188 com pillow euro pillow" ],
@@ -3076,7 +3076,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 843.34,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9AOwCGVt2k",
+  affiliateLink: "https://s.shopee.com.br/1LiHqcevHy",
   descricao: ` # Cama Box Solteiro Espuma D33 New Millennium Hellen ## 📌 Introdução O **Conjunto Cama Box Solteiro New Millennium** da Hellen oferece suporte firme e durabilidade para quem busca noites de sono reparador. Com colchão em espuma D33 e base EPS, este conjunto é ideal para quem precisa de firmeza e alinhamento da coluna. ## 📌 Principais Benefícios **Espuma D33 de Alta Densidade:** Oferece suporte superior, recomendada para pessoas com peso acima de 80 kg, garantindo maior durabilidade e resistência à deformação. **Base em EPS:** Material leve, resistente e durável, que protege o colchão e prolonga sua vida útil. **Conforto Térmico:** Revestimento superior em tecido de poliéster que permite ventilação e toque agradável. **Estrutura Robusta:** Box em madeira de Eucalipto Pinus com 6 pés plásticos resistentes. Suporta até 120 kg. ## 📌 Especificações Técnicas - **Marca do Colchão:** Hellen | Marca do Box: Prince - **Material:** Espuma D33, Base EPS, Estrutura Eucalipto - **Dimensões:** 88 cm (L) x 188 cm (P) x 57 cm (A) - **Capacidade:** 120 kg por pessoa ## 📌 Conclusão Para quem busca firmeza e durabilidade, este conjunto com espuma D33 é a escolha ideal. Suporta até 120 kg e oferece o equilíbrio perfeito entre suporte e conforto. `,
   marca: "Hellen",
   keywords: [ "cama box colchao solteiro espuma d33 new millennium", "conjunto cama box ortopedico com espuma d33", "moveis para quarto de solteiro com conforto e durabilidade", "cama box com colchao d33 para quem tem dor nas costas" ],
@@ -3100,7 +3100,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 826.99,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4fuDl1UsNO",
+  affiliateLink: "https://s.shopee.com.br/6fjoCQuEIn",
   descricao: ` # Conjunto 4 Peças Escrivaninha e Estantes Freijó Marrom ## 📌 Introdução O **Conjunto 4 Peças** da Espresso Móveis é a solução completa para montar seu home office ou espaço de estudos. Composto por escrivaninha, gaveteiro móvel e 2 estantes livreiras, ele entrega tudo o que você precisa para organizar livros, documentos e equipamentos em um único ambiente. ## 📌 Principais Benefícios **Escrivaninha Espaçosa:** Produzida em MDP de 25mm, oferece alta resistência para apoiar monitores e notebooks. **Gaveteiro com Rodízios:** Gaveteiro Gávea com 4 gavetas (1 com chave) e rodízios para fácil movimentação e armazenamento de documentos. **2 Estantes Robustas:** Estrutura de 15mm com 5 prateleiras cada (3 removíveis), suportando até 20 kg por prateleira. **Design Versátil:** Cor Freijó Marrom que se adapta a escritórios, quartos de estudante e salas de estudo. ## 📌 Especificações Técnicas - **Marca:** Espresso Móveis - **Material:** MDP (25mm escrivaninha, 15mm gaveteiro e estantes) - **Cor:** Freijó Marrom - **Componentes:** 1 Escrivaninha, 1 Gaveteiro, 2 Estantes ## 📌 Conclusão Montar um ambiente de trabalho ou estudo nunca foi tão prático. Este conjunto oferece estrutura, mobilidade e espaço de armazenamento com excelente custo-benefício. `,
   marca: "Espresso Móveis",
   keywords: [ "conjunto 4 peças escrivaninha gaveteiro estante home office", "moveis para estudante com escrivaninha e gaveteiro", "conjunto de escritorio com estantes e gavetas", "escrivaninha mdf 25mm com gaveteiro e livreiro" ],
@@ -3123,7 +3123,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 5750.69,
   badge: "ÚLTIMAS 3 UNIDADES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/80CB0NrARM",
+  affiliateLink: "https://s.shopee.com.br/7Ag4nLsKHu",
   descricao: ` # Sofá de Canto 6 Lugares 320cm Dominique Yescasa ## 📌 Introdução O **Sofá de Canto 6 Lugares Dominique** da Yescasa é projetado para salas grandes e famílias numerosas. Com 320cm de largura e chaise profunda de 205cm, ele acomoda 6 pessoas com conforto impecável. O design modular e o acabamento em linho bege trazem sofisticação e versatilidade para qualquer decoração. ## 📌 Principais Benefícios **Assento Pillow Top de 18cm:** Conforto superior com molas Bonnel + espuma D-28 firme que não afunda e não deforma com o tempo. **Estrutura em Madeira de Eucalipto:** Sustentável e altamente resistente, suportando até 120 kg por assento. **Chaise Profunda de 205cm:** Perfeita para deitar, esticar as pernas e relaxar. **Tecido Linho Bege:** Cor atemporal que ilumina o ambiente e combina com estilos minimalistas, escandinavos e boho. ## 📌 Especificações Técnicas - **Marca:** Yescasa | Modelo: Dominique Linha Prime M201 - **Lugares:** 6 - **Medidas:** 320 cm (L) x 205 cm (P) x 95 cm (A) - **Altura do Assento:** 62 cm - **Cor:** Linho Bege - **Assento:** Pillow Top 18cm (Molas Bonnel + D-28) - **Encosto:** Fibra Siliconada - **Acessórios:** 4 almofadas inclusas - **Garantia:** 6 meses ## 📌 Conclusão Se você tem sala grande e precisa de um sofá imponente, confortável e que não deforme, o Dominique Yescasa é a escolha ideal. Últimas 3 unidades com 15% de desconto! `,
   marca: "Yescasa",
   keywords: [ "sofa de canto 6 lugares 320cm", "sofa de canto 6 lugares com chaise", "sofa de canto com chaise 320cm", "sofa de canto grande 6 lugares", "sofa de canto modulado 6 lugares", "sofa de canto linho bege", "sofa de canto 320cm bege", "sofa canto 6 lugares molas Bonnel", "sofa de canto pillow top D-28", "sofa de canto com chaise esquerda", "sofa de canto para sala grande", "sofa Dominique Yescasa 320cm", "sofa de canto 6 lugares com almofadas", "sofa de canto estrutura eucalipto", "sofa de canto 320x205" ],
@@ -3243,7 +3243,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   originalPrice: 654.99,
   badge: "Novo",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1VzUxOxD8m", // Substitua pelo link real
+  affiliateLink: "https://s.shopee.com.br/70Meb2sxct", // Substitua pelo link real
   descricao: `A Penteadeira com Espelho Princesa da Oliart é a peça perfeita para quem busca elegância, funcionalidade e versatilidade no quarto. Com design moderno e sofisticado na cor branca, este móvel 3 em 1 foi projetado para atender diversas necessidades: funciona como penteadeira para sua rotina de beleza, como escrivaninha para momentos de estudo ou trabalho, e como sapateira para organizar seus calçados favoritos.
 
 Com 108 cm de largura e 129 cm de altura, a penteadeira oferece espaço generoso para acomodar seus objetos pessoais com praticidade e estilo. O tampo amplo permite apoiar cosméticos, perfumes, livros ou até mesmo um notebook, tornando-a uma peça versátil para diferentes momentos do dia.
@@ -3299,7 +3299,7 @@ Marca: Oliart | Modelo: Princesa | Material: MDP | Cor: Branco | Dimensões: 108
   originalPrice: 3149.99,
   badge: "Oferta Imperdível",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4Vd6KEZFHi",
+  affiliateLink: "https://s.shopee.com.br/6AnXbVw8Jk",
   descricao: `O Guarda-roupa Casal Branco com Espelho e 3 Portas de Correr da Espresso Móveis é a solução definitiva para quem busca organização, estilo e funcionalidade no quarto. Com design clean e moderno na cor branca, este móvel foi projetado para atender às necessidades de casais que valorizam praticidade e elegância no dia a dia.
 
 **Organização Completa para o seu Quarto**
@@ -3357,7 +3357,7 @@ Marca: Espresso Móveis | Material: MDF | Cor: Branco | Portas: 3 de correr | Ga
   originalPrice: 1249.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/20vlLjOoDw",
+  affiliateLink: "https://s.shopee.com.br/60U7PCwlej",
   descricao: `O Guarda-roupa Casal 3 Portas Corrediça Espelhada Milão da Yescasa é a solução definitiva para transformar seu quarto em um ambiente de organização, estilo e sofisticação. Projetado para otimizar espaços, este móvel combina um design moderno com a funcionalidade essencial para o dia a dia, sendo a escolha ideal para casais que buscam praticidade e elegância.
 
 Com dimensões de 191,8 cm de largura, 45,7 cm de profundidade e 208 cm de altura, o guarda-roupa Milão oferece amplo espaço de armazenamento sem ocupar área excessiva no quarto. Sua estrutura 100% MDF garante robustez, durabilidade e acabamento superior, com pintura UV de alta qualidade que protege o móvel contra riscos e desgaste do uso diário.
@@ -3420,7 +3420,7 @@ Marca: Yescasa | Modelo: Milão | Material: 100% MDF | Cor: Branco | Portas: 3 d
   originalPrice: 1254.45,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9KiM5Hus65",
+  affiliateLink: "https://s.shopee.com.br/9V3zZf4yBT",
   descricao: `O Guarda Roupas Casal França da Santos Andirá é a escolha perfeita para quem busca funcionalidade, design moderno e organização eficiente para o quarto. Com acabamento em verniz brilhante e puxadores em ABS, este móvel garante um visual clean e elegante que combina com diferentes estilos de decoração.
 
 **Design Inteligente que Otimiza Espaço**
@@ -3481,7 +3481,7 @@ Marca: Santos Andirá | Modelo: França | Material: MDP/MDF (12/15mm) | Acabamen
   originalPrice: 1110.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3g3zKya1FJ",
+  affiliateLink: "https://s.shopee.com.br/9V3zZf4yBT",
   descricao: `O Guarda roupas Casal França com Espelho da Santos Andirá é a escolha perfeita para quem busca funcionalidade, design moderno e praticidade no dia a dia. Com acabamento em verniz brilhante e puxadores em ABS, este móvel oferece um visual clean e elegante que valoriza qualquer ambiente, enquanto os pés em PVC garantem estabilidade e durabilidade.
 
 **Design Inteligente com Espelho Integrado**
@@ -3544,7 +3544,7 @@ Marca: Santos Andirá | Modelo: França | Material: MDP/MDF (12/15mm) | Acabamen
   originalPrice: 6024.99,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1gIuxNAkJu",
+  affiliateLink: "https://s.shopee.com.br/907iyk6sCO",
   descricao: `O Guarda-roupas Casal 6 Portas Reflecta com Pés da Gelius Móveis é a escolha definitiva para quem busca um móvel de alto padrão, com design clássico e acabamento impecável. Fabricado em MDF de alta qualidade com pintura UV, este guarda-roupa oferece durabilidade, resistência e um visual sofisticado na cor grafite que valoriza qualquer ambiente.
 
 **Design Premium que Transforma o Quarto**
@@ -3612,7 +3612,7 @@ Marca: Gelius Móveis | Modelo: Reflecta | Material: MDF | Acabamento: Pintura U
   originalPrice: 3749.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3g3zL8ENft",
+  affiliateLink: "https://s.shopee.com.br/9AR9B36ErR",
   descricao: `O Guarda-Roupa Casal MDF Espelhado da D'Doro é a escolha definitiva para quem busca um móvel de alto padrão, com design moderno e acabamento impecável. Fabricado em MDF de alta qualidade com pintura texturizada UV, este guarda-roupa oferece durabilidade, resistência e um visual sofisticado na cor cinamomo que valoriza qualquer ambiente.
 
 **Design Moderno com Espelhos Integrados**
@@ -3677,7 +3677,7 @@ Marca: D'Doro | Linha: Guarda Roupa | Modelo: Grécia | Material: MDF | Acabamen
   originalPrice: 2499.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9AOvtLUcGE",
+  affiliateLink: "https://s.shopee.com.br/8fUsa888sM",
   descricao: `O Guarda-roupa Casal MDF 6 Portas da Novo Horizonte é a escolha definitiva para quem busca um móvel imponente, com design moderno e capacidade de armazenamento incomparável. Com acabamento em pintura texturizada UV na cor Cumaru/Fendi, este guarda-roupa oferece durabilidade, resistência e um visual sofisticado que transforma qualquer quarto.
 
 **Design Imponente que Valoriza o Ambiente**
@@ -3744,7 +3744,7 @@ Marca: Novo Horizonte | Linha: Mesa Posta | Material: MDF | Acabamento: Pintura 
   originalPrice: 2499.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9zy2swGtIH",
+  affiliateLink: "https://s.shopee.com.br/8poImR7VXP",
   descricao: `O Guarda-Roupa Casal Ripado da Espresso Móveis é a escolha definitiva para quem busca um móvel com design contemporâneo, acabamento premium e organização inteligente. Com linhas modernas e o elegante contraste entre Cinamomo e Off White, este guarda-roupa é a peça central que transforma qualquer quarto em um ambiente sofisticado e funcional.
 
 **Design Contemporâneo com Acabamento Ripado**
@@ -3810,7 +3810,7 @@ Marca: Espresso Móveis | Linha: Nova York | Material: MDF/MDP | Acabamento: Pin
   originalPrice: 2612.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/50ZMvqOq7a",
+  affiliateLink: "https://s.shopee.com.br/2qX5dQ80yw",
   descricao: `O Guarda Roupa Casal Ripado 6 Portas 6 Gavetas 275cm da Espresso Móveis é a combinação perfeita de sofisticação, espaço e funcionalidade para o seu quarto. Com design contemporâneo e acabamento premium, este guarda-roupa foi projetado para transformar o dormitório em um ambiente moderno, bem organizado e cheio de estilo.
 
 **Design Imponente com Acabamento Ripado**
@@ -3880,7 +3880,7 @@ Marca: Espresso Móveis | Linha: Nueva York | Material: MDF/MDP | Acabamento: Pi
   originalPrice: 1574.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7KxHiIyNoI",
+  affiliateLink: "https://s.shopee.com.br/2gDfR78eJv",
   descricao: `O Guarda-roupa Solteiro 4 Portas 2 Gavetas da Manbel é a escolha perfeita para quem busca um móvel moderno, funcional e com excelente custo-benefício para o quarto. Fabricado em MDF de alta qualidade com acabamento em pintura UV, este guarda-roupa oferece durabilidade, resistência e um visual sofisticado na cor branca que valoriza qualquer ambiente.
 
 **Design Funcional que Otimiza Espaço**
@@ -3947,7 +3947,7 @@ Marca: Manbel | Modelo: 1007.09 | Material: MDF | Acabamento: Pintura UV | Cor: 
   originalPrice: 1624.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6q117RC8YG",
+  affiliateLink: "https://s.shopee.com.br/3qPcpG4CxA",
   descricao: `## Introdução
 
 O Guarda-roupa Solteiro 4 Portas com Bicama e Baú da Espresso Móveis é a solução definitiva para quem busca otimizar espaço sem abrir mão do design e da funcionalidade no quarto infantil ou de solteiro. Este móvel versátil combina três funções essenciais em um único produto: armário completo, cama auxiliar (bicama) e baú para organização extra. Produzido em 100% MDF com acabamento em pintura UV semi-brilho, oferece durabilidade, resistência e um visual moderno que se adapta a diferentes estilos de decoração.
@@ -4076,7 +4076,7 @@ O Guarda-roupa Solteiro 4 Portas com Bicama e Baú da Espresso Móveis é a solu
   originalPrice: 974.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AAHT5coxmh",
+  affiliateLink: "https://s.shopee.com.br/3g6Ccx4qI9",
   descricao: `## Introdução
 
 O Guarda-Roupa Infantil com Cama 4 Portas 3 Gavetas Lisboa da Espresso Móveis é a solução perfeita para transformar o quarto das crianças em um ambiente funcional, organizado e cheio de estilo. Este móvel versátil combina duas funções essenciais em um único produto: armário completo e cama confortável. Com design moderno e acabamento de alta qualidade, o modelo Lisboa é ideal para otimizar espaços em quartos infantis, oferecendo praticidade no dia a dia e beleza na decoração.
@@ -4204,7 +4204,7 @@ O Guarda-Roupa Infantil com Cama 4 Portas 3 Gavetas Lisboa da Espresso Móveis �
   originalPrice: 1519.99,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5Asn8Yiu9r",
+  affiliateLink: "https://s.shopee.com.br/3VmmQe5Td8",
   descricao: `## Introdução
 
 O Closet Solteiro Premium 4 Gavetas da Amoudi Móveis é a solução definitiva para quem busca organização, estilo e funcionalidade no quarto. Projetado para otimizar espaços, este closet oferece ampla capacidade de armazenamento com design moderno e acabamento de alta qualidade. Ideal para quartos de solteiro, apartamentos compactos e ambientes que valorizam a praticidade sem abrir mão da elegância, o modelo da Amoudi Móveis é a escolha certa para quem deseja um móvel durável, bonito e funcional.
@@ -4331,7 +4331,7 @@ O Closet Solteiro Premium 4 Gavetas da Amoudi Móveis é a escolha ideal para qu
   originalPrice: 799.00,
   badge: "Oferta Imperdível",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3LR8xKYub0",
+  affiliateLink: "https://s.shopee.com.br/3qPcpGYwC5",
   descricao: `## Introdução
 
 O Guarda Roupa Solteiro Capri 2 Portas da Tonielque Móveis é a escolha perfeita para quem busca um móvel moderno, funcional e com excelente custo-benefício para o quarto. Com design clean e acabamento de alta qualidade, este guarda-roupa oferece ampla capacidade de armazenamento e organização inteligente, sendo ideal para quartos de solteiro, apartamentos compactos e ambientes que valorizam a praticidade sem abrir mão da elegância.
@@ -4457,7 +4457,7 @@ O Guarda Roupa Solteiro Capri 2 Portas da Tonielque Móveis é a solução ideal
   originalPrice: 962.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/905VhrfNW1",
+  affiliateLink: "https://s.shopee.com.br/3LTMELaqD0",
   descricao: `
 # Guarda-Roupa Solteiro com Espelho 2 Portas de Correr e 2 Gavetas Peônia Yescasa Branco
 
@@ -4699,7 +4699,7 @@ Aproveite o desconto de 22% no pagamento via Pix e garanta já o seu guarda-roup
   originalPrice: 635.00,
   badge: "Oferta Imperdível",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/3LR8xZker7",
+  affiliateLink: "https://s.shopee.com.br/3VmmQeaCs3",
   descricao: `
 # Guarda-Roupa Solteiro 4 Portas com Espelho Fortaleza Atualle Canelato Rústico com Off White
 
@@ -4951,7 +4951,7 @@ Aproveite a **Oferta Imperdível** com 26% de desconto no pagamento via Pix e ga
   originalPrice: 600.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6L4kXDVrtG",
+  affiliateLink: "https://s.shopee.com.br/4LLtQBX2BE",
   descricao: `
 # Guarda-Roupa 2 Portas com Espelho NT 5170 Freijó com Off White - Notável
 
@@ -5201,7 +5201,7 @@ Aproveite o desconto de 22% no pagamento via Pix e garanta já o seu guarda-roup
   originalPrice: 941.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1BMeNmf3LI",
+  affiliateLink: "https://s.shopee.com.br/4VfJcUWOqH",
   descricao: `
 # Guarda-Roupa Denver Madesa Solteiro 2 Portas de Correr com Espelho Preto 10948N1E
 
@@ -5457,7 +5457,7 @@ Aproveite a oferta imperdível com 30% de desconto no pagamento via Pix e garant
   originalPrice: 1088.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9zy2u7R8cR",
+  affiliateLink: "https://s.shopee.com.br/9fNPlzm48n",
   descricao: `
 # Guarda-Roupa Solteiro Ripado 4 Portas e 2 Gavetas Antony Marrom/Jatobá
 
@@ -5720,7 +5720,7 @@ Se você procura um guarda-roupa que una design autêntico, funcionalidade compl
   originalPrice: 563.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AUuJV61gjz",
+  affiliateLink: "https://s.shopee.com.br/9V3zZgmhTm",
   descricao: `
 # Guarda-Roupa Solteiro 4 Portas 2 Gavetas Panamá RP4020 Branco - Fellicci Móveis
 
@@ -5972,7 +5972,7 @@ Aproveite o desconto de 41% no pagamento via Pix e garanta já o seu Guarda-Roup
   originalPrice: 897.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1Lg4aKYQb2",
+  affiliateLink: "https://s.shopee.com.br/9KkZNNnKol",
   descricao: `
 # Closet Industrial Ferro Preto com 2 Gavetas e 5 Prateleiras - UP Home Decor
 
@@ -6220,7 +6220,7 @@ Aproveite o desconto de 30% no pagamento via Pix e garanta já o seu Closet Indu
   originalPrice: 976.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9fLCViN1AE",
+  affiliateLink: "https://s.shopee.com.br/AUwWlWitS0",
   descricao: `
 # Guarda-Roupa Modulado de Canto Madrid com 3 Portas Maxel Branco
 
@@ -6477,7 +6477,7 @@ Se você procura um guarda-roupa que una design inteligente, funcionalidade comp
   originalPrice: 1662.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4LJg9yOFER",
+  affiliateLink: "https://s.shopee.com.br/AKd6ZDjWmz",
   descricao: `
 # Guarda-Roupa Dormitório Casal Canto com 4 Portas Versatille Yescasa Branco
 
@@ -6750,7 +6750,7 @@ Se você procura um guarda-roupa que una design inteligente, ampla capacidade de
   originalPrice: 2024.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/113EBuquvg",
+  affiliateLink: "https://s.shopee.com.br/2VuFEpmXwq",
   descricao: `
 # Guarda-Roupa Solteiro 2 Portas de Correr com Espelho e 3 Gavetas RC2005 Emovell Branco
 
@@ -7007,7 +7007,7 @@ Se você procura um guarda-roupa que una design sofisticado, funcionalidade comp
   originalPrice: 1549.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AAHT6tWO77",
+  affiliateLink: "https://s.shopee.com.br/2Lap2WnBHp",
   descricao: `
 # Guarda-Roupa Montreal 2 Portas de Correr com 3 Gavetas Novo Horizonte Branco
 
@@ -7275,7 +7275,7 @@ Se você procura um guarda-roupa que una design premium, durabilidade excepciona
   originalPrice: 979.90,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/gQNnWqnEJ",
+  affiliateLink: "https://s.shopee.com.br/2BHOqDnoco",
   descricao: `
 # Guarda-Roupa Solteiro Heros 4 Portas e 2 Gavetas Moderna Cor Naturalle - Rufato
 
@@ -7534,7 +7534,7 @@ Se você procura um guarda-roupa que una design sofisticado, organização compl
   originalPrice: 600.00,
   badge: "",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AUuJeo95eW",
+  affiliateLink: "https://s.shopee.com.br/20xyduoRxn",
   descricao: `
 # Guarda-Roupa 2 Portas NT 5170 Freijó com Off White - Notável
 
@@ -7784,7 +7784,7 @@ Aproveite o desconto de 22% no pagamento via Pix e garanta já o seu guarda-roup
   originalPrice: 3979.00,
   badge: "Mais Vendido",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7KxI1Ne5GC",
+  affiliateLink: "https://s.shopee.com.br/W9Ar9uA0W",
   descricao: `
 # Sofá Sem Caixa Retrátil 2,00m Soft Petit Boucle Cama Inbox Cor Cinza-escuro
 
@@ -8045,7 +8045,7 @@ Se você procura um sofá que una design sofisticado, funcionalidade completa e 
     originalPrice: 2399.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3g3zehPtMC",
+    affiliateLink: "https://s.shopee.com.br/4B2TDuFKYH",
     descricao: `
 # Sofá-Cama Nami 1,88m Xpand Tech Velourê | Cama Inbox
 
@@ -8108,7 +8108,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 4649.00,
     badge: "Molas Ensacadas",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1BMegAOzeK",
+    affiliateLink: "https://s.shopee.com.br/4LLtQDEhDK",
     descricao: `
 # Sofá Retrátil e Reclinável Spazus 2,75m | Cama Inbox
 
@@ -8168,7 +8168,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 1399.90,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2gBST4oyxy",
+    affiliateLink: "https://s.shopee.com.br/4VfJcWE3sN",
     descricao: `
 # Sofá Retrátil e Reclinável Lívia 1,80m | Adonai Estofados
 
@@ -8227,7 +8227,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 2019.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9AOwDDhOBX",
+    affiliateLink: "https://s.shopee.com.br/3LTMENIVFA",
     descricao: `
 # Sofá Retrátil e Reclinável Thunder 2,10m | Cama Inbox
 
@@ -8286,7 +8286,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 2409.99,
     badge: "USB | 4 Porta-Copos",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1qcLTp7HoO",
+    affiliateLink: "https://s.shopee.com.br/3VmmQgHruD",
     descricao: `
 # Sofá Retrátil e Reclinável Eureka 4 Lugares | Netsofas
 
@@ -8346,7 +8346,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 3002.00,
     badge: "Linha Premium",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/LnXhDZl8z",
+    affiliateLink: "https://s.shopee.com.br/40j31cXEEr",
     descricao: `
 # Sofá Retrátil e Reclinável Aconchego 2,30m Bouclê | King House
 
@@ -8406,7 +8406,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 2409.99,
     badge: "4.6 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7KxI2EMw9n",
+    affiliateLink: "https://s.shopee.com.br/4VfJcXVKDy",
     descricao: `
 # Sofá Retrátil Reclinável Eureka 4 Lugares Areia | Netsofas
 
@@ -8467,7 +8467,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 4124.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7KxI2LXEv3",
+    affiliateLink: "https://s.shopee.com.br/4LLtQEVxYx",
     descricao: `
 # Conjunto Canto Amsterdam Marrom | King House
 
@@ -8527,7 +8527,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 5119.00,
     badge: "5 Lugares",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/70KRdosh6U",
+    affiliateLink: "https://s.shopee.com.br/4qIA19U3Y4",
     descricao: `
 # Sofá Retrátil e Reclinável Spazus 3,15m | Cama Inbox
 
@@ -8586,7 +8586,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 889.00,
     badge: "Pés de Madeira",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/70KRducrg9",
+    affiliateLink: "https://s.shopee.com.br/4fyjoqUgt3",
     descricao: `
 # Sofá 3 Lugares Beny 180cm Linho Bege | Madeira Prima
 
@@ -8646,7 +8646,7 @@ O prazo de entrega varia de acordo com o CEP de destino. Consulte o simulador de
     originalPrice: 467.00,
     badge: "4.7 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8fSfd28yTj",
+    affiliateLink: "https://s.shopee.com.br/qm1FoI04X",
     descricao: `
 # Rack Aparador Turim 160cm | Móveis Bechara
 
@@ -8707,7 +8707,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos e o contato
     originalPrice: 599.00,
     badge: "Com Painel",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4B0GGpgE5a",
+    affiliateLink: "https://s.shopee.com.br/115RS7HMja",
     descricao: `
 # Rack com Painel Florida 175cm | Multimóveis
 
@@ -8767,7 +8767,7 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
     originalPrice: 1124.00,
     badge: "Com LED",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8pm5pTMdeb",
+    affiliateLink: "https://s.shopee.com.br/1BOreQGjOd",
     descricao: `
 # Rack com Painel Liverpool 200cm com LED | Yescasa
 
@@ -8826,7 +8826,7 @@ Recomenda-se limpar com pano seco para retirada do pó. Evite o uso de produtos 
     originalPrice: 949.00,
     badge: "Portas Deslizantes",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8pm5pZXU1B",
+    affiliateLink: "https://s.shopee.com.br/1CuGHLAlQ",
     descricao: `
 # Rack Caemmun New Oscar com Painel 1,8m | Caemmun
 
@@ -8885,7 +8885,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
     originalPrice: 325.00,
     badge: "Retrô Vintage",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/AKatcSos1V",
+    affiliateLink: "https://s.shopee.com.br/BWKSaKXQT",
     descricao: `
 # Rack TV Berlin 130cm | By House
 
@@ -8944,7 +8944,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
     originalPrice: 862.00,
     badge: "4.8 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2BFBtWrbxO",
+    affiliateLink: "https://s.shopee.com.br/907iypQqrl",
     descricao: `
 # Rack Bancada Fortaleza 220cm | Colibri
 
@@ -9065,7 +9065,7 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
     originalPrice: 999.00,
     badge: "Design Orgânico",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/905W2GwHZY",
+    affiliateLink: "https://s.shopee.com.br/8poImWRUCk",
     descricao: `
 # Rack Nobre 209cm com LED e Pés de Vidro | Gelius Móveis
 
@@ -9126,7 +9126,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
     originalPrice: 1424.00,
     badge: "4.6 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7fa8RuYXLT",
+    affiliateLink: "https://s.shopee.com.br/8fUsaDS7Xj",
     descricao: `
 # Conjunto Sala de Jantar Espanha 6 Cadeiras | Yescasa
 
@@ -9184,7 +9184,7 @@ O conjunto foi projetado para 6 lugares, garantindo espaço e conforto para todo
     originalPrice: 1687.00,
     badge: "Madeira Maciça",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8pm5q76Y6E",
+    affiliateLink: "https://s.shopee.com.br/9pgpyMNgAy",
     descricao: `
 # Mesa de Jantar Vitalic 6 Cadeiras Vegas | Viero
 
@@ -9244,7 +9244,7 @@ Sim, o conjunto é enviado desmontado com todas as peças e manual incluso.
     originalPrice: 2547.00,
     badge: "4.8 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9zy3EJ9lQe",
+    affiliateLink: "https://s.shopee.com.br/9fNPm3OJVx",
     descricao: `
 # Conjunto Sala de Jantar Fênix 6 Cadeiras | Carraro
 
@@ -9303,7 +9303,7 @@ O conjunto está disponível na cor Rose, um tom sofisticado e versátil.
     originalPrice: 635.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/W6xuur75f",
+    affiliateLink: "https://s.shopee.com.br/8Ks2Bc2izp",
     descricao: `
 # Conjunto Sala de Jantar Talita 4 Cadeiras | Madesa
 
@@ -9363,7 +9363,7 @@ Sim, as dimensões compactas são ideais para apartamentos e espaços reduzidos.
     originalPrice: 1176.00,
     badge: "Tampo de Vidro",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/6VOB40AzOP",
+    affiliateLink: "https://s.shopee.com.br/8AYbzJ3MKo",
     descricao: `
 # Conjunto Sala Jantar Evelin 4 Cadeiras | Madesa
 
@@ -9423,7 +9423,7 @@ O vidro pode ser limpo com produtos específicos para vidros e um pano macio.
     originalPrice: 847.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8V9FRne90z",
+    affiliateLink: "https://s.shopee.com.br/80FBn03zfn",
     descricao: `
 # Conjunto Sala de Jantar Tifani 4 Cadeiras | Madesa
 
@@ -9483,7 +9483,7 @@ O vidro pode ser limpo com produtos específicos para vidros e um pano macio.
     originalPrice: 899.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2BFBuIuHyI",
+    affiliateLink: "https://s.shopee.com.br/9AR9B8zYJ2",
     descricao: `
 # Conjunto de Jantar Sonetto 4 Cadeiras | Sonetto Móveis
 
@@ -9543,7 +9543,7 @@ Sim, as dimensões de 109cm x 68cm são ideais para apartamentos.
     originalPrice: 539.00,
     badge: "Dobrável",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/6AlKfrMTNG",
+    affiliateLink: "https://s.shopee.com.br/907iyq0Be1",
     descricao: `
 # Jogo de Jantar Mesa Dobrável 70x70 | Maplan
 
@@ -9601,7 +9601,7 @@ Sim, é ideal para restaurantes, bares e eventos.
     originalPrice: 539.00,
     badge: "Dobrável",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2Vs2JDyc3r",
+    affiliateLink: "https://s.shopee.com.br/30qVpow9pl",
     descricao: `
 # Jogo Mesa Dobrável 70x70 Preto | Bistro
 
@@ -9660,7 +9660,7 @@ Sim, é resistente e pode ser usado em varandas e áreas de lazer.
     originalPrice: 1709.90,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4qFx5aEJ2E",
+    affiliateLink: "https://s.shopee.com.br/2qX5dVwnAk",
     descricao: `
 # Sala de Jantar Olímpia 4 Cadeiras | Moderna Mobília
 
@@ -9719,7 +9719,7 @@ Sim, o produto acompanha manual de montagem para facilitar a instalação.
     originalPrice: 1092.00,
     badge: "Design Eames",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/70KRfd0FSf",
+    affiliateLink: "https://s.shopee.com.br/2gDfRCxQVj",
     descricao: `
 # Conjunto Mesa Eames 90cm | La Mobília
 
@@ -9778,7 +9778,7 @@ Sim, as cadeiras possuem design ergonômico em polipropileno.
     originalPrice: 1862.00,
     badge: "4.7 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2BFBunqZ7L",
+    affiliateLink: "https://s.shopee.com.br/7pvlahdl1k",
     descricao: `
 # Conjunto Sala de Jantar Nápoles 6 Cadeiras | Cel Móveis
 
@@ -9838,7 +9838,7 @@ Sim, o vidro é temperado, oferecendo maior resistência e segurança.
     originalPrice: 2349.00,
     badge: "4.7 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1Lg4vKrzCG",
+    affiliateLink: "https://s.shopee.com.br/7fcLOOeOMj",
     descricao: `
 # Conjunto Sala de Jantar Genova 6 Cadeiras | Cel Móveis
 
@@ -9898,7 +9898,7 @@ O vidro pode ser limpo com produtos específicos. O veludo requer limpeza a seco
     originalPrice: 1972.00,
     badge: "Vidro 60mm",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9zy3FNIMzv",
+    affiliateLink: "https://s.shopee.com.br/A00GAh4hs2",
     descricao: `
 # Mesa de Jantar Luanda 180x90cm | Rufato
 
@@ -9957,7 +9957,7 @@ Sim, as dimensões de 180cm x 90cm são ideais para salas de jantar amplas.
     originalPrice: 259.00,
     badge: "Com Filtro",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/20vlimAnh9",
+    affiliateLink: "https://s.shopee.com.br/AAJgN044X5",
     descricao: `
 # Liquidificador Mondial Turbo Power 550W | Mondial
 
@@ -10016,7 +10016,7 @@ O liquidificador possui função autolimpeza para facilitar a manutenção.
     originalPrice: 311.35,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4LJgVAPga0",
+    affiliateLink: "https://s.shopee.com.br/9fNPm55yY0",
     descricao: `
 # Liquidificador Electrolux 1500W Efficient | Electrolux
 
@@ -10075,7 +10075,7 @@ Sim, tritura gelo até 4x mais rápido que liquidificadores convencionais.
     originalPrice: 169.90,
     badge: "Economia de Água",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3qNPuK86k4",
+    affiliateLink: "https://s.shopee.com.br/9pgpyO5LD3",
     descricao: `
 # Liquidificador Electrolux Efficient 600W | Electrolux
 
@@ -10195,7 +10195,7 @@ As peças são adequadas para lava-louças, facilitando a limpeza.
     originalPrice: 419.00,
     badge: "Jarra Tritan",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2BFBvOg1FH",
+    affiliateLink: "https://s.shopee.com.br/9KkZNT7FDy",
     descricao: `
 # Liquidificador Philips Walita Série 5000 RI2242 | Philips Walita
 
@@ -10255,7 +10255,7 @@ Sim, a jarra Tritan é inquebrável, resistente e sem manchas.
     originalPrice: 999.90,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8fSffQ27lC",
+    affiliateLink: "https://s.shopee.com.br/W9ArFw8W3",
     descricao: `
 # Micro-ondas Electrolux 36L Inox Efficient | Electrolux
 
@@ -10315,7 +10315,7 @@ Sim, possui bloqueio de segurança para evitar o uso acidental.
     originalPrice: 919.90,
     badge: "Inox Espelhado",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/111kTD4H6u",
+    affiliateLink: "https://s.shopee.com.br/gSb3YvVB6",
     descricao: `
 # Micro-ondas Electrolux 36L Inox Espelhado | Electrolux
 
@@ -10375,7 +10375,7 @@ Sim, possui função de economia de energia.
     originalPrice: 1749.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7Adrsj1opR",
+    affiliateLink: "https://s.shopee.com.br/qm1Frurq9",
     descricao: `
 # Micro-ondas Electrolux Embutir 34L Preto | Electrolux
 
@@ -10435,7 +10435,7 @@ Sim, a função Tira Odor mantém o produto livre de odores de preparos anterior
     originalPrice: 3849.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/5VVdtixkTo",
+    affiliateLink: "https://s.shopee.com.br/115RSAuEVC",
     descricao: `
 # Geladeira Consul Frost Free 455L | Consul
 
@@ -10494,7 +10494,7 @@ Sim, o sistema Frost Free elimina a necessidade de descongelar.
     price: 2706.55,
     originalPrice: 3359.00,
     badge: "AutoSense",
-    platform: "Shopee",
+    platform: "Amazon",
     affiliateLink: "https://link.amazon/B0cnVnY5T",
     descricao: `
 # Geladeira Electrolux Frost Free 400L | Electrolux
@@ -10673,7 +10673,7 @@ Sim, o sistema Frost Free elimina a formação de gelo.
     originalPrice: 1799.97,
     badge: "2 Espelhos",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4fwWuaLon7",
+    affiliateLink: "https://s.shopee.com.br/1BOreTtbAF",
     descricao: `
 # Guarda-roupa Casal 6 Portas Flora | Flora
 
@@ -10734,7 +10734,7 @@ O móvel conta com 3 gavetas internas com corrediças metálicas.
     originalPrice: 2519.00,
     badge: "4.7 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/5LCDhsMCZ6",
+    affiliateLink: "https://s.shopee.com.br/9fNPm6vxKh",
     descricao: `
 # Guarda-roupa Casal Napoli 6 Portas | Henn
 
@@ -10795,7 +10795,7 @@ O móvel conta com 6 gavetas com corrediças telescópicas.
     originalPrice: 2312.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7ptYgXxXAQ",
+    affiliateLink: "https://s.shopee.com.br/8poImZz81Y",
     descricao: `
 # Guarda-roupa Nova York 6 Portas | Espresso Móveis
 
@@ -10855,7 +10855,7 @@ Sim, possui 2 cabideiros para pendurar roupas.
     originalPrice: 1176.45,
     badge: "Com LED",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7AdrtObus3",
+    affiliateLink: "https://s.shopee.com.br/8fUsaGzlMX",
     descricao: `
 # Cabeceira Box Casal Innova | Gelius Móveis
 
@@ -10915,7 +10915,7 @@ Sim, é ideal para cama box Casal, Queen e King.
     originalPrice: 699.00,
     badge: "Com LED",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/6L4ktwhOsZ",
+    affiliateLink: "https://s.shopee.com.br/9AR9BBxrLe",
     descricao: `
 # Cabeceira Modular Led Orgânica King | Sem Marca
 
@@ -10974,7 +10974,7 @@ Não. O produto acompanha manual de montagem e todos os acessórios necessários
     originalPrice: 1449.90,
     badge: "Com Tomadas",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9fLCsAWkrJ",
+    affiliateLink: "https://s.shopee.com.br/907iysyUgd",
     descricao: `
 # Cabeceira Casal Queen Mabel 272cm | FD Móveis
 
@@ -11033,7 +11033,7 @@ Sim, são 2 tomadas embutidas na cabeceira.
     originalPrice: 663.00,
     badge: "Autoportante",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3g3zjDINZI",
+    affiliateLink: "https://s.shopee.com.br/2Lap2dxYIo",
     descricao: `
 # Cabeceira para Cama Box Queen 160cm e Casal | Helena Estofada
 
@@ -11090,7 +11090,7 @@ Sim. É regulável, com largura ajustável para ambos os tamanhos.
     originalPrice: 1120.00,
     badge: "Mais Vendida",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/BU7Yrpc5T",
+    affiliateLink: "https://s.shopee.com.br/2VuFEwwuxr",
     descricao: `
 # Cabeceira para Cama Box Queen 160cm | Painel Couríssimo Branco
 
@@ -11147,7 +11147,7 @@ Sim, esta é uma cabeceira com fixação na parede.
     originalPrice: 86.25,
     badge: "Sem Furo",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7fa8UhmJgT",
+    affiliateLink: "https://s.shopee.com.br/2gDfRFwHcu",
     descricao: `
 # Cabeceira de Cama Infantil Menina Unicórnio | Sem Marca
 
@@ -11203,7 +11203,7 @@ Sim. O kit de 1,00m x 45cm serve tanto para cama solteiro infantil quanto para a
     originalPrice: 658.00,
     badge: "Design Curvo",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/AUuJrxjBd5",
+    affiliateLink: "https://s.shopee.com.br/2qX5dYveHx",
     descricao: `
 # Cabeceira para Cama Box Casal 140cm Orgânica Lanna | Lyam Decor
 
@@ -11260,7 +11260,7 @@ Linho cru é claro mas prático. Limpe com pano levemente umedecido, sem esfrega
     originalPrice: 2544.07,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/6AlKi7EWXN",
+    affiliateLink: "https://s.shopee.com.br/30qVprv0x0",
     descricao: `
 # Guarda-Roupa Casal 6 Portas Imperatriz | Gelius Móveis
 
@@ -11317,7 +11317,7 @@ Tem pés, mas recomenda-se fixação na parede para segurança.
     originalPrice: 999.00,
     badge: "37% OFF",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1gIvLtHAuR",
+    affiliateLink: "https://s.shopee.com.br/4fyjowNjKr",
     descricao: `
 # Cômoda 8 Gavetas com Sapateira e Cabideiro | Albatroz
 
@@ -11377,7 +11377,7 @@ Sim, requer montagem com manual incluso e ferragens.
     originalPrice: 699.90,
     badge: "4.2 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/80Cytb4iTs",
+    affiliateLink: "https://s.shopee.com.br/5Av0PrLpJy",
     descricao: `
 # Cômoda 4 Gavetas Branca 66cm | Maxi do Brasil
 
@@ -11437,7 +11437,7 @@ Sim. A estrutura em MDF/MDP com pés garante estabilidade e durabilidade.
     originalPrice: 399.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/40gqSXvH4L",
+    affiliateLink: "https://s.shopee.com.br/50baDYMSex",
     descricao: `
 # Cômoda Infantil Bartira Ternura 5 Gavetas | Bartira
 
@@ -11496,7 +11496,7 @@ Sim, a Bartira oferece garantia de fábrica para seus produtos.
     originalPrice: 799.00,
     badge: "Com Corrediça Telescópica",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/40gqSga2bi",
+    affiliateLink: "https://s.shopee.com.br/4B2TE1PdLo",
     descricao: `
 # Kit 2 Cômodas 5 Gavetas | Espresso Móveis
 
@@ -11552,7 +11552,7 @@ Sim, as gavetas tem capacidade de até 10kg cada.
     originalPrice: 199.90,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8fSg1JUC0t",
+    affiliateLink: "https://s.shopee.com.br/40j31iQGgn",
     descricao: `
 # Escrivaninha de Ferro 90cm Jomátri | Jomátri Móveis
 
@@ -11609,7 +11609,7 @@ Não, a montagem é simples e pode ser feita em 20 minutos.
     originalPrice: 705.00,
     badge: "Mais Vendido",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1qcLstdN9R",
+    affiliateLink: "https://s.shopee.com.br/1W1i388z0B",
     descricao: `
 # Cadeira Escritório Ergonômica LuvinCo G500 | LuvinCo
 
@@ -11664,7 +11664,7 @@ A cadeira suporta até 200kg.
     price: 539.99,
     originalPrice: 777.00,
     badge: "4 Modos de Montagem",
-    shopeeLink: "https://s.shopee.com.br/4LIODsBgeG",
+    shopeeLink: "https://s.shopee.com.br/907iyugQme",
     platform: "Amazon",
     affiliateLink: "https://link.amazon/B0184RvdZ",
     descricao: `
@@ -11721,7 +11721,7 @@ Sim, oferece 4 formas de montagem diferentes.
     price: 714.20,
     originalPrice: 899.00,
     badge: "300KG | RGB",
-    shopeeLink: "https://s.shopee.com.br/2BDteaOHwR",
+    shopeeLink: "https://s.shopee.com.br/9AR9BDfnRh",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/1EqirEa",
     descricao: `
@@ -11777,7 +11777,7 @@ Não, headset e porta-copos já estão inclusos.
     price: 899.90,
     originalPrice: 1124.00,
     badge: "Com Apoio Pés",
-    shopeeLink: "https://s.shopee.com.br/6fgJ1GJKft",
+    shopeeLink: "https://s.shopee.com.br/8fUsaIhhSc",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/2UTz2C9",
     descricao: `
@@ -11836,7 +11836,7 @@ Couro PU esquenta mais que mesh, mas é fácil de limpar.
     badge: "Tecido Respirável",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/1d1XwH1",
-    shopeeLink: "https://s.shopee.com.br/3LPr3imHHb",
+    shopeeLink: "https://s.shopee.com.br/8poImbh47f",
     descricao: `
 # Cadeira Gamer Python Fly | Python Fly
 
@@ -11891,7 +11891,7 @@ Não, são sincronizados com o encosto.
     price: 1105.00, // Preço recalculado com 15% de desconto
     originalPrice: 1300.00,
     badge: "Com Apoio Pés",
-    shopeeLink: "https://s.shopee.com.br/qiW6TwmoT",
+    shopeeLink: "https://s.shopee.com.br/5VXqoUT5eZ",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/1PtPQdz",
     descricao: `
@@ -12007,7 +12007,7 @@ Não, foco é design clean e iluminação.
     badge: "4.9 ESTRELAS",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/1eVzFfb",
-    shopeeLink: "https://s.shopee.com.br/4VboSnSvqg",
+    shopeeLink: "https://s.shopee.com.br/50baDZUzfU",
     descricao: `
 # Mesa Gamer Aitek Delta-M1202K 120cm | Aitek
 
@@ -12063,7 +12063,7 @@ Sim, cabo de alimentação incluso.
     badge: "3 Nichos",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/296Hixn",
-    shopeeLink: "https://s.shopee.com.br/AKZbQMpvC9",
+    shopeeLink: "https://s.shopee.com.br/5Av0PsUMKX",
     descricao: `
 # Escrivaninha Gamer Zetra 122cm | Zetra
 
@@ -12119,7 +12119,7 @@ Sim, acima do padrão 73-75cm.
     badge: "200KG | USB",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/11tP2rn",
-    shopeeLink: "https://s.shopee.com.br/6L3SfO0KJt",
+    shopeeLink: "https://s.shopee.com.br/4fyjoxWGLS",
     descricao: `
 # Mesa Gamer Innovatech21 100cm | Innovatech21
 
@@ -12232,7 +12232,7 @@ Sim, até 360mm.
     originalPrice: 6248.75,
     badge: "Design Oficial",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4qFxScnAPp",
+    affiliateLink: "https://s.shopee.com.br/4qIA1GVd0V",
     shopeeLink: "",
     descricao: `
 # Cadeira Gamer Playstation Camuflada | Playstation
@@ -12289,7 +12289,7 @@ Ajusta altura, profundidade, ângulo horizontal e vertical.
     originalPrice: 7499.99,
     badge: "Mesh Wintex",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/2gBSsmVqnO",
+    affiliateLink: "https://s.shopee.com.br/2Lap2h0G7H",
     descricao: `
 # Cadeira Gamer DT3 Heroica V2 | DT3
 
@@ -12346,7 +12346,7 @@ Alavancas sob o apoio do braço ajustam altura e inclinação.
     originalPrice: 503.50,
     badge: "5.0 ESTRELAS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/BSsmK7LhM",
+    affiliateLink: "https://s.shopee.com.br/1W1i3A3Qo8",
     descricao: `
 # Penteadeira Camarim Sky | Albatroz Móveis
 
@@ -12402,7 +12402,7 @@ Sim, complexidade alta, recomenda montador.
     originalPrice: 941,
     badge: "1942 VENDIDOS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9V1n1hW9C5",
+    affiliateLink: "https://s.shopee.com.br/1LiHqr4497",
     descricao: `
 # Guarda Roupa Solteiro Denver | Madesa
 
@@ -12459,7 +12459,6 @@ Não, foca em cabideiro e nichos para calçados.
     badge: "4.6 | 4.5K VENDIDOS",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/1y1sfS7",
-    shopeeLink: "https://s.shopee.com.br/xxxx",
     descricao: `
 # Guarda Roupa Casal Madesa Mônaco | Madesa
 
@@ -12514,7 +12513,7 @@ Não, foco em prateleiras e nichos.
     originalPrice: 6678.98,
     badge: "100% MDF",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/9fLDDuXw74",
+    affiliateLink: "https://s.shopee.com.br/1qeYRm2A8E",
     descricao: `
 # Guarda Roupa Casal Gelius Splendor | Gelius
 
@@ -12573,7 +12572,6 @@ Sim, dificuldade 5/5, recomenda-se 3 pessoas e montador profissional.
     badge: "2 Gavetas",
     platform: "Mercado Livre",
     affiliateLink: "https://meli.la/2JZYiVe",
-    shopeeLink: "https://s.shopee.com.br/xxxx",
     descricao: `
 # Guarda Roupa Solteiro Yescasa 2 Portas | Yescasa
 
@@ -12629,8 +12627,8 @@ Dividido em 3 painéis para ampliar o ambiente.
     originalPrice: null,
     badge: "1MIL+ VENDIDOS",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/4LITVUu6iG",
-    shopeeLink: "https://s.shopee.com.br/4LITVUu6iG",
+    affiliateLink: "https://s.shopee.com.br/1gL8FT2nTD",
+    shopeeLink: "https://s.shopee.com.br/1gL8FT2nTD",
     descricao: `
 # Armário de Cozinha MX Móveis | MX Móveis
 
@@ -12686,7 +12684,7 @@ Sim, é ideal para apartamentos com organização vertical.
   originalPrice: 475.00,
   badge: "MAIS VENDIDO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4LJgs3KFnf",
+  affiliateLink: "https://s.shopee.com.br/5LEQcDONaa",
   descricao: `
 # Penteadeira e Escrivaninha de Canto Star 136cm com Espelho Branco - 7º Mais Vendida
 
@@ -12769,7 +12767,7 @@ Se você buscou por **penteadeira de canto**, **penteadeira e escrivaninha de ca
   originalPrice: 78.00,
   badge: "MAIS VENDIDO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/2Vs29OgQXR",
+  affiliateLink: "https://s.shopee.com.br/5VXqoWNkFd",
   descricao: `
 # Penteadeira Suspensa Kelan 60cm Branca 1 Gaveta - 1º Mais Vendida - R$ 57
 
@@ -12852,7 +12850,7 @@ Se você buscou por **penteadeira suspensa**, **penteadeira pequena 60cm**, **pe
   originalPrice: 199.00,
   badge: "MAIS VENDIDO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1AhB0FxoR",
+  affiliateLink: "https://s.shopee.com.br/5frH0pN6ug",
   descricao: `
 # Penteadeira Suspensa Camarim Mesa 100x30 1 Gaveta Branco - 18º Mais Vendida
 
@@ -12935,7 +12933,7 @@ Se você buscou por **penteadeira suspensa 100cm**, **penteadeira camarim suspen
   originalPrice: 179.90,
   badge: "15% OFF NO PIX",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AAHTHnwZIu",
+  affiliateLink: "https://s.shopee.com.br/5qAhD8MTZj",
   descricao: `
 # Penteadeira Suspensa Jasmin 100x30 1 Gaveta Preto Lunim R$152 - 10kg
 
@@ -13020,7 +13018,7 @@ Se você buscou por **penteadeira suspensa 100cm preta**, **penteadeira suspensa
   originalPrice: 629.00,
   badge: "13% OFF NO PIX",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/8V894qHVno",
+  affiliateLink: "https://s.shopee.com.br/60U7PRLqEm",
   descricao: `
 # Penteadeira Camarim Lívia com Espelho LED Fixa 2 Gavetas e Banqueta R$544 - 100% MDF
 
@@ -13107,7 +13105,7 @@ Se você buscou por **penteadeira camarim com led**, **penteadeira camarim livia
   originalPrice: 524.90,
   badge: "OFERTA RELÂMPAGO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/2BE5Xrpb2T",
+  affiliateLink: "https://s.shopee.com.br/6q3EOys0L3",
   descricao: `
 # Penteadeira Maquiagem Princesa 4 Gavetas Com Espelho e Banqueta R$447 - Patrimar
 
@@ -13192,7 +13190,7 @@ Se você buscou por **penteadeira princesa com banqueta**, **penteadeira maquiag
   originalPrice: 423.87,
   badge: "OFERTA RELÂMPAGO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/20ufLuYPIu",
+  affiliateLink: "https://s.shopee.com.br/70MebHrN06",
   descricao: `
 # Penteadeira Com Banco Rosa Led e Espelho 50x50 100% MDF R$380 - Kit Completo
 
@@ -13276,7 +13274,7 @@ Se você buscou por **penteadeira com banco rosa**, **penteadeira 50x50 com led*
   originalPrice: 359.90,
   badge: "4.5 ESTRELAS | 4 CORES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/6L3ipUyaUL",
+  affiliateLink: "https://s.shopee.com.br/7Ag4naqjf9",
   descricao: `
 # Poltrona Opala Estofada: Conforto e Design para sua Sala
 
@@ -13357,7 +13355,7 @@ A altura total com os pés é de 90 cm, com assento a 45 cm do chão e encosto d
   originalPrice: 400.41,
   badge: "4.8 ESTRELAS | 16 CORES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1Lf2tu8DuB",
+  affiliateLink: "https://s.shopee.com.br/7KzUztq6KC",
   descricao: `
 # Kit 2 Poltronas Mila Suede: Conforto e Estilo para sua Sala
 
@@ -13446,7 +13444,7 @@ O kit está disponível em 16 cores: Bege, Amarelo, Azul, Azul Tiffany, Bordô, 
   originalPrice: 2780.42,
   badge: "RESISTENTE | ALUMÍNIO",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9V0kdEMFrc",
+  affiliateLink: "https://s.shopee.com.br/7VIvCCpSzF",
   descricao: `
 # Conjunto Salinas: Mesa e Cadeiras em Alumínio para Área Externa
 
@@ -13554,7 +13552,7 @@ Sim! A mesa e as cadeiras são enviadas já montadas. Você só precisa posicion
   originalPrice: 269.90,
   badge: "4.8 ESTRELAS | 4 CORES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AAGRSOX2vi",
+  affiliateLink: "https://s.shopee.com.br/4LLtQOVq3o",
   descricao: `
 # Sapateira Safira 4 Portas: Organize seus Sapatos com Estilo
 
@@ -13652,7 +13650,7 @@ A Sapateira Safira está disponível em 4 cores: Branco (alto brilho), Teka Madr
   originalPrice: 255.76,
   badge: "4.8 ESTRELAS | 10 CORES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/30nGvbWpR1",
+  affiliateLink: "https://s.shopee.com.br/4VfJchVCir",
   descricao: `
 # Kit 3 Banquetas Junco: Design Exclusivo para sua Cozinha ou Área Gourmet
 
@@ -13748,7 +13746,7 @@ Recomendamos realizar uma única compra por vez, por questões de logística de 
   originalPrice: 251.19,
   badge: " | 12 CORES",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/9zx1WojxWO",
+  affiliateLink: "https://s.shopee.com.br/40j31mX6jm",
   descricao: `
 # Kit 2 Banquetas Altas Encapadas: Estilo e Conforto para sua Cozinha
 
@@ -13844,7 +13842,7 @@ Recomendamos realizar uma única compra por vez, por questões de logística de 
   originalPrice: 559.57,
   badge: "4.9 ESTRELAS | KIT COM 2",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/AKaM5QNwow",
+  affiliateLink: "https://s.shopee.com.br/4B2TE5WTOp",
   descricao: `
 # Kit com 2 Poltronas Ibiza: conforto e estilo para transformar seu ambiente
 
@@ -13966,7 +13964,7 @@ Se você procura um conjunto de poltronas confortáveis, bonitas e versáteis, o
   originalPrice: 451.96,
   badge: "4.5 ESTRELAS | KIT COM 2",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/1LfXPbBnyD",
+  affiliateLink: "https://s.shopee.com.br/3g6CdAYNPk",
   descricao: `
 # Kit com 2 Cadeiras Lua em Courino: presença marcante para sala, jantar e recepção
 
@@ -14132,7 +14130,7 @@ O **Kit com 2 Cadeiras Lua** é uma escolha para quem deseja transformar uma mes
   originalPrice: 812.16,
   badge: "MAIS VENDIDO | 6 PORTAS",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/LnXYEwN4Z",
+  affiliateLink: "https://s.shopee.com.br/W9ArMJyOW",
   descricao: `
 # Guarda-Roupa Casal Odisseia: organização inteligente para o quarto
 
@@ -14375,7 +14373,7 @@ O **Guarda-Roupa Casal Odisseia** reúne seis portas, duas gavetas telescópicas
   originalPrice: 1050.78,
   badge: "QUARTO INFANTIL | 6 PORTAS",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5q7wyiKi21",
+  affiliateLink: "https://s.shopee.com.br/Lpkf3KbjV",
   descricao: `
 # Conjunto infantil com guarda-roupa, cômoda e sapateira
 
@@ -14556,7 +14554,7 @@ O **Guarda-Roupa Infantil com Cômoda Sapateira Branco Flex** combina capacidade
   originalPrice: 1164.56,
   badge: "MAIS VENDIDO | 3 PORTAS DE CORRER",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/gQNwt35t0",
+  affiliateLink: "https://s.shopee.com.br/BWKSkLF4U",
   descricao: `
 # Guarda-Roupa Casal Luana: grande capacidade em uma composição compacta
 
@@ -14764,7 +14762,7 @@ O **Guarda-Roupa Casal Luana** combina três portas de correr, nove gavetas, set
   originalPrice: 2449.90,
   badge: "MAIS VENDIDO | 100% MDF",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/50ZN6yNMr7",
+  affiliateLink: "https://s.shopee.com.br/1CuGRLsPT",
   descricao: `
 # Guarda-Roupa Casal Lopas Branco: organização completa em 100% MDF
 
@@ -14961,7 +14959,7 @@ O **Guarda-Roupa Casal Lopas Branco** combina estrutura anunciada como 100% MDF,
   originalPrice: 964.68,
   badge: "MAIS VENDIDO | 6 PORTAS",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/4B0G7bvhLC",
+  affiliateLink: "https://s.shopee.com.br/1BOreaHR2i",
   descricao: `
 # Guarda-Roupa Casal França: espaço amplo com organização prática
 
@@ -15166,7 +15164,7 @@ O **Guarda-Roupa Casal França** combina seis portas, duas gavetas telescópicas
   originalPrice: 329.64,
   badge: "MESA RETRÁTIL | PEQUENOS ESPAÇOS",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/5VV9mUCBFt",
+  affiliateLink: "https://s.shopee.com.br/gSb3gf0Bi",
   descricao: `
 # Mesa Dobrável de Parede: uma bancada retrátil para aproveitar melhor o ambiente
 
@@ -15346,7 +15344,7 @@ A **Mesa Dobrável de Parede Retrátil** combina economia de espaço, uso multiu
   originalPrice: 1012.00,
   badge: "LOJA OFICIAL | 5 PORTAS",
   platform: "Shopee",
-  affiliateLink: "https://s.shopee.com.br/7KworwHNuz",
+  affiliateLink: "https://s.shopee.com.br/qm1FzeMql",
   descricao: `
 # Guarda-Roupa Casal Marta: organização ampla para o quarto
 
