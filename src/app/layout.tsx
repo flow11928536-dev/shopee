@@ -121,7 +121,7 @@ const websiteSchema = {
   "@id": `${SITE.url}/#website`,
   name: "Loja de Móveis Marília",
   url: SITE.url,
-  description: "Compare dados disponíveis e pontos de atenção de móveis e eletrodomésticos antes de confirmar as condições no marketplace.",
+  description: "Móveis indicados por Francisco Carlos Santana, montador em Marília-SP com 27 anos de experiência: compare medidas, materiais e avaliações antes de confirmar as condições no marketplace.",
   inLanguage: "pt-BR",
   publisher: {
     "@id": `${SITE.url}/#organization`,

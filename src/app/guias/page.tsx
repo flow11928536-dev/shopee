@@ -4,7 +4,6 @@ import Link from "next/link";
 import { GUIDE_CLUSTERS, getGuide, getAllGuidesMeta } from "@/data/guides";
 import { SITE } from "@/data/products";
 
-const LAST_UPDATED = "2026-08-28";
 
 export const metadata: Metadata = {
   title: "Guias de compra de móveis",
@@ -82,8 +81,6 @@ const jsonLd = [
     description:
       "Guias de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência, para escolher sofás, guarda-roupas, cozinhas e home office com confiança.",
     inLanguage: "pt-BR",
-    datePublished: "2024-01-15",
-    dateModified: LAST_UPDATED,
     numberOfItems: totalGuides + 2,
     isPartOf: {
       "@type": "WebSite",
@@ -91,9 +88,9 @@ const jsonLd = [
     },
     about: {
       "@type": "Thing",
-      name: "Guias de compra de móveis e eletrodomésticos",
+      name: "Guias de compra de móveis",
       description:
-        "Conteúdo sobre móveis, eletrodomésticos, materiais, montagem e avaliações de produtos, escrito por um montador profissional de Marília-SP.",
+        "Conteúdo sobre móveis, materiais, montagem e avaliações de produtos, escrito por um montador profissional de Marília-SP.",
     },
     mainEntity: {
       "@type": "ItemList",
@@ -243,13 +240,7 @@ export default function GuidesIndexPage() {
                   <Link href="/sobre" className="underline-offset-4 hover:underline">
                     Francisco Carlos Santana
                   </Link>
-                  , montador em Marília-SP · Atualizado em{" "}
-                  {new Date(LAST_UPDATED).toLocaleDateString("pt-BR", {
-                    day: "numeric",
-                    month: "long",
-                    year: "numeric",
-                    timeZone: "UTC",
-                  })}
+                  , montador em Marília-SP com 27 anos de experiência
                 </div>
               </div>
             </div>

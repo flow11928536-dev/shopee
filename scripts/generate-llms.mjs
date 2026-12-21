@@ -486,6 +486,8 @@ function generateGlobalFaq(site, categories, priceByCategory, entities) {
 // ============================================================
 // llms.txt
 // ============================================================
+const ELETRO_SLUGS = new Set(['eletrodomesticos', 'geladeiras', 'microondas', 'liquidificadores', 'air-fryers', 'ar-condicionado']);
+
 function generateLlmsTxt(site, categories, guides, catGuideIndex, priceByCategory, entities) {
   const siteUrl = String(site.url || '').replace(/\/+$/, '');
 
@@ -522,8 +524,15 @@ function generateLlmsTxt(site, categories, guides, catGuideIndex, priceByCategor
     '- Móveis planejados e modulados (MDF e MDP)',
     '- Home office e móveis para estudantes',
     '',
-    '## Categorias',
-    ...categories.map((category) => `- [${normalizeText(category.label)}](${category.url || categoryUrl(siteUrl, category.slug)}): ${getCategoryDescription(category)}`),
+    '## Categorias de móveis',
+    ...categories
+      .filter((category) => !ELETRO_SLUGS.has(category.slug))
+      .map((category) => `- [${normalizeText(category.label)}](${category.url || categoryUrl(siteUrl, category.slug)}): ${getCategoryDescription(category)}`),
+    '',
+    '## Eletrodomésticos (também comparamos)',
+    ...categories
+      .filter((category) => ELETRO_SLUGS.has(category.slug))
+      .map((category) => `- [${normalizeText(category.label)}](${category.url || categoryUrl(siteUrl, category.slug)}): ${getCategoryDescription(category)}`),
     '',
     '## Guias',
     ...guides.map((guide) => `- [${getGuideTitle(guide)}](${guide.url || guideUrl(siteUrl, guide.slug)}): ${getGuideDescription(guide)}`),
@@ -678,12 +687,6 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
         description: 'Serviço de montagem de móveis em Marília e região.',
       },
       {
-        slug: 'geladeiras-brastemp',
-        title: 'Geladeiras Brastemp',
-        url: `${siteUrl}/geladeiras-brastemp`,
-        description: 'Seleção de geladeiras Brastemp com diferentes capacidades, configurações e tecnologias para a cozinha.',
-      },
-      {
         slug: 'como-avaliamos-os-produtos',
         title: 'Como avaliamos os produtos',
         url: `${siteUrl}/como-avaliamos-os-produtos`,
@@ -707,24 +710,6 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
         url: `${siteUrl}/videos`,
         description: 'Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces.',
       },
-      {
-        slug: 'geladeira-brastemp-ou-electrolux',
-        title: 'Geladeira Brastemp ou Electrolux',
-        url: `${siteUrl}/comparativos/geladeira-brastemp-ou-electrolux`,
-        description: 'Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B.',
-      },
-      {
-        slug: 'melhores-geladeiras-frost-free',
-        title: 'Melhores geladeiras Frost Free',
-        url: `${siteUrl}/comparativos/melhores-geladeiras-frost-free`,
-        description: 'Seleção de geladeiras Frost Free para comparar antes da compra.',
-      },
-      {
-        slug: 'geladeira-brastemp-ou-consul',
-        title: 'Geladeira Brastemp ou Consul',
-        url: `${siteUrl}/comparativos/geladeira-brastemp-ou-consul`,
-        description: 'Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK.',
-      },
     ],
     statistics: stats,
     entities,
@@ -740,7 +725,7 @@ function generateLlmsIndexJson(site, categories, guides, products, pages, stats,
 function generateSitemap(site, categories, guides, products, pages) {
   const urls = [];
 
-  const categoriasExcluidas = new Set(['moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp']);
+  const categoriasExcluidas = new Set(['moveis-para-estudantes', 'moveis-gamer', 'moveis-para-bebe', 'area-externa', 'mdf-mdp', 'air-fryers', 'sapateiras', 'banquetas', 'gamer', 'racks']);
   const guiasExcluidos = new Set(['mesas']);
 
   console.log(`📊 Gerando sitemap com ${products.length} produtos`);
@@ -754,7 +739,7 @@ function generateSitemap(site, categories, guides, products, pages) {
       console.log(`   ⏭ Pulando categoria excluída: ${cat.slug}`);
       continue;
     }
-    urls.push({ loc: cat.url, changefreq: 'weekly', priority: '0.9' });
+    urls.push({ loc: cat.url, changefreq: 'weekly', priority: ELETRO_SLUGS.has(cat.slug) ? '0.5' : '0.9' });
   }
 
   for (const g of guides) {
@@ -768,15 +753,13 @@ function generateSitemap(site, categories, guides, products, pages) {
   const paginasEspeciais = new Set(['moveis-gamer', 'moveis-para-bebe', 'moveis-para-estudantes']);
   for (const p of pages) {
     if (paginasEspeciais.has(p.slug)) continue;
-    urls.push({ loc: p.url, changefreq: 'monthly', priority: '0.7' });
+    urls.push({ loc: p.url, changefreq: 'monthly', priority: p.priority || '0.7' });
   }
 
   urls.push({ loc: `${site.url}/moveis-gamer`, changefreq: 'weekly', priority: '0.9' });
   urls.push({ loc: `${site.url}/moveis-para-bebe`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/guias/sofa-retratil-sala-pequena`, changefreq: 'weekly', priority: '0.9' });
-  urls.push({ loc: `${site.url}/guias/guarda-roupa-casal-6-portas`, changefreq: 'weekly', priority: '0.9' });
   urls.push({ loc: `${site.url}/montadores/marilia`, changefreq: 'monthly', priority: '0.8' });
 
   for (const p of products) {
@@ -840,7 +823,7 @@ function generateRobotsTxt(site ) {
 // CARREGAMENTO DE DADOS
 // ============================================================
 async function loadData() {
-  const { SITE, allCategories, CATEGORY_LABELS, products } = await import('../src/data/products.ts');
+  const { SITE, orderedCategories, THIN_CATEGORIES, CATEGORY_LABELS, products } = await import('../src/data/products.ts');
   const { getAllGuidesMeta } = await import('../src/data/guides.ts');
   const guides = getAllGuidesMeta();
 
@@ -871,25 +854,27 @@ async function loadData() {
   console.log(`📦 Carregados ${guides.length} guias`);
   console.log('='.repeat(60) + '\n');
 
-  return { SITE, allCategories, CATEGORY_LABELS, products, guides };
+  return { SITE, orderedCategories, THIN_CATEGORIES, CATEGORY_LABELS, products, guides };
 }
 
 // ============================================================
 // ORQUESTRAÇÃO PRINCIPAL
 // ============================================================
 async function generateFiles() {
-  let { SITE, allCategories, CATEGORY_LABELS, products, guides } = await loadData();
+  let { SITE, orderedCategories, THIN_CATEGORIES, CATEGORY_LABELS, products, guides } = await loadData();
 
   if (!CATEGORY_LABELS) throw new Error('CATEGORY_LABELS não foi exportado do products.ts');
-  if (!allCategories || !allCategories.length) {
-    console.log('⚠ allCategories vazio, usando CATEGORY_LABELS como fallback');
-    allCategories = Object.keys(CATEGORY_LABELS);
+  if (!orderedCategories || !orderedCategories.length) {
+    console.log('⚠ orderedCategories vazio, usando CATEGORY_LABELS como fallback');
+    orderedCategories = Object.keys(CATEGORY_LABELS);
   }
+  // Categorias finas ficam fora de sitemap/llms até o catálogo crescer.
+  orderedCategories = orderedCategories.filter((cat) => !THIN_CATEGORIES.includes(cat));
 
-  console.log('allCategories:', allCategories);
+  console.log('categorias (ordenadas):', orderedCategories);
   console.log('CATEGORY_LABELS:', Object.keys(CATEGORY_LABELS).length);
 
-  const categories = allCategories.map((cat) => ({
+  const categories = orderedCategories.map((cat) => ({
     slug: cat,
     label: CATEGORY_LABELS[cat] || cat,
     url: categoryUrl(SITE.url, cat),
@@ -900,15 +885,26 @@ async function generateFiles() {
     { slug: 'moveis-gamer', title: 'Guia de Móveis Gamer', url: pageUrl(SITE.url, 'moveis-gamer'), description: 'Guia completo para montar seu setup gamer com as melhores ofertas do Mercado Livre e Shopee. Cadeiras, mesas, iluminação e acessórios gamers.' },
     { slug: 'moveis-para-estudantes', title: 'Móveis para Estudantes', url: pageUrl(SITE.url, 'moveis-para-estudantes'), description: 'Guia completo para estudantes universitários sobre móveis compactos, baratos e funcionais.' },
     { slug: 'moveis-para-bebe', title: 'Móveis para Bebê', url: pageUrl(SITE.url, 'moveis-para-bebe'), description: 'Guia de móveis seguros e adequados para o quarto do bebê.' },
-    { slug: 'geladeiras-brastemp', title: 'Geladeiras Brastemp', url: pageUrl(SITE.url, 'geladeiras-brastemp'), description: 'Seleção de geladeiras Brastemp com diferentes capacidades, configurações e tecnologias para a cozinha.' },
+    { slug: 'geladeiras-brastemp', title: 'Geladeiras Brastemp', url: pageUrl(SITE.url, 'geladeiras-brastemp'), priority: '0.5', description: 'Seleção de geladeiras Brastemp com diferentes capacidades, configurações e tecnologias para a cozinha.' },
+    { slug: 'geladeiras-electrolux', title: 'Geladeiras Electrolux', url: pageUrl(SITE.url, 'geladeiras-electrolux'), priority: '0.5', description: 'Seleção de geladeiras Electrolux para comparar capacidade, consumo e dimensões antes da compra.' },
     { slug: 'como-avaliamos-os-produtos', title: 'Como avaliamos os produtos', url: pageUrl(SITE.url, 'como-avaliamos-os-produtos'), description: 'Critérios usados para analisar móveis e eletrodomésticos antes de indicar uma oferta.' },
     { slug: 'comparativos', title: 'Comparativos de produtos', url: pageUrl(SITE.url, 'comparativos'), description: 'Comparativos práticos de móveis e eletrodomésticos para ajudar na decisão de compra.' },
     { slug: 'reviews', title: 'Reviews de móveis e eletrodomésticos', url: pageUrl(SITE.url, 'reviews'), description: 'Análises práticas de produtos com informações para ajudar na decisão de compra.' },
     { slug: 'videos', title: 'Vídeos sobre móveis e compras online', url: pageUrl(SITE.url, 'videos'), description: 'Vídeos da Loja de Móveis Marília sobre montagem, medidas, materiais e compras seguras em marketplaces.' },
-    { slug: 'geladeira-brastemp-ou-electrolux', title: 'Geladeira Brastemp ou Electrolux', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-electrolux'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B.' },
-    { slug: 'melhores-geladeiras-frost-free', title: 'Melhores geladeiras Frost Free', url: pageUrl(SITE.url, 'comparativos/melhores-geladeiras-frost-free'), description: 'Seleção de geladeiras Frost Free para comparar antes da compra.' },
-    { slug: 'geladeira-brastemp-ou-consul', title: 'Geladeira Brastemp ou Consul', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-consul'), description: 'Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK.' },
+    { slug: 'geladeira-brastemp-ou-electrolux', title: 'Geladeira Brastemp ou Electrolux', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-electrolux'), priority: '0.5', description: 'Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B.' },
+    { slug: 'melhores-geladeiras-frost-free', title: 'Melhores geladeiras Frost Free', url: pageUrl(SITE.url, 'comparativos/melhores-geladeiras-frost-free'), priority: '0.5', description: 'Seleção de geladeiras Frost Free para comparar antes da compra.' },
+    { slug: 'geladeira-brastemp-ou-consul', title: 'Geladeira Brastemp ou Consul', url: pageUrl(SITE.url, 'comparativos/geladeira-brastemp-ou-consul'), priority: '0.5', description: 'Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK.' },
     { slug: 'montadores-marilia', title: 'Montadores em Marília', url: pageUrl(SITE.url, 'montadores/marilia'), description: 'Montagem de móveis em Marília-SP e região com Francisco Carlos Santana, montador com 27 anos de experiência. Orçamento pelo WhatsApp informando tipo de móvel, portas e gavetas.' },
+    { slug: 'sobre', title: 'Sobre Francisco Carlos Santana', url: pageUrl(SITE.url, 'sobre'), priority: '0.8', description: 'Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência, responsável pela curadoria do site.' },
+    { slug: 'fabricantes', title: 'Fabricantes de móveis', url: pageUrl(SITE.url, 'fabricantes'), priority: '0.6', description: 'Fabricantes e marcas de móveis presentes na curadoria, com o que observar em cada um.' },
+    { slug: 'moveis-baratos', title: 'Móveis baratos', url: pageUrl(SITE.url, 'moveis-baratos'), priority: '0.8', description: 'Guia de compra de móveis baratos com escolhas e critérios de um montador profissional.' },
+    { slug: 'loja-de-moveis-marilia', title: 'Loja de móveis em Marília', url: pageUrl(SITE.url, 'loja-de-moveis-marilia'), priority: '0.7', description: 'Ofertas e comparativos de móveis para quem compra em Marília-SP e região.' },
+    { slug: 'cantinho-que-toda-mulher-merece', title: 'Penteadeiras e cantinho de maquiagem', url: pageUrl(SITE.url, 'cantinho-que-toda-mulher-merece'), priority: '0.7', description: 'Penteadeiras camarim e móveis para montar o cantinho de maquiagem.' },
+    { slug: 'guias-sofa-retratil-sala-pequena', title: 'Sofá retrátil para sala pequena', url: pageUrl(SITE.url, 'guias/sofa-retratil-sala-pequena'), priority: '0.9', description: 'Guia completo de sofá retrátil para sala pequena: medidas, circulação e modelos comparados.' },
+    { slug: 'guias-guarda-roupa-casal-6-portas', title: 'Guarda-roupa casal 6 portas', url: pageUrl(SITE.url, 'guias/guarda-roupa-casal-6-portas'), priority: '0.9', description: 'Guia de guarda-roupa casal de 6 portas: medidas, material e modelos comparados.' },
+    { slug: 'guias-como-escolher-mesa', title: 'Como escolher mesa de jantar', url: pageUrl(SITE.url, 'guias/como-escolher-mesa'), priority: '0.9', description: 'Medidas certas para mesa de jantar de 4 e 6 cadeiras e erros comuns de compra.' },
+    { slug: 'guias-cozinha-madesa-reims', title: 'Cozinha Madesa Reims 310001', url: pageUrl(SITE.url, 'guias/cozinha-madesa-reims-310001-review'), priority: '0.7', description: 'Review da cozinha Madesa Reims 310001: pia, bancada, sóculo e montagem.' },
+    { slug: 'guia-melhores-poltronas', title: 'Melhores poltronas para sala', url: pageUrl(SITE.url, 'guia/melhores-poltronas'), priority: '0.8', description: 'Review de poltronas para sala: modelos Opala e Kit Mila comparados.' },
     { slug: 'politicas', title: 'Políticas e Transparência', url: pageUrl(SITE.url, 'politicas'), description: 'Políticas de privacidade, termos de uso e transparência do site.' },
     { slug: 'contato', title: 'Contato', url: pageUrl(SITE.url, 'contato'), description: 'Entre em contato conosco por e-mail ou WhatsApp.' },
   ];

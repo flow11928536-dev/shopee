@@ -11,12 +11,12 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/cozinhas</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/sofas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/mesas</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/cozinhas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,27 +31,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/microondas</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/liquidificadores</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/air-fryers</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/ar-condicionado</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/mesas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -61,37 +41,12 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/sofas</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/racks</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/geladeiras</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/cabeceiras</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://www.lojademoveismarilia.com.br/categoria/comodas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/cadeiras</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/gamer</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/cabeceiras</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -106,29 +61,34 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/sapateiras</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/cadeiras</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/categoria/banquetas</loc>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/geladeiras</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-area-externa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/microondas</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-planejados-vs-modulados</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/liquidificadores</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-home-office-barato</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/ar-condicionado</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/categoria/eletrodomesticos</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/guia/moveis-cozinha-pequena</loc>
@@ -136,7 +96,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-varanda-jardim</loc>
+    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-cozinhas-moduladas-baratas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/sofa-retratil-vale-a-pena</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/como-escolher-guarda-roupa-ideal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-guarda-roupas-casal-baratos</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/guarda-roupa-casal-mdf-ou-mdp</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -151,47 +131,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/sofa-retratil-vale-a-pena</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-sofas-retrateis-2026</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/sofa-retratil-ou-reclinavel</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/sofa-de-canto-ou-sofa-retratil</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/guarda-roupa-casal-mdf-ou-mdp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-guarda-roupas-casal-baratos</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-escolher-guarda-roupa-ideal</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/cozinha-modulada-pequena-vale-a-pena</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-cozinhas-moduladas-baratas</loc>
+    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-home-office-barato</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -201,12 +141,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/conjunto-sala-de-jantar</loc>
+    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-planejados-vs-modulados</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/melhor-air-fryer-2026</loc>
+    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-area-externa</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -216,112 +156,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/por-que-moveis-estalam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-envelopar-moveis</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.lojademoveismarilia.com.br/guia/mdf-vs-mdp-diferenca</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-restaurar-moveis-madeira</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-pintar-moveis-madeira</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/guia-instalacao-painel-tv</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/guarda-roupa-mdf-mdp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-comprar-moveis-casas-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/entrega-montagem-moveis</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-limpar-moveis-madeira</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/sofa-custo-beneficio</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/colchao-cama-box-densidade</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-shopee-sao-bons</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-comprar-moveis-ojas-100</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/como-limpar-moveis-mdf-mdp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/colchao-cama-box</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-lojas-moveis-online</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-outlet-pequenos-defeitos</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-frete-gratis-entrega-rapida</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-usados-perto-de-mim</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/lojas-moveis-sao-paulo</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/lojas-moveis-curitiba</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -331,7 +166,47 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lojademoveismarilia.com.br/guia/quanto-custa-moveis-planejados</loc>
+    <loc>https://www.lojademoveismarilia.com.br/guia/entrega-montagem-moveis</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/guia-instalacao-painel-tv</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/por-que-moveis-estalam</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/como-limpar-moveis-madeira</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/como-restaurar-moveis-madeira</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/colchao-cama-box-densidade</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-lojas-moveis-online</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-shopee-sao-bons</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/moveis-usados-perto-de-mim</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -348,7 +223,12 @@
   <url>
     <loc>https://www.lojademoveismarilia.com.br/geladeiras-brastemp</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/geladeiras-electrolux</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/como-avaliamos-os-produtos</loc>
@@ -373,20 +253,70 @@
   <url>
     <loc>https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-electrolux</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/comparativos/melhores-geladeiras-frost-free</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-consul</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/montadores/marilia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/sobre</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/fabricantes</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/moveis-baratos</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/loja-de-moveis-marilia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/cantinho-que-toda-mulher-merece</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guias/sofa-retratil-sala-pequena</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guias/guarda-roupa-casal-6-portas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guias/como-escolher-mesa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guias/cozinha-madesa-reims-310001-review</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.lojademoveismarilia.com.br/guia/melhores-poltronas</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -419,16 +349,6 @@
     <loc>https://www.lojademoveismarilia.com.br/guias</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guias/sofa-retratil-sala-pequena</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.lojademoveismarilia.com.br/guias/guarda-roupa-casal-6-portas</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.lojademoveismarilia.com.br/produto/guarda-roupa-casal-easy-slim-8-portas-com-espelho-amendoa-clean-off-white</loc>

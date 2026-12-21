@@ -2,34 +2,139 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
-  CATEGORY_LABELS,
   SITE,
-  allCategories,
+  THIN_CATEGORIES,
   allCategorySlugs,
+  formatBRL,
   MAIN_CATEGORIES,
   SUB_CATEGORIES,
   products,
 } from "@/data/products";
 import type { ProductCategory, Product } from "@/types";
 import ProductGrid from "@/components/ProductGrid";
-import { getGuide } from "@/data/guides";
 
-// Guia relacionado por categoria (link interno categoria -> guia)
-const CATEGORY_GUIDE: Record<string, string> = {
-  "guarda-roupas": "como-escolher-guarda-roupa-ideal",
-  cozinhas: "moveis-cozinha-pequena",
-  sofas: "sofa-retratil-vale-a-pena",
-  paineis: "guia-instalacao-painel-tv",
-  racks: "guia-instalacao-painel-tv",
-  quartos: "moveis-quarto-casal",
-  comodas: "moveis-quarto-casal",
-  cabeceiras: "moveis-quarto-casal",
-  "home-office": "moveis-home-office-barato",
-  mesas: "conjunto-sala-de-jantar",
-  "air-fryers": "melhor-air-fryer-2026",
-  eletrodomesticos: "melhores-lojas-moveis-online",
-  geladeiras: "melhores-lojas-moveis-online",
+// Guia relacionado por categoria (link interno categoria -> guia canônico)
+const CATEGORY_GUIDE: Record<string, { href: string; label: string }> = {
+  "guarda-roupas": { href: "/guia/como-escolher-guarda-roupa-ideal", label: "Como escolher o guarda-roupa ideal" },
+  cozinhas: { href: "/guia/moveis-cozinha-pequena", label: "Móveis para cozinha pequena" },
+  sofas: { href: "/guia/sofa-retratil-vale-a-pena", label: "Sofá retrátil vale a pena?" },
+  paineis: { href: "/guia/guia-instalacao-painel-tv", label: "Como instalar painel de TV" },
+  quartos: { href: "/guia/moveis-quarto-casal", label: "Móveis para quarto de casal" },
+  comodas: { href: "/guia/moveis-quarto-casal", label: "Móveis para quarto de casal" },
+  cabeceiras: { href: "/guia/colchao-cama-box-densidade", label: "Colchão e cama box: densidade e base" },
+  "home-office": { href: "/guia/moveis-home-office-barato", label: "Móveis para home office barato" },
+  mesas: { href: "/guias/como-escolher-mesa", label: "Como escolher mesa de jantar" },
+  poltronas: { href: "/guia/melhores-poltronas", label: "Melhores poltronas para sala" },
+  cadeiras: { href: "/guia/moveis-home-office-barato", label: "Móveis para home office barato" },
+  gamer: { href: "/moveis-gamer", label: "Móveis gamer" },
+  "air-fryers": { href: "/guia/duvidas-frequentes-air-fryer", label: "Dúvidas frequentes sobre air fryer" },
+  geladeiras: { href: "/comparativos/melhores-geladeiras-frost-free", label: "Melhores geladeiras frost free" },
+  eletrodomesticos: { href: "/comparativos", label: "Comparativos de eletrodomésticos" },
 };
+
+// Hubs de ambiente agregam as subcategorias: acessíveis, mas fora do índice
+// para não competir com as categorias específicas. Eletrodomésticos é o
+// único hub do tema e permanece indexável.
+const NOINDEX_HUBS = ["quarto", "sala", "cozinha", "escritorio", "cantinho-que-toda-mulher-merece", "gamer"];
+
+// O que o montador confere, por categoria (orientação geral de ofício).
+const MONTADOR_CHECKS: Record<string, string[]> = {
+  "guarda-roupas": [
+    "Profundidade útil para cabides e espaço para abrir portas sem bater na cama.",
+    "Espessura das chapas, tipo de corrediça das gavetas e qualidade das dobradiças.",
+    "Fixação na parede e nivelamento: guarda-roupa alto fora de nível entorta portas.",
+    "Medida da caixa maior no caminho de entrega: escada, elevador e porta do quarto.",
+  ],
+  sofas: [
+    "Medida com o assento retrátil aberto e espaço de circulação que sobra na sala.",
+    "Densidade da espuma, presença de molas e estrutura: é o que define a durabilidade.",
+    "Folga do mecanismo retrátil/reclinável relatada nas avaliações de compradores.",
+    "Largura da porta e do corredor para o sofá entrar sem desmontar o que não desmonta.",
+  ],
+  cozinhas: [
+    "Esquadro da parede e posição de ponto de água, esgoto e tomadas em relação aos módulos.",
+    "Se tampo, cuba e ferragens estão inclusos ou são vendidos à parte.",
+    "Vedação das bordas e pés reguláveis: umidade é o maior inimigo do móvel de cozinha.",
+    "Abertura de portas e gavetas sem bater em geladeira, fogão ou parede lateral.",
+  ],
+  paineis: [
+    "Tipo de parede e bucha adequada: painel com TV exige fixação sólida.",
+    "Altura de instalação em relação ao sofá e passagem dos cabos por trás do painel.",
+    "Peso suportado declarado versus peso real da TV e dos equipamentos.",
+    "Nível perfeito na marcação: painel torto aparece de qualquer ângulo da sala.",
+  ],
+  quartos: [
+    "Circulação ao redor da cama e abertura de portas e gavetas sem conflito.",
+    "Medidas do conjunto completo, não de cada peça isolada.",
+    "Fixação de peças altas na parede e nivelamento no piso.",
+  ],
+  mesas: [
+    "Espaço para afastar as cadeiras e circular ao redor da mesa posta.",
+    "Firmeza da base e travamento do tampo: mesa que balança cansa no uso diário.",
+    "Material do tampo e resistência a calor e umidade conforme o uso.",
+  ],
+  "home-office": [
+    "Relação entre altura da mesa, regulagem da cadeira e posição da tela.",
+    "Firmeza do tampo ao digitar e passagem organizada dos cabos.",
+    "Rodízio da cadeira adequado ao piso para não riscar.",
+  ],
+  comodas: [
+    "Corrediça das gavetas: telescópica abre por inteiro e aguenta mais peso.",
+    "Fixação na parede em cômoda alta ou em casa com criança.",
+    "Profundidade útil da gaveta para o que você realmente guarda.",
+  ],
+  cabeceiras: [
+    "Compatibilidade da medida com o padrão da cama box (casal, queen, king).",
+    "Tipo de fixação: na parede ou na base, e o estado da parede.",
+    "Altura final em relação ao colchão e aos travesseiros.",
+  ],
+  penteadeiras: [
+    "Altura da bancada em relação à banqueta e espaço para as pernas.",
+    "Iluminação do espelho e ponto de tomada próximo para secador e escova.",
+    "Fixação de modelos suspensos em parede sólida.",
+  ],
+  poltronas: [
+    "Profundidade do assento e apoio das costas para o seu tempo de uso.",
+    "Estrutura e densidade da espuma: poltrona decorativa não é poltrona de leitura.",
+    "Medida da porta para a peça entrar montada.",
+  ],
+  cadeiras: [
+    "Regulagem de altura, apoio lombar e capacidade de peso declarada.",
+    "Rodízio adequado ao piso e firmeza da base.",
+  ],
+  gamer: [
+    "Capacidade de peso, reclinação e qualidade do mecanismo da cadeira.",
+    "Profundidade do tampo para monitor, teclado e apoio dos braços.",
+    "Passagem de cabos e firmeza da mesa em uso intenso.",
+  ],
+};
+
+const GENERIC_CHECKS = [
+  "Medidas do móvel e do ambiente, incluindo o caminho de entrega até o cômodo.",
+  "Material, espessura das chapas e qualidade das ferragens declaradas no anúncio.",
+  "Avaliações recentes de compradores, principalmente as que citam montagem e acabamento.",
+  "O que está incluso no preço: frete, montagem e acessórios mostrados na foto.",
+];
+
+function categoryFaq(label: string, slug: string) {
+  const checks = MONTADOR_CHECKS[slug] ?? GENERIC_CHECKS;
+  return [
+    {
+      question: `Como escolher ${label.toLowerCase()} sem errar na medida?`,
+      answer: `Meça o ambiente e o caminho de entrega antes de olhar modelos. ${checks[0]} Confira as medidas completas no anúncio, não só largura e altura da foto.`,
+    },
+    {
+      question: "A montagem está inclusa no preço?",
+      answer:
+        "Depende do anúncio: em marketplaces, o comum é o preço ser só do móvel, com montagem contratada à parte. Confira na descrição e some frete e montagem para comparar o custo total entre lojas.",
+    },
+    {
+      question: "O preço mostrado nesta página é o preço final?",
+      answer:
+        "Não necessariamente. O preço de referência vem do catálogo e pode mudar com promoções, frete e condições do vendedor. Confirme o valor atual no anúncio antes de finalizar a compra.",
+    },
+  ];
+}
 
 interface Props {
   params: Promise<{ category: string }>;
@@ -61,6 +166,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (main) {
     return {
       title: `${main.label} em Oferta`,
+      robots: NOINDEX_HUBS.includes(slug) ? { index: false, follow: true } : undefined,
       description: `Ofertas selecionadas de ${main.label} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
@@ -86,6 +192,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const parentLabel = parent ? parent.label : "";
     return {
       title: `${sub.label} em Oferta`,
+      robots: THIN_CATEGORIES.includes(slug as (typeof THIN_CATEGORIES)[number])
+        ? { index: false, follow: true }
+        : undefined,
       description: `Ofertas selecionadas de ${sub.label} para ${parentLabel} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
@@ -175,6 +284,16 @@ export default async function CategoryPage({ params }: Props) {
         { position: 2, name: label, item: `${SITE.url}${path}` },
       ];
 
+  const faqItems = categoryFaq(label, slug);
+  const checks = MONTADOR_CHECKS[slug] ?? GENERIC_CHECKS;
+  const tableItems = [...items]
+    .sort(
+      (a, b) =>
+        (b.rating || 0) * Math.log10((b.reviews || 0) + 10) -
+        (a.rating || 0) * Math.log10((a.reviews || 0) + 10),
+    )
+    .slice(0, 8);
+
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -185,6 +304,16 @@ export default async function CategoryPage({ params }: Props) {
       description: `Ofertas selecionadas de ${label} com os melhores preços. Entrega para todo o Brasil.`,
       numberOfItems: items.length,
       isPartOf: { "@id": `${SITE.url}/#website` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${SITE.url}${path}/#faq`,
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: { "@type": "Answer", text: item.answer },
+      })),
     },
     {
       "@context": "https://schema.org",
@@ -236,11 +365,11 @@ export default async function CategoryPage({ params }: Props) {
           <p className="section-copy mt-4 max-w-2xl">
             {items.length} {items.length === 1 ? "produto selecionado" : "produtos selecionados"}. Compare medidas, avaliações, materiais e condições atuais antes de abrir o anúncio.
           </p>
-          {CATEGORY_GUIDE[slug] && getGuide(CATEGORY_GUIDE[slug]) && (
+          {CATEGORY_GUIDE[slug] && (
             <p className="mt-4 text-sm text-[#6f7c86]">
               Antes de escolher, leia o guia do montador:{" "}
-              <Link href={`/guia/${CATEGORY_GUIDE[slug]}`} className="font-extrabold text-[#b84b34] hover:underline">
-                {getGuide(CATEGORY_GUIDE[slug])!.h1} →
+              <Link href={CATEGORY_GUIDE[slug].href} className="font-extrabold text-[#b84b34] hover:underline">
+                {CATEGORY_GUIDE[slug].label} →
               </Link>
             </p>
           )}
@@ -266,7 +395,7 @@ export default async function CategoryPage({ params }: Props) {
         <div className="mt-8 flex flex-wrap gap-2">
           {main && (
             <>
-              {SUB_CATEGORIES.filter((s) => s.parent === main.slug).map((s) => (
+              {SUB_CATEGORIES.filter((s) => s.parent === main.slug && !THIN_CATEGORIES.includes(s.slug as (typeof THIN_CATEGORIES)[number])).map((s) => (
                 <Link
                   key={s.slug}
                   href={`/categoria/${s.slug}`}
@@ -289,7 +418,7 @@ export default async function CategoryPage({ params }: Props) {
               >
                 Ver todos em {parent.label}
               </Link>
-              {SUB_CATEGORIES.filter((s) => s.parent === parent.slug).map((s) => (
+              {SUB_CATEGORIES.filter((s) => s.parent === parent.slug && !THIN_CATEGORIES.includes(s.slug as (typeof THIN_CATEGORIES)[number])).map((s) => (
                 <Link
                   key={s.slug}
                   href={`/categoria/${s.slug}`}
@@ -309,6 +438,80 @@ export default async function CategoryPage({ params }: Props) {
         <div className="mt-10">
           <ProductGrid products={items} />
         </div>
+
+        <section className="mt-14" aria-labelledby="comparativo-title">
+          <h2 id="comparativo-title" className="section-title">
+            Comparativo rápido: {label.toLowerCase()} do catálogo
+          </h2>
+          <p className="section-copy mt-3 max-w-2xl">
+            Dados reais do catálogo da curadoria: nota e avaliações do marketplace e preço de referência registrado. Preço e condições mudam — confirme no anúncio atual.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-[#e5eaed] bg-white">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead>
+                <tr className="border-b border-[#e5eaed] text-xs uppercase tracking-wide text-[#6f7c86]">
+                  <th className="px-4 py-3 font-extrabold">Produto</th>
+                  <th className="px-4 py-3 font-extrabold">Marca</th>
+                  <th className="px-4 py-3 font-extrabold">Nota (avaliações)</th>
+                  <th className="px-4 py-3 font-extrabold">Preço de referência</th>
+                  <th className="px-4 py-3 font-extrabold">Loja</th>
+                </tr>
+              </thead>
+              <tbody>
+                {tableItems.map((item) => (
+                  <tr key={item.id} className="border-b border-[#f0f3f5] last:border-0">
+                    <td className="px-4 py-3 font-semibold text-[#17212b]">
+                      <Link href={`/produto/${item.slug}`} className="hover:text-[#b84b34] hover:underline">
+                        {item.name}
+                      </Link>
+                    </td>
+                    <td className="px-4 py-3 text-[#6f7c86]">{item.marca || "—"}</td>
+                    <td className="px-4 py-3 text-[#6f7c86]">
+                      {item.rating ? `${item.rating.toLocaleString("pt-BR", { minimumFractionDigits: 1 })} (${(item.reviews || 0).toLocaleString("pt-BR")})` : "sem avaliação"}
+                    </td>
+                    <td className="px-4 py-3 text-[#6f7c86]">{item.price ? formatBRL(item.price) : "—"}</td>
+                    <td className="px-4 py-3 text-[#6f7c86]">{item.platform || "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section className="mt-14 grid gap-8 lg:grid-cols-2" aria-labelledby="montador-title">
+          <div className="rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9">
+            <p className="eyebrow">Olhar de quem monta</p>
+            <h2 id="montador-title" className="section-title mt-3">
+              O que o montador confere em {label.toLowerCase()}
+            </h2>
+            <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#5b4a3a]">
+              {checks.map((check) => (
+                <li key={check} className="flex gap-2">
+                  <span aria-hidden="true" className="font-extrabold text-[#b84b34]">✓</span>
+                  <span>{check}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-xs leading-relaxed text-[#8a7a68]">
+              Critérios de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência.{" "}
+              <Link href="/montadores/marilia" className="font-extrabold text-[#b84b34] hover:underline">
+                Precisa de montagem em Marília?
+              </Link>
+            </p>
+          </div>
+          <div>
+            <p className="eyebrow">Perguntas frequentes</p>
+            <h2 className="section-title mt-3">Antes de comprar {label.toLowerCase()}</h2>
+            <div className="faq-list mt-6">
+              {faqItems.map((item) => (
+                <details key={item.question}>
+                  <summary>{item.question}</summary>
+                  <p>{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className="dark-panel mt-14 p-6 sm:p-9">
           <p className="eyebrow !text-[#ffb39e]">Compra mais informada</p>

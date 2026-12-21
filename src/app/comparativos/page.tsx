@@ -48,7 +48,7 @@ const comparisons = [
     title: "Sofá retrátil ou reclinável: qual faz mais sentido?",
     description:
       "Veja o que muda no uso, no espaço necessário e na escolha do modelo para a sala.",
-    href: "/guia/sofa-retratil-ou-reclinavel",
+    href: "/guia/sofa-retratil-vale-a-pena",
     cta: "Ler o guia",
   },
   {

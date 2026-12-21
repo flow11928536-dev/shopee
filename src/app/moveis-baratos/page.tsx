@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 type CatalogProduct = (typeof products)[number];
 type PricedProduct = CatalogProduct & { price: number };
 const FURNITURE_CATEGORIES = new Set([
-  "guarda-roupas", "cozinhas", "mesas", "paineis", "quartos", "home-office", "sofas", "racks",
+  "guarda-roupas", "cozinhas", "mesas", "paineis", "quartos", "home-office", "sofas",
   "cabeceiras", "comodas", "cadeiras", "gamer", "penteadeiras", "poltronas", "area-externa", "sapateiras", "banquetas",
 ]);
 
@@ -48,7 +48,7 @@ const under900 = uniqueBySlug(validProducts.filter((product) => FURNITURE_CATEGO
 
 const bedroomProducts = uniqueBySlug(byPrice(2000, ["guarda-roupas", "comodas", "sapateiras", "cabeceiras", "penteadeiras", "quartos"])).slice(0, 8);
 
-const livingProducts = uniqueBySlug(byPrice(1200, ["sofas", "racks", "paineis", "mesas", "poltronas", "banquetas"])).slice(0, 8);
+const livingProducts = uniqueBySlug(byPrice(1200, ["sofas", "paineis", "mesas", "poltronas", "banquetas"])).slice(0, 8);
 
 const kitchenProducts = uniqueBySlug(byPrice(1200, ["cozinhas", "banquetas"])).slice(0, 8);
 

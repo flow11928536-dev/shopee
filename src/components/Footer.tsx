@@ -2,22 +2,21 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CATEGORY_LABELS, SITE, allCategories } from "@/data/products";
+import { CATEGORY_LABELS, SITE, furnitureCategories } from "@/data/products";
 
 const institutionalLinks = [
-  { href: "/geladeiras-brastemp", label: "Geladeiras" },
-  { href: "/categoria/eletrodomesticos", label: "Eletrodomésticos" },
   { href: "/guias", label: "Guias de Compra" },
-  { href: "/videos", label: "Vídeos no YouTube" },
-  { href: "/moveis-para-estudantes", label: "Móveis para Estudantes" },
+  { href: "/montadores/marilia", label: "Montadores em Marília" },
   { href: "/sobre", label: "Sobre Nós" },
   { href: "/como-avaliamos-os-produtos", label: "Como avaliamos os produtos" },
+  { href: "/videos", label: "Vídeos no YouTube" },
+  { href: "/moveis-para-estudantes", label: "Móveis para Estudantes" },
   { href: "/contato", label: "Contato" },
   { href: "/politicas", label: "Políticas e Transparência" },
-  { href: "/montadores/marilia", label: "Montadores em Marília" },
 ];
 
-const categoryLinks = allCategories.map((cat) => ({
+// Rodapé destaca só móveis; eletrodomésticos seguem acessíveis fora do destaque.
+const categoryLinks = furnitureCategories.map((cat) => ({
   href: `/categoria/${cat}`,
   label: CATEGORY_LABELS[cat],
 }));
@@ -70,7 +69,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-stone-500">
-              Portal independente da Loja de Móveis Marília. Curadoria técnica de móveis e eletrodomésticos da Amazon, Mercado Livre e Shopee com guias especializados para ajudar você a comparar e comprar com segurança.
+              Curadoria de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência: móveis da Amazon, do Mercado Livre e da Shopee comparados por medidas, materiais e avaliações antes da compra.
             </p>
             <div className="mt-4 flex items-center gap-3">
               <a
@@ -162,7 +161,7 @@ export default function Footer() {
                 </a>
               </p>
               <p className="text-xs leading-relaxed text-stone-400">
-                Portal afiliado. Dúvidas sobre comparativos e guias. Venda, frete e garantia são do marketplace.
+                Portal afiliado. Dúvidas sobre comparativos e guias. Venda, frete e garantia são do marketplace. Também comparamos <Link href="/categoria/eletrodomesticos" className="underline-offset-4 hover:underline">eletrodomésticos</Link>.
               </p>
             </address>
           </div>

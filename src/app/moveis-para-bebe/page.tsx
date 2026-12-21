@@ -859,7 +859,7 @@ export default function MóveisParaBebePage() {
 
         {/* MONTESSORIANO */}
         <GuideSection id="montessoriano" step="04" title="Quarto montessoriano: o que é e como montar">
-          <p>Baseado na filosofia da educadora italiana Maria Montessori, o <Link href="/guia/quarto-montessoriano" className="text-[#C17A63] underline-offset-4 hover:underline">quarto montessoriano</Link> valoriza a autonomia da criança dentro de limites seguros.</p>
+          <p>Baseado na filosofia da educadora italiana Maria Montessori, o <Link href="/guia/moveis-quarto-infantil" className="text-[#C17A63] underline-offset-4 hover:underline">quarto montessoriano</Link> valoriza a autonomia da criança dentro de limites seguros.</p>
           <p><strong className="text-[#2B2622]">Móveis baixos:</strong> o berço é substituído por um colchão no chão ou uma cama baixa, permitindo que o bebê explore o ambiente sozinho.</p>
           <Callout tone="sage" label="Dica de especialista">Pode ser adaptado para recém-nascidos com colchão no chão ou cama baixa com grades removíveis. Ajuste conforme a criança cresce.</Callout>
           <div className="mt-6">
