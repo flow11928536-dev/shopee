@@ -23,7 +23,7 @@ export async function GET() {
 
       return `
     <item>
-      <g:id>${p.slug}</g:id>
+      <g:id>${p.id}</g:id>
       <g:title><![CDATA[${p.name}]]></g:title>
       <g:description><![CDATA[${desc}]]></g:description>
       <g:link>${SITE}/produto/${p.slug}</g:link>
