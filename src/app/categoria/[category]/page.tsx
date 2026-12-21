@@ -32,6 +32,80 @@ const CATEGORY_GUIDE: Record<string, { href: string; label: string }> = {
   eletrodomesticos: { href: "/comparativos", label: "Comparativos de eletrodomésticos" },
 };
 
+
+// SEO etapa 3: títulos/descrições orientados a clique nas categorias com
+// mais impressão no Search Console (sem preço/prazo inventado).
+const CATEGORY_SEO: Record<string, { title: string; description: string; intro: string; fits: string; notFits: string }> = {
+  sofas: {
+    title: "Sofás em oferta: retráteis e de canto",
+    description: "Sofás retráteis, reclináveis e de canto selecionados por quem montou móveis por 27 anos. Compare medidas com o assento aberto, espuma, avaliações e ofertas antes de comprar.",
+    intro: "Sofá é a peça que mais decepciona quando a medida é feita só com ele fechado. Nesta seleção, compare o espaço com o assento aberto, a densidade da espuma e o que os compradores relatam do mecanismo — é isso que separa conforto de arrependimento.",
+    fits: "Quem quer relaxar de verdade na sala e mediu o espaço com o retrátil aberto, incluindo a circulação que sobra.",
+    notFits: "Sala onde o assento aberto trava a passagem, ou quem precisa de um sofá leve para mudar de lugar toda semana.",
+  },
+  cozinhas: {
+    title: "Cozinhas compactas e moduladas em oferta",
+    description: "Cozinhas compactas e moduladas selecionadas com olhar de montador: confira tampo e cuba inclusos, esquadro da parede, ferragens e avaliações antes de fechar a compra.",
+    intro: "Cozinha compacta boa é a que fecha com a sua parede, com o ponto de água e com o que está incluso no preço. Compare os modelos abaixo conferindo tampo, cuba, ferragens e abertura das portas — os pontos onde a compra online costuma dar errado.",
+    fits: "Quem mediu a parede em três alturas, sabe onde ficam água, esgoto e tomadas e quer aproveitar a vertical com aéreos.",
+    notFits: "Quem ainda não mediu a cozinha ou espera tampo, cuba e instalação inclusos sem conferir a descrição do anúncio.",
+  },
+  "guarda-roupas": {
+    title: "Guarda-roupas em oferta: casal e solteiro",
+    description: "Guarda-roupas de casal e solteiro em MDF e MDP, selecionados por quem montou móveis por 27 anos. Compare profundidade, corrediças, espelho e avaliações antes de comprar.",
+    intro: "Guarda-roupa se escolhe pela profundidade útil, pela corrediça da gaveta e pelo caminho de entrega — não só pela foto da fachada. Compare os modelos abaixo com esses três pontos em mente e confira a medida da maior caixa na escada e na porta do quarto.",
+    fits: "Quem mediu a parede, a profundidade para cabides e o espaço para abrir as portas sem bater na cama.",
+    notFits: "Quarto onde a caixa maior não passa na porta ou no elevador, ou quem precisa de profundidade maior que a declarada no anúncio.",
+  },
+  paineis: {
+    title: "Painéis e racks para TV em oferta",
+    description: "Painéis e racks para TV selecionados com olhar de montador: peso suportado, tipo de parede, altura de instalação e passagem de cabos. Compare ofertas e avaliações.",
+    intro: "Painel bonito mal fixado é risco para a TV e para a parede. Antes de escolher pelo visual, confira o peso suportado declarado, o tipo de parede da sua sala e a altura em relação ao sofá — a seleção abaixo já está organizada para essa comparação.",
+    fits: "Quem sabe o tipo de parede (alvenaria, drywall), o peso da TV e quer esconder os cabos atrás do painel.",
+    notFits: "Parede oca sem reforço para o peso do conjunto, ou quem não pode furar a parede do imóvel alugado.",
+  },
+  quartos: {
+    title: "Móveis para quarto em oferta",
+    description: "Conjuntos e móveis para quarto de casal e solteiro com curadoria de quem montou móveis por 27 anos. Compare medidas do conjunto, materiais e avaliações antes de comprar.",
+    intro: "Quarto funciona quando o conjunto inteiro cabe com circulação: cama, guarda-roupa, cômoda e abertura de portas e gavetas ao mesmo tempo. Compare as opções abaixo somando as medidas de todas as peças, não de uma só.",
+    fits: "Quem quer resolver o quarto de uma vez, com peças que combinam em medida e acabamento.",
+    notFits: "Quem já tem peças grandes no quarto e não mediu o espaço livre que sobra para o conjunto novo.",
+  },
+  mesas: {
+    title: "Mesas de jantar em oferta",
+    description: "Mesas de jantar selecionadas com olhar de montador: espaço para afastar as cadeiras, firmeza da base e material do tampo. Compare ofertas e avaliações antes de comprar.",
+    intro: "Mesa de jantar boa é a que cabe com as cadeiras afastadas e gente circulando atrás. Compare os conjuntos abaixo pelo espaço total ocupado, pela firmeza da base e pelo material do tampo para o seu uso diário.",
+    fits: "Quem mediu a sala de jantar com cadeiras afastadas e circulação ao redor da mesa posta.",
+    notFits: "Ambiente onde a mesa encosta na parede dos dois lados e ninguém consegue sentar nas pontas.",
+  },
+  cabeceiras: {
+    title: "Cabeceiras para cama box em oferta",
+    description: "Cabeceiras para cama box casal, queen e king selecionadas com curadoria de montador. Confira compatibilidade de medida, fixação e altura antes de comprar.",
+    intro: "Cabeceira errada é a que não fecha com o padrão da cama ou fica baixa demais atrás dos travesseiros. Confira compatibilidade (casal, queen, king), tipo de fixação e altura final em relação ao colchão antes de escolher.",
+    fits: "Quem sabe o padrão exato da cama box e quer apoio para ler e assistir TV sem marcar a parede.",
+    notFits: "Quem não conferiu a largura da cama ou tem parede que não aceita fixação e escolheu modelo que exige furar.",
+  },
+};
+
+const CATEGORY_FAQ_EXTRA: Record<string, { question: string; answer: string }[]> = {
+  sofas: [
+    { question: "Sofá retrátil ou de canto: qual ocupa menos espaço?", answer: "O de canto com chaise ocupa sempre o mesmo lugar e não precisa de folga para abrir; o retrátil é menor fechado, mas precisa de espaço livre na frente quando o assento abre. Meça os dois cenários na sua sala antes de decidir." },
+    { question: "Como saber se o sofá passa na porta?", answer: "Compare a menor medida do sofá (geralmente a profundidade sem os pés, quando removíveis) com a largura da porta e das curvas do corredor. Se o anúncio não informa a medida da embalagem ou das partes, pergunte ao vendedor antes de comprar." },
+  ],
+  cozinhas: [
+    { question: "Tampo e cuba estão inclusos na cozinha compacta?", answer: "Nem sempre: muitos anúncios mostram a cozinha completa na foto, mas vendem tampo e cuba à parte. Confira a lista do que acompanha o produto e some esse custo antes de comparar preços entre lojas." },
+    { question: "Cozinha modulada serve para parede fora de esquadro?", answer: "Serve com ressalvas: parede torta faz o módulo encostar em cima e abrir fresta embaixo. Meça a parede em três alturas e, se a diferença for grande, prefira módulos separados que permitam ajuste peça a peça." },
+  ],
+  "guarda-roupas": [
+    { question: "Guarda-roupa de MDF ou MDP: qual dura mais?", answer: "Com a mesma espessura e boa montagem, a diferença prática é pequena; o MDF tem acabamento superior e aceita detalhes como ripado. O que mais pesa na durabilidade são ferragens, bordas bem vedadas e nivelamento na instalação." },
+    { question: "Porta de correr ou de abrir?", answer: "Correr economiza espaço na frente do móvel, mas você acessa um lado de cada vez e o trilho pede manutenção. Abrir mostra o interior inteiro, mas exige área livre para as portas. Escolha pelo espaço real do quarto." },
+  ],
+  paineis: [
+    { question: "Posso instalar painel com TV em parede de drywall?", answer: "Depende do peso total e de haver reforço ou buchas próprias para drywall nos pontos de fixação. Sem reforço, prefira rack de chão ou painel mais leve, e confirme o peso suportado declarado no anúncio." },
+    { question: "Qual a altura ideal do painel e da TV?", answer: "O centro da tela deve ficar próximo da altura dos olhos de quem está sentado no sofá. Marque a altura com fita na parede e sente no sofá antes de furar: corrigir depois custa furos novos." },
+  ],
+};
+
 // Hubs de ambiente agregam as subcategorias: acessíveis, mas fora do índice
 // para não competir com as categorias específicas. Eletrodomésticos é o
 // único hub do tema e permanece indexável.
@@ -164,14 +238,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const main = MAIN_CATEGORIES.find((c) => c.slug === slug);
   if (main) {
+    const seo = CATEGORY_SEO[slug];
     return {
-      title: `${main.label} em Oferta`,
+      title: seo?.title ?? `${main.label} em oferta selecionada`,
       robots: NOINDEX_HUBS.includes(slug) ? { index: false, follow: true } : undefined,
-      description: `Ofertas selecionadas de ${main.label} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
+      description: seo?.description ?? `${main.label} selecionados com curadoria de quem montou móveis por 27 anos em Marília-SP. Compare medidas, materiais, avaliações e ofertas na Amazon, no Mercado Livre e na Shopee antes de comprar.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
-        title: `${main.label} em Oferta`,
-        description: `Ofertas selecionadas de ${main.label} com os melhores preços. Entrega para todo o Brasil.`,
+        title: seo?.title ?? `${main.label} em oferta selecionada`,
+        description: seo?.description ?? `${main.label} com curadoria de montador: compare medidas, materiais e avaliações antes de abrir o anúncio.`,
         url: `${SITE.url}/categoria/${slug}`,
         type: "website",
         images: [
@@ -190,16 +265,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (sub) {
     const parent = MAIN_CATEGORIES.find((c) => c.slug === sub.parent);
     const parentLabel = parent ? parent.label : "";
+    const seo = CATEGORY_SEO[slug];
     return {
-      title: `${sub.label} em Oferta`,
+      title: seo?.title ?? `${sub.label} em oferta selecionada`,
       robots: THIN_CATEGORIES.includes(slug as (typeof THIN_CATEGORIES)[number])
         ? { index: false, follow: true }
         : undefined,
-      description: `Ofertas selecionadas de ${sub.label} para ${parentLabel} na Amazon, no Mercado Livre e na Shopee. Compare modelos, avaliações e condições de compra antes de abrir o anúncio.`,
+      description: seo?.description ?? `${sub.label} para ${parentLabel.toLowerCase()} selecionados com curadoria de quem montou móveis por 27 anos em Marília-SP. Compare medidas, materiais, avaliações e ofertas antes de comprar.`,
       alternates: { canonical: `${SITE.url}/categoria/${slug}` },
       openGraph: {
-        title: `${sub.label} em Oferta`,
-        description: `Ofertas selecionadas de ${sub.label} para ${parentLabel}. Entrega para todo o Brasil.`,
+        title: seo?.title ?? `${sub.label} em oferta selecionada`,
+        description: seo?.description ?? `${sub.label} com curadoria de montador: compare medidas, materiais e avaliações antes de abrir o anúncio.`,
         url: `${SITE.url}/categoria/${slug}`,
         type: "website",
         images: [
@@ -284,7 +360,8 @@ export default async function CategoryPage({ params }: Props) {
         { position: 2, name: label, item: `${SITE.url}${path}` },
       ];
 
-  const faqItems = categoryFaq(label, slug);
+  const faqItems = [...(CATEGORY_FAQ_EXTRA[slug] ?? []), ...categoryFaq(label, slug)];
+  const decision = CATEGORY_SEO[slug];
   const checks = MONTADOR_CHECKS[slug] ?? GENERIC_CHECKS;
   const tableItems = [...items]
     .sort(
@@ -299,11 +376,24 @@ export default async function CategoryPage({ params }: Props) {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "@id": `${SITE.url}${path}/#webpage`,
-      name: `${label} em oferta`,
+      name: decision?.title ?? `${label} em oferta selecionada`,
       url: `${SITE.url}${path}`,
-      description: `Ofertas selecionadas de ${label} com os melhores preços. Entrega para todo o Brasil.`,
+      description: decision?.description ?? `${label} selecionados com curadoria de montador em Marília-SP.`,
       numberOfItems: items.length,
       isPartOf: { "@id": `${SITE.url}/#website` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "@id": `${SITE.url}${path}/#itemlist`,
+      name: `Comparativo rápido: ${label}`,
+      numberOfItems: tableItems.length,
+      itemListElement: tableItems.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        url: `${SITE.url}/produto/${item.slug}`,
+      })),
     },
     {
       "@context": "https://schema.org",
@@ -363,7 +453,19 @@ export default async function CategoryPage({ params }: Props) {
             {label} em oferta
           </h1>
           <p className="section-copy mt-4 max-w-2xl">
-            {items.length} {items.length === 1 ? "produto selecionado" : "produtos selecionados"}. Compare medidas, avaliações, materiais e condições atuais antes de abrir o anúncio.
+            {decision?.intro ?? `${items.length} ${items.length === 1 ? "produto selecionado" : "produtos selecionados"}. Compare medidas, avaliações, materiais e condições atuais antes de abrir o anúncio.`}
+          </p>
+          {decision && (
+            <div className="mt-5 grid gap-3 sm:grid-cols-2">
+              <p className="rounded-2xl border border-[#cfe3d8] bg-[#eef7f2] p-4 text-sm leading-relaxed text-[#27473a]"><strong>Para quem é:</strong> {decision.fits}</p>
+              <p className="rounded-2xl border border-[#ecd9cf] bg-[#fdf3ec] p-4 text-sm leading-relaxed text-[#5b3a2a]"><strong>Para quem não é:</strong> {decision.notFits}</p>
+            </div>
+          )}
+          <p className="mt-4 text-sm text-[#6f7c86]">
+            {items.length} {items.length === 1 ? "produto selecionado" : "produtos selecionados"} na curadoria.{" "}
+            <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Olá! Vim pelo site e quero ajuda para escolher ${label.toLowerCase()}.`)}`} target="_blank" rel="noopener noreferrer" className="font-extrabold text-[#b84b34] hover:underline">
+              Dúvida na escolha? Chame no WhatsApp →
+            </a>
           </p>
           {CATEGORY_GUIDE[slug] && (
             <p className="mt-4 text-sm text-[#6f7c86]">
@@ -493,7 +595,7 @@ export default async function CategoryPage({ params }: Props) {
               ))}
             </ul>
             <p className="mt-5 text-xs leading-relaxed text-[#8a7a68]">
-              Critérios de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência.{" "}
+              Critérios de Francisco Carlos Santana, que montou móveis por 27 anos em Marília-SP e hoje faz a curadoria deste site e indica montadores parceiros.{" "}
               <Link href="/montadores/marilia" className="font-extrabold text-[#b84b34] hover:underline">
                 Precisa de montagem em Marília?
               </Link>

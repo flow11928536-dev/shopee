@@ -17,10 +17,10 @@ const categorySpots = [
 ];
 
 const editorialLinks = [
-  { href: "/guias/sofa-retratil-sala-pequena", tag: "Sala", title: "Como escolher um sofá para sala pequena", copy: "Medidas, circulação e os pontos que realmente mudam o conforto." },
-  { href: "/guia/mdf-vs-mdp-diferenca", tag: "Materiais", title: "MDF ou MDP: qual faz sentido?", copy: "Uma explicação direta para comparar acabamento, resistência e custo." },
-  { href: "/guia/entrega-montagem-moveis", tag: "Montagem", title: "Entrega e montagem sem dor de cabeça", copy: "O que conferir antes, durante e depois para o móvel novo não virar problema." },
-  { href: "/como-avaliamos-os-produtos", tag: "Método", title: "O que conferimos antes de recomendar", copy: "Conheça os critérios usados para organizar as análises do catálogo." },
+  { href: "/guia/sofa-retratil-vale-a-pena", tag: "Sala", title: "Sofá retrátil vale a pena?", copy: "Retrátil, reclinável ou de canto: o formato certo para a sua sala e o que conferir no mecanismo." },
+  { href: "/guia/guarda-roupa-casal-mdf-ou-mdp", tag: "Quarto", title: "Guarda-roupa MDF ou MDP?", copy: "Qual material dura mais, o que olhar nas ferragens e como não errar na profundidade." },
+  { href: "/guia/moveis-cozinha-pequena", tag: "Cozinha", title: "Móveis para cozinha pequena", copy: "Como medir, aproveitar a vertical e conferir tampo e cuba antes de fechar a compra." },
+  { href: "/guia/melhores-lojas-moveis-online", tag: "Compra segura", title: "Onde comprar móveis online", copy: "Marketplace ou loja própria: troca, frete, custo total e os sinais de alerta antes do checkout." },
 ];
 
 const faqItems = [
