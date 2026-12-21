@@ -149,7 +149,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema).replace(/</g, "\\u003c") }}
         />
         <meta name="p:domain_verify" content="880750888dee14eafd9092943bb81f49"/>
-        {/* META PIXEL - ID 1568286774780420 */}
+        {/* META PIXEL - ID 1281182230611737 */}
         <Script id="fb-pixel" strategy="lazyOnload">
           {`
          !function(f,b,e,v,n,t,s)
@@ -160,7 +160,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             t.src=v;s=b.getElementsByTagName(e)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1568286774780420');
+            fbq('init', '1281182230611737');
             fbq('track', 'PageView');
           `}
         </Script>
