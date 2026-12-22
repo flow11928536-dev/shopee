@@ -31,6 +31,7 @@ type EnPage = {
   title: string;
   description: string;
   eyebrow: string;
+  heroImage: string;
   quickAnswer: string;
   intro: string[];
   picksTitle?: string;
@@ -50,6 +51,7 @@ const PAGES: EnPage[] = [
     description:
       "Cozy furniture ideas picked by a fitter with 27 years of experience assembling furniture: sofas for small living rooms, wardrobes with mirrors and kitchen cabinets, with honest buying tips before you order.",
     eyebrow: "Cozy Home Furniture Finds",
+    heroImage: "/banners/og-image.jpg",
     quickAnswer:
       "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
     intro: [
@@ -108,6 +110,7 @@ const PAGES: EnPage[] = [
     description:
       "Choosing a sofa for a small living room? A fitter with 27 years of experience explains door measurements, seat depth, bouclé vs. velvet with pets, frames, legs and sofa beds — before you order.",
     eyebrow: "Living room guide",
+    heroImage: "/banners/sofa-modular-evo-270m-chaise-direita-creme-cama-inbox.webp",
     quickAnswer:
       "For most small living rooms, buy a sofa between 70 and 88 inches wide, with visible legs and a seat depth that matches your height. If you want the cozy curved bouclé look without the delivery drama, start with the Abbrevi framed bouclé below; if your doorway is narrow, the boneless KEIKI ships compressed and expands in the room.",
     intro: [
@@ -231,6 +234,7 @@ const PAGES: EnPage[] = [
     description:
       "A furniture fitter with 27 years of experience explains what to check before buying a wardrobe: hinges and drawer slides, mirror doors, hanging depth, MDF vs. particleboard, and assembly clearance.",
     eyebrow: "Bedroom guide",
+    heroImage: "/banners/banner_guarda-roupas.avif",
     quickAnswer:
       "The wardrobe that lasts is the one with real hardware: soft-close hinges, ball-bearing drawer slides and an anti-tip strap. For a full-length mirror plus drawers, start with the Garvee 70-inch below; for wide coats on adult hangers, the deeper IRONCK three-door is the safer pick.",
     intro: [
@@ -353,6 +357,7 @@ const PAGES: EnPage[] = [
     description:
       "Planning kitchen cabinets or an island? A fitter with 27 years of experience covers water and gas points, cooktop vs. oven bases, island circulation space, soft-close hardware and countertop choices.",
     eyebrow: "Kitchen guide",
+    heroImage: "/banners/cozinha-apartamento.webp",
     quickAnswer:
       "Tape the island footprint on your floor before anything else: you need 36–42 inches of clearance around it. If the tape test passes and you want a breakfast bar with serious storage, start with the homary 72-inch island below; if space is tight, the 55-inch ONBRILL gives you seating and storage without strangling the kitchen.",
     intro: [
@@ -539,29 +544,64 @@ export default async function EnPageRoute({
   ];
 
   return (
-    <main lang="en" className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
+    <main lang="en" className="bg-[#FAF7F2]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-        As an Amazon Associate I earn from qualifying purchases. Links on this
-        page may earn us a commission at no extra cost to you.
-      </p>
-
-      <div className="mt-8 rounded-3xl bg-gradient-to-br from-amber-100 via-orange-50 to-stone-100 px-6 py-10 sm:px-10">
-        <p className="text-sm font-semibold uppercase tracking-wide text-amber-700">
-          {page.eyebrow}
-        </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
-          {page.title}
-        </h1>
-        <p className="mt-4 max-w-2xl text-stone-700">
-          <strong className="text-stone-900">Quick answer:</strong>{" "}
-          {page.quickAnswer}
-        </p>
+      {/* English site header — separate from the Portuguese site */}
+      <div className="sticky top-0 z-50 border-b border-[#E8E1D8] bg-[#FAF8F5]/95 backdrop-blur-xl">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+          <Link
+            href="/en/cozy-home-furniture-finds"
+            className="flex items-center gap-2 text-lg font-bold tracking-tight text-stone-900"
+          >
+            <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-700 text-base text-white">
+              ⌂
+            </span>
+            Cozy Home <span className="text-amber-700">Furniture Finds</span>
+          </Link>
+          <nav className="flex flex-wrap items-center gap-4 text-sm font-medium text-stone-700">
+            <Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
+            <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Wardrobes</Link>
+            <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchens</Link>
+            <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
+            <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
+              EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
+            </span>
+          </nav>
+        </div>
       </div>
+
+      {/* Hero */}
+      <div className="relative overflow-hidden">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={page.heroImage}
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
+        <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+          <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
+            {page.eyebrow}
+          </p>
+          <h1 className="mt-3 max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-5xl">
+            {page.title}
+          </h1>
+          <p className="mt-5 max-w-2xl text-base text-stone-100 sm:text-lg">
+            <strong className="text-white">Quick answer:</strong>{" "}
+            {page.quickAnswer}
+          </p>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+        <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+          As an Amazon Associate I earn from qualifying purchases. Links on
+          this page may earn us a commission at no extra cost to you.
+        </p>
       <p className="mt-3 text-sm text-stone-500">
         By Francisco Carlos Santana — 27 years of experience assembling
         furniture ·{" "}
@@ -799,6 +839,53 @@ export default async function EnPageRoute({
           .
         </p>
       </nav>
+      </div>
+
+      {/* English site footer */}
+      <div className="mt-16 border-t border-[#E8E1D8] bg-[#1A1614] text-stone-300">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-3 sm:px-6">
+          <div>
+            <p className="text-lg font-bold text-white">
+              Cozy Home <span className="text-amber-400">Furniture Finds</span>
+            </p>
+            <p className="mt-2 text-sm">
+              Furniture buying guides from a fitter with 27 years of
+              experience assembling furniture — what to measure, what to
+              check, and what usually breaks first.
+            </p>
+          </div>
+          <div>
+            <p className="font-semibold text-white">Guides</p>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li><Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-300">Best sofas for small living rooms</Link></li>
+              <li><Link href="/en/wardrobe-buying-guide" className="hover:text-amber-300">Wardrobe buying guide</Link></li>
+              <li><Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-semibold text-white">Follow along</p>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li>
+                <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-300">
+                  Pinterest — daily furniture ideas
+                </a>
+              </li>
+              <li>
+                <Link href="/" className="hover:text-amber-300">
+                  Versão em português (Brasil)
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div className="border-t border-stone-800">
+          <p className="mx-auto max-w-6xl px-4 py-4 text-xs text-stone-500 sm:px-6">
+            As an Amazon Associate I earn from qualifying purchases. Prices
+            and availability change often — always confirm on Amazon before
+            ordering.
+          </p>
+        </div>
+      </div>
     </main>
   );
 }
