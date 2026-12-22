@@ -333,3 +333,13 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* English section (/en/*) has its own header and footer:
+   hide the Portuguese site chrome on those pages. */
+body:has(main[lang="en"]) > div > header,
+body:has(main[lang="en"]) > div > footer {
+  display: none;
+}
+body:has(main[lang="en"]) > aside {
+  display: none;
+}
