@@ -761,6 +761,11 @@ function generateSitemap(site, categories, guides, products, pages) {
   urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/montadores/marilia`, changefreq: 'monthly', priority: '0.8' });
+  // English pages for the US audience (Cozy Home Furniture Finds)
+  urls.push({ loc: `${site.url}/en/cozy-home-furniture-finds`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/en/best-sofas-for-small-living-rooms`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/en/wardrobe-buying-guide`, changefreq: 'weekly', priority: '0.8' });
+  urls.push({ loc: `${site.url}/en/kitchen-cabinets-and-islands-guide`, changefreq: 'weekly', priority: '0.8' });
 
   for (const p of products) {
     urls.push({ loc: productUrl(site.url, p.slug), changefreq: 'weekly', priority: '0.6' });

@@ -1,0 +1,804 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SITE } from "@/data/products";
+
+// English pages for the US audience (Cozy Home Furniture Finds on Pinterest).
+// Amazon Associates (US) links carry the associate tag below; prices are
+// never shown here because they change — readers check the current price
+// on Amazon through the links.
+const AMAZON_TAG = "cozyhomefur01-20";
+const PINTEREST_URL = "https://www.pinterest.com/cozyhomefurniturefindsusa/";
+
+function amazonSearch(query: string) {
+  return `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TAG}`;
+}
+
+type ShopLink = { label: string; note: string; query: string };
+type Pick = {
+  badge: string;
+  name: string;
+  bestFor: string;
+  keySpec: string;
+  why: string;
+  watchOut: string;
+  query: string;
+};
+type Section = { heading: string; paragraphs: string[]; bullets?: string[] };
+type Faq = { question: string; answer: string };
+type EnPage = {
+  slug: string;
+  title: string;
+  description: string;
+  eyebrow: string;
+  quickAnswer: string;
+  intro: string[];
+  picksTitle?: string;
+  picks?: Pick[];
+  sections: Section[];
+  checklistTitle: string;
+  checklist: string[];
+  shopTitle: string;
+  shopLinks: ShopLink[];
+  faqs: Faq[];
+};
+
+const PAGES: EnPage[] = [
+  {
+    slug: "cozy-home-furniture-finds",
+    title: "Cozy Home Furniture Finds — Sofas, Wardrobes and Kitchen Furniture",
+    description:
+      "Cozy furniture ideas picked by a fitter with 27 years of experience assembling furniture: sofas for small living rooms, wardrobes with mirrors and kitchen cabinets, with honest buying tips before you order.",
+    eyebrow: "Cozy Home Furniture Finds",
+    quickAnswer:
+      "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
+    intro: [
+      "Welcome! This is the English corner of our furniture site. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year.",
+      "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
+    ],
+    sections: [
+      {
+        heading: "Start with the room you are furnishing",
+        paragraphs: [
+          "Each guide below walks through the checks that matter most for that piece of furniture, in the order I would check them standing in your home: fit through the door, size in the room, material, hardware, and only then style and price.",
+        ],
+      },
+      {
+        heading: "How we pick what to link",
+        paragraphs: [
+          "We link to Amazon search results for the exact type of furniture discussed, so you always see current prices, sizes and reviews instead of a stale price copied into an article. Before ordering anything, compare the dimensions in the listing with your measurements, read the most recent reviews, and check whether assembly is included or if the piece arrives flat-packed.",
+        ],
+        bullets: [
+          "Measure the doorway, hallway and elevator — not just the wall where the furniture will sit.",
+          "Prefer solid hardware: soft-close hinges and full-extension drawer slides outlast the cheapest fittings.",
+          "Check the return window before ordering large furniture online.",
+        ],
+      },
+    ],
+    checklistTitle: "Before you order any large furniture",
+    checklist: [
+      "Tape measure in hand: door width, hallway turns, ceiling height on stairs.",
+      "Floor space marked with painter's tape where the piece will live.",
+      "Material confirmed in the listing (solid wood, MDF, particleboard) — not just in the photos.",
+      "Assembly plan: tools, a second pair of hands, and time set aside.",
+      "Delivery details: room-of-choice or curbside, and who removes the packaging.",
+    ],
+    shopTitle: "Browse cozy furniture on Amazon",
+    shopLinks: [
+      { label: "Bouclé sofas", note: "The soft, curved look all over Pinterest right now", query: "boucle sofa" },
+      { label: "Wardrobes with mirror doors", note: "Storage that makes a bedroom feel bigger", query: "wardrobe with mirror doors" },
+      { label: "Kitchen islands with storage", note: "Extra counter space and cabinets in one piece", query: "kitchen island with storage" },
+    ],
+    faqs: [
+      {
+        question: "Who writes these guides?",
+        answer:
+          "Francisco Carlos Santana, a furniture fitter with 27 years of experience assembling furniture. The advice comes from thousands of real assemblies: what fits, what breaks, and what is worth paying more for.",
+      },
+      {
+        question: "Do the links cost me anything extra?",
+        answer:
+          "No. If you buy through a link on this page, we may earn a small commission from Amazon at no extra cost to you. That is what keeps these guides free.",
+      },
+    ],
+  },
+  {
+    slug: "best-sofas-for-small-living-rooms",
+    title: "Best Sofas for Small Living Rooms: What a Furniture Fitter Checks First",
+    description:
+      "Choosing a sofa for a small living room? A fitter with 27 years of experience explains door measurements, seat depth, bouclé vs. velvet with pets, frames, legs and sofa beds — before you order.",
+    eyebrow: "Living room guide",
+    quickAnswer:
+      "For most small living rooms, buy a sofa between 70 and 88 inches wide, with visible legs and a seat depth that matches your height. If you want the cozy curved bouclé look without the delivery drama, start with the Abbrevi framed bouclé below; if your doorway is narrow, the boneless KEIKI ships compressed and expands in the room.",
+    intro: [
+      "A sofa can look perfect in the listing and still be wrong for your home. In 27 years of assembling and delivering furniture, the most common sofa problem I saw was not quality — it was fit. The sofa that does not turn the hallway corner, blocks the door swing, or swallows a small room whole.",
+      "This guide is the checklist I run through before recommending any sofa for a small living room, in the order that saves you the most trouble.",
+    ],
+    sections: [
+      {
+        heading: "1. Measure the route, not just the room",
+        paragraphs: [
+          "Measure every doorway, hallway turn, stairwell and elevator between the street and the living room. A sofa travels on its side or at an angle, so what matters is the diagonal: a sofa that is too long for the hallway turn will not arrive, no matter how well it fits the wall.",
+          "If your route is tight, look for sofas that ship in two or more boxes, with removable legs and backs. That single detail saves more deliveries than any other.",
+        ],
+      },
+      {
+        heading: "2. Seat depth vs. your height",
+        paragraphs: [
+          "Deep seats look luxurious in photos, but if your feet do not touch the floor, your lower back pays for it every evening. Shorter people are usually happier with a seat depth around 20–22 inches; taller people who like to curl up can go deeper. In a small room, a slimmer arm also buys you real seating width without adding overall length.",
+        ],
+      },
+      {
+        heading: "3. Bouclé, velvet or performance fabric?",
+        paragraphs: [
+          "Bouclé gives that soft, cozy, curved look that photographs beautifully, and its looped texture hides small marks well. Velvet reads elegant and is surprisingly forgiving with pet hair if you brush it weekly. With kids or a dog that owns the sofa, a tightly woven performance fabric in a mid-tone color is the honest choice — it hides crumbs, claws and life in general better than pale bouclé.",
+        ],
+        bullets: [
+          "Pets on the sofa: tight weave, removable and washable covers if you can get them.",
+          "Sunny room: lighter fabrics fade slower and show less dust.",
+          "Small room: a light color visually opens the space; legs you can see under make the sofa float.",
+        ],
+      },
+      {
+        heading: "4. Frame, legs and cushions",
+        paragraphs: [
+          "Kiln-dried hardwood or quality plywood frames outlast soft pine and particleboard. Metal or solid wood legs screwed into the frame beat plastic legs glued on. For cushions, high-resilience foam wrapped in fiber keeps its shape far longer than soft foam alone — press a cushion in reviews and look for comments after six months of use, not just on delivery day.",
+        ],
+      },
+      {
+        heading: "5. Sofa beds: check the mechanism",
+        paragraphs: [
+          "A sofa bed only earns its place if the mechanism opens without dragging across the floor or hitting the wall behind. Leave the clearance the listing asks for, and prefer a real mattress over a thin pad if guests stay more than one night. In a studio apartment, a good sofa bed is still the smartest two-in-one piece you can buy.",
+        ],
+      },
+    ],
+    picksTitle: "Our top sofa picks for small living rooms",
+    picks: [
+      {
+        badge: "Best framed bouclé",
+        name: "Abbrevi Bouclé Sofa Couch (88.6-inch)",
+        bestFor: "The cozy curved look with a real frame under it",
+        keySpec: "88.6 in wide · 23.6 in seat depth · solid wood frame",
+        why: "Most bouclé sofas at this size are boneless foam. This one has a solid wood frame and a taller 36.2-inch back, so it sits like a proper sofa and holds its shape — exactly what I look for after years of seeing foam-only pieces sag.",
+        watchOut: "At 88.6 inches it needs a honest doorway and hallway check before ordering.",
+        query: "Abbrevi boucle sofa couch 88 inch",
+      },
+      {
+        badge: "Best curved loveseat",
+        name: "Christopher Knight Home Sabbo Curved Loveseat",
+        bestFor: "A statement loveseat from a known furniture brand",
+        keySpec: "87.5 in wide · bouclé upholstery · curved back with armrest",
+        why: "Christopher Knight Home is a real furniture brand with consistent quality control, which matters when you cannot sit on it first. The curve softens a small room instead of boxing it in.",
+        watchOut: "Loveseat seating: two people comfortably, three only if they like each other a lot.",
+        query: "Christopher Knight Home Sabbo curved loveseat boucle",
+      },
+      {
+        badge: "Best for narrow doors",
+        name: "KEIKI 80-Inch Bouclé Curved Modular Boneless Sofa",
+        bestFor: "Apartments, lofts and tight stairwells",
+        keySpec: "79.5 in wide · curved 3-seater · ships vacuum-sealed",
+        why: "It arrives compressed, so the delivery route that kills most sofa orders simply stops being a problem. Let it expand fully in the room before judging the cushions.",
+        watchOut: "Boneless means no frame: give it the full expansion time and expect a softer, lounge-style sit.",
+        query: "KEIKI 80 inch boucle curved boneless sofa",
+      },
+      {
+        badge: "Best compact",
+        name: "Abbrevi Curved Loveseat Sofa (65-inch)",
+        bestFor: "Studio apartments and bedroom corners",
+        keySpec: "65 in wide · 2 seats · throw pillows included · no assembly",
+        why: "A real curved silhouette at a width that fits walls most sofas cannot. No assembly means no hardware to fail later — a trade I respect in a small piece.",
+        watchOut: "Check the seat depth against your height; compact sofas can feel shallow for tall people.",
+        query: "Abbrevi curved loveseat sofa 65 inch",
+      },
+    ],
+    checklistTitle: "Sofa checklist before you click buy",
+    checklist: [
+      "Route measured: doors, hallway turns, stairs or elevator diagonal.",
+      "Overall width leaves at least a few inches on each side of the wall.",
+      "Seat depth matches the height of the people who will sit every day.",
+      "Fabric chosen for your real life: pets, kids, sun, snacks.",
+      "Legs removable and frame material stated in the listing.",
+      "Return policy and delivery type (room of choice vs. curbside) confirmed.",
+    ],
+    shopTitle: "Check current sofas on Amazon",
+    shopLinks: [
+      { label: "Bouclé sofas for small living rooms", note: "Curved, cozy, Pinterest-favorite style", query: "boucle sofa small living room" },
+      { label: "Sofa beds for guests", note: "Small-apartment friendly two-in-one pieces", query: "sofa bed small apartment" },
+      { label: "Velvet loveseats", note: "Elegant seating that fits tight spaces", query: "velvet loveseat" },
+      { label: "Modular sofas in boxes", note: "Ships in pieces — easier through narrow doors", query: "modular sofa in a box" },
+    ],
+    faqs: [
+      {
+        question: "What size sofa fits a small living room?",
+        answer:
+          "For most small living rooms, a sofa between 70 and 84 inches wide works well. Leave walking space on at least one side, and choose visible legs and slim arms to keep the room feeling open.",
+      },
+      {
+        question: "Is bouclé hard to keep clean?",
+        answer:
+          "Bouclé's looped texture hides light marks, but crumbs and pet hair settle into the loops. A weekly vacuum with an upholstery brush keeps it looking fresh; for heavy pet use, a tight performance weave is easier.",
+      },
+      {
+        question: "Should I buy a sofa bed for a studio?",
+        answer:
+          "Yes, if guests stay over or the bed is your everyday bed. Check that the mechanism opens fully without hitting the wall, and prefer a proper mattress over a thin fold-out pad for regular sleep.",
+      },
+    ],
+  },
+  {
+    slug: "wardrobe-buying-guide",
+    title: "Wardrobe Buying Guide: Doors, Mirrors, Drawers and What Breaks First",
+    description:
+      "A furniture fitter with 27 years of experience explains what to check before buying a wardrobe: hinges and drawer slides, mirror doors, hanging depth, MDF vs. particleboard, and assembly clearance.",
+    eyebrow: "Bedroom guide",
+    quickAnswer:
+      "The wardrobe that lasts is the one with real hardware: soft-close hinges, ball-bearing drawer slides and an anti-tip strap. For a full-length mirror plus drawers, start with the Garvee 70-inch below; for wide coats on adult hangers, the deeper IRONCK three-door is the safer pick.",
+    intro: [
+      "Wardrobes are the furniture I have assembled most in 27 years — and the one that generates the most callbacks when it is badly chosen. Doors that sag, drawers that jam, mirrors that crack because the panel behind them flexed. Almost all of it is predictable before you buy, if you know where to look.",
+      "Here is what I check, in the order things usually fail.",
+    ],
+    sections: [
+      {
+        heading: "1. Hinges and drawer slides break first",
+        paragraphs: [
+          "The panels of a wardrobe rarely fail; the hardware does. Look for soft-close hinges with metal cups and adjustment screws, and drawer slides that are ball-bearing and full-extension, so the back of the drawer actually comes out where you can reach it. If the listing does not mention the hardware at all, assume it is the cheapest option and budget for replacements.",
+        ],
+      },
+      {
+        heading: "2. Mirror doors need a firm panel and a firm wall",
+        paragraphs: [
+          "A full-length mirror on a wardrobe door is wonderful in a small bedroom — it doubles the light and replaces a separate mirror. But the door must be rigid, and the wardrobe must be anchored to the wall with the anti-tip strap. A tall wardrobe with mirror doors that is not anchored is a safety problem, not a style choice. Never skip the strap, especially with kids in the house.",
+        ],
+      },
+      {
+        heading: "3. Hanging depth: the measurement everyone forgets",
+        paragraphs: [
+          "Clothes on hangers need about 22–24 inches of depth, or sleeves will press against the doors and crease. Many slim wardrobes are only 18–20 inches deep; they work for folded clothes and shelves, but hanging shirts will tell on them within a week. Check the internal depth in the listing, not just the outside dimensions.",
+        ],
+      },
+      {
+        heading: "4. MDF vs. particleboard on the sides",
+        paragraphs: [
+          "MDF holds screws better and resists the daily push and pull of doors; particleboard (often sold as engineered wood) is fine for shelves but weaker where hinges mount. The best value wardrobes mix both: stronger material on sides and doors, lighter panels inside. Whatever you buy, assemble it on a flat floor and square the frame before tightening everything — a wardrobe assembled out of square will fight its doors forever.",
+        ],
+      },
+      {
+        heading: "5. Leave room to assemble",
+        paragraphs: [
+          "A tall wardrobe is usually assembled lying down and then stood up. That means you need ceiling height greater than the diagonal of the wardrobe, plus floor space to work. In a low-ceiling room, choose a model designed to be built upright, or two shorter units side by side.",
+        ],
+        bullets: [
+          "Ceiling height vs. wardrobe diagonal — check before ordering, not during assembly.",
+          "Two-person job: panels are heavy and awkward; do not assemble a tall wardrobe alone.",
+          "Anchor to the wall the same day, before loading clothes.",
+        ],
+      },
+    ],
+    picksTitle: "Our top wardrobe picks with mirrors",
+    picks: [
+      {
+        badge: "Best overall",
+        name: "Garvee 70-Inch Wardrobe with Mirror and Drawers",
+        bestFor: "Full-length mirror, hanging space and drawers in one piece",
+        keySpec: "70.1 in tall · 47.2 in wide · 3 drawers · mirror door",
+        why: "This is the layout most bedrooms actually need: hang on one side, fold in drawers, check your outfit in the door. At 47 inches wide it replaces a dresser and a mirror without eating the wall.",
+        watchOut: "Anchor it to the wall the day it is assembled — mirror doors make tall wardrobes top-heavy.",
+        query: "Garvee 70 inch wardrobe mirror drawers",
+      },
+      {
+        badge: "Best for wide coats",
+        name: "IRONCK 3-Door Walnut Wardrobe with Mirror",
+        bestFor: "Adult hangers, heavy coats and real drawer slides",
+        keySpec: "20.9 in deep · dual hanging rods · ball-bearing drawer slides",
+        why: "Depth is where cheap wardrobes cheat. This is one of the deepest in its class, with two rods and steel ball slides — the hardware details that decide whether a wardrobe still works in five years.",
+        watchOut: "Walnut finish is a statement; make sure it works with your bedroom tones.",
+        query: "IRONCK 3 door wardrobe mirror walnut",
+      },
+      {
+        badge: "Best for tight walkways",
+        name: "PAKASEPT Sliding Barn Door Wardrobe",
+        bestFor: "Rooms with no space for swinging doors",
+        keySpec: "Sliding barn-style door · sensor interior light",
+        why: "If the bed sits close to the wardrobe, hinged doors become a daily fight. A sliding door solves the geometry, and the interior light is genuinely useful at 6 a.m.",
+        watchOut: "Sliding doors only reveal half the wardrobe at a time — plan which side holds daily clothes.",
+        query: "PAKASEPT sliding barn door wardrobe mirror",
+      },
+      {
+        badge: "Best narrow pick",
+        name: "RIETERN Metal Armoire with Mirror",
+        bestFor: "Narrow walls, guest rooms and rentals",
+        keySpec: "31.5 in wide · steel build · 2 drawers · integrated mirror",
+        why: "Steel does not swell, sag or mind humidity, and 31.5 inches fits walls nothing else will. A practical pick for a second bedroom or a rental you cannot drill into.",
+        watchOut: "Listings for this model show conflicting heights — confirm the exact dimensions on the product page before ordering.",
+        query: "RIETERN metal armoire mirror wardrobe",
+      },
+    ],
+    checklistTitle: "Wardrobe checklist before you click buy",
+    checklist: [
+      "Internal hanging depth at least 22 inches if you hang clothes.",
+      "Soft-close hinges and ball-bearing, full-extension drawer slides mentioned.",
+      "Mirror doors on rigid panels, anti-tip strap included.",
+      "Ceiling height clears the wardrobe diagonal, or it builds upright.",
+      "Material of sides and doors stated (MDF preferred where hinges mount).",
+      "Delivery type confirmed — wardrobe boxes are long and heavy.",
+    ],
+    shopTitle: "Check current wardrobes on Amazon",
+    shopLinks: [
+      { label: "Wardrobes with mirror doors", note: "Full-length mirror, small-bedroom friendly", query: "wardrobe with mirror doors" },
+      { label: "Large wardrobes with drawers", note: "Hanging space plus drawer storage", query: "large wardrobe with drawers" },
+      { label: "Closet wardrobes with shelves", note: "Open or closed storage for walk-in style", query: "closet wardrobe with shelves" },
+      { label: "White wardrobes", note: "Bright, cozy bedroom look", query: "white wardrobe armoire" },
+    ],
+    faqs: [
+      {
+        question: "How deep should a wardrobe be for hanging clothes?",
+        answer:
+          "About 22 to 24 inches of internal depth. Shallower wardrobes crease sleeves against the doors; they are better used for folded clothes and shelves.",
+      },
+      {
+        question: "Are mirror wardrobe doors safe?",
+        answer:
+          "Yes, when the door panel is rigid and the wardrobe is anchored to the wall with an anti-tip strap. The anchoring is not optional on tall wardrobes, with or without mirrors.",
+      },
+      {
+        question: "MDF or particleboard wardrobe — which lasts longer?",
+        answer:
+          "MDF holds hinge screws better and handles daily door movement longer. Particleboard is acceptable for shelves and internal dividers. A mix of both is usually the best value.",
+      },
+    ],
+  },
+  {
+    slug: "kitchen-cabinets-and-islands-guide",
+    title: "Kitchen Cabinets and Islands: Sizes, Countertops and Assembly Tips",
+    description:
+      "Planning kitchen cabinets or an island? A fitter with 27 years of experience covers water and gas points, cooktop vs. oven bases, island circulation space, soft-close hardware and countertop choices.",
+    eyebrow: "Kitchen guide",
+    quickAnswer:
+      "Tape the island footprint on your floor before anything else: you need 36–42 inches of clearance around it. If the tape test passes and you want a breakfast bar with serious storage, start with the homary 72-inch island below; if space is tight, the 55-inch ONBRILL gives you seating and storage without strangling the kitchen.",
+    intro: [
+      "Kitchen furniture is where a centimeter of planning saves a weekend of regret. Cabinets that block a water point, an island that leaves no room to open the oven, a cooktop base ordered for the wrong appliance — I have seen all of it, usually after the boxes were already open.",
+      "This guide covers the checks that matter before you order kitchen cabinets or an island online.",
+    ],
+    sections: [
+      {
+        heading: "1. Find your water, gas and power points first",
+        paragraphs: [
+          "Before choosing modules, mark where the sink plumbing, gas line and outlets sit on the wall. The sink base must land on the plumbing, the cooktop base on the gas or the dedicated outlet, and tall units should not cover sockets you need for small appliances. Photograph the wall with measurements — it is the best planning tool there is.",
+        ],
+      },
+      {
+        heading: "2. Cooktop base vs. oven base are different pieces",
+        paragraphs: [
+          "A cooktop sits in a countertop cutout over a cabinet; a built-in oven needs a tall or under-counter housing with ventilation clearances. Ordering one for the other is the most common kitchen mistake I see. Check the appliance dimensions first, then choose the base that matches, including the cutout size in the countertop.",
+        ],
+      },
+      {
+        heading: "3. An island needs circulation on both sides",
+        paragraphs: [
+          "An island looks great in a big kitchen and strangles a small one. You need comfortable walking and working space around it — roughly 36–42 inches between the island and the counters or walls, more where oven and dishwasher doors open. Tape the island footprint on the floor and live with it for a day before ordering. If the tape makes the kitchen feel tight, a rolling cart gives you most of the benefit with none of the commitment.",
+        ],
+        bullets: [
+          "Tape the footprint on the floor and open every appliance door against it.",
+          "Storage islands beat decorative ones: drawers and cabinets earn their floor space.",
+          "Countertop overhang on one side turns the island into breakfast seating.",
+        ],
+      },
+      {
+        heading: "4. Soft-close hardware is worth it in a kitchen",
+        paragraphs: [
+          "Kitchen doors and drawers cycle dozens of times a day. Soft-close hinges and drawer slides are the difference between a kitchen that feels solid in year five and one that slams and sags. In a kitchen, hardware quality matters more than door style — spend there first.",
+        ],
+      },
+      {
+        heading: "5. Countertops: what the listing does not show",
+        paragraphs: [
+          "Laminate countertops are honest value if the edges are sealed; water creeping into an unsealed cutout around the sink is what kills them. Butcher block is warm and repairable but needs oiling. Whatever you choose, seal every cut edge, especially around the sink and cooktop, during assembly — it takes ten minutes and adds years.",
+        ],
+      },
+    ],
+    picksTitle: "Our top kitchen island picks",
+    picks: [
+      {
+        badge: "Best overall",
+        name: "homary 72-Inch White Kitchen Island",
+        bestFor: "Breakfast bar plus serious storage in a larger kitchen",
+        keySpec: "70.9 x 35.4 in top · sintered stone worktop · 3 drawers · 5 adjustable shelves",
+        why: "A stone-look top you can actually prep on, deep drawers for utensils and adjustable shelves for pots and pantry goods. This is the island that replaces a counter run, not just decorates the middle of the room.",
+        watchOut: "It is heavy furniture — plan two adults or professional assembly, and run the tape test first.",
+        query: "homary 72 inch white kitchen island seating",
+      },
+      {
+        badge: "Best enclosed storage",
+        name: "Tribesigns 71-Inch Island with Four Doors",
+        bestFor: "Hiding everything behind doors, seating for two",
+        keySpec: "70.87 in top · 4 fluted doors · 4 interior shelves · 2 full-extension drawers",
+        why: "Full-extension drawers are the detail I always look for: the back of the drawer comes to you. Four doors keep the kitchen looking calm even when the storage is full.",
+        watchOut: "Seating is for two — if four people eat at the island daily, size up.",
+        query: "Tribesigns 71 inch kitchen island four doors",
+      },
+      {
+        badge: "Best for smaller kitchens",
+        name: "ONBRILL 55-Inch Kitchen Island Table",
+        bestFor: "Seating and storage without strangling the room",
+        keySpec: "55 in long · back-side seating · 2 open shelves · 4-tier spice rack",
+        why: "The dual-sided layout is smart: prep and storage on the kitchen side, seating on the other. At 55 inches it passes the tape test in kitchens where a 72-inch island never will.",
+        watchOut: "Open shelves show everything — great for daily items, less great for clutter.",
+        query: "ONBRILL 55 inch kitchen island table seating",
+      },
+      {
+        badge: "Best with power",
+        name: "LIKIMIO 59-Inch Kitchen Island",
+        bestFor: "Coffee stations and small appliances on the island",
+        keySpec: "59 in long · 2 AC outlets · USB-C port",
+        why: "Built-in power turns an island into a working coffee or baking station without cords across the floor. If your counters have no free outlets, this solves a real problem.",
+        watchOut: "Confirm the cord reaches a wall outlet without crossing a walkway.",
+        query: "LIKIMIO 59 inch kitchen island outlet",
+      },
+    ],
+    checklistTitle: "Kitchen checklist before you click buy",
+    checklist: [
+      "Water, gas and outlet positions marked and photographed with measurements.",
+      "Appliance dimensions confirmed; cooktop base vs. oven housing matched.",
+      "Island footprint taped on the floor; appliance doors open clear of it.",
+      "Soft-close hinges and drawer slides specified.",
+      "Countertop cutouts and edge sealing planned for sink and cooktop.",
+      "Delivery and assembly plan: kitchen boxes are many, heavy and fragile.",
+    ],
+    shopTitle: "Check current kitchen furniture on Amazon",
+    shopLinks: [
+      { label: "Kitchen islands with storage", note: "Counter space, drawers and cabinets in one", query: "kitchen island with storage" },
+      { label: "White kitchen cabinets", note: "Bright, cozy, easy to match", query: "white kitchen cabinets" },
+      { label: "Pantry cabinets", note: "Tall storage for small kitchens", query: "pantry cabinet kitchen storage" },
+      { label: "Rolling kitchen carts", note: "Island benefits without the commitment", query: "rolling kitchen cart island" },
+    ],
+    faqs: [
+      {
+        question: "How much space do I need around a kitchen island?",
+        answer:
+          "Aim for 36 to 42 inches between the island and counters or walls, and more where oven or dishwasher doors swing open. Tape the footprint on the floor first to test it in real life.",
+      },
+      {
+        question: "Is soft-close hardware worth paying more for?",
+        answer:
+          "In a kitchen, yes. Doors and drawers cycle constantly, and soft-close hinges and slides keep the kitchen feeling solid for years instead of slamming and sagging.",
+      },
+      {
+        question: "What kills laminate countertops fastest?",
+        answer:
+          "Water entering unsealed cut edges around the sink. Seal every cut edge during assembly and wipe standing water off seams, and a laminate top lasts far longer.",
+      },
+    ],
+  },
+];
+
+const GUIDES = PAGES.filter((p) => p.slug !== "cozy-home-furniture-finds");
+
+export function generateStaticParams() {
+  return PAGES.map((p) => ({ slug: p.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const page = PAGES.find((p) => p.slug === slug);
+  if (!page) return {};
+  const url = `${SITE.url}/en/${page.slug}`;
+  return {
+    title: page.title,
+    description: page.description,
+    alternates: { canonical: url },
+    openGraph: {
+      title: page.title,
+      description: page.description,
+      url,
+      type: "article",
+      locale: "en_US",
+      siteName: "Cozy Home Furniture Finds",
+    },
+  };
+}
+
+export default async function EnPageRoute({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const page = PAGES.find((p) => p.slug === slug);
+  if (!page) notFound();
+
+  const url = `${SITE.url}/en/${page.slug}`;
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: page.title,
+      description: page.description,
+      inLanguage: "en-US",
+      url,
+      author: {
+        "@type": "Person",
+        name: "Francisco Carlos Santana",
+        description:
+          "Furniture fitter with 27 years of experience assembling furniture.",
+      },
+      publisher: { "@id": `${SITE.url}/#organization` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: page.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    },
+  ];
+
+  return (
+    <main lang="en" className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
+      <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+        As an Amazon Associate I earn from qualifying purchases. Links on this
+        page may earn us a commission at no extra cost to you.
+      </p>
+
+      <div className="mt-8 rounded-3xl bg-gradient-to-br from-amber-100 via-orange-50 to-stone-100 px-6 py-10 sm:px-10">
+        <p className="text-sm font-semibold uppercase tracking-wide text-amber-700">
+          {page.eyebrow}
+        </p>
+        <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          {page.title}
+        </h1>
+        <p className="mt-4 max-w-2xl text-stone-700">
+          <strong className="text-stone-900">Quick answer:</strong>{" "}
+          {page.quickAnswer}
+        </p>
+      </div>
+      <p className="mt-3 text-sm text-stone-500">
+        By Francisco Carlos Santana — 27 years of experience assembling
+        furniture ·{" "}
+        <a
+          href={PINTEREST_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-amber-700 hover:underline"
+        >
+          Cozy Home Furniture Finds on Pinterest
+        </a>
+      </p>
+
+      {page.intro.map((paragraph) => (
+        <p key={paragraph.slice(0, 40)} className="mt-5 text-lg text-stone-700">
+          {paragraph}
+        </p>
+      ))}
+
+      {page.slug === "cozy-home-furniture-finds" && (
+        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+          {GUIDES.map((guide) => (
+            <Link
+              key={guide.slug}
+              href={`/en/${guide.slug}`}
+              className="rounded-2xl border border-stone-200 bg-stone-50 p-5 transition hover:border-amber-300 hover:bg-amber-50"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
+                {guide.eyebrow}
+              </p>
+              <p className="mt-2 font-semibold text-stone-900">{guide.title}</p>
+              <p className="mt-2 text-sm text-stone-600">{guide.description}</p>
+              <p className="mt-3 text-sm font-medium text-amber-700">
+                Read the guide →
+              </p>
+            </Link>
+          ))}
+        </div>
+      )}
+
+      {page.picks && page.picks.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-semibold text-stone-900">
+            {page.picksTitle}
+          </h2>
+          <p className="mt-2 text-sm text-stone-500">
+            Picks are compared from manufacturer specifications and current
+            listings — we do not claim hands-on tests we have not done.
+            Confirm dimensions and current price on Amazon before ordering.
+          </p>
+
+          <div className="mt-5 overflow-x-auto rounded-2xl border border-stone-200">
+            <table className="w-full min-w-[560px] text-left text-sm">
+              <thead className="bg-stone-50 text-stone-900">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">Pick</th>
+                  <th className="px-4 py-3 font-semibold">Best for</th>
+                  <th className="px-4 py-3 font-semibold">Key spec</th>
+                  <th className="px-4 py-3 font-semibold">Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                {page.picks.map((pick) => (
+                  <tr key={pick.name} className="border-t border-stone-200">
+                    <td className="px-4 py-3 font-medium text-stone-900">
+                      {pick.name}
+                    </td>
+                    <td className="px-4 py-3 text-stone-700">{pick.bestFor}</td>
+                    <td className="px-4 py-3 text-stone-700">{pick.keySpec}</td>
+                    <td className="px-4 py-3">
+                      <a
+                        href={amazonSearch(pick.query)}
+                        target="_blank"
+                        rel="sponsored nofollow noopener noreferrer"
+                        className="font-medium text-amber-700 hover:underline"
+                      >
+                        Check on Amazon
+                      </a>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="mt-6 space-y-5">
+            {page.picks.map((pick, index) => (
+              <article
+                key={pick.name}
+                className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm"
+              >
+                <p className="inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-800">
+                  #{index + 1} · {pick.badge}
+                </p>
+                <h3 className="mt-3 text-xl font-semibold text-stone-900">
+                  {pick.name}
+                </h3>
+                <p className="mt-1 text-sm font-medium text-stone-500">
+                  {pick.keySpec}
+                </p>
+                <p className="mt-3 text-stone-700">{pick.why}</p>
+                <p className="mt-3 rounded-xl bg-stone-50 px-4 py-3 text-sm text-stone-700">
+                  <strong className="text-stone-900">Watch out:</strong>{" "}
+                  {pick.watchOut}
+                </p>
+                <a
+                  href={amazonSearch(pick.query)}
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  className="mt-4 inline-block rounded-full bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-700"
+                >
+                  Check current price on Amazon →
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {page.sections.map((section) => (
+        <section key={section.heading} className="mt-10">
+          <h2 className="text-2xl font-semibold text-stone-900">
+            {section.heading}
+          </h2>
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph.slice(0, 40)} className="mt-3 text-stone-700">
+              {paragraph}
+            </p>
+          ))}
+          {section.bullets && (
+            <ul className="mt-3 list-disc space-y-2 pl-6 text-stone-700">
+              {section.bullets.map((bullet) => (
+                <li key={bullet.slice(0, 40)}>{bullet}</li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+
+      <section className="mt-12 rounded-2xl border border-stone-200 bg-stone-50 p-6">
+        <h2 className="text-xl font-semibold text-stone-900">
+          {page.checklistTitle}
+        </h2>
+        <ul className="mt-4 space-y-2 text-stone-700">
+          {page.checklist.map((item) => (
+            <li key={item.slice(0, 40)} className="flex gap-2">
+              <span aria-hidden="true" className="text-amber-700">
+                ✓
+              </span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="text-2xl font-semibold text-stone-900">
+          {page.shopTitle}
+        </h2>
+        <p className="mt-2 text-sm text-stone-500">
+          Prices and availability change often, so we link to live results
+          instead of printing a price that may already be wrong.
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {page.shopLinks.map((link) => (
+            <a
+              key={link.query}
+              href={amazonSearch(link.query)}
+              target="_blank"
+              rel="sponsored nofollow noopener noreferrer"
+              className="rounded-2xl border border-amber-200 bg-amber-50 p-5 transition hover:border-amber-400"
+            >
+              <p className="font-semibold text-stone-900">{link.label}</p>
+              <p className="mt-1 text-sm text-stone-600">{link.note}</p>
+              <p className="mt-3 text-sm font-medium text-amber-800">
+                Check current prices on Amazon →
+              </p>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="text-2xl font-semibold text-stone-900">
+          Frequently asked questions
+        </h2>
+        {page.faqs.map((faq) => (
+          <div key={faq.question} className="mt-5">
+            <h3 className="font-semibold text-stone-900">{faq.question}</h3>
+            <p className="mt-1 text-stone-700">{faq.answer}</p>
+          </div>
+        ))}
+      </section>
+
+      <aside className="mt-14 rounded-3xl border border-amber-200 bg-amber-50 p-6">
+        <p className="text-sm font-semibold uppercase tracking-wide text-amber-700">
+          About the author
+        </p>
+        <p className="mt-2 text-stone-700">
+          <strong className="text-stone-900">Francisco Carlos Santana</strong>{" "}
+          spent 27 years assembling furniture in people's homes — wardrobes,
+          kitchens, sofas and everything between. He no longer assembles
+          personally; today he curates furniture and teaches buyers what to
+          check before ordering, so the piece that arrives is the piece that
+          lasts.
+        </p>
+      </aside>
+
+      <nav className="mt-14 border-t border-stone-200 pt-8">
+        <p className="text-sm font-semibold uppercase tracking-wide text-stone-500">
+          More cozy furniture guides
+        </p>
+        <ul className="mt-3 space-y-2">
+          {PAGES.filter((p) => p.slug !== page.slug).map((p) => (
+            <li key={p.slug}>
+              <Link
+                href={`/en/${p.slug}`}
+                className="font-medium text-amber-700 hover:underline"
+              >
+                {p.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-sm text-stone-500">
+          Daily furniture ideas on{" "}
+          <a
+            href={PINTEREST_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-amber-700 hover:underline"
+          >
+            Pinterest — Cozy Home Furniture Finds
+          </a>
+          .
+        </p>
+      </nav>
+    </main>
+  );
+}
