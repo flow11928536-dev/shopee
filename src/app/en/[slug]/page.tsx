@@ -689,7 +689,7 @@ const PAGES: EnPage[] = [
     description:
       "Fluted wood TV stands for 65 to 80 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
     eyebrow: "Living room furniture",
-    heroImage: "/banners/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
+    heroImage: BANNER_TV_STANDS,
     quickAnswer:
       "For a 65 to 80 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
     intro: [
