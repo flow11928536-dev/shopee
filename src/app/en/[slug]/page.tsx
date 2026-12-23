@@ -91,25 +91,7 @@ const PAGES: EnPage[] = [
       "Welcome to Cozy Home Furniture Finds! I am Francisco Carlos Santana, a furniture specialist from Brazil. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year. Now I curate furniture internationally, applying that hands-on experience to the pieces you can order online in the United States.",
       "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes, beds, TV stands and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
     ],
-    sections: [
-      {
-        heading: "Start with the room you are furnishing",
-        paragraphs: [
-          "Each guide below walks through the checks that matter most for that piece of furniture, in the order I would check them standing in your home: fit through the door, size in the room, material, hardware, and only then style and price.",
-        ],
-      },
-      {
-        heading: "How we pick what to link",
-        paragraphs: [
-          "We link to Amazon search results for the exact type of furniture discussed, so you always see current prices, sizes and reviews instead of a stale price copied into an article. Before ordering anything, compare the dimensions in the listing with your measurements, read the most recent reviews, and check whether assembly is included or if the piece arrives flat-packed.",
-        ],
-        bullets: [
-          "Measure the doorway, hallway and elevator — not just the wall where the furniture will sit.",
-          "Prefer solid hardware: soft-close hinges and full-extension drawer slides outlast the cheapest fittings.",
-          "Check the return window before ordering large furniture online.",
-        ],
-      },
-    ],
+    sections: [],
     checklistTitle: "Before you order any large furniture",
     checklist: [
       "Tape measure in hand: door width, hallway turns, ceiling height on stairs.",
@@ -145,7 +127,7 @@ const PAGES: EnPage[] = [
     eyebrow: "Living room guide",
     heroImage: BANNER_SOFAS,
     quickAnswer:
-      "For most small living rooms, buy a sofa between 70 and 88 inches wide, with visible legs and a seat depth that matches your height. If you want the cozy curved bouclé look without the delivery drama, start with the Abbrevi framed bouclé below; if your doorway is narrow, the boneless KEIKI ships compressed and expands in the room.",
+      "For most small living rooms, look for a sofa between 65 and 84 inches wide, with visible legs and a seat depth that suits your height. Our 65-inch Abbrevi loveseat fits the tightest rooms. If your doorway is narrow, consider the boneless KEIKI, which ships compressed and expands at home. The 88.6-inch Abbrevi has a solid wood frame but needs a longer wall.",
     intro: [
       "A sofa can look perfect in the listing and still be wrong for your home. In 27 years of assembling and delivering furniture, the most common sofa problem I saw was not quality — it was fit. The sofa that does not turn the hallway corner, blocks the door swing, or swallows a small room whole.",
       "This guide is the checklist I run through before recommending any sofa for a small living room, in the order that saves you the most trouble.",
@@ -178,7 +160,7 @@ const PAGES: EnPage[] = [
       {
         heading: "4. Frame, legs and cushions",
         paragraphs: [
-          "Kiln-dried hardwood or quality plywood frames outlast soft pine and particleboard. Metal or solid wood legs screwed into the frame beat plastic legs glued on. For cushions, high-resilience foam wrapped in fiber keeps its shape far longer than soft foam alone — press a cushion in reviews and look for comments after six months of use, not just on delivery day.",
+          "Kiln-dried hardwood or quality plywood frames outlast soft pine and particleboard. Metal or solid wood legs screwed into the frame beat plastic legs glued on. For cushions, high-resilience foam wrapped in fiber keeps its shape far longer than soft foam alone — Check recent reviews for comments about how the cushions hold up after six months of use.",
         ],
       },
       {
@@ -202,19 +184,6 @@ const PAGES: EnPage[] = [
         pros: ["Solid wood frame", "Tall 36.2-inch back", "High-resilience foam"],
         cons: ["88.6-inch wide, measure doors", "Covers not removable"],
         colorNote: "Beige boucle: brightens the room and hides dust, but shows pet hair and dark denim marks.",
-      },
-      {
-        badge: "Best statement sectional",
-        name: "BBTJOINT Modern Curved Sectional Sofa (beige bouclé)",
-        bestFor: "Open-plan living rooms that can take a sculptural centerpiece",
-        keySpec: "124.8\"W × 64\"D × 28.1\"H · high-density fiber-wrapped foam · bouclé · plastic legs · 4 seats",
-        why: "What it is made of: high-density foam wrapped in fiber (the fiber layer is what keeps cushions from feeling like a gym mat), beige bouclé upholstery rated at 50,000 rubs, and a low 17.1-inch seat height with a deep 28-inch seat. Strong points: real sectional scale for four people, the oval chaise is genuinely made for stretching out, and the deep seat is lounge territory. Worth it as the centerpiece of an open-plan room where the sofa is the room.",
-        watchOut: "Weak points: this is NOT a small-room sofa — 124.8 inches wide and 64 inches deep needs a big wall and a clear delivery route. The legs are plastic, the back cushions are attached (not removable), and the low seat is harder to get up from for older knees. Confirm the chaise side before ordering.",
-        query: "BBTJOINT modern curved sectional sofa beige boucle",
-        link: "https://link.amazon/B0ghRKmJy",
-        pros: ["Seats 4, deep 28-inch seat", "Fiber-wrapped foam", "Durable boucle fabric"],
-        cons: ["124.8-inch, big rooms only", "Plastic legs", "Low 17.1-inch seat"],
-        colorNote: "Beige boucle: warm and photogenic; the light tone needs care with spills and pets.",
       },
       {
         badge: "Best for narrow doors",
@@ -263,7 +232,7 @@ const PAGES: EnPage[] = [
       {
         question: "What size sofa fits a small living room?",
         answer:
-          "For most small living rooms, a sofa between 70 and 84 inches wide works well. Leave walking space on at least one side, and choose visible legs and slim arms to keep the room feeling open.",
+          "For most small living rooms, a sofa between 65 and 84 inches wide works well. Measure your wall and delivery route first, and leave walking space on at least one side.",
       },
       {
         question: "Is bouclé hard to keep clean?",
@@ -1025,7 +994,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const page = PAGES.find((p) => p.slug === slug);
   if (!page) return {};
-  const url = `${SITE.url}/en/${page.slug}`;
+  const url = `https://en.lojademoveismarilia.com.br/${page.slug}`;
   return {
     title: { absolute: `${page.title} | Cozy Home Furniture Finds` },
     description: page.description,
@@ -1037,6 +1006,11 @@ export async function generateMetadata({
       type: "article",
       locale: "en_US",
       siteName: "Cozy Home Furniture Finds",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: page.title,
+      description: page.description,
     },
   };
 }
@@ -1142,7 +1116,7 @@ export default async function EnPageRoute({
           {page.slug === "cozy-home-furniture-finds" && (
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/en/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-6 py-3 text-sm font-bold text-stone-900 shadow hover:bg-[#F7CA00]">Explore Our Furniture Guides</Link>
-              <Link href="/en/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">Shop Furniture Picks on Amazon</Link>
+              <Link href="/en/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">See Our Wardrobe Picks</Link>
             </div>
           )}
         </div>
