@@ -48,6 +48,9 @@ type Pick = {
   watchOut: string;
   query: string;
   link?: string;
+  pros?: string[];
+  cons?: string[];
+  colorNote?: string;
 };
 type Section = { heading: string; paragraphs: string[]; bullets?: string[] };
 type Faq = { question: string; answer: string };
@@ -191,6 +194,9 @@ const PAGES: EnPage[] = [
         watchOut: "Weak points: at 88.6 inches wide it is the biggest framed piece here — measure doors and hallway turns first. The seat cushion covers are not removable, so spills mean spot-cleaning the bouclé, and light beige shows pet hair and denim dye transfer. Assembly is required.",
         query: "Abbrevi boucle sofa couch 88 inch",
         link: "https://link.amazon/B0hidyyWY",
+        pros: ["Solid wood frame", "Tall 36.2-inch back", "High-resilience foam"],
+        cons: ["88.6-inch wide, measure doors", "Covers not removable"],
+        colorNote: "Beige boucle: brightens the room and hides dust, but shows pet hair and dark denim marks.",
       },
       {
         badge: "Best statement sectional",
@@ -201,6 +207,9 @@ const PAGES: EnPage[] = [
         watchOut: "Weak points: this is NOT a small-room sofa — 124.8 inches wide and 64 inches deep needs a big wall and a clear delivery route. The legs are plastic, the back cushions are attached (not removable), and the low seat is harder to get up from for older knees. Confirm the chaise side before ordering.",
         query: "BBTJOINT modern curved sectional sofa beige boucle",
         link: "https://link.amazon/B0ghRKmJy",
+        pros: ["Seats 4, deep 28-inch seat", "Fiber-wrapped foam", "Durable boucle fabric"],
+        cons: ["124.8-inch, big rooms only", "Plastic legs", "Low 17.1-inch seat"],
+        colorNote: "Beige boucle: warm and photogenic; the light tone needs care with spills and pets.",
       },
       {
         badge: "Best for narrow doors",
@@ -211,6 +220,9 @@ const PAGES: EnPage[] = [
         watchOut: "Weak points: no frame means a soft, lounge-style sit with a low back — not the sofa for upright sitting or bad backs. The footprint is deep (47.6 inches), white bouclé is dry-clean only and unforgiving with pets and kids, and three adults sit snug, not comfortable.",
         query: "KEIKI 80 inch boucle curved boneless sofa",
         link: "https://link.amazon/B09ih3PsV",
+        pros: ["No assembly", "Fits narrow doors", "Low profile"],
+        cons: ["No frame, soft sit", "Dry-clean only", "Deep 47.6-inch footprint"],
+        colorNote: "White boucle: the cleanest look and the hardest to keep clean. Skip with pets or kids.",
       },
       {
         badge: "Best compact",
@@ -221,6 +233,9 @@ const PAGES: EnPage[] = [
         watchOut: "Weak points: the back is low (26.8 inches total height) and the 16.5-inch seat height sits close to the floor — tall people and anyone with knee trouble will feel it. 30D foam starts firm, and boneless foam will soften over the years in a way a framed sofa does not.",
         query: "Abbrevi curved loveseat sofa 65 inch",
         link: "https://link.amazon/B07jz4A7b",
+        pros: ["Only 65-inch wide", "30D foam", "3 pillows included"],
+        cons: ["Low back and seat", "Boneless, softens over time"],
+        colorNote: "Beige chenille: a forgiving color that hides crumbs better than white boucle.",
       },
     ],
     checklistTitle: "Sofa checklist before you click buy",
@@ -1003,6 +1018,25 @@ export default async function EnPageRoute({
                   <strong className="text-stone-900">Watch out:</strong>{" "}
                   {pick.watchOut}
                 </p>
+                {(pick.pros || pick.cons) && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {pick.pros?.map((pro) => (
+                      <span key={pro} className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-900">
+                        ✓ {pro}
+                      </span>
+                    ))}
+                    {pick.cons?.map((con) => (
+                      <span key={con} className="inline-flex items-center gap-1 rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-900">
+                        ✕ {con}
+                      </span>
+                    ))}
+                  </div>
+                )}
+                {pick.colorNote && (
+                  <p className="mt-3 rounded-2xl bg-amber-100 px-4 py-2 text-xs font-semibold text-amber-900">
+                    Color verdict: {pick.colorNote}
+                  </p>
+                )}
                 <a
                   href={pick.link ?? amazonSearch(pick.query)}
                   target="_blank"
