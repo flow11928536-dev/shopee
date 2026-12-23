@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BANNER_EN_HOME } from "../banner-home";
-import { BANNER_SOFAS, BANNER_WARDROBES, BANNER_KITCHENS, BANNER_BEDS } from "../banners";
+import { BANNER_SOFAS, BANNER_WARDROBES, BANNER_KITCHENS, BANNER_BEDS, BANNER_TV_STANDS } from "../banners";
 import { SITE } from "@/data/products";
 
 // English pages for the US audience (Cozy Home Furniture Finds on Pinterest).
