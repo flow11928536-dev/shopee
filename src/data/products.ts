@@ -2175,7 +2175,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 999.9,
     badge: "",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/3qPcp8OyBN",
+    affiliateLink: "https://s.shopee.com.br/6L712hfbAb",
     descricao: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil. Este registro pertence à categoria paineis e aparece associado à marca Linea Brasil. O anúncio identifica o produto pelo nome comercial e pelos elementos apresentados na própria oferta, sem permitir concluir características que não estejam documentadas. Antes de escolher, compare a composição com o ambiente e confira no anúncio as medidas, os materiais e o que acompanha o conjunto. Confirme também prazo, frete, estoque, política de troca e garantia, pois essas condições podem mudar. Use esta página como ponto de partida e confirme a ficha técnica e as fotos da oferta.",
     marca: "Linea Brasil",
     keywords: ["painel tv 60", "painel nature", "painel off white"],
@@ -2221,7 +2221,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     originalPrice: 0,
     badge: "Novidade",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/5frH0VrFyy",
+    affiliateLink: "https://s.shopee.com.br/1gLBU9JN72",
     descricao: "Painel Plus para TV de até 60 polegadas (COM PÉS). Características: Estrutura em MDP de 15mm, 25mm e 40mm. Pintura com acabamento UV. 02 Portas deslizantes frisadas que se sobrepõem. Prateleiras de vidro 5mm. Espelhos. Luminária de LED. Sistema de fixação com girofix. Amplo espaço interno. Comporta TV de até 60 polegadas. *Não acompanha TV. OBJETOS DECORATIVOS NÃO ACOMPANHAM OS PRODUTOS. Dimensões: Altura 178,5 cm, Largura 200 cm, Profundidade 45,5 cm. Espaço para TV (LxA): 154 x 113 cm até 60 polegadas. Garantia: 3 meses. Montagem: Recomendamos que a montagem seja feita por um profissional. Recomendação de Limpeza: Utilize pano levemente úmido. Observações: - Nos responsabilizamos pela entrega dos produtos até onde as rodovias alcançam, entregas fluviais ou aéreas devem ser cotadas a parte - As imagens são ilustrativas, não acompanham objetos de decoração - A montagem será de responsabilidade do comprador. Não nos responsabilizamos, no ato da entrega, por subir escadas/elevadores ou transporte por guincho em apartamentos. Eventuais despesas são de responsabilidade do comprador. - Confira as dimensões do produto e certifique-se de que passará normalmente por supostos elevadores, portas, escadas e/ou corredores de sua residência.",
     marca: "",
     keywords: [
@@ -9065,7 +9065,7 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
     originalPrice: 999.00,
     badge: "Design Orgânico",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/8poImWRUCk",
+    affiliateLink: "https://s.shopee.com.br/5qAkRl93Ia",
     descricao: `
 # Rack Nobre 209cm com LED e Pés de Vidro | Gelius Móveis
 
