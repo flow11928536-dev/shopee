@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BANNER_EN_HOME } from "../banner-home";
 import { SITE } from "@/data/products";
 
 // English pages for the US audience (Cozy Home Furniture Finds on Pinterest).
@@ -75,7 +76,7 @@ const PAGES: EnPage[] = [
     description:
       "Cozy furniture ideas picked by a fitter with 27 years of experience assembling furniture: sofas for small living rooms, wardrobes with mirrors and kitchen cabinets, with honest buying tips before you order.",
     eyebrow: "Cozy Home Furniture Finds",
-    heroImage: "/banners/og-image.jpg",
+    heroImage: BANNER_EN_HOME,
     quickAnswer:
       "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
     intro: [
