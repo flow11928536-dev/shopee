@@ -1248,13 +1248,13 @@ export default function MoveisGamerPage() {
                 href="#destaques"
                 className="px-6 py-3 text-sm font-bold text-black bg-[#FFE600] hover:bg-[#FFD700] transition-colors flex items-center gap-2 font-display"
               >
-                <ShoppingCart size={18} strokeWidth={2.5} /> Ver no Mercado Livre
+                <ShoppingCart size={18} strokeWidth={2.5} /> Aproveitar oferta
               </Link>
               <Link
                 href="#destaques"
                 className="px-6 py-3 text-sm font-bold text-white bg-[#EE4D2D] hover:bg-[#D94324] transition-colors flex items-center gap-2 font-display"
               >
-                <ShoppingBag size={18} strokeWidth={2.5} /> Ver na Shopee
+                <ShoppingBag size={18} strokeWidth={2.5} /> Aproveitar oferta
               </Link>
               <Link
                 href="#moveis-gamer"

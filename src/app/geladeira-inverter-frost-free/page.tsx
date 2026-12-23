@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 type Modelo = {
-  nome: string; selo: string; link: string; loja: string;
+  nome: string; selo: string; link: string; foto: string;
   specs: [string, string][]; pros: string[]; contras: string[]; veredito: string;
 };
 
@@ -26,7 +26,7 @@ const modelos: Modelo[] = [
   {
     nome: "Geladeira Electrolux Frost Free Inverter 380L AutoSense Inox Look IF41S",
     selo: "Melhor para apartamento pequeno",
-    link: "https://s.shopee.com.br/8VBVe3poMI", loja: "Shopee",
+    link: "https://s.shopee.com.br/8VBVe3poMI", foto: "https://fastshopbr.vtexassets.com/arquivos/ids/4231436/17709775438004.jpg?v=639082247939470000",
     specs: [["Capacidade", "380L (286L refrigerador + 94L freezer)"], ["Consumo", "24,9 kWh/mês"], ["Largura", "≈60,4 cm — cabe em nicho de 60 cm"], ["Tipo", "Duplex frost free, AutoSense, Turbo Freezer"]],
     pros: ["Cabe em nicho estreito de apartamento", "Um dos menores consumos da faixa", "AutoSense ajusta a temperatura sozinho"],
     contras: ["Freezer de 94L é pequeno para quem congela muito", "Interior simples, sem painel externo"],
@@ -35,7 +35,7 @@ const modelos: Modelo[] = [
   {
     nome: "Geladeira Midea Frost Free Duplex Inverter 394L Inox MDRT533",
     selo: "Maior freezer da faixa",
-    link: "https://meli.la/1CWhmKG", loja: "Mercado Livre",
+    link: "https://meli.la/1CWhmKG", foto: "https://mideabr.vtexassets.com/arquivos/ids/185117-1440-auto/01-Geladeira-Frost-Free-Duplex-394L-Inverter-Cor-Prata-Frente.webp?v=639136914081630000&quality=9",
     specs: [["Capacidade", "394L (295L refrigerador + 99L freezer)"], ["Consumo", "25,4 kWh/mês"], ["Medidas", "172 × 59,5 × 71,8 cm"], ["Garantia", "Compressor com 10 anos (fabricante)"]],
     pros: ["Freezer de 99L, o maior entre os modelos de ~390L", "Largura de 59,5 cm também cabe em nicho de 60 cm", "Boa relação espaço por real gasto"],
     contras: ["Rede de assistência menos capilar que Electrolux e Brastemp — confira na sua cidade", "Marca menos conhecida em geladeiras no Brasil"],
@@ -44,7 +44,7 @@ const modelos: Modelo[] = [
   {
     nome: "Geladeira Brastemp Frost Free Duplex Inverter 415L Branca BRM51MB",
     selo: "Refrigerador espaçoso",
-    link: "https://s.shopee.com.br/60UAflwOgy", loja: "Shopee",
+    link: "https://s.shopee.com.br/60UAflwOgy", foto: "https://whirlpool.vteximg.com.br/arquivos/Brastemp_Geladeira_BRM51MB_Imagem_3_4_2.jpg",
     specs: [["Capacidade", "415L"], ["Tipo", "Duplex frost free inverter, branca"], ["Uso", "Família de 4 a 5 pessoas"], ["Voltagem", "127V ou 220V — confira no anúncio"]],
     pros: ["415L atendem família maior sem partir para inverse", "Assistência Brastemp é das mais fáceis de achar", "Branca costuma sair mais barata que inox"],
     contras: ["Freezer menor em proporção ao tamanho total", "Confira altura e profundidade no seu espaço antes"],
@@ -53,7 +53,7 @@ const modelos: Modelo[] = [
   {
     nome: "Geladeira Electrolux Frost Free Inverse Inverter 490L Inox Look IB51S",
     selo: "Freezer gigante e ergonomia",
-    link: "https://s.shopee.com.br/1W1lJYCSC9", loja: "Shopee",
+    link: "https://s.shopee.com.br/1W1lJYCSC9", foto: "https://fastshopbr.vtexassets.com/arquivos/ids/3896130/17622935764247.jpg?v=639059191770100000",
     specs: [["Capacidade", "490L (323L refrigerador + 167L freezer)"], ["Medidas", "189,5 × 69,9 × 74,9 cm"], ["Tipo", "Inverse: freezer embaixo, AutoSense"], ["Consumo", "Confira a etiqueta no anúncio (fontes divergem)"]],
     pros: ["Freezer de 167L: compra do mês inteira cabe", "Inverse deixa o refrigerador na altura dos olhos", "490L para família grande que cozinha em casa"],
     contras: ["Grande: quase 70 cm de largura e 190 cm de altura", "Preço bem acima dos modelos de 380–415L"],
@@ -122,7 +122,7 @@ export default function GeladeiraInverterFrostFreePage() {
                   <td className="p-4 font-medium">{m.nome}</td>
                   <td className="p-4">{m.specs[0][1]}</td>
                   <td className="p-4">{m.selo}</td>
-                  <td className="p-4"><a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="font-semibold text-[#8B6A43] hover:underline">Ver na {m.loja}</a></td>
+                  <td className="p-4"><a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="font-semibold text-[#8B6A43] hover:underline">Aproveitar oferta</a></td>
                 </tr>
               ))}
             </tbody>
@@ -131,7 +131,11 @@ export default function GeladeiraInverterFrostFreePage() {
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {modelos.map((m) => (
-            <article key={m.nome} className="flex flex-col rounded-3xl border border-[#E5DDD3] bg-white p-6 shadow-[0_5px_20px_rgba(38,29,20,0.03)]">
+            <article key={m.nome} className="flex flex-col overflow-hidden rounded-3xl border border-[#E5DDD3] bg-white p-6 shadow-[0_5px_20px_rgba(38,29,20,0.03)]">
+              <a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label={`Aproveitar oferta: ${m.nome}`} className="-mx-6 -mt-6 mb-5 block bg-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={m.foto} alt={m.nome} loading="lazy" className="aspect-square w-full object-contain" />
+              </a>
               <span className="w-fit rounded-full bg-[#241E19] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">{m.selo}</span>
               <h2 className="mt-4 text-xl font-semibold leading-snug">{m.nome}</h2>
               <dl className="mt-4 space-y-1.5 text-sm text-[#51483F]">
@@ -144,7 +148,7 @@ export default function GeladeiraInverterFrostFreePage() {
               <p className="mt-4 flex-1 text-sm leading-relaxed text-[#62584E]">{m.veredito}</p>
               <a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer"
                  className="mt-5 inline-flex items-center justify-center rounded-full bg-[#241E19] px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#A08055]">
-                Ver preço na {m.loja}
+                Aproveitar oferta
               </a>
             </article>
           ))}
