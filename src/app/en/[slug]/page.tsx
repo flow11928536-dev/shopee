@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BANNER_EN_HOME } from "../banner-home";
-import { BANNER_SOFAS, BANNER_WARDROBES, BANNER_KITCHENS, BANNER_BEDS, BANNER_TV_STANDS } from "../banners";
+import { BANNER_SOFAS, BANNER_WARDROBES, BANNER_KITCHENS, BANNER_BEDS, BANNER_TV_STANDS, BANNER_CHAIRS } from "../banners";
 import { SITE } from "@/data/products";
 
 // English pages for the US audience (Cozy Home Furniture Finds on Pinterest).
@@ -38,6 +38,10 @@ const PICK_IMAGES: Record<string, string> = {
   "https://link.amazon/B0elbCf91": "https://m.media-amazon.com/images/I/51kICHhbM-L._SL1000_.jpg",
   "https://link.amazon/B0ghyjld1": "https://m.media-amazon.com/images/I/415G8-Sr64L._SL1000_.jpg",
   "https://link.amazon/B0dVcQOQ7": "https://m.media-amazon.com/images/I/411WrG25CLL._SL1000_.jpg",
+  "https://link.amazon/B0fV7a2ZD": "https://m.media-amazon.com/images/I/41S6+4xPPTL._SL1000_.jpg",
+  "https://link.amazon/B08wdEI5x": "https://m.media-amazon.com/images/I/41QkmiRO66L._SL1000_.jpg",
+  "https://link.amazon/B00a7jrIN": "https://m.media-amazon.com/images/I/413IcbZwiPL._SL1000_.jpg",
+  "https://link.amazon/B098XyTM0": "https://m.media-amazon.com/images/I/419kzlP2KAL._SL1000_.jpg",
 };
 
 type Pick = {
@@ -919,6 +923,90 @@ const PAGES: EnPage[] = [
     shopTitle: "Browse the guides",
     shopLinks: [{ label: "Sofas for small living rooms", note: "Start with fit, then style", query: "sofa for small living room" }],
     faqs: [{ question: "Are you responsible for delivery or warranty?", answer: "No. Amazon.com and its sellers handle sales, delivery, warranty and returns." }],
+  },
+  {
+    slug: "best-boucle-accent-chairs",
+    title: "Best Boucle Accent Chairs: Swivel, Barrel and Reading Corner Picks",
+    description: "Boucle and sherpa accent chairs compared by a furniture assembler with 27 years of experience: swivel bases, seat depth, frame material, fabric care and the drawback of each pick.",
+    eyebrow: "Living room furniture",
+    heroImage: BANNER_CHAIRS,
+    quickAnswer: "For a reading corner you will actually use, pick the swivel chair with ottoman. For a small bedroom corner, the compact 25.5 inch sherpa barrel fits where others do not. For back support, the boucle chair with lumbar pillow and solid wood frame is the honest choice.",
+    intro: [
+      "An accent chair is the easiest piece to buy wrong: it looks perfect in the photo, then the seat is too shallow, the arms hit your elbows, or the boucle fabric starts pilling where your jeans rub. After 27 years assembling furniture, I check three things first: seat depth, frame material, and how the fabric is attached.",
+      "These four chairs cover the real use cases: a swivel reading chair with ottoman, a corduroy barrel for everyday sitting, a compact sherpa chair for tight corners, and a boucle chair with lumbar support on a solid wood frame. Every pick lists its weak point, because every chair has one.",
+    ],
+    picksTitle: "Our boucle accent chair picks",
+    picks: [
+      {
+        badge: "Best reading corner",
+        name: "Zerel's HOME Swivel Boucle Accent Chair with Ottoman, Sand",
+        bestFor: "Reading corners and living rooms where you want to put your feet up",
+        keySpec: "360 swivel barrel chair, pleated back, matching ottoman",
+        why: "What it is made of: boucle upholstery over foam on a swivel base, with a pleated barrel back that supports your shoulders instead of stopping at your waist. Strong points: the ottoman turns it into a real lounge seat, the swivel lets you turn toward conversation or the window without dragging the chair, and sand boucle hides dust better than white. Weak points: boucle is not pet-friendly — claws and rough denim will pill the loops over time — and a swivel base needs a flat floor or it will rock.",
+        watchOut: "Keep pets' claws and velcro away from boucle loops; spot clean only.",
+        query: "swivel boucle accent chair ottoman",
+        link: "https://link.amazon/B0fV7a2ZD",
+        pros: ["Ottoman included for real leg support", "360 swivel, no dragging across the floor", "Pleated back supports shoulders"],
+        cons: ["Boucle pills with claws and rough fabric", "Needs a flat floor to swivel smoothly"],
+        colorNote: "Sand is the smart boucle color: hides dust and lint far better than white.",
+      },
+      {
+        badge: "Best everyday seat",
+        name: "GarveeHome Barrel Accent Chair, Beige Corduroy",
+        bestFor: "Everyday sitting in living room, bedroom or office",
+        keySpec: "Barrel club chair, corduroy upholstery, curved backrest",
+        why: "What it is made of: corduroy fabric over foam with a wraparound barrel back. Strong points: corduroy is tougher than boucle for daily use — the ribs hide wear and it vacuums clean — and the curved back cradles you without a separate pillow. Weak points: no swivel and no ottoman, so it is a sit-and-talk chair, not a lounge chair; check the seat height against your sofa so conversation does not feel like sitting in a hole.",
+        watchOut: "Fixed base, no ottoman — measure seat height against your sofa.",
+        query: "barrel accent chair beige",
+        link: "https://link.amazon/B08wdEI5x",
+        pros: ["Corduroy wears better than boucle daily", "Wraparound back, no pillow needed", "Works in office and bedroom too"],
+        cons: ["No swivel, no ottoman", "Seat height must match your sofa"],
+        colorNote: "Beige corduroy reads warm and hides everyday dust well.",
+      },
+      {
+        badge: "Best for small corners",
+        name: "Yaheetech Small Sherpa Barrel Chair 25.5 Inch, Ivory",
+        bestFor: "Bedroom corners, vanities and small apartments",
+        keySpec: "25.5 inches wide, sherpa upholstery, compact barrel silhouette",
+        why: "What it is made of: sherpa fleece upholstery over foam on an engineered wood frame, sized at 25.5 inches wide so it fits corners a normal armchair cannot. Strong points: genuinely small footprint, soft curved silhouette, light enough to move between rooms. Weak points: compact means compact — taller and heavier sitters will feel the narrow seat, and sherpa traps lint and pet hair, so budget a lint roller by the chair.",
+        watchOut: "Narrow seat: best for average builds, not a sprawling lounge chair.",
+        query: "small sherpa barrel chair ivory",
+        link: "https://link.amazon/B00a7jrIN",
+        pros: ["Only 25.5 inches wide, fits tight corners", "Light and easy to move", "Soft sherpa, cozy look"],
+        cons: ["Narrow seat for larger sitters", "Sherpa traps lint and pet hair"],
+        colorNote: "Ivory sherpa is beautiful and high-maintenance; keep it out of entryways.",
+      },
+      {
+        badge: "Best back support",
+        name: "Garvee Boucle Accent Chair with Lumbar Support, Solid Wood Frame",
+        bestFor: "Anyone who sits for hours and cares about their lower back",
+        keySpec: "Boucle upholstery, ergonomic lumbar pillow, solid wood frame, 330 lb capacity",
+        why: "What it is made of: boucle fabric over foam with S-springs, a separate lumbar pillow, and a solid wood frame rated to 330 pounds — the strongest construction in this guide. Strong points: real lumbar support instead of a decorative pillow, solid wood frame that will not flex like thin engineered board, and pet-friendly positioning in the listing. Weak points: it is the heaviest style here and the fixed arms make it a structured sit, not a curl-up chair; boucle still needs gentle cleaning.",
+        watchOut: "Structured sit with fixed arms — try the posture before committing to long sessions.",
+        query: "boucle accent chair lumbar support wood frame",
+        link: "https://link.amazon/B098XyTM0",
+        pros: ["Real lumbar pillow included", "Solid wood frame, 330 lb capacity", "S-springs keep the seat from sagging"],
+        cons: ["Heavier than the barrel chairs", "Fixed arms, structured posture"],
+        colorNote: "Light boucle with wood legs pairs with oak and walnut rooms alike.",
+      },
+    ],
+    sections: [
+      { heading: "What a fitter checks on an accent chair", paragraphs: ["Seat depth first: under 20 inches feels like a dining chair, over 24 inches swallows shorter legs. Then the frame: solid wood or metal beats thin engineered board at the arm joints, which is where barrel chairs loosen. Finally the fabric: boucle and sherpa are looped and fuzzy by design, so they pill where friction lives — arms and front edge. Corduroy and tight weaves age more gracefully in busy homes."] },
+      { heading: "Swivel, fixed or ottoman?", paragraphs: ["Swivel suits open living rooms and conversation layouts. Fixed barrel chairs suit bedrooms and offices where the chair stays put. An ottoman only earns its floor space if you read or watch TV there daily; otherwise it becomes a laundry pile with legs."] },
+    ],
+    checklistTitle: "Before you order an accent chair",
+    checklist: ["Measure the corner and the doorway it must pass through.", "Compare seat height with your sofa or bed.", "Decide honestly: boucle beauty or corduroy durability.", "Check weight capacity and frame material in the listing.", "Confirm delivery type and return window on Amazon."],
+    shopTitle: "Browse accent chairs on Amazon",
+    shopLinks: [
+      { label: "Boucle accent chairs", note: "Barrel and swivel styles in cream and sand", query: "boucle accent chair" },
+      { label: "Swivel chairs with ottoman", note: "Reading corner sets", query: "swivel accent chair ottoman" },
+      { label: "Small accent chairs", note: "Compact chairs for bedroom corners", query: "small accent chair bedroom" },
+    ],
+    faqs: [
+      { question: "Is boucle fabric durable for everyday use?", answer: "Boucle is a looped fabric, so it pills where friction is constant: arms, front edge, and anywhere pets climb. In a low-traffic reading corner it lasts well; in a busy family seat, corduroy or a tight weave ages better." },
+      { question: "What size accent chair fits a small bedroom?", answer: "Look for 25 to 28 inches wide. The Yaheetech sherpa barrel at 25.5 inches is made for corners, while swivel chairs with ottomans need about 5 feet of clear floor to use comfortably." },
+      { question: "Do accent chairs need assembly?", answer: "Most barrel chairs arrive with legs or a swivel base to attach, usually under 15 minutes with the included tool. Check the listing: tool-free leg designs exist and save real frustration." },
+    ],
   },
 ];
 
