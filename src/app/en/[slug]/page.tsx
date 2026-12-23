@@ -15,6 +15,29 @@ function amazonSearch(query: string) {
 }
 
 type ShopLink = { label: string; note: string; query: string };
+const PICK_IMAGES: Record<string, string> = {
+  "https://link.amazon/B0ghRKmJy": "https://m.media-amazon.com/images/I/41N8npfb3jL._SL1000_.jpg",
+  "https://link.amazon/B0hidyyWY": "https://m.media-amazon.com/images/I/51iQ69nu7lL._SL1000_.jpg",
+  "https://link.amazon/B09ih3PsV": "https://m.media-amazon.com/images/I/51J+6uIeo3L._SL1000_.jpg",
+  "https://link.amazon/B07jz4A7b": "https://m.media-amazon.com/images/I/41lDqdpAtXL._SL1000_.jpg",
+  "https://link.amazon/B0h4PoT0z": "https://m.media-amazon.com/images/I/41acC671rcL._SL1000_.jpg",
+  "https://link.amazon/B0coef5An": "https://m.media-amazon.com/images/I/51GXVeLrfnL._SL1000_.jpg",
+  "https://link.amazon/B02aKrfI3": "https://m.media-amazon.com/images/I/41SOdKaoC5L._SL1000_.jpg",
+  "https://link.amazon/B04F7SqSL": "https://m.media-amazon.com/images/I/41+lsfqoQtL._SL1000_.jpg",
+  "https://link.amazon/B0dSh1PeX": "https://m.media-amazon.com/images/I/41GUtZi4lBL._SL1000_.jpg",
+  "https://link.amazon/B0dEFGnjf": "https://m.media-amazon.com/images/I/51hudZFQ3BL._SL1000_.jpg",
+  "https://link.amazon/B02eyhQae": "https://m.media-amazon.com/images/I/41aU-IA7eCL._SL1000_.jpg",
+  "https://link.amazon/B0hw7eXMu": "https://m.media-amazon.com/images/I/41jVoXKR4CL._SL1000_.jpg",
+  "https://link.amazon/B04LvyeZY": "https://m.media-amazon.com/images/I/41KM2lYvGCL._SL1000_.jpg",
+  "https://link.amazon/B0bajoRXM": "https://m.media-amazon.com/images/I/51XDSQdkvtL._SL1000_.jpg",
+  "https://link.amazon/B0bxa03Pw": "https://m.media-amazon.com/images/I/41pfg98pK0L._SL1000_.jpg",
+  "https://link.amazon/B04PMY1v0": "https://m.media-amazon.com/images/I/51nAcxlXpiL._SL1000_.jpg",
+  "https://link.amazon/B05su3TlW": "https://m.media-amazon.com/images/I/41xY37CEM8L._SL1000_.jpg",
+  "https://link.amazon/B0elbCf91": "https://m.media-amazon.com/images/I/51kICHhbM-L._SL1000_.jpg",
+  "https://link.amazon/B0ghyjld1": "https://m.media-amazon.com/images/I/415G8-Sr64L._SL1000_.jpg",
+  "https://link.amazon/B0dVcQOQ7": "https://m.media-amazon.com/images/I/411WrG25CLL._SL1000_.jpg",
+};
+
 type Pick = {
   badge: string;
   name: string;
@@ -56,7 +79,7 @@ const PAGES: EnPage[] = [
     quickAnswer:
       "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
     intro: [
-      "Welcome! This is the English corner of our furniture site. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year.",
+      "Welcome to Cozy Home Furniture Finds! I am Francisco Carlos Santana, a furniture specialist from Brazil. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year. Now I curate furniture internationally, applying that hands-on experience to the pieces you can order online in the United States.",
       "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes, beds, TV stands and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
     ],
     sections: [
@@ -96,7 +119,7 @@ const PAGES: EnPage[] = [
       {
         question: "Who writes these guides?",
         answer:
-          "Francisco Carlos Santana, a furniture fitter with 27 years of experience assembling furniture. The advice comes from thousands of real assemblies: what fits, what breaks, and what is worth paying more for.",
+          "Francisco Carlos Santana, a furniture specialist from Brazil with 27 years of experience assembling furniture. This is an international curation: the advice comes from thousands of real assemblies — what fits, what breaks, and what is worth paying more for — applied to furniture sold online in the United States.",
       },
       {
         question: "Do the links cost me anything extra?",
@@ -111,7 +134,7 @@ const PAGES: EnPage[] = [
     description:
       "Choosing a sofa for a small living room? A fitter with 27 years of experience explains door measurements, seat depth, bouclé vs. velvet with pets, frames, legs and sofa beds — before you order.",
     eyebrow: "Living room guide",
-    heroImage: "/banners/sofa-modular-evo-270m-chaise-direita-creme-cama-inbox.webp",
+    heroImage: "/banners/sofa-canto-luna-organico-265cm-bege-claro-celflex.webp",
     quickAnswer:
       "For most small living rooms, buy a sofa between 70 and 88 inches wide, with visible legs and a seat depth that matches your height. If you want the cozy curved bouclé look without the delivery drama, start with the Abbrevi framed bouclé below; if your doorway is narrow, the boneless KEIKI ships compressed and expands in the room.",
     intro: [
@@ -239,7 +262,7 @@ const PAGES: EnPage[] = [
     description:
       "A furniture fitter with 27 years of experience explains what to check before buying a wardrobe: hinges and drawer slides, mirror doors, hanging depth, MDF vs. particleboard, and assembly clearance.",
     eyebrow: "Bedroom guide",
-    heroImage: "/banners/banner_guarda-roupas.avif",
+    heroImage: "/imagens/produtos/guarda-roupa-6-portas-espelho-6-gavetas-cinamomo-199cm-frente.webp",
     quickAnswer:
       "The wardrobe that lasts is the one with real hardware: soft-close hinges, ball-bearing drawer slides and an anti-tip strap. For a full-length mirror plus drawers, start with the Garvee 70-inch below; for wide coats on adult hangers, the deeper IRONCK three-door is the safer pick.",
     intro: [
@@ -366,7 +389,7 @@ const PAGES: EnPage[] = [
     description:
       "Planning kitchen cabinets or an island? A fitter with 27 years of experience covers water and gas points, cooktop vs. oven bases, island circulation space, soft-close hardware and countertop choices.",
     eyebrow: "Kitchen guide",
-    heroImage: "/banners/cozinha-apartamento.webp",
+    heroImage: "/banners/cozinha-pequena.webp",
     quickAnswer:
       "Tape the island footprint on your floor before anything else: you need 36–42 inches of clearance around it. If the tape test passes and you want a breakfast bar with serious storage, start with the homary 72-inch island below; if space is tight, the 55-inch ONBRILL gives you seating and storage without strangling the kitchen.",
     intro: [
@@ -493,7 +516,7 @@ const PAGES: EnPage[] = [
     description:
       "Bouclé and chenille upholstered bed frames with drawers, picked by a fitter with 27 years of experience: slat spacing, squeaks, headboard height and the storage that actually gets used.",
     eyebrow: "Bedroom furniture",
-    heroImage: "/banners/moveis-para-quarto-de-casal.webp",
+    heroImage: "/banners/cabeceiras.webp",
     quickAnswer:
       "Want the cozy bouclé look without the squeaks? Pick a platform frame with closely spaced wood slats, a headboard tall enough to lean on, and drawers on smooth runners. Our top pick below adds four pull-out drawers under a cream bouclé frame; the statement option is a 54-inch wingback headboard in ivory.",
     intro: [
@@ -613,7 +636,7 @@ const PAGES: EnPage[] = [
     description:
       "Fluted wood TV stands for 65 to 80 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
     eyebrow: "Living room furniture",
-    heroImage: "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp",
+    heroImage: "/banners/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
     quickAnswer:
       "For a 65 to 80 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
     intro: [
@@ -745,7 +768,7 @@ export async function generateMetadata({
   if (!page) return {};
   const url = `${SITE.url}/en/${page.slug}`;
   return {
-    title: page.title,
+    title: { absolute: `${page.title} | Cozy Home Furniture Finds` },
     description: page.description,
     alternates: { canonical: url },
     openGraph: {
@@ -781,7 +804,7 @@ export default async function EnPageRoute({
         "@type": "Person",
         name: "Francisco Carlos Santana",
         description:
-          "Furniture fitter with 27 years of experience assembling furniture.",
+          "Brazilian furniture specialist with 27 years of experience assembling furniture, curating furniture internationally for Cozy Home Furniture Finds.",
       },
       publisher: { "@id": `${SITE.url}/#organization` },
     },
@@ -819,6 +842,8 @@ export default async function EnPageRoute({
             <Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
             <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Wardrobes</Link>
             <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchens</Link>
+            <Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-700">Beds</Link>
+            <Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-700">TV Stands</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
               EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
@@ -833,10 +858,10 @@ export default async function EnPageRoute({
         <img
           src={page.heroImage}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
-        <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
           <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
             {page.eyebrow}
           </p>
@@ -856,8 +881,8 @@ export default async function EnPageRoute({
           this page may earn us a commission at no extra cost to you.
         </p>
       <p className="mt-3 text-sm text-stone-500">
-        By Francisco Carlos Santana — 27 years of experience assembling
-        furniture ·{" "}
+        By Francisco Carlos Santana — Brazilian furniture specialist, 27
+        years of experience assembling furniture ·{" "}
         <a
           href={PINTEREST_URL}
           target="_blank"
@@ -944,8 +969,25 @@ export default async function EnPageRoute({
             {page.picks.map((pick, index) => (
               <article
                 key={pick.name}
-                className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm"
+                className="group overflow-hidden rounded-[2rem] border border-stone-200/80 bg-white shadow-[0_18px_50px_-20px_rgba(60,45,25,0.35)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_-20px_rgba(60,45,25,0.45)]"
               >
+                {pick.link && PICK_IMAGES[pick.link] && (
+                  <a
+                    href={pick.link}
+                    target="_blank"
+                    rel="sponsored nofollow noopener noreferrer"
+                    aria-label={`See ${pick.name} on Amazon`}
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={PICK_IMAGES[pick.link]}
+                      alt={pick.name}
+                      loading="lazy"
+                      className="h-72 w-full bg-gradient-to-b from-stone-50 to-white object-contain p-4 transition duration-500 group-hover:scale-[1.04] sm:h-80"
+                    />
+                  </a>
+                )}
+                <div className="p-6 pt-4">
                 <p className="inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-800">
                   #{index + 1} · {pick.badge}
                 </p>
@@ -964,10 +1006,11 @@ export default async function EnPageRoute({
                   href={pick.link ?? amazonSearch(pick.query)}
                   target="_blank"
                   rel="sponsored nofollow noopener noreferrer"
-                  className="mt-4 inline-block rounded-full bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-700"
+                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-600 to-amber-500 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-amber-600/25 transition hover:from-amber-700 hover:to-amber-600"
                 >
                   Check current price on Amazon →
                 </a>
+                </div>
               </article>
             ))}
           </div>
@@ -1055,9 +1098,11 @@ export default async function EnPageRoute({
         </p>
         <p className="mt-2 text-stone-700">
           <strong className="text-stone-900">Francisco Carlos Santana</strong>{" "}
-          spent 27 years assembling furniture in people's homes — wardrobes,
-          kitchens, sofas and everything between. He no longer assembles
-          personally; today he curates furniture and teaches buyers what to
+          is a furniture specialist from Brazil who spent 27 years assembling
+          furniture in people's homes — wardrobes, kitchens, sofas and
+          everything between. He no longer assembles personally; today he
+          curates furniture internationally, bringing a Brazilian fitter's
+          eye to the pieces Americans buy online, and teaches buyers what to
           check before ordering, so the piece that arrives is the piece that
           lasts.
         </p>
@@ -1102,9 +1147,9 @@ export default async function EnPageRoute({
               Cozy Home <span className="text-amber-400">Furniture Finds</span>
             </p>
             <p className="mt-2 text-sm">
-              Furniture buying guides from a fitter with 27 years of
-              experience assembling furniture — what to measure, what to
-              check, and what usually breaks first.
+              International furniture curation by a Brazilian specialist
+              with 27 years of experience assembling furniture — what to
+              measure, what to check, and what usually breaks first.
             </p>
           </div>
           <div>
@@ -1113,6 +1158,8 @@ export default async function EnPageRoute({
               <li><Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-300">Best sofas for small living rooms</Link></li>
               <li><Link href="/en/wardrobe-buying-guide" className="hover:text-amber-300">Wardrobe buying guide</Link></li>
               <li><Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
+              <li><Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-300">Upholstered bed frames with storage</Link></li>
+              <li><Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-300">Fluted TV stands and media consoles</Link></li>
             </ul>
           </div>
           <div>
