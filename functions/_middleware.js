@@ -48,6 +48,13 @@ export async function onRequest(context) {
 
   // Canonical redirects: any external /en/* URL (on either host) goes
   // 301 to the canonical URL on the en. host without the /en prefix.
+  // Hub duplicate: /cozy-home-furniture-finds on the en. host is the
+  // same page as / — 301 to the canonical root.
+  if (isEnHost && (url.pathname === "/cozy-home-furniture-finds" || url.pathname === "/cozy-home-furniture-finds/")) {
+    const target = new URL(EN_ORIGIN + "/");
+    target.search = url.search;
+    return Response.redirect(target.toString(), 301);
+  }
   if (isEnPath) {
     const target = new URL(EN_ORIGIN + canonicalPath(url.pathname));
     target.search = url.search;
