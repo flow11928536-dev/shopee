@@ -917,7 +917,7 @@ export default async function EnPageRoute({
       </div>
 
       {/* Hero */}
-      <div className="relative flex min-h-[340px] items-center overflow-hidden sm:min-h-[420px]">
+      <div className="relative flex min-h-[240px] items-center overflow-hidden sm:min-h-[300px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={page.heroImage}
@@ -929,10 +929,10 @@ export default async function EnPageRoute({
           <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
             {page.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-2 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-4xl">
             {page.title}
           </h1>
-          <p className="mt-5 max-w-2xl text-base text-stone-100 sm:text-lg">
+          <p className="mt-3 max-w-2xl text-sm text-stone-100 sm:text-base">
             <strong className="text-white">Quick answer:</strong>{" "}
             {page.quickAnswer}
           </p>
