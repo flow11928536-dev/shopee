@@ -15,6 +15,29 @@ function amazonSearch(query: string) {
 }
 
 type ShopLink = { label: string; note: string; query: string };
+const PICK_IMAGES: Record<string, string> = {
+  "https://link.amazon/B0ghRKmJy": "https://m.media-amazon.com/images/I/41N8npfb3jL._SL1000_.jpg",
+  "https://link.amazon/B0hidyyWY": "https://m.media-amazon.com/images/I/51iQ69nu7lL._SL1000_.jpg",
+  "https://link.amazon/B09ih3PsV": "https://m.media-amazon.com/images/I/51J+6uIeo3L._SL1000_.jpg",
+  "https://link.amazon/B07jz4A7b": "https://m.media-amazon.com/images/I/41lDqdpAtXL._SL1000_.jpg",
+  "https://link.amazon/B0h4PoT0z": "https://m.media-amazon.com/images/I/41acC671rcL._SL1000_.jpg",
+  "https://link.amazon/B0coef5An": "https://m.media-amazon.com/images/I/51GXVeLrfnL._SL1000_.jpg",
+  "https://link.amazon/B02aKrfI3": "https://m.media-amazon.com/images/I/41SOdKaoC5L._SL1000_.jpg",
+  "https://link.amazon/B04F7SqSL": "https://m.media-amazon.com/images/I/41+lsfqoQtL._SL1000_.jpg",
+  "https://link.amazon/B0dSh1PeX": "https://m.media-amazon.com/images/I/41GUtZi4lBL._SL1000_.jpg",
+  "https://link.amazon/B0dEFGnjf": "https://m.media-amazon.com/images/I/51hudZFQ3BL._SL1000_.jpg",
+  "https://link.amazon/B02eyhQae": "https://m.media-amazon.com/images/I/41aU-IA7eCL._SL1000_.jpg",
+  "https://link.amazon/B0hw7eXMu": "https://m.media-amazon.com/images/I/41jVoXKR4CL._SL1000_.jpg",
+  "https://link.amazon/B04LvyeZY": "https://m.media-amazon.com/images/I/41KM2lYvGCL._SL1000_.jpg",
+  "https://link.amazon/B0bajoRXM": "https://m.media-amazon.com/images/I/51XDSQdkvtL._SL1000_.jpg",
+  "https://link.amazon/B0bxa03Pw": "https://m.media-amazon.com/images/I/41pfg98pK0L._SL1000_.jpg",
+  "https://link.amazon/B04PMY1v0": "https://m.media-amazon.com/images/I/51nAcxlXpiL._SL1000_.jpg",
+  "https://link.amazon/B05su3TlW": "https://m.media-amazon.com/images/I/41xY37CEM8L._SL1000_.jpg",
+  "https://link.amazon/B0elbCf91": "https://m.media-amazon.com/images/I/51kICHhbM-L._SL1000_.jpg",
+  "https://link.amazon/B0ghyjld1": "https://m.media-amazon.com/images/I/415G8-Sr64L._SL1000_.jpg",
+  "https://link.amazon/B0dVcQOQ7": "https://m.media-amazon.com/images/I/411WrG25CLL._SL1000_.jpg",
+};
+
 type Pick = {
   badge: string;
   name: string;
@@ -946,8 +969,25 @@ export default async function EnPageRoute({
             {page.picks.map((pick, index) => (
               <article
                 key={pick.name}
-                className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm"
+                className="overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm"
               >
+                {pick.link && PICK_IMAGES[pick.link] && (
+                  <a
+                    href={pick.link}
+                    target="_blank"
+                    rel="sponsored nofollow noopener noreferrer"
+                    aria-label={`See ${pick.name} on Amazon`}
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={PICK_IMAGES[pick.link]}
+                      alt={pick.name}
+                      loading="lazy"
+                      className="h-72 w-full bg-white object-contain p-2 sm:h-80"
+                    />
+                  </a>
+                )}
+                <div className="p-6 pt-4">
                 <p className="inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-800">
                   #{index + 1} · {pick.badge}
                 </p>
@@ -970,6 +1010,7 @@ export default async function EnPageRoute({
                 >
                   Check current price on Amazon →
                 </a>
+                </div>
               </article>
             ))}
           </div>
