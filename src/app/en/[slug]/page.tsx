@@ -76,7 +76,7 @@ type EnPage = {
 const PAGES: EnPage[] = [
   {
     slug: "cozy-home-furniture-finds",
-    title: "Cozy Home Furniture Finds — Sofas, Wardrobes and Kitchen Furniture",
+    title: "Furniture Picks That Fit Real Homes",
     description:
       "Cozy furniture ideas picked by a fitter with 27 years of experience assembling furniture: sofas for small living rooms, wardrobes with mirrors and kitchen cabinets, with honest buying tips before you order.",
     eyebrow: "Cozy Home Furniture Finds",
@@ -815,9 +815,115 @@ const PAGES: EnPage[] = [
       },
     ],
   },
+  {
+    slug: "about",
+    title: "About Cozy Home Furniture Finds",
+    description: "Furniture buying advice from Francisco Carlos Santana, a Brazilian furniture assembly specialist with 27 years of hands-on experience, curating furniture for US buyers on Amazon.com.",
+    eyebrow: "About us",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "Cozy Home Furniture Finds is an international furniture curation for buyers in the United States. Every guide is written from 27 years of hands-on furniture assembly experience: what fits, what breaks, and what is worth paying more for.",
+    intro: [
+      "I am Francisco Carlos Santana, a furniture specialist from Brazil. For 27 years I assembled furniture in people's homes — wardrobes, kitchens, sofas, beds and everything between. I no longer assemble personally; today I curate furniture internationally and teach buyers what to check before ordering.",
+      "The products we recommend are sold and delivered by Amazon.com or its sellers to buyers in the United States. We are not Amazon, and we do not control prices, stock, delivery, warranty or returns.",
+    ],
+    sections: [
+      { heading: "How we choose what to recommend", paragraphs: ["We compare manufacturer specifications, product listings and customer feedback against what assembly experience says actually matters: frame material, hardware quality, dimensions that fit real doors and rooms, and the parts that usually fail first. Products with a pattern of frequent returns are left out."] },
+      { heading: "What we do not do", paragraphs: ["We do not physically test every product, and we never claim we did. We do not invent prices, ratings or specifications. Always confirm current dimensions, price, availability, delivery details and return policies on Amazon before purchasing."] },
+    ],
+    checklistTitle: "Before you buy anything we link",
+    checklist: ["Measure your doorways, hallway turns and the wall where the piece will live.", "Confirm dimensions, price and delivery type on the Amazon product page.", "Check whether assembly is included or the piece arrives flat-packed.", "Read the most recent customer reviews, not only the average rating."],
+    shopTitle: "Start with our guides",
+    shopLinks: [{ label: "Sofas for small living rooms", note: "Curved boucle picks that fit real doors", query: "boucle sofa small living room" }],
+    faqs: [{ question: "Who writes Cozy Home Furniture Finds?", answer: "Francisco Carlos Santana, a Brazilian furniture assembly specialist with 27 years of hands-on experience, curating furniture internationally for US buyers." }],
+  },
+  {
+    slug: "affiliate-disclosure",
+    title: "Affiliate Disclosure",
+    description: "How Cozy Home Furniture Finds earns money: as an Amazon Associate we earn from qualifying purchases, at no additional cost to you.",
+    eyebrow: "Transparency",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "As an Amazon Associate I earn from qualifying purchases. This means we may earn a commission when you buy through our links, at no additional cost to you.",
+    intro: ["Cozy Home Furniture Finds participates in the Amazon Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com."],
+    sections: [
+      { heading: "What this means for you", paragraphs: ["Prices are set by Amazon and its sellers and can change at any time. We do not print fixed prices in our guides for that reason; the button on each product shows today's price on Amazon. Our commission never changes what you pay."] },
+      { heading: "Editorial independence", paragraphs: ["A commission does not buy a recommendation. Products are chosen for fit, materials, hardware and return history first. If a product has a real drawback, the guide says so."] },
+    ],
+    checklistTitle: "Good to know",
+    checklist: ["We are not Amazon and do not handle orders, delivery, warranty or returns.", "Confirm price, dimensions and delivery details on Amazon before purchasing."],
+    shopTitle: "Browse our guides",
+    shopLinks: [{ label: "Wardrobes with mirror doors", note: "Bedroom storage that earns its wall", query: "wardrobe with mirror doors" }],
+    faqs: [{ question: "Do affiliate links cost me more?", answer: "No. The price you pay on Amazon is the same whether you use our link or not." }],
+  },
+  {
+    slug: "editorial-policy",
+    title: "Editorial Policy",
+    description: "How Cozy Home Furniture Finds researches, writes and updates furniture guides: specifications, customer feedback and 27 years of assembly experience, without invented tests or prices.",
+    eyebrow: "How we work",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "Editorial note: we do not physically test every product. Our comparisons are based on manufacturer specifications, product listings, customer feedback and practical furniture-assembly experience.",
+    intro: ["Every guide starts from the same question a fitter asks in your home: will it fit, what is it made of, what breaks first, and is it worth the money?"],
+    sections: [
+      { heading: "Sources", paragraphs: ["Manufacturer specifications, Amazon product listings, customer reviews and questions, and 27 years of assembling flat-pack and upholstered furniture. Dimensions and materials quoted in guides come from the listing at the time of writing."] },
+      { heading: "Updates and corrections", paragraphs: ["Guides are reviewed when products change, links break or return patterns appear. If we get something wrong, we correct it and note the change. Prices are never printed as fixed, because Amazon prices change daily."] },
+    ],
+    checklistTitle: "Our rules",
+    checklist: ["No invented tests, ratings, prices or specifications.", "Every product gets at least one real drawback.", "Products frequently returned by buyers are removed."],
+    shopTitle: "Read a guide",
+    shopLinks: [{ label: "Kitchen islands with storage", note: "Counter space and cabinets in one piece", query: "kitchen island with storage" }],
+    faqs: [{ question: "Do you test the furniture yourselves?", answer: "Not physically. We evaluate construction, materials and dimensions from specifications and listings, judged against 27 years of assembly experience, and we say so openly." }],
+  },
+  {
+    slug: "contact",
+    title: "Contact Cozy Home Furniture Finds",
+    description: "Contact Cozy Home Furniture Finds about our furniture guides. For orders, delivery, warranty and returns, contact Amazon.com or the seller.",
+    eyebrow: "Contact",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "Questions about a guide, a measurement or a product we linked? Email us at contato@lojademoveismarilia.com.br. For orders, delivery, warranty and returns, Amazon.com or the seller is responsible.",
+    intro: ["We read every message about our guides and corrections. We cannot check order status, change deliveries or process returns, because purchases happen on Amazon.com."],
+    sections: [{ heading: "What to include", paragraphs: ["Tell us which guide you read, your room and doorway measurements, and what you are trying to fit. That is the information a fitter needs to give a useful answer."] }],
+    checklistTitle: "Before writing about an order",
+    checklist: ["Order, delivery, warranty and returns: contact Amazon.com or the seller.", "Guide questions and corrections: email us with the page link."],
+    shopTitle: "Meanwhile, start here",
+    shopLinks: [{ label: "Upholstered beds with storage", note: "Boucle beds with drawers", query: "upholstered bed frame with storage" }],
+    faqs: [{ question: "Can you track my Amazon order?", answer: "No. Orders are handled by Amazon.com and its sellers; your Amazon account has the tracking and return options." }],
+  },
+  {
+    slug: "privacy-policy",
+    title: "Privacy Policy",
+    description: "Privacy policy for Cozy Home Furniture Finds: what data we collect, cookies, analytics and affiliate links to Amazon.com.",
+    eyebrow: "Privacy",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "We collect anonymous analytics to understand which guides help readers. When you click an Amazon link, Amazon's own privacy policy applies to your visit and purchase there.",
+    intro: ["Cozy Home Furniture Finds is an editorial site. We do not sell products and we do not process payments."],
+    sections: [
+      { heading: "Analytics and cookies", paragraphs: ["We use analytics tools that may set cookies to measure visits, clicks on affiliate links and which guides are read. This data is aggregated and used to improve the guides."] },
+      { heading: "Affiliate links", paragraphs: ["Links to Amazon.com contain our associate tag so Amazon can attribute a qualifying purchase. Amazon may set its own cookies under its privacy policy."] },
+    ],
+    checklistTitle: "Your choices",
+    checklist: ["You can block or delete cookies in your browser settings.", "Email us to ask about data related to your visit."],
+    shopTitle: "Back to the guides",
+    shopLinks: [{ label: "Fluted TV stands", note: "Media consoles in oak and walnut", query: "fluted tv stand" }],
+    faqs: [{ question: "Do you sell my data?", answer: "No. Analytics data is used in aggregate to improve our guides." }],
+  },
+  {
+    slug: "terms-of-use",
+    title: "Terms of Use",
+    description: "Terms of use for Cozy Home Furniture Finds: editorial content, affiliate links, and your responsibility to confirm dimensions, price and delivery on Amazon.com.",
+    eyebrow: "Terms",
+    heroImage: BANNER_EN_HOME,
+    quickAnswer: "Our guides are editorial advice, not a store. Purchases happen on Amazon.com under Amazon's terms. Always confirm dimensions, price, availability, delivery and returns on the product page before buying.",
+    intro: ["By using Cozy Home Furniture Finds you agree that furniture decisions remain yours: measure your space, confirm the listing details, and plan assembly and delivery for large pieces."],
+    sections: [{ heading: "Content and accuracy", paragraphs: ["We work to keep specifications and links current, but manufacturers change products and Amazon changes prices. The product page on Amazon is the final source at the moment of purchase."] }],
+    checklistTitle: "Remember",
+    checklist: ["Large furniture may require assembly and delivery planning.", "Warranty and returns are handled by Amazon or the seller."],
+    shopTitle: "Browse the guides",
+    shopLinks: [{ label: "Sofas for small living rooms", note: "Start with fit, then style", query: "sofa for small living room" }],
+    faqs: [{ question: "Are you responsible for delivery or warranty?", answer: "No. Amazon.com and its sellers handle sales, delivery, warranty and returns." }],
+  },
 ];
 
-const GUIDES = PAGES.filter((p) => p.slug !== "cozy-home-furniture-finds");
+const TRUST_SLUGS = ["about","affiliate-disclosure","editorial-policy","contact","privacy-policy","terms-of-use"];
+const GUIDES = PAGES.filter((p) => p.slug !== "cozy-home-furniture-finds" && !TRUST_SLUGS.includes(p.slug));
 
 export function generateStaticParams() {
   return PAGES.map((p) => ({ slug: p.slug }));
@@ -909,6 +1015,7 @@ export default async function EnPageRoute({
             <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchens</Link>
             <Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-700">Beds</Link>
             <Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-700">TV Stands</Link>
+            <Link href="/en/about" className="hover:text-amber-700">About</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
               EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
@@ -942,8 +1049,10 @@ export default async function EnPageRoute({
 
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-          As an Amazon Associate I earn from qualifying purchases. Links on
-          this page may earn us a commission at no extra cost to you.
+          As an Amazon Associate I earn from qualifying purchases. This
+          means we may earn a commission when you buy through our links, at
+          no additional cost to you.{" "}
+          <Link href="/en/affiliate-disclosure" className="font-semibold underline">How we make money</Link>
         </p>
       <p className="mt-3 text-sm text-stone-500">
         By Francisco Carlos Santana — Brazilian furniture specialist, 27
@@ -955,7 +1064,8 @@ export default async function EnPageRoute({
           className="font-medium text-amber-700 hover:underline"
         >
           Cozy Home Furniture Finds on Pinterest
-        </a>
+        </a>{" "}
+        · Updated <time dateTime="2026-12-23">December 23, 2026</time>
       </p>
 
       {page.intro.map((paragraph) => (
@@ -1092,7 +1202,7 @@ export default async function EnPageRoute({
                   rel="sponsored nofollow noopener noreferrer"
                   className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FFD814] px-6 py-3 text-sm font-semibold text-[#0F1111] shadow-sm transition hover:bg-[#F7CA00] sm:w-auto"
                 >
-                  Check current price on Amazon →
+                  Check today's price on Amazon →
                 </a>
                 </div>
               </article>
@@ -1157,7 +1267,7 @@ export default async function EnPageRoute({
               <p className="font-semibold text-stone-900">{link.label}</p>
               <p className="mt-1 text-sm text-stone-600">{link.note}</p>
               <p className="mt-3 text-sm font-medium text-amber-800">
-                Check current prices on Amazon →
+                Check today's prices on Amazon →
               </p>
             </a>
           ))}
@@ -1244,6 +1354,12 @@ export default async function EnPageRoute({
               <li><Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
               <li><Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-300">Upholstered bed frames with storage</Link></li>
               <li><Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-300">Fluted TV stands and media consoles</Link></li>
+              <li><Link href="/en/about" className="hover:text-amber-300">About</Link></li>
+              <li><Link href="/en/affiliate-disclosure" className="hover:text-amber-300">Affiliate Disclosure</Link></li>
+              <li><Link href="/en/editorial-policy" className="hover:text-amber-300">Editorial Policy</Link></li>
+              <li><Link href="/en/contact" className="hover:text-amber-300">Contact</Link></li>
+              <li><Link href="/en/privacy-policy" className="hover:text-amber-300">Privacy Policy</Link></li>
+              <li><Link href="/en/terms-of-use" className="hover:text-amber-300">Terms of Use</Link></li>
             </ul>
           </div>
           <div>
