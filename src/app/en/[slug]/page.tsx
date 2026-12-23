@@ -853,7 +853,7 @@ export default async function EnPageRoute({
       </div>
 
       {/* Hero */}
-      <div className="relative overflow-hidden">
+      <div className="relative flex min-h-[340px] items-center overflow-hidden sm:min-h-[420px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={page.heroImage}
@@ -861,7 +861,7 @@ export default async function EnPageRoute({
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
-        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+        <div className="relative mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
           <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
             {page.eyebrow}
           </p>
@@ -969,7 +969,7 @@ export default async function EnPageRoute({
             {page.picks.map((pick, index) => (
               <article
                 key={pick.name}
-                className="group overflow-hidden rounded-[2rem] border border-stone-200/80 bg-white shadow-[0_18px_50px_-20px_rgba(60,45,25,0.35)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_-20px_rgba(60,45,25,0.45)]"
+                className="group overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm transition duration-300 hover:shadow-[0_12px_35px_-12px_rgba(15,17,17,0.35)]"
               >
                 {pick.link && PICK_IMAGES[pick.link] && (
                   <a
@@ -983,7 +983,7 @@ export default async function EnPageRoute({
                       src={PICK_IMAGES[pick.link]}
                       alt={pick.name}
                       loading="lazy"
-                      className="h-72 w-full bg-gradient-to-b from-stone-50 to-white object-contain p-4 transition duration-500 group-hover:scale-[1.04] sm:h-80"
+                      className="h-72 w-full bg-white object-contain p-6 transition duration-500 group-hover:scale-[1.03] sm:h-80"
                     />
                   </a>
                 )}
@@ -1006,7 +1006,7 @@ export default async function EnPageRoute({
                   href={pick.link ?? amazonSearch(pick.query)}
                   target="_blank"
                   rel="sponsored nofollow noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-600 to-amber-500 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-amber-600/25 transition hover:from-amber-700 hover:to-amber-600"
+                  className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FFD814] px-6 py-3 text-sm font-semibold text-[#0F1111] shadow-sm transition hover:bg-[#F7CA00] sm:w-auto"
                 >
                   Check current price on Amazon →
                 </a>
