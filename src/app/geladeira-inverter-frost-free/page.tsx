@@ -18,14 +18,14 @@ export const metadata: Metadata = {
 };
 
 type Modelo = {
-  nome: string; selo: string; link: string; foto: string;
+  nome: string; selo: string; link: string; foto: string; destaque?: boolean;
   specs: [string, string][]; pros: string[]; contras: string[]; veredito: string;
 };
 
 const modelos: Modelo[] = [
   {
     nome: "Geladeira Electrolux Frost Free Inverter 380L AutoSense Inox Look IF41S",
-    selo: "Melhor para apartamento pequeno",
+    selo: "Melhor para apartamento pequeno", destaque: true,
     link: "https://s.shopee.com.br/8VBVe3poMI", foto: "https://fastshopbr.vtexassets.com/arquivos/ids/4231436/17709775438004.jpg?v=639082247939470000",
     specs: [["Capacidade", "380L (286L refrigerador + 94L freezer)"], ["Consumo", "24,9 kWh/mês"], ["Largura", "≈60,4 cm — cabe em nicho de 60 cm"], ["Tipo", "Duplex frost free, AutoSense, Turbo Freezer"]],
     pros: ["Cabe em nicho estreito de apartamento", "Um dos menores consumos da faixa", "AutoSense ajusta a temperatura sozinho"],
@@ -82,6 +82,11 @@ const schema = {
 export default function GeladeiraInverterFrostFreePage() {
   return (
     <main className="min-h-screen bg-[#FAF8F5] text-[#241E19]">
+      <style>{`
+        @keyframes destaque-neon { 0%,100% { box-shadow: 0 0 0 2px #22c55e, 0 0 18px rgba(34,197,94,.55); } 50% { box-shadow: 0 0 0 3px #4ade80, 0 0 34px rgba(74,222,128,.9); } }
+        .card-destaque { border-color: #22c55e !important; animation: destaque-neon 1.8s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) { .card-destaque { animation: none; box-shadow: 0 0 0 3px #22c55e, 0 0 22px rgba(34,197,94,.6); } }
+      `}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="border-b border-[#E5DDD3] bg-[#F1E9DE]">
         <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 md:py-14">
@@ -131,11 +136,12 @@ export default function GeladeiraInverterFrostFreePage() {
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {modelos.map((m) => (
-            <article key={m.nome} className="flex flex-col overflow-hidden rounded-3xl border border-[#E5DDD3] bg-white p-6 shadow-[0_5px_20px_rgba(38,29,20,0.03)]">
+            <article key={m.nome} className={`relative flex flex-col overflow-hidden rounded-3xl border bg-white p-6 ${m.destaque ? "card-destaque" : "border-[#E5DDD3] shadow-[0_5px_20px_rgba(38,29,20,0.03)]"}`}>
               <a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label={`Aproveitar oferta: ${m.nome}`} className="-mx-6 -mt-6 mb-5 block bg-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={m.foto} alt={m.nome} loading="lazy" className="aspect-square w-full object-contain" />
               </a>
+              {m.destaque && (<span className="absolute left-4 top-4 z-10 rounded-full bg-green-500 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white shadow-lg">★ Melhor opção no momento</span>)}
               <span className="w-fit rounded-full bg-[#241E19] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">{m.selo}</span>
               <h2 className="mt-4 text-xl font-semibold leading-snug">{m.nome}</h2>
               <dl className="mt-4 space-y-1.5 text-sm text-[#51483F]">
