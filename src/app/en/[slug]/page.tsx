@@ -57,7 +57,7 @@ const PAGES: EnPage[] = [
       "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
     intro: [
       "Welcome! This is the English corner of our furniture site. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year.",
-      "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
+      "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes, beds, TV stands and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
     ],
     sections: [
       {
@@ -484,6 +484,246 @@ const PAGES: EnPage[] = [
         question: "What kills laminate countertops fastest?",
         answer:
           "Water entering unsealed cut edges around the sink. Seal every cut edge during assembly and wipe standing water off seams, and a laminate top lasts far longer.",
+      },
+    ],
+  },
+  {
+    slug: "best-upholstered-bed-frames-with-storage",
+    title: "Best Upholstered Bed Frames with Storage: A Fitter's Guide to Bouclé Beds",
+    description:
+      "Bouclé and chenille upholstered bed frames with drawers, picked by a fitter with 27 years of experience: slat spacing, squeaks, headboard height and the storage that actually gets used.",
+    eyebrow: "Bedroom furniture",
+    heroImage: "/banners/moveis-para-quarto-de-casal.webp",
+    quickAnswer:
+      "Want the cozy bouclé look without the squeaks? Pick a platform frame with closely spaced wood slats, a headboard tall enough to lean on, and drawers on smooth runners. Our top pick below adds four pull-out drawers under a cream bouclé frame; the statement option is a 54-inch wingback headboard in ivory.",
+    intro: [
+      "Upholstered beds are the piece I get asked about most after wardrobes, and for good reason: the headboard is what you see, but the slats and the frame are what you feel at 3 a.m. After 27 years of assembling beds in people's homes, I can tell within a minute of opening the box whether a frame will stay quiet or start creaking by Christmas.",
+      "The good news is that the current bouclé and chenille frames are much better built than the flimsy upholstered beds of a decade ago. The checks below are the ones that separate a bed that feels like a hotel from one that feels like a trampoline.",
+    ],
+    sections: [
+      {
+        heading: "1. Slats decide how your mattress feels",
+        paragraphs: [
+          "A platform bed replaces the box spring, so the slats carry the mattress. Look for wood slats spaced no more than about 3 inches apart, screwed or strapped to the frame so they cannot shift. Wide gaps let foam mattresses sag between slats, and that sag is what people blame on the mattress.",
+        ],
+        bullets: [
+          "Wood slats over thin metal tubes for quiet, even support.",
+          "Center support legs on queen and king sizes — non-negotiable.",
+          "Slats fixed in place, not loose boards that wander.",
+        ],
+      },
+      {
+        heading: "2. Storage drawers: runners make or break them",
+        paragraphs: [
+          "Under-bed drawers are only useful if they open fully and close without a fight. Drawers on wheels or smooth runners get used daily; drawers that drag on carpet become sealed tombs. Four smaller drawers beat two huge ones for organizing bedding, and a footboard drawer is the easiest to reach in a tight room.",
+        ],
+      },
+      {
+        heading: "3. Headboard height and fabric",
+        paragraphs: [
+          "If you read or watch TV in bed, a headboard around 44 to 54 inches tall supports your back properly; low platform headboards look sleek but disappear behind pillows. Bouclé hides wear and pet hair better than flat weaves, and light cream or ivory fabrics brighten a bedroom — just keep a lint roller nearby and check that covers can be vacuumed.",
+        ],
+      },
+      {
+        heading: "4. The squeak test I do on every assembly",
+        paragraphs: [
+          "Squeaks come from wood rubbing on wood or loose bolts. During assembly, tighten every bolt in a cross pattern, re-check after the first week, and add felt pads anywhere the frame touches the wall. A frame with rounded, padded corners also saves shins in small bedrooms — a detail you appreciate every single night.",
+        ],
+      },
+    ],
+    picksTitle: "Our top upholstered bed picks",
+    picks: [
+      {
+        badge: "Best overall",
+        name: "VELOCAVA Queen Bouclé Storage Bed (cream white)",
+        bestFor: "Cozy look plus real storage in a primary bedroom",
+        keySpec: "Queen · curved bouclé headboard · 4 pull-out drawers · wood slats",
+        why: "Four drawers under a cream bouclé frame is the combination most bedrooms need: bedding and off-season clothes disappear, and the curved padded headboard is made for leaning back with a book.",
+        watchOut: "Drawers need clearance on both sides — measure nightstand space before ordering.",
+        query: "VELOCAVA queen boucle storage bed frame drawers",
+        link: "https://link.amazon/B04LvyeZY",
+      },
+      {
+        badge: "Best statement headboard",
+        name: "54-Inch Wingback Bouclé Bed (ivory, king)",
+        bestFor: "A tall, hotel-style headboard as the room's focal point",
+        keySpec: "54 in wingback headboard · ivory bouclé · walnut oak legs · wood slats",
+        why: "Height is luxury you can see from the doorway. The wingback shape wraps the pillows, the ivory bouclé keeps it light, and solid wood legs ground the whole piece.",
+        watchOut: "Check ceiling and stairwell clearance for the tall headboard box.",
+        query: "54 inch tall wingback boucle bed frame ivory",
+        link: "https://link.amazon/B0bajoRXM",
+      },
+      {
+        badge: "Best color pop",
+        name: "BarnFurin Queen Cloud Bouclé Bed (blue)",
+        bestFor: "Soft rounded corners and a calm blue focal point",
+        keySpec: "Queen · cloud bouclé headboard · rounded corners · wood slats",
+        why: "The low, rounded cloud silhouette is forgiving in small rooms — no sharp corners to catch — and the blue bouclé photographs beautifully against white bedding.",
+        watchOut: "No drawers on this one; pair it with under-bed boxes if storage matters.",
+        query: "BarnFurin queen boucle bed frame rounded corners",
+        link: "https://link.amazon/B0bxa03Pw",
+      },
+      {
+        badge: "Best with headboard shelf",
+        name: "Garvee Queen Chenille Bed with Headboard Shelf (black and beige)",
+        bestFor: "Phone, book and glasses within reach in a tight room",
+        keySpec: "Queen · chenille upholstery · recessed headboard shelf · rounded corners",
+        why: "The recessed headboard shelf replaces a nightstand in tight rooms, and chenille is soft, warm and hides everyday wear better than flat fabric.",
+        watchOut: "Confirm the queen size is selected on the listing before checkout.",
+        query: "Garvee queen chenille bed frame headboard shelf",
+        link: "https://link.amazon/B04PMY1v0",
+      },
+    ],
+    checklistTitle: "Bed checklist before you click buy",
+    checklist: [
+      "Mattress size confirmed against the frame (queen vs. king vs. full).",
+      "Room measured with drawers fully open on both sides.",
+      "Slat spacing and center support legs confirmed in the listing.",
+      "Headboard height checked against windows, outlets and wall art.",
+      "Box dimensions checked against stairs, hallway turns and doorways.",
+      "Felt pads and a hex key set ready for the first-week re-tighten.",
+    ],
+    shopTitle: "Browse bedroom furniture on Amazon",
+    shopLinks: [
+      { label: "Bouclé bed frames", note: "The cozy curved look, queen and king", query: "boucle upholstered bed frame" },
+      { label: "Storage bed frames", note: "Drawers under the bed for bedding and clothes", query: "upholstered storage bed frame drawers" },
+      { label: "Wardrobes with mirror doors", note: "Pair the bed with storage that reflects light", query: "wardrobe with mirror doors" },
+    ],
+    faqs: [
+      {
+        question: "Do I need a box spring with a platform bed?",
+        answer:
+          "No. Closely spaced slats support the mattress directly. Adding a box spring on a platform frame raises the bed too high and can void the mattress warranty.",
+      },
+      {
+        question: "Why does my upholstered bed squeak?",
+        answer:
+          "Almost always loose bolts or slats shifting. Tighten every bolt in a cross pattern, fix the slats in place, and add felt pads where the frame meets the wall.",
+      },
+      {
+        question: "Is bouclé hard to keep clean?",
+        answer:
+          "It hides lint and pet hair better than flat weaves. Vacuum with an upholstery brush weekly and blot spills immediately instead of rubbing.",
+      },
+    ],
+  },
+  {
+    slug: "best-fluted-tv-stands-media-consoles",
+    title: "Best Fluted TV Stands and Media Consoles: Sizes, Doors and Cable Sense",
+    description:
+      "Fluted wood TV stands for 65 to 80 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
+    eyebrow: "Living room furniture",
+    heroImage: "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp",
+    quickAnswer:
+      "For a 65 to 80 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
+    intro: [
+      "The fluted TV stand is the living room piece of the moment, and I understand why: the vertical grooves add texture without visual noise, and the doors hide the tangle every media setup creates. I have assembled more TV consoles than I can count, and the difference between a good one and a frustrating one is rarely the style — it is width, doors and cables.",
+      "Here is how I check a media console before recommending it, plus the four I would put under my own TV.",
+    ],
+    sections: [
+      {
+        heading: "1. Width first: the console should outsize the screen",
+        paragraphs: [
+          "A TV that overhangs its stand looks wrong and feels unstable. As a rule, the console should be at least 4 to 6 inches wider than the TV's actual width (not the diagonal on the box). A 70-inch console suits most 65 and 75 inch TVs and still balances an 80 inch screen in a larger room.",
+        ],
+        bullets: [
+          "Measure the TV's real width, feet included, not the diagonal.",
+          "Leave breathing room on both sides for speakers or decor.",
+          "Check the top's weight limit if the TV sits on the console.",
+        ],
+      },
+      {
+        heading: "2. Doors: sliding, hinged or open",
+        paragraphs: [
+          "Sliding fluted doors are my favorite for media consoles: no swing clearance needed, and you can hide one side while the other stays open for a console or receiver. Hinged doors give full access to shelves but need room to open. Anything that generates heat — game consoles, receivers, streaming boxes — needs ventilation, so keep at least one open or slatted section.",
+        ],
+      },
+      {
+        heading: "3. Cables are part of the furniture",
+        paragraphs: [
+          "Look for cable cutouts in the back panel and enough depth for plugs behind devices. A console 15 to 16 inches deep fits most equipment with cables bent gently; shallower pieces force sharp bends that kill HDMI ports. Plan the power strip location before assembly, not after.",
+        ],
+      },
+      {
+        heading: "4. Finish and assembly honesty",
+        paragraphs: [
+          "Natural oak and light wood finishes brighten a room and hide dust; walnut reads richer and pairs with darker sofas. During assembly, do not overtighten cam locks in engineered wood — snug is enough — and level the console before loading it, or doors will never align.",
+        ],
+      },
+    ],
+    picksTitle: "Our top fluted TV stand picks",
+    picks: [
+      {
+        badge: "Best overall",
+        name: "OKD 70-Inch Fluted TV Stand (natural oak)",
+        bestFor: "Most living rooms with a 65 to 75 inch TV",
+        keySpec: "70 in wide · 4 fluted doors · rounded corners · adjustable shelves",
+        why: "Four doors of hidden storage, sculptural fluting and softened corners that are kind to shins and kids. Natural oak goes with almost every sofa color.",
+        watchOut: "Level it carefully on assembly or the four doors will not line up.",
+        query: "OKD 70 inch fluted TV stand natural oak",
+        link: "https://link.amazon/B05su3TlW",
+      },
+      {
+        badge: "Best sliding doors",
+        name: "VASAGLE 70-Inch TV Stand (walnut)",
+        bestFor: "Hiding clutter while keeping devices reachable",
+        keySpec: "70 in wide · fluted sliding doors · open center shelves · wood legs",
+        why: "Sliding doors plus open center shelves is the most livable layout: consoles breathe in the middle, everything else disappears behind walnut fluting.",
+        watchOut: "Sliding doors cover half the front at a time — plan what lives where.",
+        query: "VASAGLE 70 inch TV stand fluted sliding doors walnut",
+        link: "https://link.amazon/B0elbCf91",
+      },
+      {
+        badge: "Best statement piece",
+        name: "OKD 70-Inch Fluted TV Stand with Marble Top (dark walnut)",
+        bestFor: "A richer, moodier media wall",
+        keySpec: "70 in wide · faux marble top · curved fluted front · storage cabinets",
+        why: "The marble-look top lifts the whole wall, and dark walnut fluting gives the room the depth that flat black consoles never do.",
+        watchOut: "Dark finishes show dust sooner — a microfiber cloth lives nearby.",
+        query: "OKD 70 inch fluted TV stand faux marble top walnut",
+        link: "https://link.amazon/B0ghyjld1",
+      },
+      {
+        badge: "Best rounded profile",
+        name: "T4TREAM 70-Inch Fluted TV Stand (natural oak)",
+        bestFor: "Soft modern rooms and TVs up to 75 inches",
+        keySpec: "70 in wide · rounded corners · fluted doors · adjustable shelves",
+        why: "Rounded edges and warm oak make this the friendliest console of the four, with adjustable shelves that actually fit soundbars and consoles.",
+        watchOut: "Align screws patiently during assembly; do not force the veneer.",
+        query: "T4TREAM 70 inch fluted TV stand natural oak",
+        link: "https://link.amazon/B0dVcQOQ7",
+      },
+    ],
+    checklistTitle: "TV stand checklist before you click buy",
+    checklist: [
+      "TV real width measured, feet included; console at least 4-6 in wider.",
+      "Device list measured: console, receiver, soundbar heights and depths.",
+      "Ventilation planned for anything that gets warm.",
+      "Cable cutouts and power strip location confirmed.",
+      "Wall studs located if the TV will be wall-mounted above.",
+      "Floor leveled or shims ready so doors align.",
+    ],
+    shopTitle: "Browse living room furniture on Amazon",
+    shopLinks: [
+      { label: "Fluted TV stands", note: "70 inch consoles in oak and walnut", query: "fluted TV stand 70 inch" },
+      { label: "Bouclé sofas", note: "Pair the console with a cozy curved sofa", query: "boucle sofa" },
+      { label: "Media consoles with fireplace", note: "Warmth and storage in one piece", query: "TV stand with electric fireplace" },
+    ],
+    faqs: [
+      {
+        question: "What size TV stand do I need for a 75 inch TV?",
+        answer:
+          "A 75 inch TV is about 66 inches wide, so a 70 inch console is the minimum for a balanced look, and 78-80 inches is even better in a large room.",
+      },
+      {
+        question: "Can I put a game console inside a closed cabinet?",
+        answer:
+          "Only with ventilation. Consoles and receivers need airflow; keep them in an open section or behind slatted doors, never sealed in.",
+      },
+      {
+        question: "Why do my console doors not align?",
+        answer:
+          "Usually the floor or the assembly. Level the console first, then adjust hinges; overtightened cam locks in engineered wood also pull panels out of square.",
       },
     ],
   },
