@@ -23,6 +23,7 @@ type Pick = {
   why: string;
   watchOut: string;
   query: string;
+  link?: string;
 };
 type Section = { heading: string; paragraphs: string[]; bullets?: string[] };
 type Faq = { question: string; answer: string };
@@ -165,15 +166,17 @@ const PAGES: EnPage[] = [
         why: "Most bouclé sofas at this size are boneless foam. This one has a solid wood frame and a taller 36.2-inch back, so it sits like a proper sofa and holds its shape — exactly what I look for after years of seeing foam-only pieces sag.",
         watchOut: "At 88.6 inches it needs a honest doorway and hallway check before ordering.",
         query: "Abbrevi boucle sofa couch 88 inch",
+        link: "https://link.amazon/B0hidyyWY",
       },
       {
-        badge: "Best curved loveseat",
-        name: "Christopher Knight Home Sabbo Curved Loveseat",
-        bestFor: "A statement loveseat from a known furniture brand",
-        keySpec: "87.5 in wide · bouclé upholstery · curved back with armrest",
-        why: "Christopher Knight Home is a real furniture brand with consistent quality control, which matters when you cannot sit on it first. The curve softens a small room instead of boxing it in.",
-        watchOut: "Loveseat seating: two people comfortably, three only if they like each other a lot.",
-        query: "Christopher Knight Home Sabbo curved loveseat boucle",
+        badge: "Best statement sectional",
+        name: "BBTJOINT Modern Curved Sectional Sofa (beige bouclé)",
+        bestFor: "Open-plan living rooms that can take a sculptural centerpiece",
+        keySpec: "L-shaped sectional · beige bouclé · oval chaise · throw pillows included",
+        why: "This is the sofa from the Pinterest photos: a low, curved L-shape in beige bouclé that turns an open living area into a conversation pit. The chaise end is made for stretching out, and the curve keeps sight lines soft in a way a boxy sectional never does.",
+        watchOut: "It is a full-size sectional, not a small-room piece — measure the wall and the delivery route, and check the chaise side before ordering.",
+        query: "BBTJOINT modern curved sectional sofa beige boucle",
+        link: "https://link.amazon/B0ghRKmJy",
       },
       {
         badge: "Best for narrow doors",
@@ -183,6 +186,7 @@ const PAGES: EnPage[] = [
         why: "It arrives compressed, so the delivery route that kills most sofa orders simply stops being a problem. Let it expand fully in the room before judging the cushions.",
         watchOut: "Boneless means no frame: give it the full expansion time and expect a softer, lounge-style sit.",
         query: "KEIKI 80 inch boucle curved boneless sofa",
+        link: "https://link.amazon/B09ih3PsV",
       },
       {
         badge: "Best compact",
@@ -192,6 +196,7 @@ const PAGES: EnPage[] = [
         why: "A real curved silhouette at a width that fits walls most sofas cannot. No assembly means no hardware to fail later — a trade I respect in a small piece.",
         watchOut: "Check the seat depth against your height; compact sofas can feel shallow for tall people.",
         query: "Abbrevi curved loveseat sofa 65 inch",
+        link: "https://link.amazon/B07jz4A7b",
       },
     ],
     checklistTitle: "Sofa checklist before you click buy",
@@ -673,7 +678,7 @@ export default async function EnPageRoute({
                     <td className="px-4 py-3 text-stone-700">{pick.keySpec}</td>
                     <td className="px-4 py-3">
                       <a
-                        href={amazonSearch(pick.query)}
+                        href={pick.link ?? amazonSearch(pick.query)}
                         target="_blank"
                         rel="sponsored nofollow noopener noreferrer"
                         className="font-medium text-amber-700 hover:underline"
@@ -708,7 +713,7 @@ export default async function EnPageRoute({
                   {pick.watchOut}
                 </p>
                 <a
-                  href={amazonSearch(pick.query)}
+                  href={pick.link ?? amazonSearch(pick.query)}
                   target="_blank"
                   rel="sponsored nofollow noopener noreferrer"
                   className="mt-4 inline-block rounded-full bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-700"
