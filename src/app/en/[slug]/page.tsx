@@ -1064,7 +1064,7 @@ export default async function EnPageRoute({
       <div className="sticky top-0 z-50 border-b border-[#E8E1D8] bg-[#FAF8F5]/95 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <Link
-            href="/en/cozy-home-furniture-finds"
+            href="https://en.lojademoveismarilia.com.br/"
             className="flex items-center gap-2 text-lg font-bold tracking-tight text-stone-900"
           >
             <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-700 text-base text-white">
@@ -1074,12 +1074,12 @@ export default async function EnPageRoute({
             <span className="hidden text-xs font-medium text-stone-500 sm:block">Practical furniture advice for real homes</span>
           </Link>
           <nav className="flex flex-wrap items-center gap-4 text-sm font-medium text-stone-700">
-            <Link href="/en/cozy-home-furniture-finds" className="hover:text-amber-700">Home</Link>
-            <Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
-            <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Bedroom Storage</Link>
-            <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchen Furniture</Link>
-            <Link href="/en/about" className="hover:text-amber-700">About</Link>
-            <Link href="/en/contact" className="hover:text-amber-700">Contact</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/" className="hover:text-amber-700">Home</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/wardrobe-buying-guide" className="hover:text-amber-700">Bedroom Storage</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchen Furniture</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/about" className="hover:text-amber-700">About</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/contact" className="hover:text-amber-700">Contact</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
               EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
@@ -1116,8 +1116,8 @@ export default async function EnPageRoute({
           </p>
           {page.slug === "cozy-home-furniture-finds" && (
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/en/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-6 py-3 text-sm font-bold text-stone-900 shadow hover:bg-[#F7CA00]">Explore Our Furniture Guides</Link>
-              <Link href="/en/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">See Our Wardrobe Picks</Link>
+              <Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-6 py-3 text-sm font-bold text-stone-900 shadow hover:bg-[#F7CA00]">Explore Our Furniture Guides</Link>
+              <Link href="https://en.lojademoveismarilia.com.br/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">See Our Wardrobe Picks</Link>
             </div>
           )}
         </div>
@@ -1127,7 +1127,7 @@ export default async function EnPageRoute({
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
           Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn a commission when you buy through our links, at
           no additional cost to you.{" "}
-          <Link href="/en/affiliate-disclosure" className="font-semibold underline">How we make money</Link>
+          <Link href="https://en.lojademoveismarilia.com.br/affiliate-disclosure" className="font-semibold underline">How we make money</Link>
         </p>
       <p className="mt-3 text-sm text-stone-500">
         By Francisco Carlos Santana — Brazilian furniture specialist, 27
@@ -1156,7 +1156,7 @@ export default async function EnPageRoute({
           {GUIDES.map((guide) => (
             <Link
               key={guide.slug}
-              href={`/en/${guide.slug}`}
+              href={`https://en.lojademoveismarilia.com.br/${guide.slug}`}
               className="rounded-2xl border border-stone-200 bg-stone-50 p-5 transition hover:border-amber-300 hover:bg-amber-50"
             >
               <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
@@ -1173,7 +1173,7 @@ export default async function EnPageRoute({
         <section className="mt-12 rounded-2xl border border-stone-200 bg-white p-6">
           <h2 className="text-2xl font-semibold text-stone-900">Furniture advice from real assembly experience</h2>
           <p className="mt-3 text-stone-700">Francisco Carlos Santana spent 27 years assembling wardrobes, kitchens, sofas, beds and other furniture in people's homes. Today, he curates furniture for US buyers and focuses on the details that matter before delivery: dimensions, door clearance, materials, hardware, assembly and long-term practicality.</p>
-          <Link href="/en/about" className="mt-3 inline-block font-semibold text-amber-700 hover:underline">Learn more about the author →</Link>
+          <Link href="https://en.lojademoveismarilia.com.br/about" className="mt-3 inline-block font-semibold text-amber-700 hover:underline">Learn more about the author →</Link>
           <h3 className="mt-8 text-lg font-semibold text-stone-900">How we pick what to link</h3>
           <p className="mt-2 text-stone-700">Products are selected using manufacturer specifications, current Amazon listings, customer feedback and practical furniture-assembly experience. We focus on fit, materials, hardware, assembly and the problems buyers usually discover too late.</p>
           <ul className="mt-3 list-disc space-y-1 pl-5 text-stone-700">
@@ -1188,9 +1188,9 @@ export default async function EnPageRoute({
           <h2 className="text-2xl font-semibold">Ready to find furniture that fits?</h2>
           <p className="mt-2 text-stone-200">Start with the room you are furnishing, compare the details that matter and confirm today's price and delivery information on Amazon before ordering.</p>
           <div className="mt-5 flex flex-wrap gap-3">
-            <Link href="/en/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop sofas</Link>
-            <Link href="/en/wardrobe-buying-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop bedroom storage</Link>
-            <Link href="/en/kitchen-cabinets-and-islands-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop kitchen furniture</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop sofas</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/wardrobe-buying-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop bedroom storage</Link>
+            <Link href="https://en.lojademoveismarilia.com.br/kitchen-cabinets-and-islands-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop kitchen furniture</Link>
           </div>
         </section>
         </>
@@ -1411,7 +1411,7 @@ export default async function EnPageRoute({
           {PAGES.filter((p) => p.slug !== page.slug).map((p) => (
             <li key={p.slug}>
               <Link
-                href={`/en/${p.slug}`}
+                href={`https://en.lojademoveismarilia.com.br/${p.slug}`}
                 className="font-medium text-amber-700 hover:underline"
               >
                 {p.title}
@@ -1450,17 +1450,17 @@ export default async function EnPageRoute({
           <div>
             <p className="font-semibold text-white">Guides</p>
             <ul className="mt-3 space-y-2 text-sm">
-              <li><Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-300">Best sofas for small living rooms</Link></li>
-              <li><Link href="/en/wardrobe-buying-guide" className="hover:text-amber-300">Wardrobe buying guide</Link></li>
-              <li><Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
-              <li><Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-300">Upholstered bed frames with storage</Link></li>
-              <li><Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-300">Fluted TV stands and media consoles</Link></li>
-              <li><Link href="/en/about" className="hover:text-amber-300">About</Link></li>
-              <li><Link href="/en/affiliate-disclosure" className="hover:text-amber-300">Affiliate Disclosure</Link></li>
-              <li><Link href="/en/editorial-policy" className="hover:text-amber-300">Editorial Policy</Link></li>
-              <li><Link href="/en/contact" className="hover:text-amber-300">Contact</Link></li>
-              <li><Link href="/en/privacy-policy" className="hover:text-amber-300">Privacy Policy</Link></li>
-              <li><Link href="/en/terms-of-use" className="hover:text-amber-300">Terms of Use</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="hover:text-amber-300">Best sofas for small living rooms</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/wardrobe-buying-guide" className="hover:text-amber-300">Wardrobe buying guide</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/best-upholstered-bed-frames-with-storage" className="hover:text-amber-300">Upholstered bed frames with storage</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/best-fluted-tv-stands-media-consoles" className="hover:text-amber-300">Fluted TV stands and media consoles</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/about" className="hover:text-amber-300">About</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/affiliate-disclosure" className="hover:text-amber-300">Affiliate Disclosure</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/editorial-policy" className="hover:text-amber-300">Editorial Policy</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/contact" className="hover:text-amber-300">Contact</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/privacy-policy" className="hover:text-amber-300">Privacy Policy</Link></li>
+              <li><Link href="https://en.lojademoveismarilia.com.br/terms-of-use" className="hover:text-amber-300">Terms of Use</Link></li>
             </ul>
           </div>
           <div>
