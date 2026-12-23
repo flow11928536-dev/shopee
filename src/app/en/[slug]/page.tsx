@@ -56,7 +56,7 @@ const PAGES: EnPage[] = [
     quickAnswer:
       "Short on time? Start with the sofa guide if your living room is small, the wardrobe guide if storage is the problem, and the kitchen guide before ordering any island. Each one names real products, the measurements that matter, and the mistake to avoid.",
     intro: [
-      "Welcome! This is the English corner of our furniture site. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year.",
+      "Welcome to Cozy Home Furniture Finds! I am Francisco Carlos Santana, a furniture specialist from Brazil. I spent 27 years assembling furniture in people's homes, and I learned the hard way which pieces survive everyday life and which ones start wobbling, sagging or peeling within a year. Now I curate furniture internationally, applying that hands-on experience to the pieces you can order online in the United States.",
       "Here you will find the same practical advice I give in person — what to measure, which materials and hardware to look for, and what usually breaks first — applied to sofas, wardrobes, beds, TV stands and kitchen furniture you can order online in the United States. We also share daily ideas on Pinterest as Cozy Home Furniture Finds.",
     ],
     sections: [
@@ -96,7 +96,7 @@ const PAGES: EnPage[] = [
       {
         question: "Who writes these guides?",
         answer:
-          "Francisco Carlos Santana, a furniture fitter with 27 years of experience assembling furniture. The advice comes from thousands of real assemblies: what fits, what breaks, and what is worth paying more for.",
+          "Francisco Carlos Santana, a furniture specialist from Brazil with 27 years of experience assembling furniture. This is an international curation: the advice comes from thousands of real assemblies — what fits, what breaks, and what is worth paying more for — applied to furniture sold online in the United States.",
       },
       {
         question: "Do the links cost me anything extra?",
@@ -745,7 +745,7 @@ export async function generateMetadata({
   if (!page) return {};
   const url = `${SITE.url}/en/${page.slug}`;
   return {
-    title: page.title,
+    title: { absolute: `${page.title} | Cozy Home Furniture Finds` },
     description: page.description,
     alternates: { canonical: url },
     openGraph: {
@@ -781,7 +781,7 @@ export default async function EnPageRoute({
         "@type": "Person",
         name: "Francisco Carlos Santana",
         description:
-          "Furniture fitter with 27 years of experience assembling furniture.",
+          "Brazilian furniture specialist with 27 years of experience assembling furniture, curating furniture internationally for Cozy Home Furniture Finds.",
       },
       publisher: { "@id": `${SITE.url}/#organization` },
     },
@@ -819,6 +819,8 @@ export default async function EnPageRoute({
             <Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
             <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Wardrobes</Link>
             <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchens</Link>
+            <Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-700">Beds</Link>
+            <Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-700">TV Stands</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
               EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
@@ -856,8 +858,8 @@ export default async function EnPageRoute({
           this page may earn us a commission at no extra cost to you.
         </p>
       <p className="mt-3 text-sm text-stone-500">
-        By Francisco Carlos Santana — 27 years of experience assembling
-        furniture ·{" "}
+        By Francisco Carlos Santana — Brazilian furniture specialist, 27
+        years of experience assembling furniture ·{" "}
         <a
           href={PINTEREST_URL}
           target="_blank"
@@ -1055,9 +1057,11 @@ export default async function EnPageRoute({
         </p>
         <p className="mt-2 text-stone-700">
           <strong className="text-stone-900">Francisco Carlos Santana</strong>{" "}
-          spent 27 years assembling furniture in people's homes — wardrobes,
-          kitchens, sofas and everything between. He no longer assembles
-          personally; today he curates furniture and teaches buyers what to
+          is a furniture specialist from Brazil who spent 27 years assembling
+          furniture in people's homes — wardrobes, kitchens, sofas and
+          everything between. He no longer assembles personally; today he
+          curates furniture internationally, bringing a Brazilian fitter's
+          eye to the pieces Americans buy online, and teaches buyers what to
           check before ordering, so the piece that arrives is the piece that
           lasts.
         </p>
@@ -1102,9 +1106,9 @@ export default async function EnPageRoute({
               Cozy Home <span className="text-amber-400">Furniture Finds</span>
             </p>
             <p className="mt-2 text-sm">
-              Furniture buying guides from a fitter with 27 years of
-              experience assembling furniture — what to measure, what to
-              check, and what usually breaks first.
+              International furniture curation by a Brazilian specialist
+              with 27 years of experience assembling furniture — what to
+              measure, what to check, and what usually breaks first.
             </p>
           </div>
           <div>
@@ -1113,6 +1117,8 @@ export default async function EnPageRoute({
               <li><Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-300">Best sofas for small living rooms</Link></li>
               <li><Link href="/en/wardrobe-buying-guide" className="hover:text-amber-300">Wardrobe buying guide</Link></li>
               <li><Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-300">Kitchen cabinets and islands</Link></li>
+              <li><Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-300">Upholstered bed frames with storage</Link></li>
+              <li><Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-300">Fluted TV stands and media consoles</Link></li>
             </ul>
           </div>
           <div>

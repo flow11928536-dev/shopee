@@ -343,3 +343,7 @@ body:has(main[lang="en"]) > div > footer {
 body:has(main[lang="en"]) > aside {
   display: none;
 }
+body:has(main[lang="en"]) > div.sticky,
+body:has(main[lang="en"]) > a[href="#main"] {
+  display: none;
+}
