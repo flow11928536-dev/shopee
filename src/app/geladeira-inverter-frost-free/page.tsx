@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 type Modelo = {
-  nome: string; selo: string; link: string; foto: string; destaque?: boolean;
+  nome: string; selo: string; link: string; foto: string; destaque?: boolean; economia?: boolean;
   specs: [string, string][]; pros: string[]; contras: string[]; veredito: string;
 };
 
@@ -43,7 +43,7 @@ const modelos: Modelo[] = [
   },
   {
     nome: "Geladeira Brastemp Frost Free Duplex Inverter 415L Branca BRM51MB",
-    selo: "Refrigerador espaçoso",
+    selo: "Refrigerador espaçoso", economia: true,
     link: "https://s.shopee.com.br/60UAflwOgy", foto: "https://whirlpool.vteximg.com.br/arquivos/Brastemp_Geladeira_BRM51MB_Imagem_3_4_2.jpg",
     specs: [["Capacidade", "415L"], ["Tipo", "Duplex frost free inverter, branca"], ["Uso", "Família de 4 a 5 pessoas"], ["Voltagem", "127V ou 220V — confira no anúncio"]],
     pros: ["415L atendem família maior sem partir para inverse", "Assistência Brastemp é das mais fáceis de achar", "Branca costuma sair mais barata que inox"],
@@ -85,7 +85,9 @@ export default function GeladeiraInverterFrostFreePage() {
       <style>{`
         @keyframes destaque-neon { 0%,100% { box-shadow: 0 0 0 2px #22c55e, 0 0 18px rgba(34,197,94,.55); } 50% { box-shadow: 0 0 0 3px #4ade80, 0 0 34px rgba(74,222,128,.9); } }
         .card-destaque { border-color: #22c55e !important; animation: destaque-neon 1.8s ease-in-out infinite; }
-        @media (prefers-reduced-motion: reduce) { .card-destaque { animation: none; box-shadow: 0 0 0 3px #22c55e, 0 0 22px rgba(34,197,94,.6); } }
+        @keyframes destaque-laranja { 0%,100% { box-shadow: 0 0 0 2px #f97316, 0 0 18px rgba(249,115,22,.5); } 50% { box-shadow: 0 0 0 3px #fb923c, 0 0 34px rgba(251,146,60,.85); } }
+        .card-economia { border-color: #f97316 !important; animation: destaque-laranja 1.8s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) { .card-destaque { animation: none; box-shadow: 0 0 0 3px #22c55e, 0 0 22px rgba(34,197,94,.6); } .card-economia { animation: none; box-shadow: 0 0 0 3px #f97316, 0 0 22px rgba(249,115,22,.55); } }
       `}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="border-b border-[#E5DDD3] bg-[#F1E9DE]">
@@ -136,12 +138,13 @@ export default function GeladeiraInverterFrostFreePage() {
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {modelos.map((m) => (
-            <article key={m.nome} className={`relative flex flex-col overflow-hidden rounded-3xl border bg-white p-6 ${m.destaque ? "card-destaque" : "border-[#E5DDD3] shadow-[0_5px_20px_rgba(38,29,20,0.03)]"}`}>
+            <article key={m.nome} className={`relative flex flex-col overflow-hidden rounded-3xl border bg-white p-6 ${m.destaque ? "card-destaque" : m.economia ? "card-economia" : "border-[#E5DDD3] shadow-[0_5px_20px_rgba(38,29,20,0.03)]"}`}>
               <a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label={`Aproveitar oferta: ${m.nome}`} className="-mx-6 -mt-6 mb-5 block bg-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={m.foto} alt={m.nome} loading="lazy" className="aspect-square w-full object-contain" />
               </a>
               {m.destaque && (<span className="absolute left-4 top-4 z-10 rounded-full bg-green-500 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white shadow-lg">★ Melhor opção no momento</span>)}
+              {m.economia && (<span className="absolute left-4 top-4 z-10 rounded-full bg-orange-500 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-white shadow-lg">💰 Se você quer economizar</span>)}
               <span className="w-fit rounded-full bg-[#241E19] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">{m.selo}</span>
               <h2 className="mt-4 text-xl font-semibold leading-snug">{m.nome}</h2>
               <dl className="mt-4 space-y-1.5 text-sm text-[#51483F]">
