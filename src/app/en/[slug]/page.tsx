@@ -430,6 +430,7 @@ const PAGES: EnPage[] = [
         why: "Full-extension drawers are the detail I always look for: the back of the drawer comes to you. Four doors keep the kitchen looking calm even when the storage is full.",
         watchOut: "Seating is for two — if four people eat at the island daily, size up.",
         query: "Tribesigns 71 inch kitchen island four doors",
+        link: "https://link.amazon/B0dEFGnjf",
       },
       {
         badge: "Best for smaller kitchens",
