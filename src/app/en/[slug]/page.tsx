@@ -1008,14 +1008,15 @@ export default async function EnPageRoute({
               ⌂
             </span>
             Cozy Home <span className="text-amber-700">Furniture Finds</span>
+            <span className="hidden text-xs font-medium text-stone-500 sm:block">Practical furniture advice for real homes</span>
           </Link>
           <nav className="flex flex-wrap items-center gap-4 text-sm font-medium text-stone-700">
+            <Link href="/en/cozy-home-furniture-finds" className="hover:text-amber-700">Home</Link>
             <Link href="/en/best-sofas-for-small-living-rooms" className="hover:text-amber-700">Sofas</Link>
-            <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Wardrobes</Link>
-            <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchens</Link>
-            <Link href="/en/best-upholstered-bed-frames-with-storage" className="hover:text-amber-700">Beds</Link>
-            <Link href="/en/best-fluted-tv-stands-media-consoles" className="hover:text-amber-700">TV Stands</Link>
+            <Link href="/en/wardrobe-buying-guide" className="hover:text-amber-700">Bedroom Storage</Link>
+            <Link href="/en/kitchen-cabinets-and-islands-guide" className="hover:text-amber-700">Kitchen Furniture</Link>
             <Link href="/en/about" className="hover:text-amber-700">About</Link>
+            <Link href="/en/contact" className="hover:text-amber-700">Contact</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
               EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
@@ -1041,16 +1042,27 @@ export default async function EnPageRoute({
             {page.title}
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-stone-100 sm:text-base">
-            <strong className="text-white">Quick answer:</strong>{" "}
-            {page.quickAnswer}
+            {page.slug === "cozy-home-furniture-finds" ? (
+              "Practical sofa, bedroom and kitchen furniture advice from a professional assembler with 27 years of hands-on experience."
+            ) : (
+              <>
+                <strong className="text-white">Quick answer:</strong>{" "}
+                {page.quickAnswer}
+              </>
+            )}
           </p>
+          {page.slug === "cozy-home-furniture-finds" && (
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/en/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-6 py-3 text-sm font-bold text-stone-900 shadow hover:bg-[#F7CA00]">Explore Our Furniture Guides</Link>
+              <Link href="/en/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">Shop Furniture Picks on Amazon</Link>
+            </div>
+          )}
         </div>
       </div>
 
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-          As an Amazon Associate I earn from qualifying purchases. This
-          means we may earn a commission when you buy through our links, at
+          Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn a commission when you buy through our links, at
           no additional cost to you.{" "}
           <Link href="/en/affiliate-disclosure" className="font-semibold underline">How we make money</Link>
         </p>
@@ -1075,7 +1087,9 @@ export default async function EnPageRoute({
       ))}
 
       {page.slug === "cozy-home-furniture-finds" && (
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        <>
+        <h2 className="mt-12 text-2xl font-semibold text-stone-900">Start with the room you are furnishing</h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
           {GUIDES.map((guide) => (
             <Link
               key={guide.slug}
@@ -1087,12 +1101,36 @@ export default async function EnPageRoute({
               </p>
               <p className="mt-2 font-semibold text-stone-900">{guide.title}</p>
               <p className="mt-2 text-sm text-stone-600">{guide.description}</p>
-              <p className="mt-3 text-sm font-medium text-amber-700">
-                Read the guide →
+              <p className="mt-4 inline-block rounded-full bg-[#FFD814] px-4 py-2 text-sm font-bold text-stone-900">
+                {{ "best-sofas-for-small-living-rooms": "Read the sofa guide", "wardrobe-buying-guide": "Explore wardrobe picks", "kitchen-cabinets-and-islands-guide": "See kitchen furniture picks", "best-upholstered-bed-frames-with-storage": "Read the bed guide", "best-fluted-tv-stands-media-consoles": "Explore TV stands" }[guide.slug] ?? "Read the guide"} →
               </p>
             </Link>
           ))}
         </div>
+        <section className="mt-12 rounded-2xl border border-stone-200 bg-white p-6">
+          <h2 className="text-2xl font-semibold text-stone-900">Furniture advice from real assembly experience</h2>
+          <p className="mt-3 text-stone-700">Francisco Carlos Santana spent 27 years assembling wardrobes, kitchens, sofas, beds and other furniture in people's homes. Today, he curates furniture for US buyers and focuses on the details that matter before delivery: dimensions, door clearance, materials, hardware, assembly and long-term practicality.</p>
+          <Link href="/en/about" className="mt-3 inline-block font-semibold text-amber-700 hover:underline">Learn more about the author →</Link>
+          <h3 className="mt-8 text-lg font-semibold text-stone-900">How we pick what to link</h3>
+          <p className="mt-2 text-stone-700">Products are selected using manufacturer specifications, current Amazon listings, customer feedback and practical furniture-assembly experience. We focus on fit, materials, hardware, assembly and the problems buyers usually discover too late.</p>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-stone-700">
+            <li>Measure doors, hallways and elevators before ordering.</li>
+            <li>Check internal dimensions, not only exterior dimensions.</li>
+            <li>Confirm materials and hardware in the product listing.</li>
+            <li>Read recent customer reviews.</li>
+            <li>Check assembly, delivery and return details on Amazon.</li>
+          </ul>
+        </section>
+        <section className="mt-12 rounded-2xl bg-stone-900 p-6 text-white">
+          <h2 className="text-2xl font-semibold">Ready to find furniture that fits?</h2>
+          <p className="mt-2 text-stone-200">Start with the room you are furnishing, compare the details that matter and confirm today's price and delivery information on Amazon before ordering.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href="/en/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop sofas</Link>
+            <Link href="/en/wardrobe-buying-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop bedroom storage</Link>
+            <Link href="/en/kitchen-cabinets-and-islands-guide" className="rounded-full bg-[#FFD814] px-5 py-2.5 text-sm font-bold text-stone-900 hover:bg-[#F7CA00]">Shop kitchen furniture</Link>
+          </div>
+        </section>
+        </>
       )}
 
       {page.picks && page.picks.length > 0 && (
@@ -1372,7 +1410,7 @@ export default async function EnPageRoute({
               </li>
               <li>
                 <Link href="/" className="hover:text-amber-300">
-                  Versão em português (Brasil)
+                  Portuguese version
                 </Link>
               </li>
             </ul>

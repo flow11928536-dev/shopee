@@ -1,10 +1,12 @@
-﻿import React from "react";
+import React from "react";
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "@/app/globals.css";
 import { SITE } from "@/data/products";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import HideOnEnglish from "@/components/HideOnEnglish";
+import PtTopBar from "@/components/PtTopBar";
 import { Inter, Fraunces, JetBrains_Mono, Rajdhani } from "next/font/google";
 
 /* ============================================================
@@ -173,38 +175,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* ============================================================
              BARRA SUPERIOR - COMUNICAÇÃO CLARA E DIRETA
              ============================================================ */}
-        <div className="sticky top-0 z-50 border-b border-white/20 bg-gradient-to-r from-[#1A1614] via-[#2D2925] to-[#1A1614] backdrop-blur-xl">
-          <div className="mx-auto flex max-w-7xl items-center justify-center px-4 py-2.5">
-            <div className="flex items-center gap-2 text-xs text-[#F5F0E8]">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
-              </span>
-              <span className="font-mono font-semibold tracking-wide">LOJA DE MÓVEIS MARÍLIA • FRANCISCO CARLOS SANTANA, MONTADOR HÁ 27 ANOS</span>
-              <span className="hidden sm:inline text-[#F5F0E8]/70"> | Compra online • Consulte frete e prazo no marketplace</span>
-            </div>
-          </div>
-        </div>
-
-        {/* SKIP LINK ACESSÍVEL */}
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-20 focus:z-[999] focus:rounded-2xl focus:bg-[#1A1614] focus:px-6 focus:py-4 focus:text-sm focus:font-bold focus:text-white focus:shadow-2xl focus:outline-none focus:ring-4 focus:ring-amber-500/50"
-        >
-          ⚡ Pular para conteúdo principal
-        </a>
+        <PtTopBar />
 
         <div className="flex min-h-screen flex-col">
-          <Header />
+          <HideOnEnglish><Header /></HideOnEnglish>
 
           <main id="main" className="flex-1">
             {children}
           </main>
 
-          <Footer />
+          <HideOnEnglish><Footer /></HideOnEnglish>
         </div>
 
         {/* Transparência editorial: não representa uma avaliação própria. */}
+        <HideOnEnglish>
         <aside
           className="fixed bottom-6 right-6 z-40 hidden max-w-xs rounded-2xl border border-white/20 bg-white/90 p-4 text-sm shadow-xl backdrop-blur-xl lg:block"
           aria-label="Transparência da curadoria"
@@ -214,6 +198,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             Compare medidas, materiais e avaliações no marketplace antes de comprar.
           </p>
         </aside>
+        </HideOnEnglish>
 
         {/* ANALYTICS */}
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-TB069RRN2W" strategy="lazyOnload" />
