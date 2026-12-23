@@ -1,0 +1,188 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SITE } from "@/data/products";
+import { BANNER_GELADEIRAS } from "./banner";
+
+const URL = `${SITE.url}/geladeira-inverter-frost-free`;
+
+export const metadata: Metadata = {
+  title: "Geladeira inverter frost free: Electrolux, Midea e Brastemp comparadas",
+  description:
+    "Geladeira inverter frost free vale a pena? Compare Electrolux 380L e 490L inverse, Midea 394L e Brastemp 415L: consumo, medidas, prós, contras e para quem cada uma serve.",
+  alternates: { canonical: URL },
+  openGraph: {
+    title: "Geladeira inverter frost free: 4 modelos comparados",
+    description: "Consumo, capacidade, medidas e prós e contras de Electrolux, Midea e Brastemp inverter frost free.",
+    url: URL, siteName: SITE.name, type: "article", locale: "pt_BR",
+  },
+};
+
+type Modelo = {
+  nome: string; selo: string; link: string; loja: string;
+  specs: [string, string][]; pros: string[]; contras: string[]; veredito: string;
+};
+
+const modelos: Modelo[] = [
+  {
+    nome: "Geladeira Electrolux Frost Free Inverter 380L AutoSense Inox Look IF41S",
+    selo: "Melhor para apartamento pequeno",
+    link: "https://s.shopee.com.br/8VBVe3poMI", loja: "Shopee",
+    specs: [["Capacidade", "380L (286L refrigerador + 94L freezer)"], ["Consumo", "24,9 kWh/mês"], ["Largura", "≈60,4 cm — cabe em nicho de 60 cm"], ["Tipo", "Duplex frost free, AutoSense, Turbo Freezer"]],
+    pros: ["Cabe em nicho estreito de apartamento", "Um dos menores consumos da faixa", "AutoSense ajusta a temperatura sozinho"],
+    contras: ["Freezer de 94L é pequeno para quem congela muito", "Interior simples, sem painel externo"],
+    veredito: "Para 2 a 3 pessoas em apartamento pequeno, é a escolha mais equilibrada: geladeira electrolux frost free inverter sem ocupar a cozinha inteira.",
+  },
+  {
+    nome: "Geladeira Midea Frost Free Duplex Inverter 394L Inox MDRT533",
+    selo: "Maior freezer da faixa",
+    link: "https://meli.la/1CWhmKG", loja: "Mercado Livre",
+    specs: [["Capacidade", "394L (295L refrigerador + 99L freezer)"], ["Consumo", "25,4 kWh/mês"], ["Medidas", "172 × 59,5 × 71,8 cm"], ["Garantia", "Compressor com 10 anos (fabricante)"]],
+    pros: ["Freezer de 99L, o maior entre os modelos de ~390L", "Largura de 59,5 cm também cabe em nicho de 60 cm", "Boa relação espaço por real gasto"],
+    contras: ["Rede de assistência menos capilar que Electrolux e Brastemp — confira na sua cidade", "Marca menos conhecida em geladeiras no Brasil"],
+    veredito: "Quem congela marmita, carne do mês e sorvete sente a diferença dos 99L de freezer. Só confirme assistência técnica perto de você antes.",
+  },
+  {
+    nome: "Geladeira Brastemp Frost Free Duplex Inverter 415L Branca BRM51MB",
+    selo: "Refrigerador espaçoso",
+    link: "https://s.shopee.com.br/60UAflwOgy", loja: "Shopee",
+    specs: [["Capacidade", "415L"], ["Tipo", "Duplex frost free inverter, branca"], ["Uso", "Família de 4 a 5 pessoas"], ["Voltagem", "127V ou 220V — confira no anúncio"]],
+    pros: ["415L atendem família maior sem partir para inverse", "Assistência Brastemp é das mais fáceis de achar", "Branca costuma sair mais barata que inox"],
+    contras: ["Freezer menor em proporção ao tamanho total", "Confira altura e profundidade no seu espaço antes"],
+    veredito: "Geladeira brastemp frost free de 415 litros para quem quer espaço de refrigerador e assistência fácil, sem pagar pelo acabamento inox.",
+  },
+  {
+    nome: "Geladeira Electrolux Frost Free Inverse Inverter 490L Inox Look IB51S",
+    selo: "Freezer gigante e ergonomia",
+    link: "https://s.shopee.com.br/1W1lJYCSC9", loja: "Shopee",
+    specs: [["Capacidade", "490L (323L refrigerador + 167L freezer)"], ["Medidas", "189,5 × 69,9 × 74,9 cm"], ["Tipo", "Inverse: freezer embaixo, AutoSense"], ["Consumo", "Confira a etiqueta no anúncio (fontes divergem)"]],
+    pros: ["Freezer de 167L: compra do mês inteira cabe", "Inverse deixa o refrigerador na altura dos olhos", "490L para família grande que cozinha em casa"],
+    contras: ["Grande: quase 70 cm de largura e 190 cm de altura", "Preço bem acima dos modelos de 380–415L"],
+    veredito: "A geladeira inverse 490 litros é para quem tem espaço e usa freezer de verdade. Meça porta, elevador e nicho antes de fechar.",
+  },
+];
+
+const faqs: [string, string][] = [
+  ["Geladeira inverter vale a pena?", "Vale se a diferença de preço para um modelo comum for pequena e você for ficar anos com ela. Compare o consumo em kWh/mês da etiqueta, não só a palavra inverter no nome."],
+  ["Inverter e frost free são a mesma coisa?", "Não. Inverter é o compressor de velocidade variável, que economiza energia e faz menos ruído. Frost free é o sistema que evita gelo e degelo manual. Os 4 modelos desta página têm os dois."],
+  ["Quantos litros para cada família?", "2 a 3 pessoas: 350 a 400L. 4 a 5 pessoas: 415 a 490L. Quem congela muito deve olhar o tamanho do freezer, não só o total."],
+  ["Geladeira inverter é bivolt?", "Não. Esses modelos são 127V ou 220V. Confira a voltagem da sua casa e a opção escolhida no anúncio antes de pagar."],
+  ["Cabe em nicho de 60 cm?", "A Electrolux IF41S (≈60,4 cm) e a Midea MDRT533 (59,5 cm) foram feitas para isso. Meça também profundidade e deixe folga de ventilação nas laterais e atrás."],
+  ["Inverter dá mais defeito?", "Tem placa eletrônica, então prefira marca com assistência na sua cidade e, se a rede elétrica oscila muito, considere um protetor de surto."],
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "ItemList", name: "Geladeiras inverter frost free comparadas", url: URL,
+      itemListElement: modelos.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.nome })) },
+    { "@type": "FAQPage", mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+  ],
+};
+
+export default function GeladeiraInverterFrostFreePage() {
+  return (
+    <main className="min-h-screen bg-[#FAF8F5] text-[#241E19]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <section className="border-b border-[#E5DDD3] bg-[#F1E9DE]">
+        <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 md:py-14">
+          <nav aria-label="Breadcrumb" className="text-xs text-[#817466]">
+            <Link href="/" className="hover:underline">Início</Link><span className="mx-2">/</span>
+            <Link href="/categoria/cozinhas" className="hover:underline">Cozinhas</Link><span className="mx-2">/</span>
+            <span aria-current="page">Geladeira inverter frost free</span>
+          </nav>
+          <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#A08055]">Guia de compra</p>
+          <h1 className="mt-3 max-w-4xl font-serif text-4xl font-light leading-tight md:text-5xl">
+            Geladeira inverter frost free: 4 modelos comparados sem enrolação
+          </h1>
+          <p className="mt-5 max-w-3xl leading-relaxed text-[#62584E] md:text-lg">
+            Resposta rápida: apartamento pequeno, Electrolux 380L. Freezer grande sem gastar muito,
+            Midea 394L. Família de 4 a 5, Brastemp 415L. Espaço e freezer de verdade, Electrolux
+            inverse 490L. Abaixo, consumo, medidas, prós e contras de cada uma — análise da ficha
+            técnica e de reclamações públicas, sem testar os produtos pessoalmente.
+          </p>
+          <p className="mt-4 max-w-3xl text-sm text-[#817466]">
+            Divulgação: alguns links são de afiliado. Podemos ganhar comissão se você comprar por
+            eles, sem custo adicional para você. Preço, frete e prazo mudam — confirme no anúncio.
+          </p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={BANNER_GELADEIRAS} alt="Geladeira frost free inox em cozinha moderna com armários de madeira" className="mt-8 aspect-[8/3] w-full rounded-3xl object-cover" />
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+        <h2 className="font-serif text-3xl font-light">Tabela comparativa</h2>
+        <div className="mt-5 overflow-x-auto rounded-2xl border border-[#E5DDD3] bg-white">
+          <table className="w-full min-w-[640px] text-left text-sm">
+            <thead><tr className="border-b border-[#E5DDD3] bg-[#F7F1E9]">
+              <th className="p-4">Modelo</th><th className="p-4">Capacidade</th><th className="p-4">Destaque</th><th className="p-4">Oferta</th>
+            </tr></thead>
+            <tbody>
+              {modelos.map((m) => (
+                <tr key={m.nome} className="border-b border-[#EFE8DD] last:border-0">
+                  <td className="p-4 font-medium">{m.nome}</td>
+                  <td className="p-4">{m.specs[0][1]}</td>
+                  <td className="p-4">{m.selo}</td>
+                  <td className="p-4"><a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="font-semibold text-[#8B6A43] hover:underline">Ver na {m.loja}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {modelos.map((m) => (
+            <article key={m.nome} className="flex flex-col rounded-3xl border border-[#E5DDD3] bg-white p-6 shadow-[0_5px_20px_rgba(38,29,20,0.03)]">
+              <span className="w-fit rounded-full bg-[#241E19] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">{m.selo}</span>
+              <h2 className="mt-4 text-xl font-semibold leading-snug">{m.nome}</h2>
+              <dl className="mt-4 space-y-1.5 text-sm text-[#51483F]">
+                {m.specs.map(([k, v]) => (<div key={k} className="flex gap-2"><dt className="font-semibold">{k}:</dt><dd>{v}</dd></div>))}
+              </dl>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {m.pros.map((p) => (<span key={p} className="rounded-full bg-green-50 px-3 py-1 text-xs font-medium text-green-800">✓ {p}</span>))}
+                {m.contras.map((c) => (<span key={c} className="rounded-full bg-red-50 px-3 py-1 text-xs font-medium text-red-800">✕ {c}</span>))}
+              </div>
+              <p className="mt-4 flex-1 text-sm leading-relaxed text-[#62584E]">{m.veredito}</p>
+              <a href={m.link} target="_blank" rel="sponsored nofollow noopener noreferrer"
+                 className="mt-5 inline-flex items-center justify-center rounded-full bg-[#241E19] px-5 py-3.5 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#A08055]">
+                Ver preço na {m.loja}
+              </a>
+            </article>
+          ))}
+        </div>
+
+        <section className="mt-14 rounded-3xl border border-[#E5DDD3] bg-white p-6 md:p-8">
+          <h2 className="font-serif text-3xl font-light">Como escolher sem errar</h2>
+          <div className="mt-5 grid gap-5 text-sm leading-relaxed text-[#51483F] md:grid-cols-3">
+            <p><strong>Meça o nicho.</strong> Largura, altura, profundidade e o caminho até a cozinha (porta, corredor, elevador). Deixe folga para ventilação e abertura das portas.</p>
+            <p><strong>Confira a voltagem.</strong> Nenhum desses modelos é bivolt. Escolher 127V numa casa 220V é o erro mais comum — e o mais caro.</p>
+            <p><strong>Olhe o freezer.</strong> Litro total engana. Quem faz compra do mês precisa de freezer grande; quem compra toda semana, de refrigerador espaçoso.</p>
+          </div>
+          <p className="mt-6 text-sm text-[#51483F]">
+            Montando a cozinha? Veja também nossas{" "}
+            <Link href="/categoria/cozinhas" className="font-semibold text-[#8B6A43] hover:underline">cozinhas compactas e moduladas</Link>{" "}
+            e o comparativo de{" "}
+            <Link href="/comparativos/melhores-geladeiras-frost-free" className="font-semibold text-[#8B6A43] hover:underline">geladeiras frost free do catálogo</Link>.
+          </p>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="font-serif text-3xl font-light">Perguntas frequentes</h2>
+          <div className="mt-5 space-y-3">
+            {faqs.map(([q, a]) => (
+              <details key={q} className="rounded-2xl border border-[#E5DDD3] bg-white p-5">
+                <summary className="cursor-pointer font-semibold">{q}</summary>
+                <p className="mt-2 text-sm leading-relaxed text-[#62584E]">{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <p className="mt-10 text-sm text-[#817466]">
+          Curadoria de Francisco Carlos Santana, com 27 anos de experiência montando móveis em
+          Marília-SP. Não testamos cada geladeira pessoalmente: comparamos ficha técnica do
+          fabricante e relatos públicos. Confirme medidas, voltagem, preço e prazo no anúncio.
+        </p>
+      </div>
+    </main>
+  );
+}
