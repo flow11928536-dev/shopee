@@ -1472,9 +1472,9 @@ export default async function EnPageRoute({
                 </a>
               </li>
               <li>
-                <Link href="/" className="hover:text-amber-300">
+                <a href="https://www.lojademoveismarilia.com.br/" className="hover:text-amber-300">
                   Portuguese version
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
