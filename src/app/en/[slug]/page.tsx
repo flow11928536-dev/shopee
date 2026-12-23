@@ -387,7 +387,7 @@ const PAGES: EnPage[] = [
   },
   {
     slug: "kitchen-cabinets-and-islands-guide",
-    title: "Kitchen Cabinets and Islands: Sizes, Countertops and Assembly Tips",
+    title: "Kitchen Islands with Storage: Sizes, Countertops and Assembly Tips",
     description:
       "Planning kitchen cabinets or an island? A fitter with 27 years of experience covers water and gas points, cooktop vs. oven bases, island circulation space, soft-close hardware and countertop choices.",
     eyebrow: "Kitchen guide",
@@ -526,7 +526,7 @@ const PAGES: EnPage[] = [
   },
   {
     slug: "best-upholstered-bed-frames-with-storage",
-    title: "Best Upholstered Bed Frames with Storage: A Fitter's Guide to Bouclé Beds",
+    title: "Best Bouclé Upholstered Bed Frames: Storage Drawers, Wingback and Cloud Styles",
     description:
       "Bouclé and chenille upholstered bed frames with drawers, picked by a fitter with 27 years of experience: slat spacing, squeaks, headboard height and the storage that actually gets used.",
     eyebrow: "Bedroom furniture",
@@ -660,11 +660,11 @@ const PAGES: EnPage[] = [
     slug: "best-fluted-tv-stands-media-consoles",
     title: "Best Fluted TV Stands and Media Consoles: Sizes, Doors and Cable Sense",
     description:
-      "Fluted wood TV stands for 65 to 80 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
+      "Fluted wood TV stands for 65 to 75 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
     eyebrow: "Living room furniture",
     heroImage: BANNER_TV_STANDS,
     quickAnswer:
-      "For a 65 to 80 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
+      "For a 65 to 75 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
     intro: [
       "The fluted TV stand is the living room piece of the moment, and I understand why: the vertical grooves add texture without visual noise, and the doors hide the tangle every media setup creates. I have assembled more TV consoles than I can count, and the difference between a good one and a frustrating one is rarely the style — it is width, doors and cables.",
       "Here is how I check a media console before recommending it, plus the four I would put under my own TV.",
@@ -673,7 +673,7 @@ const PAGES: EnPage[] = [
       {
         heading: "1. Width first: the console should outsize the screen",
         paragraphs: [
-          "A TV that overhangs its stand looks wrong and feels unstable. As a rule, the console should be at least 4 to 6 inches wider than the TV's actual width (not the diagonal on the box). A 70-inch console suits most 65 and 75 inch TVs and still balances an 80 inch screen in a larger room.",
+          "A TV that overhangs its stand looks wrong and feels unstable. As a rule, the console should be at least 4 to 6 inches wider than the TV's actual width (not the diagonal on the box). A 70-inch console suits most 65 and 75 inch TVs; for an 80 inch screen, look for a wider console than the picks below.",
         ],
         bullets: [
           "Measure the TV's real width, feet included, not the diagonal.",
