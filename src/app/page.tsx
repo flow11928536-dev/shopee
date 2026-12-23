@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
+import QuemSomosVideo from "@/components/QuemSomosVideo";
 import { ELETRO_CATEGORIES, SITE, products } from "@/data/products";
 
 const HERO_IMAGE = "/banners/banner-meio.jpg";
@@ -126,6 +127,20 @@ export default function HomePage() {
             <div className="signal-item"><strong>{catalogCount} itens organizados</strong><span>Catálogo editorial por ambiente, tipo e intenção de compra.</span></div>
             <div className="signal-item"><strong>{linkedCount} ofertas para conferir</strong><span>Links direcionam ao anúncio atual, sem promessa de preço fixo.</span></div>
             <div className="signal-item"><strong>Contexto antes do clique</strong><span>Dados disponíveis, limitações e o que ainda precisa ser conferido.</span></div>
+          </div>
+        </section>
+
+
+        <section id="quem-somos" className="site-container scroll-mt-32 pt-20" aria-labelledby="quem-somos-title">
+          <div className="grid items-center gap-8 rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9 lg:grid-cols-[1.15fr_0.85fr] lg:p-12">
+            <div>
+              <p className="eyebrow">Quem somos</p>
+              <h2 id="quem-somos-title" className="section-title mt-3">Prazer, eu sou o Francisco.</h2>
+              <p className="section-copy mt-4 max-w-xl">Sou Francisco Carlos Santana, de Marília-SP. Foram 27 anos de experiência montando móveis — guarda-roupa, cozinha, rack, painel — e hoje uso esse olhar prático na curadoria do que vale a pena comprar online: medidas, materiais, ferragens e os pontos de atenção que só aparecem na hora de montar.</p>
+              <p className="section-copy mt-4 max-w-xl">Não monto mais pessoalmente: indico montadores de confiança em Marília e região. Aqui no site, meu trabalho é ajudar você a escolher bem antes de clicar na oferta.</p>
+              <Link href="/sobre" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Conhecer a história completa <ArrowRight size={15} /></Link>
+            </div>
+            <QuemSomosVideo />
           </div>
         </section>
 
