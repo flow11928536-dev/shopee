@@ -111,7 +111,7 @@ const PAGES: EnPage[] = [
     description:
       "Choosing a sofa for a small living room? A fitter with 27 years of experience explains door measurements, seat depth, bouclé vs. velvet with pets, frames, legs and sofa beds — before you order.",
     eyebrow: "Living room guide",
-    heroImage: "/banners/sofa-modular-evo-270m-chaise-direita-creme-cama-inbox.webp",
+    heroImage: "/banners/sofa-canto-luna-organico-265cm-bege-claro-celflex.webp",
     quickAnswer:
       "For most small living rooms, buy a sofa between 70 and 88 inches wide, with visible legs and a seat depth that matches your height. If you want the cozy curved bouclé look without the delivery drama, start with the Abbrevi framed bouclé below; if your doorway is narrow, the boneless KEIKI ships compressed and expands in the room.",
     intro: [
@@ -239,7 +239,7 @@ const PAGES: EnPage[] = [
     description:
       "A furniture fitter with 27 years of experience explains what to check before buying a wardrobe: hinges and drawer slides, mirror doors, hanging depth, MDF vs. particleboard, and assembly clearance.",
     eyebrow: "Bedroom guide",
-    heroImage: "/banners/banner_guarda-roupas.avif",
+    heroImage: "/imagens/produtos/guarda-roupa-6-portas-espelho-6-gavetas-cinamomo-199cm-frente.webp",
     quickAnswer:
       "The wardrobe that lasts is the one with real hardware: soft-close hinges, ball-bearing drawer slides and an anti-tip strap. For a full-length mirror plus drawers, start with the Garvee 70-inch below; for wide coats on adult hangers, the deeper IRONCK three-door is the safer pick.",
     intro: [
@@ -366,7 +366,7 @@ const PAGES: EnPage[] = [
     description:
       "Planning kitchen cabinets or an island? A fitter with 27 years of experience covers water and gas points, cooktop vs. oven bases, island circulation space, soft-close hardware and countertop choices.",
     eyebrow: "Kitchen guide",
-    heroImage: "/banners/cozinha-apartamento.webp",
+    heroImage: "/banners/cozinha-pequena.webp",
     quickAnswer:
       "Tape the island footprint on your floor before anything else: you need 36–42 inches of clearance around it. If the tape test passes and you want a breakfast bar with serious storage, start with the homary 72-inch island below; if space is tight, the 55-inch ONBRILL gives you seating and storage without strangling the kitchen.",
     intro: [
@@ -493,7 +493,7 @@ const PAGES: EnPage[] = [
     description:
       "Bouclé and chenille upholstered bed frames with drawers, picked by a fitter with 27 years of experience: slat spacing, squeaks, headboard height and the storage that actually gets used.",
     eyebrow: "Bedroom furniture",
-    heroImage: "/banners/moveis-para-quarto-de-casal.webp",
+    heroImage: "/banners/cabeceiras.webp",
     quickAnswer:
       "Want the cozy bouclé look without the squeaks? Pick a platform frame with closely spaced wood slats, a headboard tall enough to lean on, and drawers on smooth runners. Our top pick below adds four pull-out drawers under a cream bouclé frame; the statement option is a 54-inch wingback headboard in ivory.",
     intro: [
@@ -613,7 +613,7 @@ const PAGES: EnPage[] = [
     description:
       "Fluted wood TV stands for 65 to 80 inch TVs, picked by a fitter with 27 years of experience: correct width, door types, ventilation for consoles and hiding cables properly.",
     eyebrow: "Living room furniture",
-    heroImage: "/banners/Rack-com-Painel-Ripado-para-TV-ata-75-Polegadas-com-LED-100-MDF.webp",
+    heroImage: "/banners/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
     quickAnswer:
       "For a 65 to 80 inch TV, choose a console at least a few inches wider than the screen — 70 inches is the sweet spot — with fluted doors that hide clutter and open or ventilated space for anything that gets warm. Our picks below cover natural oak, walnut and a marble-top statement piece.",
     intro: [
@@ -835,10 +835,10 @@ export default async function EnPageRoute({
         <img
           src={page.heroImage}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
-        <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
           <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
             {page.eyebrow}
           </p>
