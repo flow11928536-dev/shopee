@@ -1024,7 +1024,7 @@ export default async function EnPageRoute({
   const page = PAGES.find((p) => p.slug === slug);
   if (!page) notFound();
 
-  const url = `${SITE.url}/en/${page.slug}`;
+  const url = page.slug === "cozy-home-furniture-finds" ? "https://en.lojademoveismarilia.com.br/" : `https://en.lojademoveismarilia.com.br/${page.slug}`;
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -1039,7 +1039,8 @@ export default async function EnPageRoute({
         description:
           "Brazilian furniture specialist with 27 years of experience assembling furniture, curating furniture internationally for Cozy Home Furniture Finds.",
       },
-      publisher: { "@id": `${SITE.url}/#organization` },
+      publisher: { "@type": "Organization", name: "Cozy Home Furniture Finds", url: "https://en.lojademoveismarilia.com.br/", "@id": "https://en.lojademoveismarilia.com.br/#organization" },
+      isPartOf: { "@type": "WebSite", name: "Cozy Home Furniture Finds", url: "https://en.lojademoveismarilia.com.br/", inLanguage: "en-US" },
     },
     {
       "@context": "https://schema.org",
