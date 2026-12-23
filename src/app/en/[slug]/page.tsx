@@ -994,7 +994,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const page = PAGES.find((p) => p.slug === slug);
   if (!page) return {};
-  const url = `https://en.lojademoveismarilia.com.br/${page.slug}`;
+  const url = page.slug === "cozy-home-furniture-finds" ? "https://en.lojademoveismarilia.com.br/" : `https://en.lojademoveismarilia.com.br/${page.slug}`;
   return {
     title: { absolute: `${page.title} | Cozy Home Furniture Finds` },
     description: page.description,
