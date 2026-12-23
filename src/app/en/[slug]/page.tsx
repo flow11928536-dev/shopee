@@ -969,7 +969,7 @@ export default async function EnPageRoute({
             {page.picks.map((pick, index) => (
               <article
                 key={pick.name}
-                className="overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm"
+                className="group overflow-hidden rounded-[2rem] border border-stone-200/80 bg-white shadow-[0_18px_50px_-20px_rgba(60,45,25,0.35)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_-20px_rgba(60,45,25,0.45)]"
               >
                 {pick.link && PICK_IMAGES[pick.link] && (
                   <a
@@ -983,7 +983,7 @@ export default async function EnPageRoute({
                       src={PICK_IMAGES[pick.link]}
                       alt={pick.name}
                       loading="lazy"
-                      className="h-72 w-full bg-white object-contain p-2 sm:h-80"
+                      className="h-72 w-full bg-gradient-to-b from-stone-50 to-white object-contain p-4 transition duration-500 group-hover:scale-[1.04] sm:h-80"
                     />
                   </a>
                 )}
@@ -1006,7 +1006,7 @@ export default async function EnPageRoute({
                   href={pick.link ?? amazonSearch(pick.query)}
                   target="_blank"
                   rel="sponsored nofollow noopener noreferrer"
-                  className="mt-4 inline-block rounded-full bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-700"
+                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-600 to-amber-500 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-amber-600/25 transition hover:from-amber-700 hover:to-amber-600"
                 >
                   Check current price on Amazon →
                 </a>
