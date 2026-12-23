@@ -1411,7 +1411,7 @@ export default async function EnPageRoute({
           {PAGES.filter((p) => p.slug !== page.slug).map((p) => (
             <li key={p.slug}>
               <Link
-                href={`https://en.lojademoveismarilia.com.br/${p.slug}`}
+                href={p.slug === "cozy-home-furniture-finds" ? "https://en.lojademoveismarilia.com.br/" : `https://en.lojademoveismarilia.com.br/${p.slug}`}
                 className="font-medium text-amber-700 hover:underline"
               >
                 {p.title}
