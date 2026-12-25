@@ -8,15 +8,15 @@ const PAGE_URL =
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.lojademoveismarilia.com.br"),
   title:
-    "Sofá Retrátil 1,80m para Sala Pequena: Guia Completo + 5 Modelos | " +
+    "Sofá Retrátil 1,80m para Sala Pequena: 5 Modelos | " +
     SITE.name,
   description:
-    "Vai comprar sofá e tem medo de não passar na porta? Guia com tipos de madeira, melhor tecido, como medir porta e como limpar sofá a seco. 5 modelos de 1,80m a 2,30m comparados.",
+    "Vai comprar sofá e tem medo de não passar na porta? Guia com tipos de madeira, melhor tecido, como medir porta e como limpar sofá a seco. 5 modelos de.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "article",
     url: PAGE_URL,
-    title: "Sofá Retrátil 1,80m para Sala Pequena: Guia Completo + 5 Modelos",
+    title: "Sofá Retrátil 1,80m para Sala Pequena: 5 Modelos",
     description:
       "Guia com tipos de madeira, melhor tecido para pet/criança, como medir porta e limpar a seco. 5 modelos comparados.",
     siteName: SITE.name,

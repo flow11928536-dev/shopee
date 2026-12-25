@@ -10,10 +10,10 @@ export const metadata: Metadata = {
     "https://www.lojademoveismarilia.com.br"
   ),
   title:
-    "Guarda-Roupa Casal 6 Portas: 5 Modelos Testados + MDF vs MDP | " +
+    "Guarda-Roupa Casal 6 Portas: 5 Modelos + MDF vs MDP | " +
     SITE.name,
   description:
-    "Guarda-roupa 6 portas estufa? Guia com MDF vs MDP, como medir quarto 3x3, quantas roupas cabem e como limpar mofo. 5 modelos de 3 a 8 portas de R$794 a R$1468 comparados.",
+    "Guarda-roupa 6 portas estufa? Guia com MDF vs MDP, como medir quarto 3x3, quantas roupas cabem e como limpar mofo. 5 modelos de 3 a 8 portas de R$794 a.",
   alternates: {
     canonical: PAGE_URL,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     type: "article",
     url: PAGE_URL,
     title:
-      "Guarda-Roupa Casal 6 Portas: 5 Modelos Testados + MDF vs MDP",
+      "Guarda-Roupa Casal 6 Portas: 5 Modelos + MDF vs MDP",
     description:
       "Qual guarda-roupa não estufa? 5 modelos comparados, MDF vs MDP, medida pra quarto 3x3 e limpeza de mofo.",
     siteName: SITE.name,

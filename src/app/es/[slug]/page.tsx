@@ -275,7 +275,7 @@ const PAGES: Record<string, { title: string; body: string[] }> = {
   "loja-de-moveis": {
     title: "Loja de Móveis — guias de compra para Portugal",
     body: [
-      "Guias de compra de móveis para casas reais em Portugal, com curadoria de quem tem 27 anos de experiência montando móveis. Os produtos são vendidos na Amazon.es, que entrega em Portugal na maioria dos itens vendidos e enviados pela Amazon.",
+      "Guias de móveis para Portugal, curadoria de quem tem 27 anos montando móveis. Produtos na Amazon.es com entrega em Portugal.",
       "Comece pelos guias: sofás-cama para apartamentos pequenos, roupeiros de 2 a 4 portas e móveis de TV para a sala.",
     ],
   },
@@ -341,14 +341,14 @@ export async function generateMetadata({
   const canonical = slug === "loja-de-moveis" ? `${ES_ORIGIN}/` : `${ES_ORIGIN}/${slug}`;
   const description = guide ? guide.summary : (info?.body[0] ?? page.title);
   return {
-    title: `${page.title} | Loja de Móveis`,
+    title: { absolute: page.title },
     description,
     alternates: {
       canonical,
       languages: { "pt-PT": canonical, "x-default": canonical },
     },
     robots: { index: true, follow: true },
-    openGraph: { title: page.title, description, url: canonical, locale: "pt_PT", type: "website" },
+    openGraph: { title: { absolute: page.title }, description, url: canonical, locale: "pt_PT", type: "website" },
   };
 }
 
