@@ -116,3 +116,6 @@
 /produto/guarda-roupa-6-portas-rio-negro /categoria/guarda-roupas 301
 /produto/rack-1-40m-2-portas-1-gaveta-com-pes-mdf /categoria/paineis 301
 /categoria/camas /guia/colchao-cama-box-densidade 301
+# Guias antigos de geladeiras (404 no Search Console) -> pagina nova
+/melhores-geladeiras /geladeira-inverter-frost-free 301
+/melhores-geladeiras-frost-free /geladeira-inverter-frost-free 301
