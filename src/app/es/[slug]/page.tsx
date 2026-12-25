@@ -2,16 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-// Páginas em português europeu para Portugal/Espanha (es.lojademoveismarilia.com.br).
-// Links Amazon.es com a tag lojademoveism-21, gerados pelo dono via SiteStripe.
-// Preços nunca são mostrados aqui: mudam — o leitor confirma o preço atual
-// na Amazon.es através dos links.
+// Site em português europeu para Portugal (es.lojademoveismarilia.com.br).
+// Foco principal: Portugal. Os produtos são vendidos na Amazon.es, que
+// entrega em Portugal na maioria dos itens vendidos/enviados pela Amazon;
+// confirme sempre entrega, preço e disponibilidade na página do produto.
+// Links de afiliado com a tag lojademoveism-21, gerados pelo dono via
+// SiteStripe. Preços nunca são mostrados aqui: mudam.
 const ES_ORIGIN = "https://es.lojademoveismarilia.com.br";
+
+const DISCLOSURE =
+  "Em qualidade de Afiliado de Amazon, obtenho receitas pelas compras adscritas que cumprem os requisitos aplicáveis.";
 
 type Pick = {
   name: string;
   asin: string;
   link: string;
+  need: string;
   blurb: string;
   pros: string[];
   cons: string[];
@@ -35,20 +41,39 @@ const img = (asin: string) =>
   PICK_IMAGES[asin] ??
   `https://images-eu.ssl-images-amazon.com/images/P/${asin}.01.LZZZZZZZ.jpg`;
 
-const GUIDES: Record<
-  string,
-  { title: string; h1: string; intro: string; picks: Pick[]; faq: { q: string; a: string }[] }
-> = {
+type Guide = {
+  title: string;
+  h1: string;
+  category: string;
+  intro: string;
+  summary: string;
+  checklist: string[];
+  picks: Pick[];
+  faq: { q: string; a: string }[];
+};
+
+const GUIDES: Record<string, Guide> = {
   "melhores-sofas-cama": {
     title: "Melhores sofás-cama para apartamentos pequenos em Portugal",
     h1: "Melhores sofás-cama para apartamentos pequenos",
+    category: "Sala · Espaços pequenos",
     intro:
       "Sofá-cama bom é o que abre sem lutar com a sala e fecha sem deixar a almofada torta. Com 27 anos de experiência montando móveis, escolhi modelos compactos vendidos na Amazon.es com entrega para Portugal — confirme sempre medidas, preço atual e prazo de entrega na página do produto antes de comprar.",
+    summary:
+      "Resumo rápido: para sala pequena de casal, o Nalui Nest de 211 cm é o equilíbrio. Para escritório ou quarto de hóspedes, o de 139 cm entra onde os outros não entram. Para quem não quer montar nada, o modular em espuma comprimida chega em caixa e expande sem ferramentas.",
+    checklist: [
+      "Meça a parede livre e deixe pelo menos 10 cm de folga de cada lado do sofá fechado.",
+      "Confirme a profundidade com a cama aberta: é aí que a maioria das salas falha.",
+      "Meça portas, corredores e escadas: sofá de 211 cm nem sempre vira em escada estreita.",
+      "Verifique se o mecanismo é clic-clac ou gaveta e se há espaço para abrir sem mover outros móveis.",
+      "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
+    ],
     picks: [
       {
         name: "Sofá-cama Nalui Nest 3 lugares, 211 cm, cinzento escuro",
         asin: "B0FCSKSTQG",
         link: "https://link.amazon/B0eFtag8T",
+        need: "Melhor para sala pequena de casal",
         blurb:
           "Três lugares com 211 cm de largura: é o tamanho que resolve sala de apartamento sem engolir a parede inteira. O cinzento escuro disfarça o uso diário melhor do que tons claros, o que importa num sofá que também é cama de hóspedes.",
         pros: ["211 cm: cabe em salas estreitas", "Cinzento escuro disfarça manchas"],
@@ -60,6 +85,7 @@ const GUIDES: Record<
         name: "Sofá-cama Nalui Nest 2 lugares, 139 cm, azul-marinho",
         asin: "B0F1NHL776",
         link: "https://link.amazon/B09N1GFv0",
+        need: "Melhor para escritório e quarto de hóspedes",
         blurb:
           "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. Dois lugares honestos: senta um casal, dorme uma pessoa com conforto.",
         pros: ["139 cm: entra onde os outros não entram", "Ideal para escritório/quarto de hóspedes"],
@@ -70,6 +96,7 @@ const GUIDES: Record<
         name: "Sofá modular Galyar Cube em espuma comprimida, bege, 2 peças",
         asin: "B0F9THH7ZD",
         link: "https://link.amazon/B0e23tY5A",
+        need: "Melhor para quem não quer montar nada",
         blurb:
           "Espuma comprimida sem estrutura rígida: chega em caixa, expande e monta-se sem ferramentas. As duas peças separam-se e viram assentos extra quando há visitas. Por não ter armação, é leve para mudar de divisão.",
         pros: ["Sem montagem nem ferramentas", "Peças separáveis viram assentos extra"],
@@ -91,13 +118,25 @@ const GUIDES: Record<
   "melhores-roupeiros": {
     title: "Melhores roupeiros para quartos em Portugal: 2, 3 e 4 portas",
     h1: "Melhores roupeiros: 2, 3 e 4 portas",
+    category: "Quarto · Arrumação",
     intro:
       "Roupeiro é o móvel que mais sofre com montagem mal feita: porta desalinhada e gaveta que prende nascem de estrutura fora de esquadro. Estes modelos Habitdesign vendidos na Amazon.es cobrem do quarto pequeno ao casal — confirme medidas, preço atual e entrega para Portugal na página do produto.",
+    summary:
+      "Resumo rápido: quarto pequeno, o de 2 portas e 81 cm. Casal compacto, o de 3 portas com 3 gavetas. Parede grande, o de 4 portas com 180 cm. Muita roupa dobrada, o de 3 portas com 4 gavetas.",
+    checklist: [
+      "Meça largura, altura (pé-direito) e profundidade do espaço, contando rodapés e tomadas.",
+      "Some a profundidade das portas abertas: 52 cm de roupeiro + porta aberta precisa de passagem livre.",
+      "Meça portas de entrada, corredores e escadas: as caixas são compridas e pesadas.",
+      "Monte sobre chão nivelado e fixe o roupeiro à parede com o kit anti-tombo, sobretudo os de 200 cm.",
+      "Tenha à mão chave de fendas/Phillips, martelo de borracha e nível; confirme as ferramentas na ficha do produto.",
+      "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
+    ],
     picks: [
       {
         name: "Roupeiro Habitdesign 2 portas, branco mate, 81×180×52 cm",
         asin: "B01J7VXU54",
         link: "https://link.amazon/B05nveR4p",
+        need: "Melhor para quarto pequeno",
         blurb:
           "81 cm de largura para quartos pequenos, corredores largos ou como segundo roupeiro. Branco mate não marca dedos como o brilho e combina com qualquer parede.",
         pros: ["81 cm: cabe em quartos pequenos", "Branco mate disfarça marcas de dedos"],
@@ -108,6 +147,7 @@ const GUIDES: Record<
         name: "Roupeiro Habitdesign 3 portas e 3 gavetas, carvalho/branco, 121×180×52 cm",
         asin: "B07FXQ2LWF",
         link: "https://link.amazon/B00fc2kdj",
+        need: "Melhor para casal compacto",
         blurb:
           "O equilíbrio para quarto de casal compacto: 121 cm, três portas e três gavetas para o que não vai pendurado. O carvalho com branco aquece o quarto sem escurecer.",
         pros: ["3 gavetas para roupa dobrada", "121 cm: casal compacto bem resolvido"],
@@ -119,6 +159,7 @@ const GUIDES: Record<
         name: "Roupeiro Habitdesign 4 portas, branco brilho, 180×200×52 cm",
         asin: "B00KKNBBQE",
         link: "https://link.amazon/B0emKgxbP",
+        need: "Melhor para quem tem parede grande",
         blurb:
           "180 cm de largura e 200 cm de altura para quem tem parede: é o roupeiro de casal completo. O branco brilho reflete luz e amplia visualmente o quarto, mas pede pano macio para não riscar.",
         pros: ["180×200 cm: arrumação de casal completa", "Brilho amplia visualmente o quarto"],
@@ -129,6 +170,7 @@ const GUIDES: Record<
         name: "Roupeiro Habitdesign 3 portas e 4 gavetas, carvalho, 135×200×52 cm",
         asin: "B086J53684",
         link: "https://link.amazon/B0c4dBgyu",
+        need: "Melhor para quem precisa de gavetas",
         blurb:
           "135 cm com quatro gavetas e 200 cm de altura: mais gaveta por centímetro do que os irmãos. Bom para quem guarda muita roupa dobrada e pouca pendurada.",
         pros: ["4 gavetas: o melhor para roupa dobrada", "200 cm aproveitam a altura da parede"],
@@ -150,13 +192,25 @@ const GUIDES: Record<
   "melhores-moveis-tv": {
     title: "Melhores móveis de TV para a sala em Portugal",
     h1: "Melhores móveis de TV para a sala",
+    category: "Sala · Arrumação",
     intro:
       "Móvel de TV certo é o que é mais largo do que o televisor e esconde a cablagem sem prender o calor dos aparelhos. Seleção vendida na Amazon.es com entrega para Portugal — confirme medidas, preço atual e prazo na página do produto.",
+    summary:
+      "Resumo rápido: TV até 60 polegadas, o VASAGLE de 140 cm. Parede da TV completa, o conjunto HOMCOM com estante. Sala comprida, o modular de 190 cm. Sala pequena, o industrial de 120 cm.",
+    checklist: [
+      "O móvel deve ser mais largo do que o televisor: TV de 55\" mede cerca de 123 cm, a de 65\" cerca de 145 cm.",
+      "Confirme a altura e a profundidade das prateleiras para consolas, box e soundbar, com respiro para o calor.",
+      "Meça a parede livre e as passagens (portas e escadas) para peças de 150 cm ou mais.",
+      "Estante de parede exige fixação em parede sólida com buchas adequadas ao tipo de parede.",
+      "Planeie a passagem de cabos antes de encostar o móvel à parede.",
+      "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
+    ],
     picks: [
       {
         name: "Móvel de TV VASAGLE 140 cm, 2 portas, carvalho natural/branco",
         asin: "B0D2VKWCRX",
         link: "https://link.amazon/B0g5XGr6l",
+        need: "Melhor para TV até 60 polegadas",
         blurb:
           "140 cm com duas portas e prateleiras reguláveis: cobre televisores até cerca de 60 polegadas com margem dos lados. Carvalho natural com branco combina com salas claras e esconde o pó melhor do que preto.",
         pros: ["140 cm: margem real sob TV de 60\"", "Prateleiras reguláveis atrás das portas"],
@@ -168,6 +222,7 @@ const GUIDES: Record<
         name: "Conjunto HOMCOM móvel de TV 153,6 cm + estante de parede, preto/castanho",
         asin: "B0F5GZWS1H",
         link: "https://link.amazon/B0b48B45N",
+        need: "Melhor para resolver a parede da TV",
         blurb:
           "Móvel baixo mais estante de parede: resolve a parede da TV inteira de uma vez, com arrumação em cima e em baixo. Preto com castanho é o visual de sala de cinema caseira.",
         pros: ["Parede da TV resolvida num conjunto só", "153,6 cm para televisores grandes"],
@@ -178,6 +233,7 @@ const GUIDES: Record<
         name: "Móvel de sala modular Homely Ibiza Mini, carvalho/branco, 190 cm",
         asin: "B08P77RC5Y",
         link: "https://link.amazon/B051jll3L",
+        need: "Melhor para sala comprida",
         blurb:
           "190 cm de parede preenchida: para salas compridas e televisores grandes, com módulos de arrumação dos lados. É a opção de quem quer a sala com cara de móvel planeado sem obra.",
         pros: ["190 cm: parede de sala comprida preenchida", "Módulos laterais de arrumação"],
@@ -188,6 +244,7 @@ const GUIDES: Record<
         name: "Móvel de TV industrial tectake 120×40×50,5 cm, madeira escura",
         asin: "B0BKGSBTZ4",
         link: "https://link.amazon/B09Ou0jkr",
+        need: "Melhor para sala pequena",
         blurb:
           "120 cm em estilo industrial, madeira escura com estrutura metálica: o mais compacto da seleção, para salas pequenas e televisores até cerca de 55 polegadas.",
         pros: ["120 cm: o mais compacto da seleção", "Estilo industrial combina com sofá escuro"],
@@ -210,23 +267,52 @@ const GUIDES: Record<
 
 const PAGES: Record<string, { title: string; body: string[] }> = {
   "loja-de-moveis": {
-    title: "Loja de Móveis — guias de compra para Portugal e Espanha",
+    title: "Loja de Móveis — guias de compra para Portugal",
     body: [
-      "Guias de compra de móveis para casas reais em Portugal e Espanha, com curadoria de quem tem 27 anos de experiência montando móveis.",
+      "Guias de compra de móveis para casas reais em Portugal, com curadoria de quem tem 27 anos de experiência montando móveis. Os produtos são vendidos na Amazon.es, que entrega em Portugal na maioria dos itens vendidos e enviados pela Amazon.",
       "Comece pelos guias: sofás-cama para apartamentos pequenos, roupeiros de 2 a 4 portas e móveis de TV para a sala.",
     ],
   },
   sobre: {
     title: "Sobre — Francisco Carlos Santana, especialista em móveis",
     body: [
-      "Sou Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de experiência montando móveis. Hoje faço curadoria internacional: comparo fichas técnicas, medidas e construção para indicar móveis que valem o dinheiro, vendidos na Amazon.es com entrega para Portugal e Espanha.",
+      "Sou Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de experiência montando móveis. Hoje faço curadoria internacional: comparo fichas técnicas, medidas e construção para indicar móveis que valem o dinheiro, vendidos na Amazon.es com entrega para Portugal.",
       "Não testamos fisicamente cada produto: as comparações baseiam-se nas especificações do fabricante, nas fichas dos anúncios e na experiência prática de montagem. Confirme sempre medidas, preço, disponibilidade e prazo de entrega na Amazon.es antes de comprar.",
+    ],
+  },
+  "como-avaliamos": {
+    title: "Como avaliamos os móveis",
+    body: [
+      "Cada guia compara produtos com base nas especificações do fabricante, nas medidas e materiais declarados na ficha do anúncio e na experiência prática de 27 anos montando móveis: o que costuma desalinhar, partir ou dar trabalho na montagem entra na avaliação.",
+      "Não testamos fisicamente cada produto e não o descrevemos como testado. Quando uma característica não está confirmada na ficha, dizemos para confirmar na página do produto em vez de inventar.",
+      "Descartamos da seleção produtos indisponíveis ou com sinais claros de problema recorrente, e indicamos para que necessidade cada modelo serve — e para quem não serve.",
+    ],
+  },
+  contacto: {
+    title: "Contacto",
+    body: [
+      "Para falar connosco, use o e-mail contato@lojademoveismarilia.com.br. Respondemos sobre os guias e a curadoria; para encomendas, entregas e devoluções, o contacto é a Amazon.es, onde a compra é feita.",
+    ],
+  },
+  privacidade: {
+    title: "Privacidade",
+    body: [
+      "Este site publica guias de compra com links de afiliado. Ao clicar num link para a Amazon.es, a Amazon pode registar esse clique para atribuir a comissão, segundo as políticas dela.",
+      "Não vendemos dados pessoais. Para questões sobre os seus dados neste site, contacte contato@lojademoveismarilia.com.br.",
+    ],
+  },
+  transparencia: {
+    title: "Transparência de afiliados",
+    body: [
+      DISCLOSURE,
+      "Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções. Preços e disponibilidade mudam: confirme sempre na página do produto antes de comprar.",
     ],
   },
   divulgacao: {
     title: "Divulgação de afiliado",
     body: [
-      "Como afiliado da Amazon, ganho com compras qualificadas feitas através dos links deste site, sem custo adicional para si. Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções.",
+      DISCLOSURE,
+      "Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções.",
     ],
   },
 };
@@ -244,11 +330,13 @@ export async function generateMetadata({
   const page = GUIDES[slug] ?? PAGES[slug];
   if (!page) return {};
   const canonical = slug === "loja-de-moveis" ? `${ES_ORIGIN}/` : `${ES_ORIGIN}/${slug}`;
+  const description =
+    "summary" in page ? page.summary : page.body[0];
   return {
     title: `${page.title} | Loja de Móveis`,
-    description: page.title,
+    description,
     alternates: { canonical },
-    openGraph: { title: page.title, url: canonical, locale: "pt_PT", type: "website" },
+    openGraph: { title: page.title, description, url: canonical, locale: "pt_PT", type: "website" },
   };
 }
 
@@ -259,19 +347,23 @@ function Shell({ children }: { children: React.ReactNode }) {
         <Link href="/es/loja-de-moveis" style={{ fontWeight: 800, fontSize: 20, color: "#1a1a1a", textDecoration: "none" }}>
           Loja de Móveis
         </Link>
-        <nav style={{ display: "flex", gap: 14, flexWrap: "wrap", fontSize: 15 }}>
-          <Link href="/es/melhores-sofas-cama">Sofás-cama</Link>
-          <Link href="/es/melhores-roupeiros">Roupeiros</Link>
-          <Link href="/es/melhores-moveis-tv">Móveis de TV</Link>
+        <nav aria-label="Categorias" style={{ display: "flex", gap: 14, flexWrap: "wrap", fontSize: 15 }}>
+          <Link href="/es/melhores-sofas-cama">Sala: sofás-cama</Link>
+          <Link href="/es/melhores-roupeiros">Quarto: roupeiros</Link>
+          <Link href="/es/melhores-moveis-tv">Sala: móveis de TV</Link>
+          <Link href="/es/como-avaliamos">Como avaliamos</Link>
           <Link href="/es/sobre">Sobre</Link>
         </nav>
       </header>
       <main style={{ maxWidth: 980, margin: "0 auto", padding: "28px 20px 48px" }}>{children}</main>
       <footer style={{ borderTop: "1px solid #e5ded2", padding: "20px", fontSize: 14, color: "#555", maxWidth: 980, margin: "0 auto" }}>
+        <p>{DISCLOSURE}</p>
         <p>
-          Divulgação: como afiliado da Amazon, ganho com compras qualificadas feitas através dos
-          links deste site, sem custo adicional para si.{" "}
-          <Link href="/es/divulgacao">Como ganhamos dinheiro</Link> ·{" "}
+          <Link href="/es/como-avaliamos">Como avaliamos</Link> ·{" "}
+          <Link href="/es/sobre">Sobre</Link> ·{" "}
+          <Link href="/es/contacto">Contacto</Link> ·{" "}
+          <Link href="/es/privacidade">Privacidade</Link> ·{" "}
+          <Link href="/es/transparencia">Transparência de afiliados</Link> ·{" "}
           <a href="https://www.lojademoveismarilia.com.br/">Versão brasileira</a> ·{" "}
           <a href="https://en.lojademoveismarilia.com.br/">English version</a>
         </p>
@@ -294,26 +386,36 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
           <p key={p} style={{ fontSize: 17, lineHeight: 1.6 }}>{p}</p>
         ))}
         {slug === "loja-de-moveis" && (
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 16, marginTop: 24 }}>
-            {Object.entries(GUIDES).map(([s, g]) => (
-              <Link key={s} href={`/es/${s}`} style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 16, padding: 20, textDecoration: "none", color: "#1a1a1a" }}>
-                <strong style={{ fontSize: 18 }}>{g.h1}</strong>
-                <p style={{ color: "#555" }}>{g.picks.length} modelos comparados, com pontos fortes e fracos.</p>
-              </Link>
-            ))}
-          </div>
+          <>
+            <h2 style={{ marginTop: 32 }}>Guias por divisão e necessidade</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 16, marginTop: 16 }}>
+              {Object.entries(GUIDES).map(([s, g]) => (
+                <Link key={s} href={`/es/${s}`} style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 16, padding: 20, textDecoration: "none", color: "#1a1a1a" }}>
+                  <p style={{ color: "#8a6d3b", fontSize: 13, fontWeight: 700, margin: "0 0 6px" }}>{g.category}</p>
+                  <strong style={{ fontSize: 18 }}>{g.h1}</strong>
+                  <p style={{ color: "#555" }}>{g.picks.length} modelos comparados, com pontos fortes e fracos.</p>
+                </Link>
+              ))}
+            </div>
+          </>
         )}
       </Shell>
     );
   }
 
+  const related = Object.entries(GUIDES).filter(([s]) => s !== slug);
+
   return (
     <Shell>
-      <h1 style={{ fontSize: 34, lineHeight: 1.15 }}>{guide!.h1}</h1>
+      <p style={{ color: "#8a6d3b", fontSize: 14, fontWeight: 700, margin: "0 0 6px" }}>{guide!.category}</p>
+      <h1 style={{ fontSize: 34, lineHeight: 1.15, marginTop: 0 }}>{guide!.h1}</h1>
       <p style={{ fontSize: 17, lineHeight: 1.6 }}>{guide!.intro}</p>
+      <p style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 12, padding: "12px 16px", fontSize: 16, lineHeight: 1.6 }}>
+        {guide!.summary}
+      </p>
       <p style={{ background: "#fff8e6", border: "1px solid #f0dfae", borderRadius: 12, padding: "12px 16px", fontSize: 15 }}>
-        Divulgação: como afiliado da Amazon, ganho com compras qualificadas feitas através dos
-        links abaixo, sem custo adicional para si.
+        Divulgação: {DISCLOSURE}{" "}
+        <Link href="/es/transparencia">Transparência de afiliados</Link>
       </p>
       <div style={{ display: "grid", gap: 20, marginTop: 24 }}>
         {guide!.picks.map((pick) => (
@@ -329,11 +431,11 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
               gap: 20,
             }}
           >
-            <a href={pick.link} rel="sponsored nofollow noopener" target="_blank">
+            <a href={pick.link} rel="sponsored nofollow noopener" target="_blank" aria-label={`Ver preço e disponibilidade: ${pick.name}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={img(pick.asin)}
-                alt={pick.name}
+                alt={`Fotografia do produto: ${pick.name}`}
                 loading="lazy"
                 style={{ width: "100%", maxHeight: 320, objectFit: "contain", borderRadius: 12, background: "#fff" }}
               />
@@ -342,6 +444,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
               {pick.badge && (
                 <p style={{ color: "#1f9d55", fontWeight: 700, margin: "0 0 6px" }}>{pick.badge}</p>
               )}
+              <p style={{ color: "#8a6d3b", fontWeight: 700, fontSize: 14, margin: "0 0 4px" }}>{pick.need}</p>
               <h2 style={{ fontSize: 21, margin: "0 0 10px" }}>{pick.name}</h2>
               <p style={{ lineHeight: 1.6 }}>{pick.blurb}</p>
               <ul style={{ listStyle: "none", padding: 0, display: "grid", gap: 6 }}>
@@ -359,12 +462,21 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
                 target="_blank"
                 style={{ display: "inline-block", background: "#FFD814", color: "#111", fontWeight: 700, padding: "12px 22px", borderRadius: 999, textDecoration: "none" }}
               >
-                Ver preço atual
+                Ver preço e disponibilidade
               </a>
+              <p style={{ fontSize: 13, color: "#666", marginTop: 8 }}>
+                Link de afiliado: {DISCLOSURE}
+              </p>
             </div>
           </article>
         ))}
       </div>
+      <h2 style={{ marginTop: 40 }}>Antes de comprar: verificações de medidas e montagem</h2>
+      <ul style={{ lineHeight: 1.7, fontSize: 16 }}>
+        {guide!.checklist.map((c) => (
+          <li key={c}>{c}</li>
+        ))}
+      </ul>
       <h2 style={{ marginTop: 40 }}>Perguntas frequentes</h2>
       {guide!.faq.map((f) => (
         <div key={f.q}>
@@ -372,10 +484,19 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
           <p style={{ lineHeight: 1.6 }}>{f.a}</p>
         </div>
       ))}
+      <h2 style={{ marginTop: 40 }}>Guias relacionados</h2>
+      <ul style={{ lineHeight: 1.8, fontSize: 16 }}>
+        {related.map(([s, g]) => (
+          <li key={s}>
+            <Link href={`/es/${s}`}>{g.h1}</Link> — {g.category}
+          </li>
+        ))}
+      </ul>
       <p style={{ marginTop: 32, color: "#555", fontSize: 15 }}>
         Curadoria de Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de
         experiência montando móveis. Não testamos fisicamente cada produto: comparações baseadas
-        em especificações do fabricante e experiência prática de montagem.
+        em especificações do fabricante e experiência prática de montagem.{" "}
+        <Link href="/es/como-avaliamos">Como avaliamos</Link>
       </p>
     </Shell>
   );
