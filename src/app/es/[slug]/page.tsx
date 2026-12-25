@@ -47,6 +47,7 @@ type Guide = {
   intro: string;
   summary: string;
   checklist: string[];
+  experience: string;
   picks: Pick[];
   faq: { q: string; a: string }[];
 };
@@ -59,7 +60,7 @@ const GUIDES: Record<string, Guide> = {
     intro:
       "Sofá-cama bom é o que abre sem lutar com a sala e fecha sem deixar a almofada torta. Com 27 anos de experiência montando móveis, escolhi modelos compactos vendidos na Amazon.es com entrega para Portugal — confirme sempre medidas, preço atual e prazo de entrega na página do produto antes de comprar.",
     summary:
-      "Resumo rápido: para sala pequena de casal, o Nalui Nest de 211 cm é o equilíbrio. Para escritório ou quarto de hóspedes, o de 139 cm entra onde os outros não entram. Para quem não quer montar nada, o modular em espuma comprimida chega em caixa e expande sem ferramentas.",
+      "Resumo rápido: para sala pequena de casal, o Nalui Nest de 211 cm é o equilíbrio. Para escritório ou quarto de hóspedes, o de 139 cm entra onde os outros não entram. Para quem prefere evitar montagem, o modular em espuma comprimida chega em caixa e expande; confirme na ficha se dispensa ferramentas.",
     checklist: [
       "Meça a parede livre e deixe pelo menos 10 cm de folga de cada lado do sofá fechado.",
       "Confirme a profundidade com a cama aberta: é aí que a maioria das salas falha.",
@@ -67,6 +68,8 @@ const GUIDES: Record<string, Guide> = {
       "Verifique se o mecanismo é clic-clac ou gaveta e se há espaço para abrir sem mover outros móveis.",
       "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
     ],
+    experience:
+      "Exemplo da prática de montagem: em sofá-cama, o erro mais comum que vi em 27 anos não é a largura fechado, é a profundidade com a cama aberta a bater na mesa de centro ou a bloquear a passagem. Por isso cada modelo aqui é julgado pela medida aberto e pelo mecanismo, não só pelo aspeto fechado.",
     picks: [
       {
         name: "Sofá-cama Nalui Nest 3 lugares, 211 cm, cinzento escuro",
@@ -75,7 +78,7 @@ const GUIDES: Record<string, Guide> = {
         need: "Melhor para sala pequena de casal",
         blurb:
           "Três lugares com 211 cm de largura: é o tamanho que resolve sala de apartamento sem engolir a parede inteira. O cinzento escuro disfarça o uso diário melhor do que tons claros, o que importa num sofá que também é cama de hóspedes.",
-        pros: ["211 cm: cabe em salas estreitas", "Cinzento escuro disfarça manchas"],
+        pros: ["211 cm: confirme a parede livre e a profundidade aberto", "Cinzento escuro disfarça manchas"],
         cons: ["Confirme a profundidade aberto antes de comprar"],
         colorNote: "Cor segura para uso diário e visitas.",
         badge: "★ Melhor opção no momento",
@@ -86,8 +89,8 @@ const GUIDES: Record<string, Guide> = {
         link: "https://link.amazon/B09N1GFv0",
         need: "Melhor para escritório e quarto de hóspedes",
         blurb:
-          "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. Dois lugares honestos: senta um casal, dorme uma pessoa com conforto.",
-        pros: ["139 cm: entra onde os outros não entram", "Ideal para escritório/quarto de hóspedes"],
+          "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. Dois lugares: senta um casal e, aberto, tende a servir para uma pessoa dormir — confirme as medidas da cama aberta na ficha.",
+        pros: ["139 cm: mais fácil de encaixar em divisões pequenas", "Ideal para escritório/quarto de hóspedes"],
         cons: ["Cama de casal apertada para duas pessoas"],
         colorNote: "Azul-marinho combina com madeira clara e branco.",
       },
@@ -95,10 +98,10 @@ const GUIDES: Record<string, Guide> = {
         name: "Sofá modular Galyar Cube em espuma comprimida, bege, 2 peças",
         asin: "B0F9THH7ZD",
         link: "https://link.amazon/B0e23tY5A",
-        need: "Melhor para quem não quer montar nada",
+        need: "Melhor para quem prefere evitar montagem",
         blurb:
-          "Espuma comprimida sem estrutura rígida: chega em caixa, expande e monta-se sem ferramentas. As duas peças separam-se e viram assentos extra quando há visitas. Por não ter armação, é leve para mudar de divisão.",
-        pros: ["Sem montagem nem ferramentas", "Peças separáveis viram assentos extra"],
+          "Espuma comprimida sem estrutura rígida: chega em caixa e expande; confirme na ficha do produto se a montagem dispensa ferramentas. As duas peças separam-se e viram assentos extra quando há visitas. Por não ter armação, é leve para mudar de divisão.",
+        pros: ["Espuma comprimida: confirme a montagem na ficha", "Peças separáveis viram assentos extra"],
         cons: ["Bege claro pede mais cuidado com manchas", "Sem armação: apoio mais macio"],
         colorNote: "Bege luminoso, mas é a cor que mais mostra sujidade.",
       },
@@ -130,6 +133,8 @@ const GUIDES: Record<string, Guide> = {
       "Tenha à mão chave de fendas/Phillips, martelo de borracha e nível; confirme as ferramentas na ficha do produto.",
       "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
     ],
+    experience:
+      "Exemplo da prática de montagem: roupeiro montado fora de esquadro ou sobre chão desnivelado nasce com porta desalinhada e gaveta a prender, mesmo sendo novo. Por isso valorizo estrutura, nivelamento e fixação anti-tombo tanto como a largura — e indico confirmar ferramentas e ferragens na ficha.",
     picks: [
       {
         name: "Roupeiro Habitdesign 2 portas, branco mate, 81×180×52 cm",
@@ -138,7 +143,7 @@ const GUIDES: Record<string, Guide> = {
         need: "Melhor para quarto pequeno",
         blurb:
           "81 cm de largura para quartos pequenos, corredores largos ou como segundo roupeiro. Branco mate não marca dedos como o brilho e combina com qualquer parede.",
-        pros: ["81 cm: cabe em quartos pequenos", "Branco mate disfarça marcas de dedos"],
+        pros: ["81 cm: pensado para quartos pequenos", "Branco mate disfarça marcas de dedos"],
         cons: ["Sem gavetas: organização só com prateleiras/varão"],
         colorNote: "Branco mate é a escolha mais fácil de manter.",
       },
@@ -204,6 +209,8 @@ const GUIDES: Record<string, Guide> = {
       "Planeie a passagem de cabos antes de encostar o móvel à parede.",
       "Confirme prazo e custo de entrega para o seu código postal em Portugal antes de finalizar.",
     ],
+    experience:
+      "Exemplo da prática de montagem: móvel de TV bonito mas sem respiro atrás cozinha consolas e boxes, e cabo curto obriga a afastar o móvel da parede. Por isso comparo largura face ao televisor, altura das prateleiras e passagem de cabos antes do acabamento.",
     picks: [
       {
         name: "Móvel de TV VASAGLE 140 cm, 2 portas, carvalho natural/branco",
@@ -246,7 +253,7 @@ const GUIDES: Record<string, Guide> = {
         need: "Melhor para sala pequena",
         blurb:
           "120 cm em estilo industrial, madeira escura com estrutura metálica: o mais compacto da seleção, para salas pequenas e televisores até cerca de 55 polegadas.",
-        pros: ["120 cm: o mais compacto da seleção", "Estilo industrial combina com sofá escuro"],
+        pros: ["120 cm: o mais compacto desta seleção", "Estilo industrial combina com sofá escuro"],
         cons: ["Madeira escura escurece salas sem luz"],
         colorNote: "Madeira escura pede parede clara atrás.",
       },
@@ -284,6 +291,7 @@ const PAGES: Record<string, { title: string; body: string[] }> = {
     body: [
       "Cada guia compara produtos com base nas especificações do fabricante, nas medidas e materiais declarados na ficha do anúncio e na experiência prática de 27 anos montando móveis: o que costuma desalinhar, partir ou dar trabalho na montagem entra na avaliação.",
       "Não testamos fisicamente cada produto e não o descrevemos como testado. Quando uma característica não está confirmada na ficha, dizemos para confirmar na página do produto em vez de inventar.",
+      "Exemplos reais de como a experiência entra no critério: roupeiro fora de esquadro gera porta desalinhada e gaveta a prender; sofá-cama falha mais pela profundidade aberto do que pela largura fechado; móvel de TV sem respiro aquece consolas e boxes. São estes pontos que verificamos na ficha de cada modelo.",
       "Descartamos da seleção produtos indisponíveis ou com sinais claros de problema recorrente, e indicamos para que necessidade cada modelo serve — e para quem não serve.",
     ],
   },
@@ -307,13 +315,6 @@ const PAGES: Record<string, { title: string; body: string[] }> = {
       "Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções. Preços e disponibilidade mudam: confirme sempre na página do produto antes de comprar.",
     ],
   },
-  divulgacao: {
-    title: "Divulgação de afiliado",
-    body: [
-      DISCLOSURE,
-      "Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções.",
-    ],
-  },
 };
 
 export function generateStaticParams() {
@@ -335,9 +336,81 @@ export async function generateMetadata({
   return {
     title: `${page.title} | Loja de Móveis`,
     description,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+      languages: { "pt-PT": canonical, "x-default": canonical },
+    },
+    robots: { index: true, follow: true },
     openGraph: { title: page.title, description, url: canonical, locale: "pt_PT", type: "website" },
   };
+}
+
+
+function JsonLd({ slug, title, description, isGuide }: { slug: string; title: string; description: string; isGuide: boolean }) {
+  const url = slug === "loja-de-moveis" ? `${ES_ORIGIN}/` : `${ES_ORIGIN}/${slug}`;
+  const graph: Record<string, unknown>[] = [
+    {
+      "@type": "Organization",
+      "@id": `${ES_ORIGIN}/#organization`,
+      name: "Loja de Móveis",
+      url: `${ES_ORIGIN}/`,
+      founder: { "@id": `${ES_ORIGIN}/#francisco` },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${ES_ORIGIN}/#website`,
+      name: "Loja de Móveis",
+      url: `${ES_ORIGIN}/`,
+      inLanguage: "pt-PT",
+      publisher: { "@id": `${ES_ORIGIN}/#organization` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${ES_ORIGIN}/#francisco`,
+      name: "Francisco Carlos Santana",
+      jobTitle: "Especialista em móveis",
+      description:
+        "Especialista brasileiro em móveis com 27 anos de experiência montando móveis; curadoria de guias de compra para Portugal.",
+      url: `${ES_ORIGIN}/sobre`,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: `${ES_ORIGIN}/` },
+        ...(slug === "loja-de-moveis"
+          ? []
+          : [{ "@type": "ListItem", position: 2, name: title, item: url }]),
+      ],
+    },
+  ];
+  if (isGuide) {
+    graph.push({
+      "@type": "Article",
+      headline: title,
+      description,
+      inLanguage: "pt-PT",
+      author: { "@id": `${ES_ORIGIN}/#francisco` },
+      publisher: { "@id": `${ES_ORIGIN}/#organization` },
+      mainEntityOfPage: url,
+    });
+  }
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }),
+      }}
+    />
+  );
+}
+
+function Breadcrumbs({ title }: { title?: string }) {
+  return (
+    <nav aria-label="breadcrumb" style={{ fontSize: 14, color: "#666", marginBottom: 14 }}>
+      <a href="https://es.lojademoveismarilia.com.br/">Início</a>
+      {title ? <> {" › "} <span aria-current="page">{title}</span></> : null}
+    </nav>
+  );
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
@@ -381,6 +454,8 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
   if (page) {
     return (
       <Shell>
+        <JsonLd slug={slug} title={page.title} description={page.body[0] ?? page.title} isGuide={false} />
+        <Breadcrumbs title={slug === "loja-de-moveis" ? undefined : page.title} />
         <h1 style={{ fontSize: 34, lineHeight: 1.15 }}>{page.title}</h1>
         {page.body.map((p) => (
           <p key={p} style={{ fontSize: 17, lineHeight: 1.6 }}>{p}</p>
@@ -407,6 +482,8 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
 
   return (
     <Shell>
+      <JsonLd slug={slug} title={guide!.h1} description={guide!.summary} isGuide />
+      <Breadcrumbs title={guide!.h1} />
       <p style={{ color: "#8a6d3b", fontSize: 14, fontWeight: 700, margin: "0 0 6px" }}>{guide!.category}</p>
       <h1 style={{ fontSize: 34, lineHeight: 1.15, marginTop: 0 }}>{guide!.h1}</h1>
       <p style={{ fontSize: 17, lineHeight: 1.6 }}>{guide!.intro}</p>
@@ -416,6 +493,34 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
       <p style={{ background: "#fff8e6", border: "1px solid #f0dfae", borderRadius: 12, padding: "12px 16px", fontSize: 15 }}>
         Divulgação: {DISCLOSURE}{" "}
         <a href="https://es.lojademoveismarilia.com.br/transparencia">Transparência de afiliados</a>
+      </p>
+      <h2 style={{ marginTop: 32 }}>Comparativo rápido</h2>
+      <div style={{ overflowX: "auto", background: "#fff", border: "1px solid #e5ded2", borderRadius: 12 }}>
+        <table style={{ borderCollapse: "collapse", width: "100%", fontSize: 15, minWidth: 640 }}>
+          <thead>
+            <tr style={{ textAlign: "left", background: "#faf7f2" }}>
+              <th style={{ padding: 12 }}>Modelo</th>
+              <th style={{ padding: 12 }}>Melhor para</th>
+              <th style={{ padding: 12 }}>Ponto forte</th>
+              <th style={{ padding: 12 }}>Limitação a confirmar</th>
+            </tr>
+          </thead>
+          <tbody>
+            {guide!.picks.map((pick) => (
+              <tr key={pick.asin} style={{ borderTop: "1px solid #eee5d5" }}>
+                <td style={{ padding: 12 }}>
+                  <a href={pick.link} rel="sponsored nofollow noopener" target="_blank">{pick.name}</a>
+                </td>
+                <td style={{ padding: 12 }}>{pick.need}</td>
+                <td style={{ padding: 12 }}>{pick.pros[0]}</td>
+                <td style={{ padding: 12 }}>{pick.cons[0]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p style={{ lineHeight: 1.6, fontSize: 16 }}>
+        <strong>Da experiência de montagem:</strong> {guide!.experience}
       </p>
       <div style={{ display: "grid", gap: 20, marginTop: 24 }}>
         {guide!.picks.map((pick) => (
@@ -437,6 +542,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
                 src={img(pick.asin)}
                 alt={`Fotografia do produto: ${pick.name}`}
                 loading="lazy"
+                decoding="async"
                 style={{ width: "100%", maxHeight: 320, objectFit: "contain", borderRadius: 12, background: "#fff" }}
               />
             </a>
@@ -465,7 +571,8 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
                 Ver preço e disponibilidade
               </a>
               <p style={{ fontSize: 13, color: "#666", marginTop: 8 }}>
-                Link de afiliado: {DISCLOSURE}
+                Link de afiliado Amazon.es.{" "}
+                <a href="https://es.lojademoveismarilia.com.br/transparencia">Transparência</a>
               </p>
             </div>
           </article>
