@@ -151,6 +151,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema).replace(/</g, "\\u003c") }}
         />
+        <meta name="msvalidate.01" content="9D0C9A63B6A0E74283A1A541CEDAAB61"/>
         <meta name="p:domain_verify" content="880750888dee14eafd9092943bb81f49"/>
         <meta name="p:domain_verify" content="718e748777b16c73469a7a9858630d84"/>
         {/* META PIXEL - ID 1568286774780420 */}
