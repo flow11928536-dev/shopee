@@ -7,8 +7,8 @@ const PUBLISHED_DATE = "2026-07-27";
 const MODIFIED_DATE = "2026-08-28";
 
 export const metadata: Metadata = {
-  title: "Como Escolher Mesa de Jantar 4 e 6 Cadeiras: Medidas Certas e 5 Erros que Entortam em 1 Ano | 2026",
-  description: "Guia de montador 27 anos: mesa 4 cadeiras 120-140cm precisa 3x2m, mesa 6 cadeiras 160-180cm precisa 3,5x2,5m. Altura 75-77cm, 75cm circulação, MDF 25mm vs madeira maciça. Veja mesa jantar + cadeiras + banquetas Slim Confort.",
+  title: "Como Escolher Mesa de Jantar 4 e 6 Cadeiras | 2026",
+  description: "Guia de montador 27 anos: mesa 4 cadeiras 120-140cm precisa 3x2m, mesa 6 cadeiras 160-180cm precisa 3,5x2,5m. Altura 75-77cm, 75cm circulação, MDF 25mm.",
   alternates: { canonical: `${SITE.url}/guias/como-escolher-mesa` },
   openGraph: {
     title: "Como Escolher Mesa de Jantar 4 e 6 Cadeiras - Guia 2026",

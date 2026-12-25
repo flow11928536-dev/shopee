@@ -44,11 +44,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Montador de móveis em Marília indica móveis | Loja de Móveis Marília",
+    default: "Loja de Móveis Marília | Curadoria de montador",
     template: "%s | Loja de Móveis Marília",
   },
   description:
-    "Curadoria de móveis de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Compare medidas, materiais, avaliações e ofertas na Amazon, no Mercado Livre e na Shopee antes de comprar.",
+    "Curadoria de Francisco, 27 anos montando móveis em Marília-SP. Compare medidas e materiais antes de comprar.",
   robots: {
     index: true,
     follow: true,
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     siteName: "Loja de Móveis Marília",
     locale: "pt_BR",
     url: SITE.url,
-    title: "Montador de móveis em Marília indica móveis | Loja de Móveis Marília",
+    title: "Loja de Móveis Marília | Curadoria de montador",
     description: "Francisco Carlos Santana, montador em Marília-SP com 27 anos de experiência, indica móveis com medidas, materiais e pontos de atenção antes de você abrir o anúncio.",
     images: [
       {
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Montador de móveis em Marília indica móveis | Loja de Móveis Marília',
+    title: 'Loja de Móveis Marília | Curadoria de montador',
     description: 'Curadoria de Francisco Carlos Santana, montador em Marília-SP há 27 anos: medidas, materiais, montagem e pontos de atenção antes de comprar.',
     images: [`${SITE.url}/banners/og-image.jpg`],
   },
