@@ -89,9 +89,9 @@ const GUIDES: Record<string, Guide> = {
         link: "https://link.amazon/B09N1GFv0",
         need: "Melhor para escritório e quarto de hóspedes",
         blurb:
-          "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. Dois lugares: senta um casal e, aberto, tende a servir para uma pessoa dormir — confirme as medidas da cama aberta na ficha.",
+          "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. A capacidade para dormir e o conforto dependem das medidas da cama aberta, da espessura e da densidade do enchimento: confirme esses dados na ficha do fabricante antes de comprar.",
         pros: ["139 cm: mais fácil de encaixar em divisões pequenas", "Ideal para escritório/quarto de hóspedes"],
-        cons: ["Cama de casal apertada para duas pessoas"],
+        cons: ["Confirme na ficha se a cama aberta serve para uma ou duas pessoas"],
         colorNote: "Azul-marinho combina com madeira clara e branco.",
       },
       {
@@ -185,7 +185,7 @@ const GUIDES: Record<string, Guide> = {
     faq: [
       {
         q: "Que profundidade deve ter um roupeiro?",
-        a: "Estes modelos têm 52 cm de profundidade, o suficiente para cabides de adulto sem esmagar os ombros da roupa. Abaixo de 50 cm, os cabides começam a bater nas portas.",
+        a: "Estes modelos têm 52 cm de profundidade exterior. Se isso chega para os seus cabides depende do tipo de cabide, da roupa e do espaço interno útil (a profundidade interior é menor do que a exterior): confirme as medidas internas e do varão na ficha do produto antes de comprar.",
       },
       {
         q: "A Amazon.es entrega roupeiros em Portugal?",
@@ -284,6 +284,7 @@ const PAGES: Record<string, { title: string; body: string[] }> = {
     body: [
       "Sou Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de experiência montando móveis. Hoje faço curadoria internacional: comparo fichas técnicas, medidas e construção para indicar móveis que valem o dinheiro, vendidos na Amazon.es com entrega para Portugal.",
       "Não testamos fisicamente cada produto: as comparações baseiam-se nas especificações do fabricante, nas fichas dos anúncios e na experiência prática de montagem. Confirme sempre medidas, preço, disponibilidade e prazo de entrega na Amazon.es antes de comprar.",
+      "A experiência vem de 27 anos a montar móveis de todos os tipos — roupeiros, cozinhas, racks e painéis — em Marília e região, no Brasil. Hoje já não monto pessoalmente: indico outros profissionais e dedico-me à curadoria, ajudando a escolher móveis que cabem na casa, passam nas portas e não dão problema na montagem. É esse olhar prático que aplico a cada guia para Portugal.",
     ],
   },
   "como-avaliamos": {
@@ -302,16 +303,22 @@ const PAGES: Record<string, { title: string; body: string[] }> = {
     ],
   },
   privacidade: {
-    title: "Privacidade",
+    title: "Política de Privacidade (RGPD)",
     body: [
-      "Este site publica guias de compra com links de afiliado. Ao clicar num link para a Amazon.es, a Amazon pode registar esse clique para atribuir a comissão, segundo as políticas dela.",
-      "Não vendemos dados pessoais. Para questões sobre os seus dados neste site, contacte contato@lojademoveismarilia.com.br.",
+      "Responsável pelo tratamento: Francisco Carlos Santana, curador deste site de guias de compra de móveis dirigido a Portugal. Contacto para questões de privacidade: contato@lojademoveismarilia.com.br.",
+      "Dados que tratamos: não pedimos registo nem recolhemos dados através de formulários neste site. Ao navegar, o alojamento (Cloudflare) regista dados técnicos habituais de acesso, como endereço IP, navegador e páginas visitadas, para segurança e funcionamento do site. Se nos escrever por e-mail, tratamos o seu endereço e o conteúdo da mensagem apenas para responder.",
+      "Cookies e tecnologias semelhantes: este site pode utilizar cookies e tecnologias de medição e publicidade (por exemplo, pixel da Meta) para compreender a utilização das páginas e medir cliques nos links de afiliado. Pode bloquear ou apagar cookies nas definições do seu navegador; o site continua a funcionar, embora a medição deixe de registar a sua visita. Ao clicar num link de afiliado para a Amazon.es, a Amazon pode colocar os seus próprios cookies para atribuir a comissão, segundo a política de privacidade dela, que deve consultar.",
+      "Finalidades e base legal: funcionamento e segurança do site (interesse legítimo), resposta a mensagens (diligências a seu pedido) e medição de audiência e de cliques de afiliado (interesse legítimo, com possibilidade de oposição através do bloqueio de cookies no navegador). Não vendemos dados pessoais nem os utilizamos para decisões automatizadas com efeitos jurídicos.",
+      "Partilha e transferências: os dados técnicos podem ser processados por prestadores como a Cloudflare (alojamento), a Meta (medição/publicidade) e a Amazon.es (afiliação), o que pode implicar transferência de dados para fora do Espaço Económico Europeu, incluindo o Brasil e os Estados Unidos, ao abrigo dos mecanismos de transferência aplicáveis de cada prestador.",
+      "Conservação: os registos técnicos são conservados apenas pelo período necessário às finalidades acima; as mensagens de e-mail são conservadas enquanto forem necessárias para responder e acompanhar o assunto.",
+      "Os seus direitos ao abrigo do RGPD: acesso, retificação, apagamento, limitação, portabilidade e oposição ao tratamento dos seus dados pessoais. Para exercê-los, escreva para contato@lojademoveismarilia.com.br. Tem ainda o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), em Portugal.",
+      "Atualizações: esta política pode ser atualizada quando o site ou os prestadores mudarem; a versão em vigor é a publicada nesta página.",
     ],
   },
   transparencia: {
     title: "Transparência de afiliados",
     body: [
-      DISCLOSURE,
+      "Este site participa no Programa de Afiliados da Amazon.es: os links de compra são links de afiliado e podem gerar uma comissão para o site quando uma compra qualificada é feita através deles. A declaração formal do programa está no rodapé de todas as páginas.",
       "Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções. Preços e disponibilidade mudam: confirme sempre na página do produto antes de comprar.",
     ],
   },
