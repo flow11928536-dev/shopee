@@ -43,6 +43,13 @@ const CATEGORY_SEO: Record<string, { title: string; description: string; intro: 
     fits: "Quem quer relaxar de verdade na sala e mediu o espaço com o retrátil aberto, incluindo a circulação que sobra.",
     notFits: "Sala onde o assento aberto trava a passagem, ou quem precisa de um sofá leve para mudar de lugar toda semana.",
   },
+  geladeiras: {
+    title: "Melhores geladeiras Frost Free: Consul e Brastemp",
+    description: "Procurando a melhor geladeira frost free? Compare Consul, Brastemp e Electrolux por capacidade, medidas, voltagem e avaliações antes de comprar.",
+    intro: "Geladeira frost free boa é a que cabe no nicho, passa na porta e atende o tamanho da família sem sobrar nem faltar. Compare os modelos abaixo por capacidade útil, medidas externas, posição do freezer e voltagem — e confira a oferta atual antes de fechar.",
+    fits: "Quem mediu largura, profundidade e altura do espaço, sabe a voltagem da casa e quer comparar Consul, Brastemp e Electrolux lado a lado.",
+    notFits: "Quem ainda não mediu o nicho e o caminho de entrega, ou espera preço e frete fixos sem conferir o anúncio.",
+  },
   cozinhas: {
     title: "Cozinhas compactas e moduladas em oferta",
     description: "Cozinhas compactas e moduladas selecionadas com olhar de montador: confira tampo e cuba inclusos, esquadro da parede, ferragens e avaliações antes de fechar a compra.",
