@@ -1,0 +1,369 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+
+// Páginas em português europeu para Portugal/Espanha (es.lojademoveismarilia.com.br).
+// Links Amazon.es com a tag lojademoveism-21, gerados pelo dono via SiteStripe.
+// Preços nunca são mostrados aqui: mudam — o leitor confirma o preço atual
+// na Amazon.es através dos links.
+const ES_ORIGIN = "https://es.lojademoveismarilia.com.br";
+
+type Pick = {
+  name: string;
+  asin: string;
+  link: string;
+  blurb: string;
+  pros: string[];
+  cons: string[];
+  colorNote: string;
+  badge?: string;
+};
+
+const img = (asin: string) =>
+  `https://images-eu.ssl-images-amazon.com/images/P/${asin}.01.LZZZZZZZ.jpg`;
+
+const GUIDES: Record<
+  string,
+  { title: string; h1: string; intro: string; picks: Pick[]; faq: { q: string; a: string }[] }
+> = {
+  "melhores-sofas-cama": {
+    title: "Melhores sofás-cama para apartamentos pequenos em Portugal",
+    h1: "Melhores sofás-cama para apartamentos pequenos",
+    intro:
+      "Sofá-cama bom é o que abre sem lutar com a sala e fecha sem deixar a almofada torta. Com 27 anos de experiência montando móveis, escolhi modelos compactos vendidos na Amazon.es com entrega para Portugal — confirme sempre medidas, preço atual e prazo de entrega na página do produto antes de comprar.",
+    picks: [
+      {
+        name: "Sofá-cama Nalui Nest 3 lugares, 211 cm, cinzento escuro",
+        asin: "B0FCSKSTQG",
+        link: "https://link.amazon/B0eFtag8T",
+        blurb:
+          "Três lugares com 211 cm de largura: é o tamanho que resolve sala de apartamento sem engolir a parede inteira. O cinzento escuro disfarça o uso diário melhor do que tons claros, o que importa num sofá que também é cama de hóspedes.",
+        pros: ["211 cm: cabe em salas estreitas", "Cinzento escuro disfarça manchas"],
+        cons: ["Confirme a profundidade aberto antes de comprar"],
+        colorNote: "Cor segura para uso diário e visitas.",
+        badge: "★ Melhor opção no momento",
+      },
+      {
+        name: "Sofá-cama Nalui Nest 2 lugares, 139 cm, azul-marinho",
+        asin: "B0F1NHL776",
+        link: "https://link.amazon/B09N1GFv0",
+        blurb:
+          "Com 139 cm é o modelo para quartos de hóspedes, escritórios e salas muito pequenas. Dois lugares honestos: senta um casal, dorme uma pessoa com conforto.",
+        pros: ["139 cm: entra onde os outros não entram", "Ideal para escritório/quarto de hóspedes"],
+        cons: ["Cama de casal apertada para duas pessoas"],
+        colorNote: "Azul-marinho combina com madeira clara e branco.",
+      },
+      {
+        name: "Sofá modular Galyar Cube em espuma comprimida, bege, 2 peças",
+        asin: "B0F9THH7ZD",
+        link: "https://link.amazon/B0e23tY5A",
+        blurb:
+          "Espuma comprimida sem estrutura rígida: chega em caixa, expande e monta-se sem ferramentas. As duas peças separam-se e viram assentos extra quando há visitas. Por não ter armação, é leve para mudar de divisão.",
+        pros: ["Sem montagem nem ferramentas", "Peças separáveis viram assentos extra"],
+        cons: ["Bege claro pede mais cuidado com manchas", "Sem armação: apoio mais macio"],
+        colorNote: "Bege luminoso, mas é a cor que mais mostra sujidade.",
+      },
+    ],
+    faq: [
+      {
+        q: "A Amazon.es entrega sofás em Portugal?",
+        a: "Na maioria dos itens vendidos e enviados pela Amazon, sim. Confirme o prazo e o custo de entrega para o seu código postal na página do produto antes de finalizar.",
+      },
+      {
+        q: "Que largura de sofá-cama cabe numa sala pequena?",
+        a: "Meça a parede livre e deixe pelo menos 10 cm de folga de cada lado. Para salas estreitas, modelos de 139 a 211 cm costumam ser o ponto certo — e confirme a profundidade com a cama aberta.",
+      },
+    ],
+  },
+  "melhores-roupeiros": {
+    title: "Melhores roupeiros para quartos em Portugal: 2, 3 e 4 portas",
+    h1: "Melhores roupeiros: 2, 3 e 4 portas",
+    intro:
+      "Roupeiro é o móvel que mais sofre com montagem mal feita: porta desalinhada e gaveta que prende nascem de estrutura fora de esquadro. Estes modelos Habitdesign vendidos na Amazon.es cobrem do quarto pequeno ao casal — confirme medidas, preço atual e entrega para Portugal na página do produto.",
+    picks: [
+      {
+        name: "Roupeiro Habitdesign 2 portas, branco mate, 81×180×52 cm",
+        asin: "B01J7VXU54",
+        link: "https://link.amazon/B05nveR4p",
+        blurb:
+          "81 cm de largura para quartos pequenos, corredores largos ou como segundo roupeiro. Branco mate não marca dedos como o brilho e combina com qualquer parede.",
+        pros: ["81 cm: cabe em quartos pequenos", "Branco mate disfarça marcas de dedos"],
+        cons: ["Sem gavetas: organização só com prateleiras/varão"],
+        colorNote: "Branco mate é a escolha mais fácil de manter.",
+      },
+      {
+        name: "Roupeiro Habitdesign 3 portas e 3 gavetas, carvalho/branco, 121×180×52 cm",
+        asin: "B07FXQ2LWF",
+        link: "https://link.amazon/B00fc2kdj",
+        blurb:
+          "O equilíbrio para quarto de casal compacto: 121 cm, três portas e três gavetas para o que não vai pendurado. O carvalho com branco aquece o quarto sem escurecer.",
+        pros: ["3 gavetas para roupa dobrada", "121 cm: casal compacto bem resolvido"],
+        cons: ["180 cm de altura: confirme o pé-direito e a passagem"],
+        colorNote: "Carvalho/branco: quente sem pesar no quarto.",
+        badge: "★ Melhor opção no momento",
+      },
+      {
+        name: "Roupeiro Habitdesign 4 portas, branco brilho, 180×200×52 cm",
+        asin: "B00KKNBBQE",
+        link: "https://link.amazon/B0emKgxbP",
+        blurb:
+          "180 cm de largura e 200 cm de altura para quem tem parede: é o roupeiro de casal completo. O branco brilho reflete luz e amplia visualmente o quarto, mas pede pano macio para não riscar.",
+        pros: ["180×200 cm: arrumação de casal completa", "Brilho amplia visualmente o quarto"],
+        cons: ["Branco brilho marca dedos e riscos", "Peça grande: confirme portas e escadas"],
+        colorNote: "Brilho bonito, manutenção mais exigente.",
+      },
+      {
+        name: "Roupeiro Habitdesign 3 portas e 4 gavetas, carvalho, 135×200×52 cm",
+        asin: "B086J53684",
+        link: "https://link.amazon/B0c4dBgyu",
+        blurb:
+          "135 cm com quatro gavetas e 200 cm de altura: mais gaveta por centímetro do que os irmãos. Bom para quem guarda muita roupa dobrada e pouca pendurada.",
+        pros: ["4 gavetas: o melhor para roupa dobrada", "200 cm aproveitam a altura da parede"],
+        cons: ["Carvalho escuro pesa em quartos sem luz natural"],
+        colorNote: "Carvalho pede quarto com boa luz.",
+      },
+    ],
+    faq: [
+      {
+        q: "Que profundidade deve ter um roupeiro?",
+        a: "Estes modelos têm 52 cm de profundidade, o suficiente para cabides de adulto sem esmagar os ombros da roupa. Abaixo de 50 cm, os cabides começam a bater nas portas.",
+      },
+      {
+        q: "A Amazon.es entrega roupeiros em Portugal?",
+        a: "Na maioria dos itens vendidos e enviados pela Amazon, sim. Confirme prazo e custo para o seu código postal na página do produto, e meça portas e escadas: as caixas são compridas.",
+      },
+    ],
+  },
+  "melhores-moveis-tv": {
+    title: "Melhores móveis de TV para a sala em Portugal",
+    h1: "Melhores móveis de TV para a sala",
+    intro:
+      "Móvel de TV certo é o que é mais largo do que o televisor e esconde a cablagem sem prender o calor dos aparelhos. Seleção vendida na Amazon.es com entrega para Portugal — confirme medidas, preço atual e prazo na página do produto.",
+    picks: [
+      {
+        name: "Móvel de TV VASAGLE 140 cm, 2 portas, carvalho natural/branco",
+        asin: "B0D2VKWCRX",
+        link: "https://link.amazon/B0g5XGr6l",
+        blurb:
+          "140 cm com duas portas e prateleiras reguláveis: cobre televisores até cerca de 60 polegadas com margem dos lados. Carvalho natural com branco combina com salas claras e esconde o pó melhor do que preto.",
+        pros: ["140 cm: margem real sob TV de 60\"", "Prateleiras reguláveis atrás das portas"],
+        cons: ["Confirme a altura dos aparelhos nas prateleiras"],
+        colorNote: "Carvalho/branco: o mais fácil de combinar.",
+        badge: "★ Melhor opção no momento",
+      },
+      {
+        name: "Conjunto HOMCOM móvel de TV 153,6 cm + estante de parede, preto/castanho",
+        asin: "B0F5GZWS1H",
+        link: "https://link.amazon/B0b48B45N",
+        blurb:
+          "Móvel baixo mais estante de parede: resolve a parede da TV inteira de uma vez, com arrumação em cima e em baixo. Preto com castanho é o visual de sala de cinema caseira.",
+        pros: ["Parede da TV resolvida num conjunto só", "153,6 cm para televisores grandes"],
+        cons: ["Preto mostra pó com facilidade", "Estante de parede exige fixação bem feita"],
+        colorNote: "Preto/castanho: bonito, mas denuncia o pó.",
+      },
+      {
+        name: "Móvel de sala modular Homely Ibiza Mini, carvalho/branco, 190 cm",
+        asin: "B08P77RC5Y",
+        link: "https://link.amazon/B051jll3L",
+        blurb:
+          "190 cm de parede preenchida: para salas compridas e televisores grandes, com módulos de arrumação dos lados. É a opção de quem quer a sala com cara de móvel planeado sem obra.",
+        pros: ["190 cm: parede de sala comprida preenchida", "Módulos laterais de arrumação"],
+        cons: ["Peça grande: meça a parede e as passagens"],
+        colorNote: "Carvalho/branco mantém a sala luminosa.",
+      },
+      {
+        name: "Móvel de TV industrial tectake 120×40×50,5 cm, madeira escura",
+        asin: "B0BKGSBTZ4",
+        link: "https://link.amazon/B09Ou0jkr",
+        blurb:
+          "120 cm em estilo industrial, madeira escura com estrutura metálica: o mais compacto da seleção, para salas pequenas e televisores até cerca de 55 polegadas.",
+        pros: ["120 cm: o mais compacto da seleção", "Estilo industrial combina com sofá escuro"],
+        cons: ["Madeira escura escurece salas sem luz"],
+        colorNote: "Madeira escura pede parede clara atrás.",
+      },
+    ],
+    faq: [
+      {
+        q: "Que largura de móvel para um televisor de 55 ou 65 polegadas?",
+        a: "O móvel deve ser mais largo do que o televisor: uma TV de 55\" mede cerca de 123 cm e uma de 65\" cerca de 145 cm. Para 55\", mire 140 cm; para 65\", mire 160 cm ou mais.",
+      },
+      {
+        q: "A Amazon.es entrega móveis de TV em Portugal?",
+        a: "Na maioria dos itens vendidos e enviados pela Amazon, sim. Confirme prazo e custo de entrega para o seu código postal na página do produto antes de comprar.",
+      },
+    ],
+  },
+};
+
+const PAGES: Record<string, { title: string; body: string[] }> = {
+  "loja-de-moveis": {
+    title: "Loja de Móveis — guias de compra para Portugal e Espanha",
+    body: [
+      "Guias de compra de móveis para casas reais em Portugal e Espanha, com curadoria de quem tem 27 anos de experiência montando móveis.",
+      "Comece pelos guias: sofás-cama para apartamentos pequenos, roupeiros de 2 a 4 portas e móveis de TV para a sala.",
+    ],
+  },
+  sobre: {
+    title: "Sobre — Francisco Carlos Santana, especialista em móveis",
+    body: [
+      "Sou Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de experiência montando móveis. Hoje faço curadoria internacional: comparo fichas técnicas, medidas e construção para indicar móveis que valem o dinheiro, vendidos na Amazon.es com entrega para Portugal e Espanha.",
+      "Não testamos fisicamente cada produto: as comparações baseiam-se nas especificações do fabricante, nas fichas dos anúncios e na experiência prática de montagem. Confirme sempre medidas, preço, disponibilidade e prazo de entrega na Amazon.es antes de comprar.",
+    ],
+  },
+  divulgacao: {
+    title: "Divulgação de afiliado",
+    body: [
+      "Como afiliado da Amazon, ganho com compras qualificadas feitas através dos links deste site, sem custo adicional para si. Os produtos são vendidos e entregues pela Amazon.es ou pelos seus vendedores; este site não é a Amazon e não controla preço, stock, entrega, garantia ou devoluções.",
+    ],
+  },
+};
+
+export function generateStaticParams() {
+  return [...Object.keys(GUIDES), ...Object.keys(PAGES)].map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const page = GUIDES[slug] ?? PAGES[slug];
+  if (!page) return {};
+  const canonical = slug === "loja-de-moveis" ? `${ES_ORIGIN}/` : `${ES_ORIGIN}/${slug}`;
+  return {
+    title: `${page.title} | Loja de Móveis`,
+    description: page.title,
+    alternates: { canonical },
+    openGraph: { title: page.title, url: canonical, locale: "pt_PT", type: "website" },
+  };
+}
+
+function Shell({ children }: { children: React.ReactNode }) {
+  return (
+    <div style={{ fontFamily: "system-ui, sans-serif", color: "#1a1a1a", background: "#faf7f2", minHeight: "100vh" }}>
+      <header style={{ background: "#fff", borderBottom: "1px solid #e5ded2", padding: "14px 20px", display: "flex", gap: 18, flexWrap: "wrap", alignItems: "center" }}>
+        <Link href="/es/loja-de-moveis" style={{ fontWeight: 800, fontSize: 20, color: "#1a1a1a", textDecoration: "none" }}>
+          Loja de Móveis
+        </Link>
+        <nav style={{ display: "flex", gap: 14, flexWrap: "wrap", fontSize: 15 }}>
+          <Link href="/es/melhores-sofas-cama">Sofás-cama</Link>
+          <Link href="/es/melhores-roupeiros">Roupeiros</Link>
+          <Link href="/es/melhores-moveis-tv">Móveis de TV</Link>
+          <Link href="/es/sobre">Sobre</Link>
+        </nav>
+      </header>
+      <main style={{ maxWidth: 980, margin: "0 auto", padding: "28px 20px 48px" }}>{children}</main>
+      <footer style={{ borderTop: "1px solid #e5ded2", padding: "20px", fontSize: 14, color: "#555", maxWidth: 980, margin: "0 auto" }}>
+        <p>
+          Divulgação: como afiliado da Amazon, ganho com compras qualificadas feitas através dos
+          links deste site, sem custo adicional para si.{" "}
+          <Link href="/es/divulgacao">Como ganhamos dinheiro</Link> ·{" "}
+          <a href="https://www.lojademoveismarilia.com.br/">Versão brasileira</a> ·{" "}
+          <a href="https://en.lojademoveismarilia.com.br/">English version</a>
+        </p>
+      </footer>
+    </div>
+  );
+}
+
+export default async function EsPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const guide = GUIDES[slug];
+  const page = PAGES[slug];
+  if (!guide && !page) notFound();
+
+  if (page) {
+    return (
+      <Shell>
+        <h1 style={{ fontSize: 34, lineHeight: 1.15 }}>{page.title}</h1>
+        {page.body.map((p) => (
+          <p key={p} style={{ fontSize: 17, lineHeight: 1.6 }}>{p}</p>
+        ))}
+        {slug === "loja-de-moveis" && (
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 16, marginTop: 24 }}>
+            {Object.entries(GUIDES).map(([s, g]) => (
+              <Link key={s} href={`/es/${s}`} style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 16, padding: 20, textDecoration: "none", color: "#1a1a1a" }}>
+                <strong style={{ fontSize: 18 }}>{g.h1}</strong>
+                <p style={{ color: "#555" }}>{g.picks.length} modelos comparados, com pontos fortes e fracos.</p>
+              </Link>
+            ))}
+          </div>
+        )}
+      </Shell>
+    );
+  }
+
+  return (
+    <Shell>
+      <h1 style={{ fontSize: 34, lineHeight: 1.15 }}>{guide!.h1}</h1>
+      <p style={{ fontSize: 17, lineHeight: 1.6 }}>{guide!.intro}</p>
+      <p style={{ background: "#fff8e6", border: "1px solid #f0dfae", borderRadius: 12, padding: "12px 16px", fontSize: 15 }}>
+        Divulgação: como afiliado da Amazon, ganho com compras qualificadas feitas através dos
+        links abaixo, sem custo adicional para si.
+      </p>
+      <div style={{ display: "grid", gap: 20, marginTop: 24 }}>
+        {guide!.picks.map((pick) => (
+          <article
+            key={pick.asin}
+            style={{
+              background: "#fff",
+              border: pick.badge ? "2px solid #1f9d55" : "1px solid #e5ded2",
+              borderRadius: 16,
+              padding: 20,
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))",
+              gap: 20,
+            }}
+          >
+            <a href={pick.link} rel="sponsored nofollow noopener" target="_blank">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={img(pick.asin)}
+                alt={pick.name}
+                loading="lazy"
+                style={{ width: "100%", maxHeight: 320, objectFit: "contain", borderRadius: 12, background: "#fff" }}
+              />
+            </a>
+            <div>
+              {pick.badge && (
+                <p style={{ color: "#1f9d55", fontWeight: 700, margin: "0 0 6px" }}>{pick.badge}</p>
+              )}
+              <h2 style={{ fontSize: 21, margin: "0 0 10px" }}>{pick.name}</h2>
+              <p style={{ lineHeight: 1.6 }}>{pick.blurb}</p>
+              <ul style={{ listStyle: "none", padding: 0, display: "grid", gap: 6 }}>
+                {pick.pros.map((p) => (
+                  <li key={p}><span style={{ background: "#e6f6ec", color: "#146c2e", borderRadius: 999, padding: "3px 10px", fontSize: 14 }}>✓ {p}</span></li>
+                ))}
+                {pick.cons.map((c) => (
+                  <li key={c}><span style={{ background: "#fdecec", color: "#9b1c1c", borderRadius: 999, padding: "3px 10px", fontSize: 14 }}>✕ {c}</span></li>
+                ))}
+              </ul>
+              <p style={{ fontSize: 15, color: "#444" }}><strong>Cor:</strong> {pick.colorNote}</p>
+              <a
+                href={pick.link}
+                rel="sponsored nofollow noopener"
+                target="_blank"
+                style={{ display: "inline-block", background: "#FFD814", color: "#111", fontWeight: 700, padding: "12px 22px", borderRadius: 999, textDecoration: "none" }}
+              >
+                Ver preço atual
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <h2 style={{ marginTop: 40 }}>Perguntas frequentes</h2>
+      {guide!.faq.map((f) => (
+        <div key={f.q}>
+          <h3>{f.q}</h3>
+          <p style={{ lineHeight: 1.6 }}>{f.a}</p>
+        </div>
+      ))}
+      <p style={{ marginTop: 32, color: "#555", fontSize: 15 }}>
+        Curadoria de Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de
+        experiência montando móveis. Não testamos fisicamente cada produto: comparações baseadas
+        em especificações do fabricante e experiência prática de montagem.
+      </p>
+    </Shell>
+  );
+}

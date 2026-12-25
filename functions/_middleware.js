@@ -10,6 +10,35 @@ const EN_FILES = {
   "/llms-full.txt": "/en-llms.txt",
 };
 const EN_ORIGIN = "https://en.lojademoveismarilia.com.br";
+const ES_FILES = {
+  "/robots.txt": "/es-robots.txt",
+  "/sitemap.xml": "/es-sitemap.xml",
+  "/llms.txt": "/es-llms.txt",
+  "/llms-full.txt": "/es-llms.txt",
+};
+const ES_ORIGIN = "https://es.lojademoveismarilia.com.br";
+const ES_GRAPH = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${ES_ORIGIN}/#organization`,
+      name: "Loja de Móveis",
+      url: `${ES_ORIGIN}/`,
+      founder: { "@type": "Person", name: "Francisco Carlos Santana" },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${ES_ORIGIN}/#website`,
+      name: "Loja de Móveis",
+      url: `${ES_ORIGIN}/`,
+      description:
+        "Guias de compra de móveis para Portugal e Espanha, com curadoria de especialista brasileiro com 27 anos de experiência montando móveis.",
+      inLanguage: "pt-PT",
+      publisher: { "@id": `${ES_ORIGIN}/#organization` },
+    },
+  ],
+});
 const EN_GRAPH = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
@@ -44,7 +73,10 @@ export async function onRequest(context) {
   const url = new URL(context.request.url);
   const isEnHost = url.hostname.startsWith("en.");
   const isEnPath = url.pathname === "/en" || url.pathname.startsWith("/en/");
-  if (!isEnHost && !isEnPath) return context.next();
+  const isEsHost = url.hostname.startsWith("es.");
+  const isEsPath = url.pathname === "/es" || url.pathname.startsWith("/es/");
+  if (!isEnHost && !isEnPath && !isEsHost && !isEsPath) return context.next();
+  if (isEsHost || isEsPath) return handleEs(context, url, isEsHost, isEsPath);
 
   // Canonical redirects: any external /en/* URL (on either host) goes
   // 301 to the canonical URL on the en. host without the /en prefix.
@@ -93,6 +125,52 @@ export async function onRequest(context) {
           // Replace only the Portuguese global graph from the root layout.
           chunk.replace(
             ldBuffer.includes("Loja de Móveis Marília") ? EN_GRAPH : ldBuffer,
+            { html: true }
+          );
+          ldBuffer = "";
+        } else {
+          chunk.remove();
+        }
+      },
+    })
+    .transform(res);
+}
+
+
+async function handleEs(context, url, isEsHost, isEsPath) {
+  // Canonical redirects: any external /es/* URL goes 301 to the es. host
+  // without the /es prefix; the hub slug canonicalizes to the root.
+  if (isEsPath) {
+    let p = url.pathname.replace(/^\/es(?=\/|$)/, "") || "/";
+    if (p === "/loja-de-moveis") p = "/";
+    const target = new URL(ES_ORIGIN + p);
+    target.search = url.search;
+    return Response.redirect(target.toString(), 301);
+  }
+  if (url.pathname === "/loja-de-moveis" || url.pathname === "/loja-de-moveis/") {
+    const target = new URL(ES_ORIGIN + "/");
+    target.search = url.search;
+    return Response.redirect(target.toString(), 301);
+  }
+  if (ES_FILES[url.pathname]) {
+    url.pathname = ES_FILES[url.pathname];
+    return context.env.ASSETS.fetch(new Request(url, context.request));
+  }
+  if (url.pathname.includes(".")) return context.next();
+  url.pathname =
+    url.pathname === "/" ? "/es/loja-de-moveis" : `/es${url.pathname}`;
+  const res = await context.env.ASSETS.fetch(new Request(url, context.request));
+  const ct = res.headers.get("content-type") || "";
+  if (!ct.includes("text/html")) return res;
+  let ldBuffer = "";
+  return new HTMLRewriter()
+    .on("html", { element(el) { el.setAttribute("lang", "pt-PT"); } })
+    .on('script[type="application/ld+json"]', {
+      text(chunk) {
+        ldBuffer += chunk.text;
+        if (chunk.lastInTextNode) {
+          chunk.replace(
+            ldBuffer.includes("Loja de Móveis Marília") ? ES_GRAPH : ldBuffer,
             { html: true }
           );
           ldBuffer = "";
