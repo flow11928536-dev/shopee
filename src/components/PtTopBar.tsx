@@ -1,8 +1,9 @@
 "use client";
 import { usePathname } from "next/navigation";
+import { isIntlSite } from "./HideOnEnglish";
 export default function PtTopBar() {
   const pathname = usePathname();
-  if (pathname?.startsWith("/en")) return null;
+  if (isIntlSite(pathname)) return null;
   return (
     <>
       <div className="sticky top-0 z-50 border-b border-white/20 bg-gradient-to-r from-[#1A1614] via-[#2D2925] to-[#1A1614] backdrop-blur-xl">

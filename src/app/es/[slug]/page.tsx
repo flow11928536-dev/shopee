@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 // Site em português europeu para Portugal (es.lojademoveismarilia.com.br).
@@ -345,26 +344,26 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div style={{ fontFamily: "system-ui, sans-serif", color: "#1a1a1a", background: "#faf7f2", minHeight: "100vh" }}>
       <header style={{ background: "#fff", borderBottom: "1px solid #e5ded2", padding: "14px 20px", display: "flex", gap: 18, flexWrap: "wrap", alignItems: "center" }}>
-        <Link href="/es/loja-de-moveis" style={{ fontWeight: 800, fontSize: 20, color: "#1a1a1a", textDecoration: "none" }}>
+        <a href="https://es.lojademoveismarilia.com.br/" style={{ fontWeight: 800, fontSize: 20, color: "#1a1a1a", textDecoration: "none" }}>
           Loja de Móveis
-        </Link>
+        </a>
         <nav aria-label="Categorias" style={{ display: "flex", gap: 14, flexWrap: "wrap", fontSize: 15 }}>
-          <Link href="/es/melhores-sofas-cama">Sala: sofás-cama</Link>
-          <Link href="/es/melhores-roupeiros">Quarto: roupeiros</Link>
-          <Link href="/es/melhores-moveis-tv">Sala: móveis de TV</Link>
-          <Link href="/es/como-avaliamos">Como avaliamos</Link>
-          <Link href="/es/sobre">Sobre</Link>
+          <a href="https://es.lojademoveismarilia.com.br/melhores-sofas-cama">Sala: sofás-cama</a>
+          <a href="https://es.lojademoveismarilia.com.br/melhores-roupeiros">Quarto: roupeiros</a>
+          <a href="https://es.lojademoveismarilia.com.br/melhores-moveis-tv">Sala: móveis de TV</a>
+          <a href="https://es.lojademoveismarilia.com.br/como-avaliamos">Como avaliamos</a>
+          <a href="https://es.lojademoveismarilia.com.br/sobre">Sobre</a>
         </nav>
       </header>
       <main style={{ maxWidth: 980, margin: "0 auto", padding: "28px 20px 48px" }}>{children}</main>
       <footer style={{ borderTop: "1px solid #e5ded2", padding: "20px", fontSize: 14, color: "#555", maxWidth: 980, margin: "0 auto" }}>
         <p>{DISCLOSURE}</p>
         <p>
-          <Link href="/es/como-avaliamos">Como avaliamos</Link> ·{" "}
-          <Link href="/es/sobre">Sobre</Link> ·{" "}
-          <Link href="/es/contacto">Contacto</Link> ·{" "}
-          <Link href="/es/privacidade">Privacidade</Link> ·{" "}
-          <Link href="/es/transparencia">Transparência de afiliados</Link> ·{" "}
+          <a href="https://es.lojademoveismarilia.com.br/como-avaliamos">Como avaliamos</a> ·{" "}
+          <a href="https://es.lojademoveismarilia.com.br/sobre">Sobre</a> ·{" "}
+          <a href="https://es.lojademoveismarilia.com.br/contacto">Contacto</a> ·{" "}
+          <a href="https://es.lojademoveismarilia.com.br/privacidade">Privacidade</a> ·{" "}
+          <a href="https://es.lojademoveismarilia.com.br/transparencia">Transparência de afiliados</a> ·{" "}
           <a href="https://www.lojademoveismarilia.com.br/">Versão brasileira</a> ·{" "}
           <a href="https://en.lojademoveismarilia.com.br/">English version</a>
         </p>
@@ -391,11 +390,11 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
             <h2 style={{ marginTop: 32 }}>Guias por divisão e necessidade</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 16, marginTop: 16 }}>
               {Object.entries(GUIDES).map(([s, g]) => (
-                <Link key={s} href={`/es/${s}`} style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 16, padding: 20, textDecoration: "none", color: "#1a1a1a" }}>
+                <a key={s} href={`https://es.lojademoveismarilia.com.br/${s}`} style={{ background: "#fff", border: "1px solid #e5ded2", borderRadius: 16, padding: 20, textDecoration: "none", color: "#1a1a1a" }}>
                   <p style={{ color: "#8a6d3b", fontSize: 13, fontWeight: 700, margin: "0 0 6px" }}>{g.category}</p>
                   <strong style={{ fontSize: 18 }}>{g.h1}</strong>
                   <p style={{ color: "#555" }}>{g.picks.length} modelos comparados, com pontos fortes e fracos.</p>
-                </Link>
+                </a>
               ))}
             </div>
           </>
@@ -416,7 +415,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
       </p>
       <p style={{ background: "#fff8e6", border: "1px solid #f0dfae", borderRadius: 12, padding: "12px 16px", fontSize: 15 }}>
         Divulgação: {DISCLOSURE}{" "}
-        <Link href="/es/transparencia">Transparência de afiliados</Link>
+        <a href="https://es.lojademoveismarilia.com.br/transparencia">Transparência de afiliados</a>
       </p>
       <div style={{ display: "grid", gap: 20, marginTop: 24 }}>
         {guide!.picks.map((pick) => (
@@ -489,7 +488,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
       <ul style={{ lineHeight: 1.8, fontSize: 16 }}>
         {related.map(([s, g]) => (
           <li key={s}>
-            <Link href={`/es/${s}`}>{g.h1}</Link> — {g.category}
+            <a href={`https://es.lojademoveismarilia.com.br/${s}`}>{g.h1}</a> — {g.category}
           </li>
         ))}
       </ul>
@@ -497,7 +496,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
         Curadoria de Francisco Carlos Santana, especialista brasileiro em móveis com 27 anos de
         experiência montando móveis. Não testamos fisicamente cada produto: comparações baseadas
         em especificações do fabricante e experiência prática de montagem.{" "}
-        <Link href="/es/como-avaliamos">Como avaliamos</Link>
+        <a href="https://es.lojademoveismarilia.com.br/como-avaliamos">Como avaliamos</a>
       </p>
     </Shell>
   );
