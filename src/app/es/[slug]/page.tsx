@@ -442,7 +442,7 @@ const CSS = `
 .es-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:26px}
 .es-card{background:#fffdf8;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink)!important;box-shadow:0 10px 30px rgba(34,48,42,.08);transition:transform .2s}
 .es-card:hover{transform:translateY(-4px)}
-.es-card img{width:100%;height:230px;object-fit:cover;display:block;background:var(--beige)}
+.es-card img{width:100%;height:260px;object-fit:contain;object-position:center;display:block;background:#fff;padding:14px}
 .es-card div{padding:22px}.es-card h3{font-size:24px;margin:6px 0 10px;color:var(--green)}
 .es-card p{font-family:system-ui,sans-serif;color:var(--mut);line-height:1.6}
 .es-card b{font-family:system-ui,sans-serif;color:var(--terra)}
@@ -467,7 +467,7 @@ const CSS = `
 .es-table td{padding:14px;border-top:1px solid #eee2cf;line-height:1.5;vertical-align:top}
 .es-pick{background:#fffdf8;border:1px solid var(--line);border-radius:24px;padding:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;box-shadow:0 12px 34px rgba(34,48,42,.08);margin:22px 0}
 .es-pick.best{border:2px solid var(--green)}
-.es-pick img{width:100%;max-height:340px;object-fit:contain;border-radius:16px;background:#fff}
+.es-pick img{width:100%;height:min(380px,85vw);object-fit:contain;object-position:center;border-radius:16px;background:#fff;padding:12px}
 .es-badge{display:inline-block;background:var(--green);color:#fff;font-family:system-ui,sans-serif;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
 .es-chips{list-style:none;padding:0;display:grid;gap:8px}
 .es-chips li{font-size:14px!important}
@@ -477,7 +477,7 @@ const CSS = `
 .es-small{font-size:13px!important;color:var(--mut)!important}
 .es-foot{border-top:1px solid var(--line);background:#fffdf8;margin-top:20px}
 .es-foot-in{max-width:1160px;margin:auto;padding:34px 20px;font-family:system-ui,sans-serif;color:var(--mut);line-height:1.7;font-size:14px}
-@media(max-width:640px){.es-nav{margin-left:0}.es-hero-txt{padding:70px 22px 24px}.es-pick{padding:20px}}
+@media(max-width:640px){.es-nav{margin-left:0}.es-hero-txt{padding:70px 22px 24px}.es-pick{padding:20px}.es-card img{height:240px;padding:10px}.es-pick img{height:min(320px,85vw)}}
 `;
 function Breadcrumbs({ title }: { title?: string }) {
   return (
