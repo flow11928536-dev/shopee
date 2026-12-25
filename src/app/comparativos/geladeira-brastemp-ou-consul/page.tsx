@@ -16,16 +16,16 @@ const brastemp: Product = getRequiredProduct("bre66ak");
 const consul: Product = getRequiredProduct("crm53mk");
 
 export const metadata: Metadata = {
-  title: "Geladeira Brastemp ou Consul: qual escolher?",
+  title: "Geladeira Consul ou Brastemp: qual é a melhor?",
   description:
-    "Compare a Brastemp B=Smart BRE66AK e a Consul CRM53MK. Veja capacidade, configuração, recursos, perfil ideal e condições da oferta.",
+    "Geladeira Consul ou Brastemp, qual vale mais? Compare a Consul CRM53MK 455L e a Brastemp BRE66AK 500L: freezer, recursos e para quem cada uma serve.",
   alternates: {
     canonical: `${SITE.url}/comparativos/geladeira-brastemp-ou-consul`,
   },
   openGraph: {
-    title: "Geladeira Brastemp ou Consul: qual escolher?",
+    title: "Geladeira Consul ou Brastemp: qual é a melhor?",
     description:
-      "Comparação prática entre dois modelos de geladeira antes de consultar a oferta atual.",
+      "Consul 455L ou Brastemp 500L? Veja as diferenças práticas antes de consultar a oferta atual.",
     url: `${SITE.url}/comparativos/geladeira-brastemp-ou-consul`,
     siteName: SITE.name,
     type: "article",
