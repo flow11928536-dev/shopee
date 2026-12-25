@@ -25,7 +25,14 @@ const ES_GRAPH = JSON.stringify({
       "@id": `${ES_ORIGIN}/#organization`,
       name: "Loja de Móveis",
       url: `${ES_ORIGIN}/`,
-      founder: { "@type": "Person", name: "Francisco Carlos Santana" },
+      founder: { "@id": `${ES_ORIGIN}/#francisco` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${ES_ORIGIN}/#francisco`,
+      name: "Francisco Carlos Santana",
+      jobTitle: "Especialista em móveis",
+      url: `${ES_ORIGIN}/sobre`,
     },
     {
       "@type": "WebSite",
@@ -33,7 +40,7 @@ const ES_GRAPH = JSON.stringify({
       name: "Loja de Móveis",
       url: `${ES_ORIGIN}/`,
       description:
-        "Guias de compra de móveis para Portugal e Espanha, com curadoria de especialista brasileiro com 27 anos de experiência montando móveis.",
+        "Guias de compra de móveis para Portugal, com curadoria de especialista brasileiro com 27 anos de experiência montando móveis.",
       inLanguage: "pt-PT",
       publisher: { "@id": `${ES_ORIGIN}/#organization` },
     },
@@ -138,6 +145,9 @@ export async function onRequest(context) {
 
 
 async function handleEs(context, url, isEsHost, isEsPath) {
+  if (url.pathname === "/divulgacao" || url.pathname === "/divulgacao/" || url.pathname === "/es/divulgacao" || url.pathname === "/es/divulgacao/") {
+    return Response.redirect(`${ES_ORIGIN}/transparencia`, 301);
+  }
   // Canonical redirects: any external /es/* URL goes 301 to the es. host
   // without the /es prefix; the hub slug canonicalizes to the root.
   if (isEsPath) {
