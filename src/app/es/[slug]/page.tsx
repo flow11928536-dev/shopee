@@ -327,11 +327,12 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const page = GUIDES[slug] ?? PAGES[slug];
+  const guide = GUIDES[slug];
+  const info = PAGES[slug];
+  const page = guide ?? info;
   if (!page) return {};
   const canonical = slug === "loja-de-moveis" ? `${ES_ORIGIN}/` : `${ES_ORIGIN}/${slug}`;
-  const description =
-    "summary" in page ? page.summary : page.body[0];
+  const description = guide ? guide.summary : (info?.body[0] ?? page.title);
   return {
     title: `${page.title} | Loja de Móveis`,
     description,
