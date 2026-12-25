@@ -160,6 +160,13 @@ async function handleEs(context, url, isEsHost, isEsPath) {
   url.pathname =
     url.pathname === "/" ? "/es/loja-de-moveis" : `/es${url.pathname}`;
   const res = await context.env.ASSETS.fetch(new Request(url, context.request));
+  if (res.status === 404) {
+    // Never serve the Brazilian 404/chrome on the es. host.
+    return new Response(
+      `<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><title>Página não encontrada | Loja de Móveis</title></head><body style="font-family:system-ui,sans-serif;max-width:640px;margin:64px auto;padding:0 20px;color:#1a1a1a"><h1>Página não encontrada</h1><p>Esta página não existe nos guias para Portugal.</p><p><a href="/">Página inicial</a> · <a href="/melhores-sofas-cama">Sofás-cama</a> · <a href="/melhores-roupeiros">Roupeiros</a> · <a href="/melhores-moveis-tv">Móveis de TV</a></p></body></html>`,
+      { status: 404, headers: { "content-type": "text/html; charset=utf-8" } }
+    );
+  }
   const ct = res.headers.get("content-type") || "";
   if (!ct.includes("text/html")) return res;
   let ldBuffer = "";
