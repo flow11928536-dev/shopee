@@ -19,7 +19,20 @@ type Pick = {
   badge?: string;
 };
 
+// Fotos reais dos produtos cujas imagens legadas por ASIN retornavam placeholder.
+const PICK_IMAGES: Record<string, string> = {
+  B0F9THH7ZD:
+    "https://www.galyar.com/cdn/shop/files/S044_Beige_1.jpg?v=1764258378&width=1500",
+  B0D2VKWCRX:
+    "https://cdn.habitium.com/4486906/mueble-tv-140x40x50-cm-con-2-puertas-y-estantes-ajustables-para-salon-vasagle.jpg?sto=true&width=800",
+  B0F5GZWS1H:
+    "https://cdn.manomano.com/pim-media/images/medium/7da01f273883956db1ba305ebfe4ccaacec11ace.jpg",
+  B08P77RC5Y: "https://m.media-amazon.com/images/I/51+7onWcbxL.jpg",
+  B0BKGSBTZ4: "https://m.media-amazon.com/images/I/41MbgqpI8nL._SL500_.jpg",
+};
+
 const img = (asin: string) =>
+  PICK_IMAGES[asin] ??
   `https://images-eu.ssl-images-amazon.com/images/P/${asin}.01.LZZZZZZZ.jpg`;
 
 const GUIDES: Record<
