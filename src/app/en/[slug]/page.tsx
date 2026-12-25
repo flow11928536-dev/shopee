@@ -90,7 +90,7 @@ const PAGES: EnPage[] = [
     slug: "cozy-home-furniture-finds",
     title: "Furniture Picks That Fit Real Homes",
     description:
-      "Furniture picks by a fitter with 27 years assembling furniture: sofas, wardrobes and kitchens, with honest tips.",
+      "Cozy furniture guides for small US homes, curated by a Brazilian specialist with 27 years assembling furniture: sizes, materials and honest drawbacks.",
     eyebrow: "Cozy Home Furniture Finds",
     heroImage: BANNER_EN_HOME,
     quickAnswer:
@@ -1249,7 +1249,7 @@ export default async function EnPageRoute({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={page.heroImage}
-          alt={page.title}
+          alt={`${page.title} - cozy living room furniture guide`}
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
