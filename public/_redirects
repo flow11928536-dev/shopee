@@ -119,3 +119,9 @@
 # Guias antigos de geladeiras (404 no Search Console) -> pagina nova
 /melhores-geladeiras /geladeira-inverter-frost-free 301
 /melhores-geladeiras-frost-free /geladeira-inverter-frost-free 301
+
+# Search Console 26/12/2026
+/rack-painel-tv-medidas /categoria/paineis 301
+/rack-painel-tv-medidas/ /categoria/paineis 301
+/busca / 301
+/busca/ / 301
