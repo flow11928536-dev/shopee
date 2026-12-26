@@ -94,7 +94,7 @@ const buildProductSchemas = (produtos: Product[]): Record<string, unknown>[] => 
       "@type": "Product",
       "@id": `${SITE.url}/moveis-gamer#product-${produto.slug}`,
       name: produto.name,
-      image: `${SITE.url}${produto.displayImage || produto.imageFile}`,
+      image: (() => { const img = produto.displayImage || produto.imageFile || ""; return img.startsWith("http") ? img : `${SITE.url}${img.startsWith("/") ? img : `/${img}`}`; })(),
       description:
         produto.descricao?.replace(/<[^>]*>/g, "").slice(0, 300) ||
         `${produto.name} - disponível no Mercado Livre e Shopee com frete grátis.`,
