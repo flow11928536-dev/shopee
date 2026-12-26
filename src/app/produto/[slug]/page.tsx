@@ -193,7 +193,7 @@ export default async function ProductPage({ params }: Props) {
     "@id": `${pageUrl}/#product`,
     name: product.name,
     description: cleanProductDescription(product.descricao || product.seoDescription || product.name),
-    image: [productImage.startsWith("http") ? productImage : `${SITE.url}${productImage.startsWith("/") ? productImage : `/${productImage}`}`],
+    image: [encodeURI(productImage.startsWith("http") ? productImage : `${SITE.url}${productImage.startsWith("/") ? productImage : `/${productImage}`}`)],
     sku: product.slug,
     brand: { "@type": "Brand", name: product.marca || SITE.name },
     ...(price !== null
