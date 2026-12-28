@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HideOnEnglish from "@/components/HideOnEnglish";
 import PtTopBar from "@/components/PtTopBar";
+import CountryCard from "@/components/CountryCard";
 import { Inter, Fraunces, JetBrains_Mono, Rajdhani } from "next/font/google";
 
 /* ============================================================
@@ -199,6 +200,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             Compare medidas, materiais e avaliações no marketplace antes de comprar.
           </p>
         </aside>
+        </HideOnEnglish>
+
+        {/* Card de país: tráfego EUA/Portugal cai nas páginas BR e sai
+            sem clicar; aponta para en./es. sem redirecionar à força. */}
+        <HideOnEnglish>
+          <CountryCard />
         </HideOnEnglish>
 
         {/* ANALYTICS */}
