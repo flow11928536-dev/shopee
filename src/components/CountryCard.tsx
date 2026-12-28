@@ -71,6 +71,10 @@ export default function CountryCard() {
         ×
       </button>
 
+      <p className="mb-2 pr-10 text-sm font-bold leading-snug text-[#1A1614]">
+        Shopping from another country? / Comprando de outro país?
+      </p>
+
       <nav aria-label="Lojas por país" className="grid gap-1.5 pr-8">
         {OPTIONS.map((option) =>
           option.href ? (
