@@ -49,7 +49,7 @@ function getFeaturedProducts() {
     if (seenCategories.has(product.category)) continue;
     seenCategories.add(product.category);
     featured.push(product);
-    if (featured.length === 4) break;
+    if (featured.length === 8) break;
   }
   return featured;
 }
@@ -99,12 +99,13 @@ export default function HomePage() {
         <section className="site-container hero-grid" aria-labelledby="home-title">
           <div className="hero-copy">
             <p className="eyebrow">Francisco Carlos Santana · 27 anos de experiência em montagem de móveis</p>
-            <h1 id="home-title" className="mt-4">Móveis indicados por quem <em>montou móveis por 27 anos em Marília.</em></h1>
+            <h1 id="home-title" className="mt-4">Sua casa nova começa com <em>a escolha certa.</em></h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Sou Francisco Carlos Santana, montei móveis por 27 anos e hoje uso essa experiência na curadoria do que vale a pena comprar online — medidas, materiais, avaliações e pontos de atenção — antes de você sair para a oferta atual na Amazon, no Mercado Livre ou na Shopee. <Link href="/sobre" className="font-bold text-[#b84b34] hover:underline">Conheça quem indica</Link>.</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver escolhas em destaque <ArrowRight size={17} /></Link>
+              <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver ofertas em destaque <ArrowRight size={17} /></Link>
               <Link href="#categorias" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#ccd6db] bg-white px-6 text-sm font-extrabold text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Escolher por ambiente</Link>
             </div>
+            <nav aria-label="Categorias em alta" className="mt-5 flex flex-wrap gap-2">{[["Sofás","/categoria/sofas"],["Cozinhas","/categoria/cozinhas"],["Guarda-roupas","/categoria/guarda-roupas"],["Geladeiras","/categoria/geladeiras"],["Racks e painéis","/categoria/paineis"]].map(([label,href])=>(<Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full bg-[#fff1ec] px-4 text-sm font-extrabold text-[#b84b34] transition hover:bg-[#ffe3d9]">{label}</Link>))}</nav>
             <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-[#6f7c86]">
               <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Sem preço inventado</span>
               <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Link afiliado identificado</span>
@@ -131,19 +132,6 @@ export default function HomePage() {
         </section>
 
 
-        <section id="quem-somos" className="site-container scroll-mt-32 pt-20" aria-labelledby="quem-somos-title">
-          <div className="grid items-center gap-8 rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9 lg:grid-cols-[1.15fr_0.85fr] lg:p-12">
-            <div>
-              <p className="eyebrow">Quem somos</p>
-              <h2 id="quem-somos-title" className="section-title mt-3">Prazer, eu sou o Francisco.</h2>
-              <p className="section-copy mt-4 max-w-xl">Sou Francisco Carlos Santana, de Marília-SP. Foram 27 anos de experiência montando móveis — guarda-roupa, cozinha, rack, painel — e hoje uso esse olhar prático na curadoria do que vale a pena comprar online: medidas, materiais, ferragens e os pontos de atenção que só aparecem na hora de montar.</p>
-              <p className="section-copy mt-4 max-w-xl">Não monto mais pessoalmente: indico montadores de confiança em Marília e região. Aqui no site, meu trabalho é ajudar você a escolher bem antes de clicar na oferta.</p>
-              <Link href="/sobre" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Conhecer a história completa <ArrowRight size={15} /></Link>
-            </div>
-            <QuemSomosVideo />
-          </div>
-        </section>
-
         <section id="categorias" className="site-container scroll-mt-32 pt-20" aria-labelledby="categories-title">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div><p className="eyebrow">Navegue por intenção</p><h2 id="categories-title" className="section-title mt-3">Comece pelo ambiente.</h2><p className="section-copy mt-3 max-w-xl">Uma seleção visual para você chegar mais rápido ao tipo de móvel que procura.</p></div>
@@ -151,7 +139,7 @@ export default function HomePage() {
           </div>
           <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {categorySpots.map((category) => (
-              <Link key={category.slug} href={`/categoria/${category.slug}`} className="category-card group" aria-label={`Ver ${category.label}`}>
+              <Link key={category.slug} href={`/categoria/${category.slug}`} className="category-card group min-h-[250px] sm:min-h-[215px]" aria-label={`Ver ${category.label}`}>
                 <Image src={category.image} alt={`${category.label} — ${category.note}`} fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw" className="object-cover transition duration-500 group-hover:scale-105" />
                 <span className="category-card-content"><strong>{category.label}</strong><span>{category.note}</span></span>
               </Link>
@@ -166,6 +154,19 @@ export default function HomePage() {
           </div>
           <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {featuredProducts.map((product) => <ProductCard key={product.id} {...product} />)}
+          </div>
+        </section>
+
+        <section id="quem-somos" className="site-container scroll-mt-32 pt-20" aria-labelledby="quem-somos-title">
+          <div className="grid items-center gap-8 rounded-[2rem] border border-[#eadbc9] bg-[#f6eee4] p-6 sm:p-9 lg:grid-cols-[1.15fr_0.85fr] lg:p-12">
+            <div>
+              <p className="eyebrow">Quem somos</p>
+              <h2 id="quem-somos-title" className="section-title mt-3">Prazer, eu sou o Francisco.</h2>
+              <p className="section-copy mt-4 max-w-xl">Sou Francisco Carlos Santana, de Marília-SP. Foram 27 anos de experiência montando móveis — guarda-roupa, cozinha, rack, painel — e hoje uso esse olhar prático na curadoria do que vale a pena comprar online: medidas, materiais, ferragens e os pontos de atenção que só aparecem na hora de montar.</p>
+              <p className="section-copy mt-4 max-w-xl">Não monto mais pessoalmente: indico montadores de confiança em Marília e região. Aqui no site, meu trabalho é ajudar você a escolher bem antes de clicar na oferta.</p>
+              <Link href="/sobre" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-[#b84b34]">Conhecer a história completa <ArrowRight size={15} /></Link>
+            </div>
+            <QuemSomosVideo />
           </div>
         </section>
 
