@@ -2168,11 +2168,11 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     imageFile: "/imagens/produtos/Painel-para-TV-At-60-Polegadas-1-Porta-140-Cm-Nature-Ripado-Off-White-Linea-Brasil.webp",
     displayImage: "/imagens/produtos/Painel-para-TV-At-60-Polegadas-1-Porta-140-Cm-Nature-Ripado-Off-White-Linea-Brasil.webp",
     alt: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil — oferta Loja de Móveis Marília",
-    rating: 4.6,
-    reviews: 765,
-    discount: 30,
-    price: 366.66,
-    originalPrice: 999.9,
+    rating: 4.8,
+    reviews: 175,
+    discount: 8,
+    price: 1041.90,
+    originalPrice: 1132.50,
     badge: "",
     platform: "Shopee",
     affiliateLink: "https://s.shopee.com.br/6L712hfbAb",
@@ -2180,7 +2180,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     marca: "Linea Brasil",
     keywords: ["painel tv 60", "painel nature", "painel off white"],
     seoTitle: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil | Oferta",
-    seoDescription: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil com 30% de desconto. Frete para todo Brasil. Confira a oferta!",
+    seoDescription: "Painel para TV Até 60 Polegadas 1 Porta 140 Cm Nature Ripado/Off White Linea Brasil. 4,8★ (175 avaliações) na Shopee. Confira o preço atual!",
   },
   {
     id: "p-imp-020",
@@ -2210,28 +2210,29 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
     slug: "painel-rack-estante-para-tv-ate-60-polegadas-com-pes",
     category: "paineis",
     mainCategory: "sala",
-    name: "Painel Rack Estante P/ Sala P/ Tv De Até 60 Polegadas C Pés",
+    name: "Estante Home Theater Frizz Plus com Pés para TV 60\" 200cm Madetec",
     imageFile: "/imagens/produtos/painel-rack-estante-para-tv-ate-60-polegadas-com-pes.webp",
     displayImage: "/imagens/produtos/painel-rack-estante-para-tv-ate-60-polegadas-com-pes.webp",
-    alt: "Painel rack estante para TV de até 60 polegadas com pés",
-    rating: 4.7,
-    reviews: 500,
-    discount: 0,
-    price: 1242.00,
-    originalPrice: 0,
+    alt: "Estante home theater Frizz Plus Madetec 200cm com pés, portas deslizantes e LED para TV até 60 polegadas",
+    rating: 0,
+    reviews: 0,
+    discount: 8,
+    price: 1076.31,
+    originalPrice: 1169.90,
     badge: "Novidade",
     platform: "Shopee",
     affiliateLink: "https://s.shopee.com.br/1gLBU9JN72",
-    descricao: "Painel Plus para TV de até 60 polegadas (COM PÉS). Características: Estrutura em MDP de 15mm, 25mm e 40mm. Pintura com acabamento UV. 02 Portas deslizantes frisadas que se sobrepõem. Prateleiras de vidro 5mm. Espelhos. Luminária de LED. Sistema de fixação com girofix. Amplo espaço interno. Comporta TV de até 60 polegadas. *Não acompanha TV. OBJETOS DECORATIVOS NÃO ACOMPANHAM OS PRODUTOS. Dimensões: Altura 178,5 cm, Largura 200 cm, Profundidade 45,5 cm. Espaço para TV (LxA): 154 x 113 cm até 60 polegadas. Garantia: 3 meses. Montagem: Recomendamos que a montagem seja feita por um profissional. Recomendação de Limpeza: Utilize pano levemente úmido. Observações: - Nos responsabilizamos pela entrega dos produtos até onde as rodovias alcançam, entregas fluviais ou aéreas devem ser cotadas a parte - As imagens são ilustrativas, não acompanham objetos de decoração - A montagem será de responsabilidade do comprador. Não nos responsabilizamos, no ato da entrega, por subir escadas/elevadores ou transporte por guincho em apartamentos. Eventuais despesas são de responsabilidade do comprador. - Confira as dimensões do produto e certifique-se de que passará normalmente por supostos elevadores, portas, escadas e/ou corredores de sua residência.",
-    marca: "",
+    descricao: "Estante Home Theater Frizz Plus c/ Pés para TV de até 60 polegadas, 200cm, Madetec. Segundo o anúncio da Shopee: 2 portas deslizantes que se sobrepõem, prateleiras de vidro, espelhos, luminária de LED, 2 nichos, tampo de 40mm e pés. Dimensões do produto montado no anúncio: largura 200cm x altura 183,5cm x profundidade 45,5cm. Cores do anúncio: Cumaru (fosco) e Cinamomo/Off White. Garantia do fabricante de 3 meses; necessita montagem. Preço conferido em 23/12/2026: R$ 1.076,31 no Pix (R$ 1.169,90 em outros métodos); anúncio ainda sem avaliações na Shopee. Não acompanha TV nem objetos de decoração. Confira preço, estoque, frete e prazo atualizados no anúncio antes de comprar e confirme se as medidas passam por portas, escadas e elevadores da sua casa.",
+    marca: "Madetec",
     keywords: [
-      "painel para tv 60 polegadas",
+      "estante home theater tv 60 polegadas",
+      "estante frizz plus 200cm",
       "rack estante para sala",
-      "painel com pés",
-      "estante para home theater"
+      "estante com pés e led",
+      "home theater madetec"
     ],
-    seoTitle: "Painel Rack para TV 60 Polegadas | Novidade",
-    seoDescription: "Painel rack estante para TV de até 60 polegadas com pés, estrutura em MDP, portas deslizantes e LED. Compre agora!",
+    seoTitle: "Estante Home Theater Frizz Plus 200cm TV 60\" Madetec",
+    seoDescription: "Estante home theater Frizz Plus Madetec 200cm com pés, portas deslizantes, espelhos e LED para TV até 60 polegadas. Confira o preço atual na Shopee!",
   },
 
   // ===================== QUARTOS =====================
@@ -8756,59 +8757,52 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
     slug: "rack-com-painel-liverpool-200cm-pinho-off-white-yescasa-ate-75-polegadas-led",
     category: "paineis",
     mainCategory: "sala",
-    name: "Rack com Painel Liverpool 200cm Pinho/Off White com LED para TV até 75\" - Yescasa",
-    imageFile: "/imagens/produtos/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
-    displayImage: "/imagens/produtos/rack-com-painel-liverpool-200cm-pinho-off-white-led-yescasa-75-polegadas.webp",
-    alt: "Rack com painel Liverpool da Yescasa em Pinho/Off White com LED e design ripado 3D para TV até 75 polegadas",
-    rating: 4.7,
-    reviews: 290,
-    discount: 30,
-    price: 787.19,
-    originalPrice: 1124.00,
+    name: "Rack Painel Sala de Estar para TV até 70 Polegadas Efeito Ripado 3D LED 1,83m Movelove",
+    imageFile: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8g7qqxalq8h22",
+    displayImage: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8g7qqxalq8h22",
+    alt: "Rack painel Movelove ripado 3D Sevilla Jequitibá/Off White com LED para TV até 70 polegadas",
+    rating: 4.8,
+    reviews: 176,
+    discount: 8,
+    price: 1176.59,
+    originalPrice: 1278.90,
     badge: "Com LED",
     platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/1BOreQGjOd",
+    affiliateLink: "https://s.shopee.com.br/7KzYIXU0Ti",
     descricao: `
-# Rack com Painel Liverpool 200cm com LED | Yescasa
+# Rack Painel Movelove Ripado 3D com LED para TV até 70 Polegadas
 
-O Rack com Painel Liverpool da Yescasa é a escolha definitiva para quem busca modernidade e sofisticação. Com design ripado em 3D, iluminação em LED e acabamento premium, ele transforma o ambiente.
+Rack com painel da Movelove em Sevilla Jequitibá/Off White, com painel de efeito ripado 3D e fita de LED. O anúncio indica TV de até 70 polegadas, tampo do rack em MDP de 25mm, pés de madeira maciça, gaveta com corrediças telescópicas, prateleira regulável e nicho. Preço conferido em 23/12/2026: R$ 1.176,59 no Pix (R$ 1.278,90 em outros métodos), avaliação 4,8 com 176 avaliações na Shopee. Confira preço e estoque atualizados no anúncio.
 
 ## Diferenciais
-- Design ripado em 3D com LED integrado.
-- Suporte para TVs de até 75 polegadas.
-- Acabamento em pintura UV texturizada.
-- 3 portas e 1 gaveta para organização.
+- Painel ripado 3D com luminária/fita de LED.
+- TV de até 70 polegadas.
+- Tampo em MDP de 25mm e pés de madeira maciça.
+- Gaveta com corrediças telescópicas, prateleira e nicho.
 
-## Especificações Técnicas
+## Especificações do anúncio
 | Especificação | Detalhe |
 | :--- | :--- |
-| **Marca** | Yescasa |
-| **Modelo** | Liverpool |
-| **Tipo** | Rack com Painel |
-| **Cor** | Pinho/Off White |
-| **Acabamento** | Pintura UV Texturizada |
-| **Material** | MDF/MDP |
-| **Suporte para TV** | Até 75 polegadas |
-| **Portas** | 3 |
-| **Gaveta** | 1 |
+| **Marca** | Movelove |
+| **Cor** | Sevilla Jequitibá/Off White |
+| **Material** | Madeira maciça e MDP (tampo 25mm) |
+| **TV** | Até 70 polegadas |
+| **Largura** | 1,83m (título do anúncio) |
+| **Garantia do fabricante** | 3 meses |
+| **Montagem** | Necessita montagem |
 
-## Dúvidas Frequentes
-**1. O conjunto suporta TVs de qual tamanho?**
-O conjunto suporta TVs de até 75 polegadas.
-
-**2. Como devo fazer a limpeza do rack?**
-Recomenda-se limpar com pano seco para retirada do pó. Evite o uso de produtos abrasivos.
-  `,
-    marca: "Yescasa",
+Atenção: as medidas completas divergem dentro do próprio anúncio da Shopee. Antes de comprar, confirme altura, largura e profundidade com o vendedor e confira se o conjunto passa por portas, escadas e elevadores da sua casa. Não acompanha TV nem objetos de decoração.
+`,
+    marca: "Movelove",
     keywords: [
-      "rack com painel para tv 75 polegadas",
-      "rack liverpool yescasa",
-      "rack com painel ripado 3d com led",
-      "rack com 3 portas e gaveta",
-      "rack pinho off white"
+      "rack painel tv 70 polegadas",
+      "rack painel ripado 3d led",
+      "rack painel movelove",
+      "rack painel 183cm",
+      "painel ripado jequitiba off white"
     ],
-    seoTitle: "Rack com Painel Liverpool 200cm com LED para TV 75\" - Yescasa",
-    seoDescription: "Rack com painel Liverpool com LED, ripado 3D, 3 portas e gaveta. Suporte para TV até 75 polegadas. 4.7★ (290 reviews). Oferta 30% OFF!",
+    seoTitle: "Rack Painel Movelove Ripado 3D LED TV 70\" 1,83m",
+    seoDescription: "Rack painel Movelove ripado 3D com LED, TV até 70 polegadas, 1,83m, Sevilla Jequitibá/Off White. 4,8★ (176 avaliações) na Shopee. Confira o preço atual!",
   },
   {
     id: "p-imp-104",
@@ -9058,11 +9052,11 @@ Ao receber, verifique as condições da embalagem. Caso haja avaria, não assine
     imageFile: "/imagens/produtos/rack-nobre-209cm-led-pes-vidro-off-white-gelius-85-polegadas.webp",
     displayImage: "/imagens/produtos/rack-nobre-209cm-led-pes-vidro-off-white-gelius-85-polegadas.webp",
     alt: "Rack Nobre com LED e pés de vidro em Off White/Naturale da Gelius para TV até 85 polegadas",
-    rating: 4.7,
-    reviews: 158,
-    discount: 18,
-    price: 819.00,
-    originalPrice: 999.00,
+    rating: 5.0,
+    reviews: 14,
+    discount: 8,
+    price: 1156.90,
+    originalPrice: 1257.50,
     badge: "Design Orgânico",
     platform: "Shopee",
     affiliateLink: "https://s.shopee.com.br/5qAkRl93Ia",
@@ -9108,7 +9102,7 @@ Recomenda-se limpar com pano seco. Evite o uso de produtos abrasivos.
       "rack design organico"
     ],
     seoTitle: "Rack Nobre com LED e Pés de Vidro 209cm para TV 85\" | Gelius",
-    seoDescription: "Rack Nobre com LED, pés de vidro e design orgânico. 100% MDF, 2 portas e gaveta telescópica. 4.7★ (158 reviews). Oferta 18% OFF!",
+    seoDescription: "Rack Nobre com LED, pés de vidro e design orgânico. 100% MDF, 2 portas e gaveta telescópica. 5,0★ (14 avaliações) na Shopee. Confira o preço atual!",
   },
   {
     id: "p-imp-110",
