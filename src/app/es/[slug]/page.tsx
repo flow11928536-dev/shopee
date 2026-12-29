@@ -531,10 +531,19 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={HERO} alt="Sala de estar portuguesa contemporânea com sofá bege e móvel de TV em madeira" />
           <div className="es-hero-txt">
-            <p className="es-kicker" style={{color:"#e8c39a"}}>Guias de compra · Portugal</p>
-            <h1>Escolher os móveis certos começa com boas decisões.</h1>
-            <p>Guias de compra, comparações e recomendações para mobilar a sua casa em Portugal com mais confiança — medidas, montagem e limitações explicadas antes do clique.</p>
-            <a className="es-btn" href="#guias">Explorar guias de compra</a>
+            <span className="es-hero-badge">Francisco Carlos Santana · 27 anos de experiência montando móveis</span>
+            <h1>A sua casa nova começa com a escolha certa.</h1>
+            <p>Guias de compra para Portugal de quem montou móveis durante 27 anos: medidas, materiais e limitações explicadas antes de ver o preço atual.</p>
+            <div className="es-hero-ctas">
+              <a className="es-btn" href="#guias">Ver os guias em destaque</a>
+              <a className="es-btn es-btn-light" href="https://es.lojademoveismarilia.com.br/melhores-sofas-cama">Começar pelos sofás-cama</a>
+            </div>
+            <nav className="es-chips" aria-label="Guias populares">
+              <a href="https://es.lojademoveismarilia.com.br/melhores-sofas-cama">Sofás-cama</a>
+              <a href="https://es.lojademoveismarilia.com.br/melhores-roupeiros">Roupeiros</a>
+              <a href="https://es.lojademoveismarilia.com.br/melhores-moveis-tv">Móveis de TV</a>
+            </nav>
+            <div className="es-hero-trust"><span>✓ Sem preços inventados</span><span>✓ Links de afiliado identificados</span><span>✓ Confirme preço e entrega na Amazon.es</span></div>
           </div>
         </section>
         <h2 className="es-h2" id="guias">Guias por divisão e necessidade</h2>
