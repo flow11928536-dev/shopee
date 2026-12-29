@@ -824,6 +824,7 @@ const EN_PAGES = [
   'best-boucle-accent-chairs',
   'best-boneless-couches-small-apartments',
   'best-small-desks-for-bedroom',
+  'best-erommy-outdoor-gazebos-pergolas-patio-furniture',
   'about',
   'affiliate-disclosure',
   'editorial-policy',
