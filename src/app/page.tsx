@@ -59,7 +59,15 @@ export const metadata: Metadata = {
   title: { absolute: "Loja de Móveis em Marília | Sofás, cozinhas e ofertas" },
   description: "Loja de móveis em Marília com curadoria de Francisco, 27 anos de experiência montando móveis: compare sofás, cozinhas, guarda-roupas e geladeiras antes de comprar.",
   keywords: ["montador de móveis em Marília", "móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "móveis para casa"],
-  alternates: { canonical: SITE.url },
+  alternates: {
+    canonical: SITE.url,
+    languages: {
+      "pt-BR": "https://www.lojademoveismarilia.com.br/",
+      "en-US": "https://en.lojademoveismarilia.com.br/",
+      "pt-PT": "https://es.lojademoveismarilia.com.br/",
+      "x-default": "https://www.lojademoveismarilia.com.br/",
+    },
+  },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
     type: "website",

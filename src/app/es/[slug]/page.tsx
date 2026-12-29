@@ -346,7 +346,15 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical,
-      languages: { "pt-PT": canonical, "x-default": canonical },
+      languages:
+        slug === "loja-de-moveis"
+          ? {
+              "pt-BR": "https://www.lojademoveismarilia.com.br/",
+              "en-US": "https://en.lojademoveismarilia.com.br/",
+              "pt-PT": "https://es.lojademoveismarilia.com.br/",
+              "x-default": "https://www.lojademoveismarilia.com.br/",
+            }
+          : { "pt-PT": canonical, "x-default": canonical },
     },
     robots: { index: true, follow: true },
     openGraph: { title: { absolute: page.title }, description, url: canonical, locale: "pt_PT", type: "website" },
