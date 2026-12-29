@@ -3,7 +3,7 @@
     "name": "Loja de Móveis Marília",
     "url": "https://www.lojademoveismarilia.com.br",
     "description": "Curadoria de móveis de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Compare sofás, guarda-roupas, cozinhas e racks da Amazon, do Mercado Livre e da Shopee verificando medidas, materiais, avaliações, frete e condições antes de comprar. Alguns links são de afiliado e podem gerar comissão sem custo adicional.",
-    "lastUpdated": "2026-12-21T15:24:20.470Z"
+    "lastUpdated": "2026-12-29T19:41:51.331Z"
   },
   "categories": [
     {
@@ -485,6 +485,13 @@
       "description": "Comparação prática entre os modelos Brastemp BRE66AK e Electrolux IM8B."
     },
     {
+      "slug": "geladeira-inverter-frost-free",
+      "title": "Geladeira inverter frost free comparada",
+      "url": "https://www.lojademoveismarilia.com.br/geladeira-inverter-frost-free",
+      "priority": "0.8",
+      "description": "Comparativo de geladeiras inverter frost free Electrolux, Midea e Brastemp com consumo, medidas, pros e contras."
+    },
+    {
       "slug": "melhores-geladeiras-frost-free",
       "title": "Melhores geladeiras Frost Free",
       "url": "https://www.lojademoveismarilia.com.br/comparativos/melhores-geladeiras-frost-free",
@@ -628,10 +635,10 @@
   "statistics": {
     "totalCategories": 18,
     "totalGuides": 26,
-    "totalPages": 33,
+    "totalPages": 34,
     "totalProducts": 197,
-    "generatedAt": "2026-12-21T15:24:20.470Z",
-    "lastUpdated": "2026-12-21T15:24:20.470Z"
+    "generatedAt": "2026-12-29T19:41:51.331Z",
+    "lastUpdated": "2026-12-29T19:41:51.331Z"
   },
   "entities": {
     "materials": [
@@ -692,6 +699,7 @@
       "Móveis Home",
       "Gelius Móveis",
       "Linea Brasil",
+      "Madetec",
       "Aquarel",
       "Nina",
       "Ben",
@@ -748,6 +756,7 @@
       "Madeira Prima",
       "Móveis Bechara",
       "Multimóveis",
+      "Movelove",
       "Caemmun",
       "By House",
       "Colibri",
@@ -774,7 +783,7 @@
       "NSY",
       "Python Fly",
       "Eagle Force",
-      "Mancer",
+      "Hayom",
       "Aitek",
       "Zetra",
       "Innovatech21",
@@ -816,7 +825,6 @@
       "creme",
       "rosa",
       "azul",
-      "pinho",
       "prata",
       "dourado",
       "vermelho",
@@ -845,7 +853,8 @@
       "reclinável",
       "impermeável",
       "ajustável",
-      "com usb"
+      "com usb",
+      "com iluminação"
     ],
     "problems": [
       "versátil",

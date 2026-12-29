@@ -18,7 +18,7 @@ function amazonSearch(query: string) {
   return `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TAG}`;
 }
 
-type ShopLink = { label: string; note: string; query: string };
+type ShopLink = { label: string; note: string; query: string; link?: string };
 const PICK_IMAGES: Record<string, string> = {
   "https://link.amazon/B0ghRKmJy": "https://m.media-amazon.com/images/I/41N8npfb3jL._SL1000_.jpg",
   "https://link.amazon/B0hidyyWY": "https://m.media-amazon.com/images/I/51iQ69nu7lL._SL1000_.jpg",
@@ -49,7 +49,13 @@ const PICK_IMAGES: Record<string, string> = {
   "https://link.amazon/B0e9SdaXo": "https://m.media-amazon.com/images/I/91IVKd-icJL._SL1000_.jpg",
   "https://link.amazon/B07hDVkBj": "https://m.media-amazon.com/images/I/61RJ26KIz8L._SL1000_.jpg",
   "https://link.amazon/B0f3iI1aZ": "https://m.media-amazon.com/images/I/71z-jQ8cPxL._SL1000_.jpg",
-  "https://link.amazon/B088SUmkF": "https://m.media-amazon.com/images/I/41fKZdn4D4L._SL1000_.jpg",
+  "https://link.amazon/B088SUmkF": "https://m.media-amazon.com/images/I/41fKZdn4D4L._SL1000_.jpg",  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-9-x-6bar-gazebo-with-tv-mount-wood-outdoor-entertaining-bar-set-with-galvanized-steel-roof-grill-gazebo-for-patio": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/1_0d10b8b5-d7c7-4577-86c7-7b4ef385ab4f.jpg?v=1775036984",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-10x12-outdoor-louvered-pergola-with-adjustable-roof-black": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/A__01_019a2c8b-eed0-47b3-acad-89db3581d9c1.jpg?v=1692687233",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-swivel-patio-chairs-set-of-4-with-thickened-cushions-gray": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/3_da33ba9f-f66d-456f-bc12-cf62900bb757.jpg?v=1761560698",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-7-piece-outdoor-patio-dining-set-for-6-metal-table-with-umbrella-hole-stackable-chairs": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/6_ed7ce757-97e3-41d8-a8d1-1ab69594fe5b.jpg?v=1774598712",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2F3-seat-adjustable-outdoor-swing-gray": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/81EP8H5f95L._AC_SL1500.jpg?v=1772680543",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-set-of-2-patio-chaise-lounges-outdoor-lounge-chairs-with-adjustable-backrest-all-weather-textiline-blue": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/36_40925b37-aac5-4a27-9cd7-a65baf3e9e81.png?v=1717374392",
+  "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Fwooden-patio-glider-bench-with-cup-holders": "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/image_2_a2e104f8-1121-4332-b86a-bb1ca98693eb.jpg?v=1773738457",
 };
 
 type Pick = {
@@ -83,6 +89,9 @@ type EnPage = {
   shopTitle: string;
   shopLinks: ShopLink[];
   faqs: Faq[];
+  disclosure?: string;
+  ctaLabel?: string;
+  storeName?: string;
 };
 
 const PAGES: EnPage[] = [
@@ -797,6 +806,50 @@ const PAGES: EnPage[] = [
     ],
   },
   {
+    slug: "best-erommy-outdoor-gazebos-pergolas-patio-furniture",
+    title: "Best EROMMY Outdoor Gazebos, Pergolas and Patio Furniture",
+    description: "EROMMY outdoor picks compared by a specialist with 27 years assembling furniture: bar gazebo, louvered pergola, swivel chairs, dining set, swing, chaise and glider — sizes and drawbacks first.",
+    eyebrow: "Outdoor living · Gazebos, pergolas and patio furniture",
+    heroImage: "https://cdn.shopify.com/s/files/1/0400/3902/2744/files/A__01_019a2c8b-eed0-47b3-acad-89db3581d9c1.jpg?v=1692687233",
+    disclosure: "Disclosure: This guide contains affiliate links through CJ Affiliate. If you buy through our links, we may earn a commission at no extra cost to you. Prices and availability change — check the current offer before ordering.",
+    ctaLabel: "Check today's price",
+    storeName: "the store",
+    quickAnswer: "Short on time? For shade you can control, start with the 10x12 louvered pergola. For hosting, the bar gazebo with TV mount is the splurge. For everyday sitting, the swivel chairs and the glider bench are the easy wins. Measure the pad first — outdoor structures are bigger than their names.",
+    intro: [
+      "I am Francisco Carlos Santana, and after 27 years assembling furniture I can tell you outdoor pieces fail for boring reasons: the pad was too small, nobody anchored the frame, or the cushions had nowhere to go in winter. This guide compares EROMMY outdoor furniture the way I would in a client's backyard — footprint, roof, anchoring and assembly time before looks.",
+      "We do not claim hands-on tests we have not done. Picks are compared from manufacturer specifications and current listings, with the weak points stated next to the strong ones.",
+    ],
+    picksTitle: "The EROMMY outdoor picks, compared",
+    picks: [
+      { badge: "Best backyard entertaining splurge", name: "EROMMY 9' x 6' Bar Gazebo with TV Mount", bestFor: "Backyards that host game day and grill nights", keySpec: "9 x 6 ft bar gazebo, galvanized steel roof, TV mount", why: "What it is: a wood outdoor bar set under a galvanized steel roof, with a mount for a TV. Strong point: it turns one corner of the patio into a serving and watching station instead of scattering tables and a grill. Weak point: it is the biggest commitment in this guide \u2014 measure the pad, the walk-around space and where the TV power comes from before ordering.", watchOut: "Confirm anchoring, snow and wind ratings in the listing, and plan outdoor-rated power for the TV; never run a household extension cord across wet ground.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-9-x-6bar-gazebo-with-tv-mount-wood-outdoor-entertaining-bar-set-with-galvanized-steel-roof-grill-gazebo-for-patio", pros: ["Steel roof", "TV mount built in", "Serving counter"], cons: ["Needs a flat pad", "Power planning required"], colorNote: "Wood tones warm up grey patios; check the finish against your fence color." },
+      { badge: "Best shade upgrade", name: "EROMMY 10x12 Outdoor Louvered Pergola with Adjustable Roof \u2013 Dark Grey", bestFor: "Patios that need sun and rain control", keySpec: "10x12 ft, adjustable aluminum louvers, netting and curtains included", why: "What it is made of: an aluminum alloy frame with a powder-coated steel canopy and movable louvers you crank open or closed. Strong points: real shade control through the day, internal drainage, and netting plus privacy curtains included. Weak points: the listing itself says 4 to 8 hours of assembly with 3 people, and the overall footprint is 11.7 by 9.6 feet \u2014 bigger than the 10x12 name suggests.", watchOut: "Measure 11.7 x 9.6 ft plus walk-around space, confirm which way the internal drainage runs, and anchor it to concrete, deck or pavers as the listing allows.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-10x12-outdoor-louvered-pergola-with-adjustable-roof-black", pros: ["Adjustable louvers", "Netting and curtains", "Internal drainage"], cons: ["3 people, 4-8 hours", "Footprint larger than name"], colorNote: "Dark grey reads modern against light siding and hides pollen better than white." },
+      { badge: "Most comfortable chairs", name: "EROMMY Swivel Patio Chairs Set of 4 with Thickened Cushions, Gray", bestFor: "Long dinners and conversation corners", keySpec: "Set of 4 swivel chairs, thickened cushions", why: "A set of four swivel chairs with thickened cushions. Strong point: swivel bases let people turn toward the conversation without dragging chair legs across the patio. Weak point: cushions outdoors mean storage \u2014 plan a deck box or indoor corner for winter and heavy rain.", watchOut: "Check the weight capacity per chair and whether cushion covers zip off for washing in the listing.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-swivel-patio-chairs-set-of-4-with-thickened-cushions-gray", pros: ["Swivel bases", "Thick cushions", "Set of 4"], cons: ["Cushions need storage"], colorNote: "Gray cushions pair with almost any frame color and hide outdoor dust well." },
+      { badge: "Best for family dining", name: "EROMMY 7-Piece Outdoor Patio Dining Set for 6", bestFor: "Families that eat outside all summer", keySpec: "Metal table with umbrella hole, stackable chairs, seats 6", why: "A rectangular metal table with an umbrella hole and stackable chairs for six. Strong points: stackable chairs free up patio space in winter, and the umbrella hole means shade without a separate base in the middle of the floor. Weak point: metal frames need rust care \u2014 check the coating and touch up scratches before they spread.", watchOut: "Confirm chair weight capacity, table dimensions against your patio, and umbrella pole diameter for the hole.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-7-piece-outdoor-patio-dining-set-for-6-metal-table-with-umbrella-hole-stackable-chairs", pros: ["Seats 6", "Stackable chairs", "Umbrella hole"], cons: ["Metal needs rust care"], colorNote: "Neutral metal works with wood decks and concrete alike; add color with the umbrella." },
+      { badge: "Best porch swing", name: "EROMMY 3-Seat Outdoor Porch Swing with Adjustable Canopy, Gray", bestFor: "Porches and shaded corners", keySpec: "3 seats, adjustable canopy and backrest", why: "A three-seat swing with an adjustable canopy and backrest. Strong point: the canopy angle is what makes a swing usable at noon instead of only in the evening. Weak point: swings need clearance front and back \u2014 measure the full swing arc, not just the frame.", watchOut: "Check the frame footprint plus swing clearance, and confirm the canopy fabric care instructions.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2F3-seat-adjustable-outdoor-swing-gray", pros: ["Adjustable canopy", "Seats 3"], cons: ["Needs swing clearance"], colorNote: "Gray canopy and cushions stay cooler-looking than black in full sun." },
+      { badge: "Best for couples and poolside", name: "EROMMY Outdoor Double Chaise Lounge with Adjustable Backrest \u2013 Blue", bestFor: "Poolsides and sun decks for two", keySpec: "Double chaise, adjustable backrest, all-weather textilene", why: "A double chaise with an adjustable backrest in all-weather textilene. Strong point: textilene dries fast after rain or pool splashes, unlike thick cushions. Weak point: blue is a statement \u2014 make sure it works with your pool tile and towels before committing.", watchOut: "Confirm the recline positions and whether the two sides adjust independently in the listing.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Ferommy-set-of-2-patio-chaise-lounges-outdoor-lounge-chairs-with-adjustable-backrest-all-weather-textiline-blue", pros: ["Dries fast", "Adjustable backrest"], cons: ["Blue is a statement color"], colorNote: "Blue by a pool looks intentional; on a wood deck it becomes the focal point." },
+      { badge: "Best budget glider", name: "EROMMY Wooden Patio Glider Bench with Cup Holders", bestFor: "Small porches and garden corners", keySpec: "Wooden glider bench, cup holders, heavy-duty frame", why: "A wooden glider bench with cup holders and a heavy-duty frame. Strong point: gliding motion without chains or a ceiling mount, so it works on a small porch. Weak point: wood outdoors needs periodic sealing to keep its color and avoid cracking.", watchOut: "Check the seat width for two adults and the recommended wood sealant schedule.", query: "erommy outdoor furniture", link: "https://www.anrdoezrs.net/click-101968161-17271880?sid=pinterest-erommy-outdoor-guide&url=https%3A%2F%2Ferommy.com%2Fproducts%2Fwooden-patio-glider-bench-with-cup-holders", pros: ["Cup holders", "No ceiling mount"], cons: ["Wood needs sealing"], colorNote: "Natural wood warms up white or grey porches; expect it to silver if unsealed." },
+    ],
+    sections: [
+      { heading: "Hardtop, louvered or soft top: the roof decision", paragraphs: ["A hardtop or steel roof handles rain and stays up all year, but it is permanent shade and a bigger assembly. Louvers let you choose sun or shade hour by hour and drain internally, at the cost of moving parts and a crank. Soft canopies are cheapest and must come down in wind and winter. Choose by how you actually use the patio at noon, not by the photo at sunset."] },
+      { heading: "Measure the pad first", paragraphs: ["Tape the full footprint on the ground, then add walk-around space and door swing. The 10x12 pergola in this guide is really 11.7 by 9.6 feet overall. Swings need their arc, dining chairs need pull-out room, and a bar gazebo needs serving space behind the counter."], bullets: ["Footprint plus at least 2 feet of walk-around on the sides you use.", "Height under the roof edge where people stand, not only at the peak.", "Where rain drains — not onto the seating or against the house wall."] },
+      { heading: "Anchoring, wind and snow", paragraphs: ["A gazebo or pergola is a sail with furniture under it. Confirm in the listing which surfaces it can anchor to — concrete, wood deck, composite, pavers — and what wind or snow load it states. If the listing does not state a load rating, treat that as information and plan to anchor properly anyway."] },
+      { heading: "Assembly reality", paragraphs: ["Large outdoor structures arrive in multiple boxes and take two to four people several hours; the pergola listing itself says 4 to 8 hours with 3 people. Lay out every part before starting, keep a drill and a level within reach, and do not tighten every bolt until the frame is square — that one habit saves most rework."] },
+    ],
+    checklistTitle: "Before ordering outdoor furniture",
+    checklist: ["Pad measured and taped, including walk-around and swing clearance.", "Anchoring surface confirmed in the listing (concrete, deck or pavers).", "Roof type chosen for your noon sun and winter, not the sunset photo.", "Cushion and canopy storage planned for winter and storms.", "Assembly crew and time set aside — big structures are not a solo hour.", "Delivery details checked: boxes, curbside or room-of-choice, packaging removal."],
+    shopTitle: "Browse more EROMMY outdoor furniture",
+    shopLinks: [
+      { label: "All outdoor furniture", note: "Gazebos, pergolas, seating and dining in one collection", query: "erommy outdoor", link: "https://www.kqzyfj.com/click-101968161-17250714" },
+      { label: "Pergola sale", note: "Current pergola offers, including louvered models", query: "erommy pergola", link: "https://www.tkqlhce.com/click-101968161-17250710" },
+    ],
+    faqs: [
+      { question: "Do I need a permit or HOA approval for a pergola or gazebo?", answer: "It depends on your city and HOA rules, size and whether it is anchored permanently. Check before ordering — returning a multi-box structure is the expensive way to learn the rules." },
+      { question: "Can I anchor a pergola on a wood deck?", answer: "The louvered pergola in this guide lists concrete, wood deck, composite deck, pavers, grass and soil as compatible surfaces. Use the hardware the listing specifies for your surface and confirm the deck framing can carry the load." },
+      { question: "What do I do with cushions and canopies in winter?", answer: "Store cushions dry indoors or in a deck box, and follow the listing for canopy care. Textilene pieces like the double chaise dry fast and need the least winter work." },
+      { question: "Do the links cost me anything extra?", answer: "No. If you buy through a link on this page, we may earn a commission through CJ Affiliate at no extra cost to you. That is what keeps these guides free." },
+    ],
+  },
+  {
     slug: "about",
     title: "About Cozy Home Furniture Finds",
     description: "Furniture buying advice from Francisco Carlos Santana, a Brazilian furniture assembly specialist with 27 years of hands-on experience, curating furniture for US buyers on Amazon.com.",
@@ -1293,8 +1346,7 @@ export default async function EnPageRoute({
 
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-          Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn a commission when you buy through our links, at
-          no additional cost to you.{" "}
+          {page.disclosure ?? "Disclosure: As an Amazon Associate I earn from qualifying purchases. We may earn a commission when you buy through our links, at no additional cost to you."}{" "}
           <Link href="https://en.lojademoveismarilia.com.br/affiliate-disclosure" className="font-semibold underline">How we make money</Link>
         </p>
       <p className="mt-3 text-sm text-stone-500">
@@ -1383,7 +1435,7 @@ export default async function EnPageRoute({
           <p className="mt-2 text-sm text-stone-500">
             Picks are compared from manufacturer specifications and current
             listings — we do not claim hands-on tests we have not done.
-            Confirm dimensions and current price on Amazon before ordering.
+            Confirm dimensions and current price on {page.storeName ?? "Amazon"} before ordering.
           </p>
 
           <div className="mt-5 overflow-x-auto rounded-2xl border border-stone-200">
@@ -1411,7 +1463,7 @@ export default async function EnPageRoute({
                         rel="sponsored nofollow noopener noreferrer"
                         className="font-medium text-amber-700 hover:underline"
                       >
-                        Check on Amazon
+                        {page.ctaLabel ?? "Check on Amazon"}
                       </a>
                     </td>
                   </tr>
@@ -1431,7 +1483,7 @@ export default async function EnPageRoute({
                     href={pick.link}
                     target="_blank"
                     rel="sponsored nofollow noopener noreferrer"
-                    aria-label={`See ${pick.name} on Amazon`}
+                    aria-label={`See ${pick.name}`}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
@@ -1482,7 +1534,7 @@ export default async function EnPageRoute({
                   rel="sponsored nofollow noopener noreferrer"
                   className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FFD814] px-6 py-3 text-sm font-semibold text-[#0F1111] shadow-sm transition hover:bg-[#F7CA00] sm:w-auto"
                 >
-                  Check today's price on Amazon →
+                  {page.ctaLabel ? `${page.ctaLabel} \u2192` : "Check today's price on Amazon \u2192"}
                 </a>
                 </div>
               </article>
@@ -1539,7 +1591,7 @@ export default async function EnPageRoute({
           {page.shopLinks.map((link) => (
             <a
               key={link.query}
-              href={amazonSearch(link.query)}
+              href={link.link ?? amazonSearch(link.query)}
               target="_blank"
               rel="sponsored nofollow noopener noreferrer"
               className="rounded-2xl border border-amber-200 bg-amber-50 p-5 transition hover:border-amber-400"
@@ -1547,7 +1599,7 @@ export default async function EnPageRoute({
               <p className="font-semibold text-stone-900">{link.label}</p>
               <p className="mt-1 text-sm text-stone-600">{link.note}</p>
               <p className="mt-3 text-sm font-medium text-amber-800">
-                Check today's prices on Amazon →
+                {link.link ? "See current offers \u2192" : "Check today's prices on Amazon \u2192"}
               </p>
             </a>
           ))}
