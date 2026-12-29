@@ -1245,24 +1245,26 @@ export default async function EnPageRoute({
       </div>
 
       {/* Hero */}
-      <div className="relative flex min-h-[240px] items-center overflow-hidden sm:min-h-[300px]">
+      <div className={page.slug === "cozy-home-furniture-finds" ? "relative isolate flex min-h-[92svh] items-end overflow-hidden sm:min-h-[86svh]" : "relative flex min-h-[240px] items-center overflow-hidden sm:min-h-[300px]"}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={page.heroImage}
           alt={`${page.title} - cozy living room furniture guide`}
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20" />
+        <div className={page.slug === "cozy-home-furniture-finds" ? "absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/45 to-transparent" : "absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20"} />
         <div className="relative mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">
-            {page.eyebrow}
-          </p>
-          <h1 className="mt-2 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-4xl">
-            {page.title}
+          {page.slug === "cozy-home-furniture-finds" ? (
+            <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-white backdrop-blur">Francisco Carlos Santana · 27 years assembling furniture</p>
+          ) : (
+            <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">{page.eyebrow}</p>
+          )}
+          <h1 className={page.slug === "cozy-home-furniture-finds" ? "mt-5 max-w-3xl font-serif text-5xl font-medium leading-[0.95] tracking-[-0.04em] text-white sm:text-7xl lg:text-8xl" : "mt-2 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-4xl"}>
+            {page.slug === "cozy-home-furniture-finds" ? <>Your new home starts with <em className="not-italic text-amber-300">the right choice.</em></> : page.title}
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-stone-100 sm:text-base">
             {page.slug === "cozy-home-furniture-finds" ? (
-              "Practical sofa, bedroom and kitchen furniture advice from a professional assembler with 27 years of hands-on experience."
+              "Furniture picks from someone who assembled furniture for 27 years: sizes, materials and the drawbacks to check before you see today's price."
             ) : (
               <>
                 <strong className="text-white">Quick answer:</strong>{" "}
@@ -1271,10 +1273,20 @@ export default async function EnPageRoute({
             )}
           </p>
           {page.slug === "cozy-home-furniture-finds" && (
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="rounded-full bg-[#FFD814] px-6 py-3 text-sm font-bold text-stone-900 shadow hover:bg-[#F7CA00]">Explore Our Furniture Guides</Link>
-              <Link href="https://en.lojademoveismarilia.com.br/wardrobe-buying-guide" className="rounded-full border border-white/70 px-6 py-3 text-sm font-bold text-white hover:bg-white/10">See Our Wardrobe Picks</Link>
+            <>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Link href="#guides" className="inline-flex min-h-14 items-center justify-center rounded-full bg-[#FFD814] px-8 text-base font-extrabold text-stone-900 shadow-[0_16px_35px_rgba(255,216,20,0.35)] hover:bg-[#F7CA00]">See the top furniture guides</Link>
+              <Link href="https://en.lojademoveismarilia.com.br/best-sofas-for-small-living-rooms" className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-8 text-base font-extrabold text-stone-900 hover:bg-amber-50">Start with sofas</Link>
             </div>
+            <nav aria-label="Popular furniture guides" className="mt-5 flex flex-wrap gap-2">
+              {[["Sofas","best-sofas-for-small-living-rooms"],["Wardrobes","wardrobe-buying-guide"],["Kitchen islands","kitchen-cabinets-and-islands-guide"],["Beds with storage","best-upholstered-bed-frames-with-storage"],["TV stands","best-fluted-tv-stands-media-consoles"],["Bouclé chairs","best-boucle-accent-chairs"]].map(([label,slug])=>(
+                <Link key={slug} href={`https://en.lojademoveismarilia.com.br/${slug}`} className="inline-flex min-h-11 items-center rounded-full bg-white/15 px-4 text-sm font-extrabold text-white backdrop-blur transition hover:bg-white/30">{label}</Link>
+              ))}
+            </nav>
+            <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-white/85">
+              <span>✓ No made-up prices</span><span>✓ Affiliate links disclosed</span><span>✓ Check price &amp; delivery on Amazon</span>
+            </div>
+            </>
           )}
         </div>
       </div>
@@ -1314,14 +1326,17 @@ export default async function EnPageRoute({
       )}
       {page.slug === "cozy-home-furniture-finds" && (
         <>
-        <h2 className="mt-12 text-2xl font-semibold text-stone-900">Start with the room you are furnishing</h2>
+        <h2 id="guides" className="mt-12 scroll-mt-28 font-serif text-4xl font-medium tracking-[-0.03em] text-stone-900">Start with the room you are furnishing</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-3">
           {GUIDES.map((guide) => (
             <Link
               key={guide.slug}
               href={`https://en.lojademoveismarilia.com.br/${guide.slug}`}
-              className="rounded-2xl border border-stone-200 bg-stone-50 p-5 transition hover:border-amber-300 hover:bg-amber-50"
+              className="group overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-amber-300 hover:shadow-[0_18px_40px_-16px_rgba(15,17,17,0.35)]"
             >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={guide.heroImage} alt={guide.title} loading="lazy" className="h-44 w-full object-cover transition duration-500 group-hover:scale-105" />
+              <div className="p-5">
               <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
                 {guide.eyebrow}
               </p>
@@ -1330,6 +1345,7 @@ export default async function EnPageRoute({
               <p className="mt-4 inline-block rounded-full bg-[#FFD814] px-4 py-2 text-sm font-bold text-stone-900">
                 {{ "best-sofas-for-small-living-rooms": "Read the sofa guide", "wardrobe-buying-guide": "Explore wardrobe picks", "kitchen-cabinets-and-islands-guide": "See kitchen furniture picks", "best-upholstered-bed-frames-with-storage": "Read the bed guide", "best-fluted-tv-stands-media-consoles": "Explore TV stands" }[guide.slug] ?? "Read the guide"} →
               </p>
+              </div>
             </Link>
           ))}
         </div>
