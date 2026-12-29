@@ -20,8 +20,8 @@ interface RelatedGuide {
 
 const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }> = {
   "por-que-moveis-estalam": {
-    title: "Por que os móveis estalam à noite? Causas e soluções",
-    description: "Descubra por que os móveis estalam à noite, quando isso é normal e quais sinais indicam problema de montagem, material ou estrutura.",
+    title: "Móveis estalam à noite: é normal ou defeito?",
+    description: "Seu móvel estala à noite? Veja quando é só dilatação da madeira, quando indica montagem frouxa e o que conferir antes de se preocupar.",
   },
   "guarda-roupa-casal-mdf-ou-mdp": {
     title: "Guarda-roupa MDF ou MDP: qual dura mais?",
@@ -48,8 +48,16 @@ const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }
     description: "Diferença real entre MDF e MDP em resistência, umidade, acabamento e preço, explicada por quem montou móveis por 27 anos em Marília-SP.",
   },
   "moveis-shopee-sao-bons": {
-    title: "Móveis da Shopee são bons? Como comprar com segurança",
-    description: "Veja como avaliar vendedor, nota, comentários, frete, devolução e garantia antes de comprar móveis na Shopee.",
+    title: "Móveis da Shopee são bons? Verdade antes de comprar",
+    description: "Móvel da Shopee vale a pena? Confira vendedor, nota, fotos de compradores, frete e devolução para não cair em anúncio bonito e produto fraco.",
+  },
+  "como-restaurar-moveis-madeira": {
+    title: "Como restaurar móveis de madeira sem estragar",
+    description: "Restaurar móvel de madeira em casa: limpeza, lixa, massa, verniz e os erros que mancham a peça, explicados por quem montou móveis por 27 anos.",
+  },
+  "sofa-9-lugares": {
+    title: "Sofá 9 lugares: medidas e para quem serve",
+    description: "Sofá de 9 lugares cabe na sua sala? Veja medidas reais, formato em U ou canto, passagem na porta e o que conferir antes de comprar.",
   },
 };
 
@@ -548,6 +556,16 @@ export default async function GuidePage({ params }: Props) {
             </div>
           </section>
         )}
+
+        <section aria-labelledby="continue-heading" className="rounded-3xl border border-stone-200 bg-stone-50 p-6 sm:p-8">
+          <h2 id="continue-heading" className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">Continue sua escolha</h2>
+          <p className="mt-2 text-sm leading-relaxed text-stone-600">Depois do guia, compare as ofertas atuais com o olhar de quem montou móveis por 27 anos em Marília-SP.</p>
+          <nav aria-label="Categorias e ofertas" className="mt-5 flex flex-wrap gap-2">
+            {[["Sofás em oferta","/categoria/sofas"],["Loja de móveis em Marília","/loja-de-moveis-marilia"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Geladeiras Frost Free","/categoria/geladeiras"],["Painéis e racks para TV","/categoria/paineis"]].map(([label,href])=>(
+              <Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-stone-300 bg-white px-4 text-sm font-semibold text-stone-800 transition hover:border-stone-900 hover:text-stone-950">{label}</Link>
+            ))}
+          </nav>
+        </section>
 
         {relatedGuides.length > 0 && (
           <section aria-labelledby="related-heading" className="border-t border-stone-200 pt-12">

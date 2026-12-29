@@ -5,9 +5,9 @@ import ProductGrid from "@/components/ProductGrid";
 import { getAllGuidesMeta } from "@/data/guides";
 
 export const metadata: Metadata = {
-  title: "Loja de Móveis em Marília | Ofertas e comparativos",
+  title: "Loja de Móveis em Marília: ofertas com curadoria local",
   description:
-    "Encontre ofertas de móveis no Mercado Livre e na Shopee, com comparativos de preços e opções para Marília e região. Sofás, guarda-roupas, cozinhas e eletrodomésticos em um só lugar.",
+    "Procurando loja de móveis em Marília? Compare sofás, guarda-roupas, cozinhas e geladeiras com curadoria de quem tem 27 anos de experiência montando móveis.",
   alternates: {
     canonical: `${SITE.url}/loja-de-moveis-marilia`,
   },
@@ -52,9 +52,14 @@ export default function LojaMaríliaPage() {
         </h1>
         <p className="mt-3 max-w-2xl text-lg text-stone-600">
           Encontre móveis para a sua casa no Mercado Livre e na Shopee.
-          Compare ofertas e confirme o preço, o frete e o prazo directamente na página de compra.
+          Compare ofertas e confirme o preço, o frete e o prazo diretamente na página de compra.
         </p>
       </header>
+      <nav aria-label="Categorias de móveis" className="mt-6 flex flex-wrap gap-2">
+        {[["Sofás","/categoria/sofas"],["Guarda-roupas","/categoria/guarda-roupas"],["Cozinhas","/categoria/cozinhas"],["Geladeiras","/categoria/geladeiras"],["Mesas de jantar","/categoria/mesas"],["Painéis e racks","/categoria/paineis"],["Montadores em Marília","/montadores/marilia"]].map(([label,href])=>(
+          <Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-stone-300 bg-white px-4 text-sm font-semibold text-stone-800 transition hover:border-stone-900">{label}</Link>
+        ))}
+      </nav>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-3">
         {/* Conteúdo principal */}
@@ -76,7 +81,7 @@ export default function LojaMaríliaPage() {
             <ul className="mt-2 list-disc space-y-1 pl-6 text-stone-700">
               <li><strong>Marília e bairros:</strong> confirme o prazo e o valor do frete na página do produto.</li>
               <li><strong>Bauru, Ourinhos, Assis, Tupã e região:</strong> a disponibilidade e o prazo variam conforme o vendedor e o endereço.</li>
-              <li><strong>Compras online:</strong> use o CEP no Mercado Livre ou na Shopee para obter a estimativa actualizada.</li>
+              <li><strong>Compras online:</strong> use o CEP no Mercado Livre ou na Shopee para obter a estimativa atualizada.</li>
             </ul>
             <p className="mt-2 text-sm text-stone-500">
               *Os prazos podem variar conforme a disponibilidade do produto e a transportadora.
