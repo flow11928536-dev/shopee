@@ -55,16 +55,16 @@ function getFeaturedProducts() {
 }
 
 export const metadata: Metadata = {
-  title: { absolute: "Loja de Móveis Marília | Curadoria de montador" },
-  description: "Francisco, 27 anos montando móveis em Marília-SP, indica móveis comparando medidas, materiais e avaliações.",
+  title: { absolute: "Loja de Móveis em Marília | Sofás, cozinhas e ofertas" },
+  description: "Loja de móveis em Marília com curadoria de Francisco, 27 anos de experiência montando móveis: compare sofás, cozinhas, guarda-roupas e geladeiras antes de comprar.",
   keywords: ["montador de móveis em Marília", "móveis online", "comprar móveis", "ofertas de móveis", "guia de móveis", "móveis para casa"],
   alternates: { canonical: SITE.url },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
     type: "website",
     url: SITE.url,
-    title: "Loja de Móveis Marília | Curadoria de montador",
-    description: "Curadoria de Francisco Carlos Santana, montador em Marília-SP há 27 anos, para comparar medidas, materiais e condições antes do checkout.",
+    title: "Loja de Móveis em Marília | Sofás, cozinhas e ofertas",
+    description: "Curadoria de Francisco Carlos Santana, 27 anos de experiência montando móveis em Marília-SP, para comparar medidas, materiais e condições antes do checkout.",
     siteName: SITE.name,
     locale: "pt_BR",
     images: [{ url: `${SITE.url}${HERO_IMAGE}`, width: 1568, height: 672, alt: "Ambiente com móveis selecionados pela Loja de Móveis Marília" }],
