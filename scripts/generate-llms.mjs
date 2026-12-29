@@ -761,11 +761,13 @@ function generateSitemap(site, categories, guides, products, pages) {
   urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/montadores/marilia`, changefreq: 'monthly', priority: '0.8' });
-  // English pages for the US audience (Cozy Home Furniture Finds)
-  urls.push({ loc: `${site.url}/en/cozy-home-furniture-finds`, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/en/best-sofas-for-small-living-rooms`, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/en/wardrobe-buying-guide`, changefreq: 'weekly', priority: '0.8' });
-  urls.push({ loc: `${site.url}/en/kitchen-cabinets-and-islands-guide`, changefreq: 'weekly', priority: '0.8' });
+  // Guias EN (en.) e ES/Portugal (es.) NÃO entram neste sitemap: as URLs
+  // canônicas vivem nos hosts en./es. e são listadas nos sitemaps próprios
+  // (en-sitemap.xml / es-sitemap.xml, gerados abaixo a partir de
+  // EN_PAGES/ES_PAGES e anunciados no robots.txt de cada host). Antes daqui
+  // saíam 4 URLs www/en/* que respondem 301 para o host en. — URL de
+  // redirecionamento em sitemap é ignorada pelo Google — e faltavam os
+  // outros 5 guias EN e todos os guias ES.
 
   for (const p of products) {
     urls.push({ loc: productUrl(site.url, p.slug), changefreq: 'weekly', priority: '0.6' });
@@ -804,6 +806,67 @@ ${finalUrls
 }
 
 // ============================================================
+// SITEMAPS DOS HOSTS EN / ES (guias internacionais)
+// ============================================================
+// Fonte única das páginas canônicas de cada host: home + guias +
+// institucionais, na ordem publicada. Ao criar guia novo em
+// src/app/en/[slug] ou src/app/es/[slug], acrescentar o slug aqui —
+// en-sitemap.xml/es-sitemap.xml são regenerados a cada build e
+// servidos como /sitemap.xml nos hosts en./es. (functions/_middleware.js).
+const EN_ORIGIN = 'https://en.lojademoveismarilia.com.br';
+const EN_PAGES = [
+  '',
+  'best-sofas-for-small-living-rooms',
+  'wardrobe-buying-guide',
+  'kitchen-cabinets-and-islands-guide',
+  'best-upholstered-bed-frames-with-storage',
+  'best-fluted-tv-stands-media-consoles',
+  'best-boucle-accent-chairs',
+  'best-boneless-couches-small-apartments',
+  'best-small-desks-for-bedroom',
+  'about',
+  'affiliate-disclosure',
+  'editorial-policy',
+  'contact',
+  'privacy-policy',
+  'terms-of-use',
+];
+const ES_ORIGIN = 'https://es.lojademoveismarilia.com.br';
+const ES_PAGES = [
+  '',
+  'melhores-sofas-cama',
+  'melhores-roupeiros',
+  'melhores-moveis-tv',
+  'como-avaliamos',
+  'sobre',
+  'contacto',
+  'privacidade',
+  'transparencia',
+];
+
+function generateHostSitemap(origin, pages) {
+  const urls = pages
+    .map((slug) => `  <url><loc>${escapeXml(slug ? `${origin}/${slug}` : `${origin}/`)}</loc></url>`)
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+}
+
+function generateHostRobotsTxt(origin) {
+  // Só o sitemap do próprio host: o sitemap-imagens.xml é do catálogo
+  // brasileiro (URLs www) e não deve ser anunciado nos hosts en./es.
+  return [
+    'User-agent: *',
+    'Allow: /',
+    'Disallow: /admin/',
+    'Disallow: /api/',
+    'Disallow: /cdn-cgi/',
+    '',
+    `Sitemap: ${origin}/sitemap.xml`,
+    '',
+  ].join('\n');
+}
+
+// ============================================================
 // robots.txt
 // ============================================================
 function generateRobotsTxt(site ) {
@@ -818,6 +881,8 @@ function generateRobotsTxt(site ) {
     "Disallow: /cdn-cgi/",
     "",
     `Sitemap: ${siteUrl}/sitemap.xml`,
+    `Sitemap: ${siteUrl}/sitemap-imagens.xml`,
+    "",
   ];
 
   return lines.join("\n");
@@ -949,6 +1014,10 @@ async function generateFiles() {
   );
   fs.writeFileSync(path.join(publicDir, 'robots.txt'), generateRobotsTxt(SITE));
   fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), generateSitemap(SITE, categories, guides, products, pages));
+  fs.writeFileSync(path.join(publicDir, 'en-sitemap.xml'), generateHostSitemap(EN_ORIGIN, EN_PAGES));
+  fs.writeFileSync(path.join(publicDir, 'es-sitemap.xml'), generateHostSitemap(ES_ORIGIN, ES_PAGES));
+  fs.writeFileSync(path.join(publicDir, 'en-robots.txt'), generateHostRobotsTxt(EN_ORIGIN));
+  fs.writeFileSync(path.join(publicDir, 'es-robots.txt'), generateHostRobotsTxt(ES_ORIGIN));
   fs.writeFileSync(path.join(publicDir, 'content-opportunities.json'), JSON.stringify(opps, null, 2));
 
   console.log('✅ Arquivos de SEO gerados com sucesso!');
