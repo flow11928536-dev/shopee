@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FranciscoBadge from "@/components/FranciscoBadge";
 import { notFound } from "next/navigation";
 
 // Site em português europeu para Portugal (es.lojademoveismarilia.com.br).
@@ -530,6 +531,7 @@ export default async function EsPage({ params }: { params: Promise<{ slug: strin
         <section className="es-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={HERO} alt="Sala de estar portuguesa contemporânea com sofá bege e móvel de TV em madeira" />
+          <FranciscoBadge label="Recomendado por" />
           <div className="es-hero-txt">
             <span className="es-hero-badge">Francisco Carlos Santana · 27 anos de experiência montando móveis</span>
             <h1>A sua casa nova começa com a escolha certa.</h1>

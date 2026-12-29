@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, Check, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
 import QuemSomosVideo from "@/components/QuemSomosVideo";
+import FranciscoBadge from "@/components/FranciscoBadge";
 import { ELETRO_CATEGORIES, SITE, products } from "@/data/products";
 
 const HERO_IMAGE = "/banners/banner-meio.jpg";
@@ -100,6 +101,7 @@ export default function HomePage() {
           <div className="relative isolate flex min-h-[92svh] items-end overflow-hidden rounded-[2rem] bg-[#17212b] shadow-[0_30px_80px_rgba(23,33,43,0.28)] sm:min-h-[86svh]">
             <Image src={HERO_IMAGE} alt="Ambiente com móveis selecionados pela Loja de Móveis Marília" fill priority sizes="100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#101820]/95 via-[#101820]/45 to-transparent" />
+            <FranciscoBadge />
             <div className="relative z-10 w-full p-6 pb-8 text-white sm:p-10 lg:p-14">
               <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] backdrop-blur">Francisco Carlos Santana · 27 anos de experiência montando móveis</p>
               <h1 id="home-title" className="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:text-8xl">Sua casa nova começa com <em className="not-italic text-[#ffb59f]">a escolha certa.</em></h1>
