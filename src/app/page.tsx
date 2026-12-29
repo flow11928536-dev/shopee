@@ -96,29 +96,24 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }} />
 
       <main>
-        <section className="site-container hero-grid" aria-labelledby="home-title">
-          <div className="hero-copy">
-            <p className="eyebrow">Francisco Carlos Santana · 27 anos de experiência em montagem de móveis</p>
-            <h1 id="home-title" className="mt-4">Sua casa nova começa com <em>a escolha certa.</em></h1>
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#6f7c86] sm:text-lg">Sou Francisco Carlos Santana, montei móveis por 27 anos e hoje uso essa experiência na curadoria do que vale a pena comprar online — medidas, materiais, avaliações e pontos de atenção — antes de você sair para a oferta atual na Amazon, no Mercado Livre ou na Shopee. <Link href="/sobre" className="font-bold text-[#b84b34] hover:underline">Conheça quem indica</Link>.</p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <Link href="#ofertas" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-6 text-sm font-extrabold text-white shadow-[0_12px_25px_rgba(230,111,81,0.22)] transition hover:bg-[#b84b34]">Ver ofertas em destaque <ArrowRight size={17} /></Link>
-              <Link href="#categorias" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#ccd6db] bg-white px-6 text-sm font-extrabold text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Escolher por ambiente</Link>
-            </div>
-            <nav aria-label="Categorias em alta" className="mt-5 flex flex-wrap gap-2">{[["Sofás","/categoria/sofas"],["Cozinhas","/categoria/cozinhas"],["Guarda-roupas","/categoria/guarda-roupas"],["Geladeiras","/categoria/geladeiras"],["Racks e painéis","/categoria/paineis"]].map(([label,href])=>(<Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full bg-[#fff1ec] px-4 text-sm font-extrabold text-[#b84b34] transition hover:bg-[#ffe3d9]">{label}</Link>))}</nav>
-            <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-[#6f7c86]">
-              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Sem preço inventado</span>
-              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Link afiliado identificado</span>
-              <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#276c5b]" /> Conteúdo em português</span>
-            </div>
-          </div>
-
-          <div className="hero-media">
-            <Image src={HERO_IMAGE} alt="Ambiente com móveis selecionados pela Loja de Móveis Marília" fill priority sizes="(max-width: 767px) 100vw, 48vw" className="object-cover" />
-            <div className="hero-media-content">
-              <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#ffc5b6]">Antes do checkout</p>
-              <strong className="mt-2">Uma boa medida evita uma compra ruim.</strong>
-              <p className="mt-3 max-w-sm text-sm leading-6 text-white/75">Abra a análise, entenda os cuidados e só então confira a condição do marketplace.</p>
+        <section className="site-container pt-4 sm:pt-6" aria-labelledby="home-title">
+          <div className="relative isolate flex min-h-[92svh] items-end overflow-hidden rounded-[2rem] bg-[#17212b] shadow-[0_30px_80px_rgba(23,33,43,0.28)] sm:min-h-[86svh]">
+            <Image src={HERO_IMAGE} alt="Ambiente com móveis selecionados pela Loja de Móveis Marília" fill priority sizes="100vw" className="object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#101820]/95 via-[#101820]/45 to-transparent" />
+            <div className="relative z-10 w-full p-6 pb-8 text-white sm:p-10 lg:p-14">
+              <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] backdrop-blur">Francisco Carlos Santana · 27 anos de experiência montando móveis</p>
+              <h1 id="home-title" className="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:text-8xl">Sua casa nova começa com <em className="not-italic text-[#ffb59f]">a escolha certa.</em></h1>
+              <p className="mt-5 max-w-xl text-base leading-7 text-white/85 sm:text-lg">Curadoria de quem montou móveis por 27 anos em Marília: medidas, materiais e pontos de atenção antes de você conferir a oferta atual. <Link href="/sobre" className="font-bold text-white underline decoration-[#ffb59f] decoration-2 underline-offset-4">Conheça quem indica</Link>.</p>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+                <Link href="#ofertas" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-8 text-base font-extrabold text-white shadow-[0_16px_35px_rgba(230,111,81,0.45)] transition hover:bg-[#b84b34]">Ver ofertas em destaque <ArrowRight size={19} /></Link>
+                <Link href="#categorias" className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-8 text-base font-extrabold text-[#17212b] transition hover:bg-[#fff1ec]">Escolher por ambiente</Link>
+              </div>
+              <nav aria-label="Categorias em alta" className="mt-5 flex flex-wrap gap-2">{[["Sofás","/categoria/sofas"],["Cozinhas","/categoria/cozinhas"],["Guarda-roupas","/categoria/guarda-roupas"],["Geladeiras","/categoria/geladeiras"],["Racks e painéis","/categoria/paineis"]].map(([label,href])=>(<Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full bg-white/15 px-4 text-sm font-extrabold text-white backdrop-blur transition hover:bg-white/30">{label}</Link>))}</nav>
+              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-white/80">
+                <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#8fe3c0]" /> Sem preço inventado</span>
+                <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#8fe3c0]" /> Link afiliado identificado</span>
+                <span className="inline-flex items-center gap-1.5"><Check size={14} className="text-[#8fe3c0]" /> Confira preço e frete no anúncio atual</span>
+              </div>
             </div>
           </div>
         </section>
