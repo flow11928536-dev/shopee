@@ -1220,7 +1220,19 @@ export async function generateMetadata({
   return {
     title: { absolute: `${page.title} | Cozy Home Furniture Finds` },
     description: page.description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      ...(page.slug === "cozy-home-furniture-finds"
+        ? {
+            languages: {
+              "pt-BR": "https://www.lojademoveismarilia.com.br/",
+              "en-US": "https://en.lojademoveismarilia.com.br/",
+              "pt-PT": "https://es.lojademoveismarilia.com.br/",
+              "x-default": "https://www.lojademoveismarilia.com.br/",
+            },
+          }
+        : {}),
+    },
     openGraph: {
       title: page.title,
       description: page.description,
@@ -1304,7 +1316,7 @@ export default async function EnPageRoute({
             <Link href="https://en.lojademoveismarilia.com.br/contact" className="hover:text-amber-700">Contact</Link>
             <a href={PINTEREST_URL} target="_blank" rel="noopener noreferrer" className="hover:text-amber-700">Pinterest</a>
             <span className="rounded-full border border-stone-300 px-3 py-1 text-xs font-semibold">
-              EN · <Link href="/" className="text-stone-500 hover:text-amber-700">PT</Link>
+              EN · <Link href="https://www.lojademoveismarilia.com.br/" className="text-stone-500 hover:text-amber-700">PT</Link>
             </span>
           </nav>
         </div>
