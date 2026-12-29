@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FranciscoBadge from "@/components/FranciscoBadge";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BANNER_EN_HOME } from "../banner-home";
@@ -1306,6 +1307,7 @@ export default async function EnPageRoute({
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className={page.slug === "cozy-home-furniture-finds" ? "absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/45 to-transparent" : "absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-900/60 to-stone-900/20"} />
+        <FranciscoBadge label="Recommended by" />
         <div className="relative mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
           {page.slug === "cozy-home-furniture-finds" ? (
             <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-white backdrop-blur">Francisco Carlos Santana · 27 years assembling furniture</p>

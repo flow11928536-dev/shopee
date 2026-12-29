@@ -6,6 +6,7 @@ import { getGuide, getAllGuidesMeta } from "@/data/guides";
 import { getProductBySlug, SITE } from "@/data/products";
 import type { GuideBlock } from "@/types";
 import ProductGrid from "@/components/ProductGrid";
+import FranciscoBadge from "@/components/FranciscoBadge";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -457,6 +458,7 @@ export default async function GuidePage({ params }: Props) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/65 to-stone-900/40" />
         </div>
+        <FranciscoBadge />
         <div className="relative mx-auto max-w-3xl scroll-mt-40 px-4 pb-16 pt-24 sm:px-6 sm:pb-20 sm:pt-28 lg:pb-24">
           <div className="mb-4 [&_a]:text-stone-300 [&_a:hover]:text-white">
             <Breadcrumbs keyword={guide.keyword} />
