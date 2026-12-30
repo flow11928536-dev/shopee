@@ -35,8 +35,8 @@ const modelos: Modelo[] = [
   {
     nome: "Geladeira Midea Frost Free Duplex Inverter 394L Inox MDRT533",
     selo: "Maior freezer da faixa",
-    link: "https://meli.la/1CWhmKG", foto: "https://mideabr.vtexassets.com/arquivos/ids/185117-1440-auto/01-Geladeira-Frost-Free-Duplex-394L-Inverter-Cor-Prata-Frente.webp?v=639136914081630000&quality=9",
-    specs: [["Capacidade", "394L (295L refrigerador + 99L freezer)"], ["Consumo", "25,4 kWh/mês"], ["Medidas", "172 × 59,5 × 71,8 cm"], ["Garantia", "Compressor com 10 anos (fabricante)"]],
+    link: "https://meli.la/2jqqU6v", foto: "https://mideabr.vtexassets.com/arquivos/ids/185117-1440-auto/01-Geladeira-Frost-Free-Duplex-394L-Inverter-Cor-Prata-Frente.webp?v=639136914081630000&quality=9",
+    specs: [["Capacidade", "394L (295L refrigerador + 99L freezer)"], ["Consumo", "25,4 kWh/mês"], ["Medidas", "172 × 59,5 × 71,8 cm"], ["Garantia", "Compressor com 10 anos (fabricante)"], ["Preço conferido", "R$ 3.199,00 em 30/12/2026 — confirme no anúncio"]],
     pros: ["Freezer de 99L, o maior entre os modelos de ~390L", "Largura de 59,5 cm também cabe em nicho de 60 cm", "Boa relação espaço por real gasto"],
     contras: ["Rede de assistência menos capilar que Electrolux e Brastemp — confira na sua cidade", "Marca menos conhecida em geladeiras no Brasil"],
     veredito: "Quem congela marmita, carne do mês e sorvete sente a diferença dos 99L de freezer. Só confirme assistência técnica perto de você antes.",

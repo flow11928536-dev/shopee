@@ -11711,13 +11711,13 @@ Sim, oferece 4 formas de montagem diferentes.
     alt: "Mesa gamer em L NSY 1601H 160x100cm carbono com RGB e suporte headset",
     rating: 5.0,
     reviews: 4,
-    discount: 20,
-    price: 714.20,
-    originalPrice: 899.00,
+    discount: null,
+    price: 1002.70,
+    originalPrice: null,
     badge: "300KG | RGB",
     shopeeLink: "https://s.shopee.com.br/9AR9BDfnRh",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/1EqirEa",
+    affiliateLink: "https://meli.la/32ncNsT",
     descricao: `
 # Mesa Gamer NSY 1601H 160x100 | NSY
 
@@ -11744,6 +11744,9 @@ Sim, 160x100 com 300kg comporta 3 monitores + gabinete.
 
 **2. Precisa comprar acessórios?**
 Não, headset e porta-copos já estão inclusos.
+
+
+Preço conferido em 30/12/2026: R$ 1.002,70 no Mercado Livre. Confira preço, estoque e frete atualizados no anúncio.
   `,
     marca: "NSY",
     keywords: [
@@ -11761,19 +11764,19 @@ Não, headset e porta-copos já estão inclusos.
     slug: "cadeira-gamer-luvinco-nitro-150kg-reclinavel-150-graus-couro-preto-apoio-pes",
     category: "gamer",
     mainCategory: "gamer",
-    name: "Cadeira Gamer LuvinCo Nitro 150kg Reclinável 150° Couro Preto Apoio Pés Retrátil",
+    name: "Cadeira Gamer LuvinCo Nitro 150kg Reclinável 150° Couro Laranja Apoio Pés Retrátil",
     imageFile: "/imagens/produtos/cadeira-gamer-luvinco-nitro-150kg-reclinavel-150-graus-couro-preto-apoio-pes-frente.webp",
     displayImage: "/imagens/produtos/cadeira-gamer-luvinco-nitro-150kg-reclinavel-150-graus-couro-preto-apoio-pes-frente.webp",
-    alt: "Cadeira gamer LuvinCo Nitro 150kg reclinável 150 graus couro preto com apoio pés",
-    rating: 4.7,
-    reviews: 3365,
-    discount: 20,
-    price: 899.90,
-    originalPrice: 1124.00,
+    alt: "Cadeira gamer LuvinCo Nitro 150kg reclinável 150 graus couro laranja com apoio pés; confira a cor no anúncio",
+    rating: 0,
+    reviews: 0,
+    discount: null,
+    price: 493.94,
+    originalPrice: null,
     badge: "Com Apoio Pés",
     shopeeLink: "https://s.shopee.com.br/8fUsaIhhSc",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/2UTz2C9",
+    affiliateLink: "https://meli.la/11qZfUt",
     descricao: `
 # Cadeira Gamer LuvinCo Nitro 150kg | LuvinCo
 
@@ -11801,6 +11804,9 @@ Sim, é em aço retrátil, ajuda a esticar as pernas.
 
 **2. Esquenta muito?**
 Couro PU esquenta mais que mesh, mas é fácil de limpar.
+
+
+Versão atual do link: laranja. Preço conferido em 30/12/2026: R$ 493,94 no Mercado Livre. Confira a cor, o preço, o estoque e o frete no anúncio antes de comprar.
   `,
     marca: "LuvinCo",
     keywords: [
@@ -11808,28 +11814,28 @@ Couro PU esquenta mais que mesh, mas é fácil de limpar.
       "cadeira gamer com apoio pes",
       "cadeira gamer reclinavel 150 graus",
       "luvinco nitro 150kg",
-      "cadeira gamer couro preto"
+      "cadeira gamer couro laranja"
     ],
     seoTitle: "Cadeira Gamer LuvinCo Nitro 150kg Reclinável 150° Apoio Pés",
-    seoDescription: "Cadeira gamer LuvinCo Nitro 150kg reclinável 150° couro preto com apoio pés retrátil. Braço ajustável, 4 estágios. 4.7★ (3365 avaliações).",
+    seoDescription: "Cadeira gamer LuvinCo Nitro 150kg reclinável 150° couro laranja com apoio pés retrátil. Braço ajustável e 4 estágios. Preço conferido em 30/12/2026: R$ 493,94.",
   },
   {
     id: "p-imp-158",
     slug: "cadeira-gamer-python-fly-respiravel-linho-cinza-150kg-reclinavel",
     category: "gamer",
     mainCategory: "gamer",
-    name: "Cadeira Gamer Python Fly Respirável Linho Cinza 150kg Reclinável 135°",
+    name: "Cadeira Gamer Python Fly Respirável Linho Violeta 150kg Reclinável 135°",
     imageFile: "/imagens/produtos/cadeira-gamer-python-fly-respiravel-linho-cinza.webp",
     displayImage: "/imagens/produtos/cadeira-gamer-python-fly-respiravel-linho-cinza.webp",
-    alt: "Cadeira gamer Python Fly linho cinza respirável 150kg reclinável 135 graus",
-    rating: 4.2,
-    reviews: 150,
-    discount: 20,
-    price: 522.00,
-    originalPrice: 652.50,
+    alt: "Cadeira gamer Python Fly linho violeta respirável 150kg reclinável 135 graus; confira a cor no anúncio",
+    rating: 0,
+    reviews: 0,
+    discount: null,
+    price: 436.99,
+    originalPrice: null,
     badge: "Tecido Respirável",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/1d1XwH1",
+    affiliateLink: "https://meli.la/1AZDYyf",
     shopeeLink: "https://s.shopee.com.br/8poImbh47f",
     descricao: `
 # Cadeira Gamer Python Fly | Python Fly
@@ -11858,17 +11864,20 @@ Sim, linho tem ventilação natural, não gruda na pele.
 
 **2. Braços são ajustáveis?**
 Não, são sincronizados com o encosto.
+
+
+Versão atual do link: violeta. Preço conferido em 30/12/2026: R$ 436,99 no Mercado Livre. Confira a cor, o preço, o estoque e o frete no anúncio antes de comprar.
   `,
     marca: "Python Fly",
     keywords: [
       "cadeira gamer respirável linho",
       "cadeira gamer não esquenta",
       "cadeira gamer python fly",
-      "cadeira gamer tecido cinza",
+      "cadeira gamer tecido violeta",
       "cadeira gamer 150kg"
     ],
-    seoTitle: "Cadeira Gamer Python Fly Linho Cinza 150kg Respirável 135°",
-    seoDescription: "Cadeira gamer Python Fly em linho e algodão respirável. 150kg, reclinação 135°, apoio cabeça. Ideal para clima quente. R$ 522.",
+    seoTitle: "Cadeira Gamer Python Fly Linho Violeta 150kg Respirável 135°",
+    seoDescription: "Cadeira gamer Python Fly violeta em linho e algodão respirável. 150kg, reclinação 135° e apoio de cabeça. Preço conferido em 30/12/2026: R$ 436,99.",
   },
   {
     id: "p-imp-159",
@@ -11939,11 +11948,11 @@ Pistão aguenta, mas a espuma D28 cede mais rápido acima de 110kg.
     rating: 0,
     reviews: 0,
     discount: null,
-    price: 538.87,
+    price: 545.00,
     originalPrice: null,
     badge: "RGB | MOUSEPAD",
-    platform: "Shopee",
-    affiliateLink: "https://s.shopee.com.br/7Ag4oibeu6",
+    platform: "Mercado Livre",
+    affiliateLink: "https://meli.la/2gkY8Hg",
     descricao: `
 # Mesa Gamer Slim RGB Hayom MG1002 | Hayom
 
@@ -11972,6 +11981,9 @@ Sim, a mesa acompanha mousepad.
 
 **2. Quanto peso a mesa suporta?**
 Até 60kg, conforme o anúncio.
+
+
+Preço conferido em 30/12/2026: R$ 545,00 no Mercado Livre. Confira preço, estoque e frete atualizados no anúncio.
   `,
     marca: "Hayom",
     keywords: [
@@ -11982,7 +11994,7 @@ Até 60kg, conforme o anúncio.
       "mesa gamer mdf preta"
     ],
     seoTitle: "Mesa Gamer Slim RGB Hayom MG1002 Mousepad 120x60cm 60kg",
-    seoDescription: "Mesa gamer Slim RGB Hayom MG1002 120x60cm em MDF preto, com mousepad, apoio para headset e copo. Suporta até 60kg. R$ 538,87 na Shopee.",
+    seoDescription: "Mesa gamer Slim RGB Hayom MG1002 120x60cm em MDF preto, com mousepad, apoio para headset e copo. Suporta até 60kg. Preço conferido em 30/12/2026: R$ 545,00 no Mercado Livre.",
   },
   {
     id: "p-imp-161",
@@ -12051,12 +12063,12 @@ Sim, cabo de alimentação incluso.
     alt: "Escrivaninha gamer Zetra 122cm azul e preto com 3 nichos laterais",
     rating: 4.7,
     reviews: 127,
-    discount: 14,
-    price: 290.33,
-    originalPrice: 339.57,
+    discount: null,
+    price: 295.61,
+    originalPrice: null,
     badge: "3 Nichos",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/296Hixn",
+    affiliateLink: "https://meli.la/2rXUobj",
     shopeeLink: "https://s.shopee.com.br/5Av0PsUMKX",
     descricao: `
 # Escrivaninha Gamer Zetra 122cm | Zetra
@@ -12064,7 +12076,7 @@ Sim, cabo de alimentação incluso.
 A Zetra 122cm é a opção mais barata do catálogo com 3 nichos laterais. Com pintura U.V. e design azul/preto, é ideal para setups simples e quartos pequenos.
 
 ## Diferenciais
-- Preço acessível a partir de R$ 290.
+- Preço conferido em 30/12/2026: R$ 295,61.
 - 3 nichos laterais para organização.
 - Pintura U.V. resistente a riscos.
 - 500+ vendidos com nota 4.7.
@@ -12084,6 +12096,9 @@ Não, 122cm com 45cm de profundidade é para 1 monitor grande.
 
 **2. Altura 84cm é alta?**
 Sim, acima do padrão 73-75cm.
+
+
+Preço conferido em 30/12/2026: R$ 295,61 no Mercado Livre. Confira preço, estoque e frete atualizados no anúncio.
   `,
     marca: "Zetra",
     keywords: [
@@ -12093,7 +12108,7 @@ Sim, acima do padrão 73-75cm.
       "mesa gamer azul preto",
       "mesa gamer quarto pequeno"
     ],
-    seoTitle: "Escrivaninha Gamer Zetra 122cm 3 Nichos Azul/Preto R$ 290",
+    seoTitle: "Escrivaninha Gamer Zetra 122cm 3 Nichos Azul/Preto",
     seoDescription: "Escrivaninha gamer Zetra 122cm com 3 nichos azul/preto. Pintura U.V., 500+ vendidos, nota 4.7. Para setup simples 1 monitor.",
   },
   {
@@ -12107,12 +12122,12 @@ Sim, acima do padrão 73-75cm.
     alt: "Mesa gamer 100cm Innovatech21 preta estrutura aço carbono 200kg porta USB",
     rating: 4.7,
     reviews: 225,
-    discount: 26,
-    price: 327.04,
-    originalPrice: 446.54,
+    discount: null,
+    price: 340.00,
+    originalPrice: null,
     badge: "200KG | USB",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/11tP2rn",
+    affiliateLink: "https://meli.la/2TafcdC",
     shopeeLink: "https://s.shopee.com.br/4fyjoxWGLS",
     descricao: `
 # Mesa Gamer Innovatech21 100cm | Innovatech21
@@ -12141,6 +12156,9 @@ A Innovatech21 é a mesa de 100cm mais resistente do catálogo: 200kg + porta US
 
 **2. Tem RGB?**
 Não, foco é resistência e USB.
+
+
+Preço conferido em 30/12/2026: R$ 340,00 no Mercado Livre. Confira preço, estoque e frete atualizados no anúncio.
   `,
     marca: "Innovatech21",
     keywords: [
@@ -12150,8 +12168,8 @@ Não, foco é resistência e USB.
       "mesa gamer reforçada 200kg",
       "innovatech21 100cm"
     ],
-    seoTitle: "Mesa Gamer 100cm 200kg USB Innovatech21 Preta/Branca R$ 327",
-    seoDescription: "Mesa gamer 100cm 200kg Innovatech21 com porta USB dupla, tampo 16mm e aço carbono. R$ 327, 1000+ vendidos nota 4.7.",
+    seoTitle: "Mesa Gamer 100cm 200kg USB Innovatech21 Preta/Branca",
+    seoDescription: "Mesa gamer 100cm 200kg Innovatech21 com porta USB dupla, tampo 16mm e aço carbono. Preço conferido em 30/12/2026: R$ 340,00.",
   },
   {
     id: "p-imp-164",
@@ -12164,12 +12182,12 @@ Não, foco é resistência e USB.
     alt: "Mesa gamer Cyberdesk BRK Racing 170cm preta vermelha com gabinete embutido",
     rating: 4.8,
     reviews: 87,
-    discount: 20,
-    price: 5250.00,
-    originalPrice: 6562.50,
+    discount: null,
+    price: 5240.00,
+    originalPrice: null,
     badge: "Gabinete Embutido",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/2wwNQ6C",
+    affiliateLink: "https://meli.la/22Q9wwi",
     shopeeLink: "",
     descricao: `
 # Mesa Gamer Cyberdesk BRK Racing 170cm | BRK Racing
@@ -12198,6 +12216,9 @@ Não, o PC monta dentro da mesa.
 
 **2. Cabe watercooler grande?**
 Sim, até 360mm.
+
+
+Preço conferido em 30/12/2026: R$ 5.240,00 no Mercado Livre. Confira preço, estoque e frete atualizados no anúncio.
   `,
     marca: "BRK Racing",
     keywords: [
@@ -12440,19 +12461,19 @@ Não, foca em cabideiro e nichos para calçados.
     slug: "guarda-roupa-casal-madesa-monaco-3-portas-correr-espelho-preto",
     category: "guarda-roupas",
     mainCategory: "quarto",
-    name: "Guarda Roupa Casal Madesa Mônaco 3 Portas Correr Espelho Preto 170cm",
+    name: "Guarda Roupa Casal Madesa Mônaco 3 Portas Correr Espelho Branco 170cm",
     imageFile: "/imagens/produtos/guarda-roupa-casal-madesa-monaco-preto.webp",
     displayImage: "/imagens/produtos/guarda-roupa-casal-madesa-monaco-preto.webp",
     imageHover: "/imagens/produtos/guarda-roupa-casal-madesa-monaco-preto-h.webp",
-    alt: "Guarda roupa casal Madesa Monaco 3 portas correr espelho preto 170cm",
-    rating: 4.6,
-    reviews: 4537,
-    discount: 25,
-    price: 899.99,
-    originalPrice: 1199.99,
-    badge: "4.6 | 4.5K VENDIDOS",
+    alt: "Guarda roupa casal Madesa Monaco 3 portas correr espelho branco 170cm; confira a cor no anúncio",
+    rating: 0,
+    reviews: 0,
+    discount: null,
+    price: 966.50,
+    originalPrice: null,
+    badge: "3 Portas | Espelho",
     platform: "Mercado Livre",
-    affiliateLink: "https://meli.la/1y1sfS7",
+    affiliateLink: "https://meli.la/26XTE4S",
     descricao: `
 # Guarda Roupa Casal Madesa Mônaco | Madesa
 
@@ -12479,17 +12500,20 @@ Sim, 1 das 3 portas é espelhada.
 
 **2. Tem gavetas?**
 Não, foco em prateleiras e nichos.
+
+
+Versão atual do link: branco. Preço conferido em 30/12/2026: R$ 966,50 no Mercado Livre. Confira a cor, o preço, o estoque e o frete no anúncio antes de comprar.
   `,
     marca: "Madesa",
     keywords: [
       "guarda roupa casal 3 portas correr",
       "guarda roupa madesa monaco 170cm",
-      "armario casal preto 3 portas",
-      "guarda roupa casal barato preto",
+      "armario casal branco 3 portas",
+      "guarda roupa casal branco espelho",
       "madesa monaco 3 portas"
     ],
-    seoTitle: "Guarda Roupa Casal Madesa Mônaco 3 Portas Espelho Preto 170cm",
-    seoDescription: "Guarda roupa casal Madesa Mônaco 170cm com 3 portas correr e espelho. 4 prateleiras, 7 nichos e cabideiro. Preto MDP. 4.5K vendidos nota 4.6.",
+    seoTitle: "Guarda Roupa Casal Madesa Mônaco 3 Portas Espelho Branco 170cm",
+    seoDescription: "Guarda roupa casal Madesa Mônaco branco 170cm com 3 portas correr e espelho. 4 prateleiras, 7 nichos e cabideiro. Preço conferido em 30/12/2026: R$ 966,50.",
   },
   {
     id: "p-imp-152",
