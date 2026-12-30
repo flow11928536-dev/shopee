@@ -42,6 +42,9 @@ export default function ProductCardGamer({ product }: ProductCardGamerProps) {
   return (
     <Link
       href={product.affiliateLink || `/confirmar-estoque/${product.slug}`}
+      data-product-slug={product.slug}
+      data-product-name={product.name}
+      data-cta-position="card-gamer"
       target={product.affiliateLink ? "_blank" : undefined}
       rel={product.affiliateLink ? "noopener noreferrer" : undefined}
       className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-slate-900/60 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:shadow-[0_0_30px_rgba(34,211,238,0.2)]"

@@ -56,7 +56,7 @@ export default function ProductCard({
 
         <div className="mt-auto grid gap-2 pt-4 sm:grid-cols-[0.85fr_1.15fr]">
           <Link href={`/produto/${slug}`} className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#d8e0e4] px-3 py-2 text-[10px] font-extrabold uppercase tracking-[0.08em] text-[#34414d] transition hover:border-[#e66f51] hover:bg-[#fff7f4]">Ler análise</Link>
-          <a href={affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer" data-product-slug={slug} data-product-name={name} className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full bg-[#e66f51] px-3 py-2 text-[10px] font-extrabold uppercase tracking-[0.08em] text-white transition hover:bg-[#b84b34]">Ver oferta <span aria-hidden="true">↗</span></a>
+          <a href={affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer" data-product-slug={slug} data-product-name={name} data-cta-position="card-produto" className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full bg-[#e66f51] px-3 py-2 text-[10px] font-extrabold uppercase tracking-[0.08em] text-white transition hover:bg-[#b84b34]">Ver oferta <span aria-hidden="true">↗</span></a>
         </div>
         <p className="mt-3 text-[10px] leading-4 text-[#8a969e]">Link afiliado identificado. Podemos receber comissão, sem custo extra.</p>
       </div>
