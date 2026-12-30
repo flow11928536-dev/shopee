@@ -2672,7 +2672,7 @@ Aproveite o desconto de 24% e garanta já o seu Armário Emilly Pop Rustic com e
   category: "ar-condicionado",
   mainCategory: "eletrodomesticos",
   name: "Ar Condicionado Split Inverter Midea Airvolution 9.000 BTUs Frio Branco 220V",
-  imageFile: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-frio.webp",
+  imageFile: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-firo.webp",
   displayImage: "/imagens/produtos/ar-condicionado-midea-airvolution-9000-btu-firo.webp",
   alt: "Ar Condicionado Split Inverter Midea Airvolution 9.000 BTUs Frio Branco 220V",
   rating: 4.8,
