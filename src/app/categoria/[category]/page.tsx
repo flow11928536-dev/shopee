@@ -636,6 +636,11 @@ export default async function CategoryPage({ params }: Props) {
           >
             Conheça os critérios da curadoria →
           </Link>
+          <nav aria-label="Continue sua escolha" className="mt-6 flex flex-wrap gap-2">
+            {[["Sofás em oferta","/categoria/sofas"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Móveis da Shopee valem a pena?","/guia/moveis-shopee-sao-bons"],["Móveis baratos","/moveis-baratos"],["Loja de móveis em Marília","/loja-de-moveis-marilia"]].filter(([,href])=>href!==`/categoria/${slug}`).map(([label,href])=>(
+              <Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-white/30 px-4 text-sm font-semibold text-white transition hover:bg-white/10">{label}</Link>
+            ))}
+          </nav>
         </section>
         </div>
       </main>

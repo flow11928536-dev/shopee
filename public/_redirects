@@ -125,3 +125,19 @@
 /rack-painel-tv-medidas/ /categoria/paineis 301
 /busca / 301
 /busca/ / 301
+
+# URLs curtas de intenção (Analytics 29/12/2026: gente real caindo em 404)
+/sofas /categoria/sofas 301
+/sofas/ /categoria/sofas 301
+/cozinhas /categoria/cozinhas 301
+/cozinhas/ /categoria/cozinhas 301
+/guarda-roupas /categoria/guarda-roupas 301
+/guarda-roupas/ /categoria/guarda-roupas 301
+/geladeiras /categoria/geladeiras 301
+/geladeiras/ /categoria/geladeiras 301
+/shopee /guia/moveis-shopee-sao-bons 301
+/shopee/ /guia/moveis-shopee-sao-bons 301
+/moveis-estalam-a-noite /guia/por-que-moveis-estalam 301
+/moveis-estalam-a-noite/ /guia/por-que-moveis-estalam 301
+/produtos /moveis-baratos 301
+/produtos/ /moveis-baratos 301

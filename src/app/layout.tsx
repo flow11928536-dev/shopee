@@ -226,32 +226,91 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="affiliate-click-tracking" strategy="afterInteractive">
           {`
             (function () {
-              function getAffiliatePlatform(url) {
-                try {
-                  var hostname = new URL(url, window.location.href).hostname.toLowerCase();
-                  if (hostname.includes('shopee')) return 'shopee';
-                  if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre')) return 'mercado_livre';
-                  return null;
-                } catch (error) {
-                  return null;
+              // Loja de destino pelo domínio do link. Inclui os encurtadores
+              // oficiais de cada programa (meli.la, link.amazon, CJ), senão
+              // o clique sai sem registro e o Analytics não sabe o que vendeu.
+              function getAffiliatePlatform(hostname) {
+                if (hostname.includes('shopee')) return 'shopee';
+                if (hostname.includes('mercadolivre') || hostname.includes('mercadolibre') || hostname === 'meli.la') return 'mercado_livre';
+                if (hostname.includes('amazon.') || hostname === 'link.amazon' || hostname.startsWith('amzn.')) return 'amazon';
+                if (hostname.includes('anrdoezrs') || hostname.includes('tkqlhce') || hostname.includes('kqzyfj') || hostname.includes('dpbolvw') || hostname.includes('jdoqocy')) return 'cj_affiliate';
+                return null;
+              }
+
+              function clean(value) {
+                return (value || '').replace(/\s+/g, ' ').trim().slice(0, 100);
+              }
+
+              function findProductName(link) {
+                var named = link.closest('[data-product-name]');
+                if (named) return clean(named.getAttribute('data-product-name'));
+                var card = link.closest('article, li, section, div');
+                if (card) {
+                  var heading = card.querySelector('h2, h3');
+                  if (heading && clean(heading.textContent)) return clean(heading.textContent);
                 }
+                var label = clean(link.getAttribute('aria-label'));
+                if (label) return label.replace(/^(ver oferta( atual)?( de)?|check today's price( on amazon)?( for)?|ver preço e disponibilidade( de)?)\s*/i, '');
+                var img = link.querySelector('img[alt]');
+                if (img && clean(img.getAttribute('alt'))) return clean(img.getAttribute('alt'));
+                return clean(document.title);
               }
 
               function sendAffiliateEvent(link) {
                 var href = link.getAttribute('href');
                 if (!href) return;
 
-                var platform = getAffiliatePlatform(href);
+                var destination;
+                try {
+                  destination = new URL(href, window.location.href);
+                } catch (error) {
+                  return;
+                }
+                var platform = getAffiliatePlatform(destination.hostname.toLowerCase());
                 if (!platform) return;
 
-                var productSlug = link.getAttribute('data-product-slug') || window.location.pathname.split('/').filter(Boolean).pop() || 'desconhecido';
-                var productName = link.getAttribute('data-product-name') || document.title;
+                var slugHolder = link.closest('[data-product-slug]');
+                var productSlug = (slugHolder && slugHolder.getAttribute('data-product-slug')) || window.location.pathname.split('/').filter(Boolean).pop() || 'desconhecido';
+                var productName = findProductName(link);
+
+                // Posição do botão: nome dado no código (data-cta-position)
+                // ou a ordem do link de afiliado na página, mais a zona
+                // (topo/meio/fim) pela altura do documento.
+                var affiliateLinks = Array.prototype.filter.call(
+                  document.querySelectorAll('a[href]'),
+                  function (candidate) {
+                    try {
+                      return !!getAffiliatePlatform(new URL(candidate.getAttribute('href'), window.location.href).hostname.toLowerCase());
+                    } catch (error) {
+                      return false;
+                    }
+                  }
+                );
+                var ctaIndex = affiliateLinks.indexOf(link) + 1;
+                var positionHolder = link.closest('[data-cta-position]');
+                var ctaPosition = (positionHolder && positionHolder.getAttribute('data-cta-position')) || ('link-' + ctaIndex);
+                var docHeight = Math.max(document.documentElement.scrollHeight, 1);
+                var linkTop = link.getBoundingClientRect().top + window.scrollY;
+                var ctaZone = linkTop < docHeight / 3 ? 'topo' : (linkTop < (docHeight * 2) / 3 ? 'meio' : 'fim');
+
                 var eventData = {
                   platform: platform,
-                  product_slug: productSlug,
+                  store_name: platform,
+                  destination_domain: destination.hostname.toLowerCase(),
+                  item_id: clean(productSlug),
+                  item_name: productName,
+                  product_slug: clean(productSlug),
                   product_name: productName,
                   source_page: window.location.pathname,
-                  link_url: href
+                  page_path: window.location.pathname,
+                  page_title: clean(document.title),
+                  link_url: href.slice(0, 500),
+                  cta_text: clean(link.textContent) || clean(link.getAttribute('aria-label')),
+                  cta_position: clean(ctaPosition),
+                  cta_index: ctaIndex,
+                  cta_zone: ctaZone,
+                  outbound: true,
+                  transport_type: 'beacon'
                 };
 
                 if (typeof window.gtag === 'function') {

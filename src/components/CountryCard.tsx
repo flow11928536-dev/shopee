@@ -8,13 +8,13 @@ const OPTIONS = [
   {
     flag: "🇺🇸",
     label: "Estados Unidos",
-    href: "https://en.lojademoveismarilia.com.br/",
+    href: "https://en.lojademoveismarilia.com.br/?utm_source=site-br&utm_medium=country-card&utm_campaign=troca-pais",
     lang: "en",
   },
   {
     flag: "🇵🇹",
     label: "Portugal",
-    href: "https://es.lojademoveismarilia.com.br/",
+    href: "https://es.lojademoveismarilia.com.br/?utm_source=site-br&utm_medium=country-card&utm_campaign=troca-pais",
     lang: "pt-PT",
   },
   {

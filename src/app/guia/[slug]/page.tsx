@@ -563,7 +563,7 @@ export default async function GuidePage({ params }: Props) {
           <h2 id="continue-heading" className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">Continue sua escolha</h2>
           <p className="mt-2 text-sm leading-relaxed text-stone-600">Depois do guia, compare as ofertas atuais com o olhar de quem montou móveis por 27 anos em Marília-SP.</p>
           <nav aria-label="Categorias e ofertas" className="mt-5 flex flex-wrap gap-2">
-            {[["Sofás em oferta","/categoria/sofas"],["Loja de móveis em Marília","/loja-de-moveis-marilia"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Geladeiras Frost Free","/categoria/geladeiras"],["Painéis e racks para TV","/categoria/paineis"]].map(([label,href])=>(
+            {[["Sofás em oferta","/categoria/sofas"],["Loja de móveis em Marília","/loja-de-moveis-marilia"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Geladeiras Frost Free","/categoria/geladeiras"],["Painéis e racks para TV","/categoria/paineis"],["Móveis da Shopee valem a pena?","/guia/moveis-shopee-sao-bons"],["Móveis baratos","/moveis-baratos"]].map(([label,href])=>(
               <Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-stone-300 bg-white px-4 text-sm font-semibold text-stone-800 transition hover:border-stone-900 hover:text-stone-950">{label}</Link>
             ))}
           </nav>
@@ -611,6 +611,9 @@ export default async function GuidePage({ params }: Props) {
               rel="sponsored nofollow noopener noreferrer"
               className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 text-base font-bold text-stone-900 shadow-lg transition-all hover:-translate-y-0.5 hover:bg-stone-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-stone-900"
               aria-label={`Ver oferta atual de ${ctaProduct.name}`}
+              data-product-slug={ctaProduct.slug}
+              data-product-name={ctaProduct.name}
+              data-cta-position="guia-final"
             >
               Ver oferta atual
               <svg

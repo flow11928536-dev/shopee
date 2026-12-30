@@ -290,6 +290,9 @@ export default async function ProductPage({ params }: Props) {
                   className="mt-6 flex min-h-14 w-full items-center justify-center gap-2 rounded-full px-6 py-4 text-base font-bold text-white shadow-md transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9C7A3C] focus-visible:ring-offset-2"
                   style={{ backgroundColor: INK }}
                   aria-label={`Ver oferta de ${product.name} na ${marketplaceLabel}`}
+                  data-product-slug={product.slug}
+                  data-product-name={product.name}
+                  data-cta-position="produto-topo"
                 >
                   Ver oferta na {marketplaceLabel}
                   <span aria-hidden="true">↗</span>

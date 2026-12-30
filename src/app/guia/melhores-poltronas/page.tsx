@@ -186,6 +186,7 @@ function ProductReviewCard({ product, verdict, pros, cons, bestFor }: {
                 rel="sponsored nofollow noopener noreferrer"
                 data-product-slug={product.slug}
                 data-product-name={product.name}
+                data-cta-position="guia-poltronas-card"
                 className="inline-flex min-h-12 items-center justify-center rounded-full px-5 py-3 text-center text-sm font-bold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9C7A3C]"
                 style={{ backgroundColor: INK }}
                 aria-label={`Consultar oferta atual de ${product.name} no ${platform}`}
