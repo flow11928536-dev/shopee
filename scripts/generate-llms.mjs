@@ -757,6 +757,7 @@ function generateSitemap(site, categories, guides, products, pages) {
   }
 
   urls.push({ loc: `${site.url}/moveis-gamer`, changefreq: 'weekly', priority: '0.9' });
+  for (const path of ['informatica-e-setup','guia/como-montar-computador-sem-erro','informatica/placas-mae','informatica/processadores','informatica/placas-de-video','informatica/monitores','informatica/mouses','informatica/headsets','informatica/perifericos-setup','guia/mesa-para-poker','guia/mesa-para-dentista','guia/mesa-para-escritorio','guia/mesa-para-manicure','guia/cadeira-para-manicure']) urls.push({ loc: `${site.url}/${path}`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/moveis-para-bebe`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });

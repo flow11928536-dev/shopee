@@ -1,0 +1,7 @@
+
+import type {Metadata} from "next";import Link from "next/link";
+import {PROFESSIONS} from "@/data/informatica";
+import {Disclosure,CategoryLinks,Faq,JsonLd} from "@/components/Informatica";
+const item=PROFESSIONS.find(p=>p.slug==="mesa-para-manicure")!;
+export const metadata:Metadata={title:item.title,description:item.meta,alternates:{canonical:`https://www.lojademoveismarilia.com.br/guia/${item.slug}`}};
+export default function Page(){return <main className="mx-auto max-w-5xl px-4 py-10"><JsonLd data={{"@context":"https://schema.org","@type":"Article",headline:item.title,description:item.meta}}/><Link href="/informatica-e-setup" className="font-bold underline">← Informática, setup e mesas por uso</Link><h1 className="text-4xl md:text-5xl font-extrabold mt-4">{item.title}</h1><p className="text-lg text-neutral-700 mt-5">{item.meta}</p><div className="mt-6"><Disclosure/></div>{item.body.map((b,i)=><p key={i} className="mt-6 text-lg leading-relaxed text-neutral-800">{b}</p>)}<section className="mt-10 rounded-2xl border bg-white p-6"><h2 className="text-2xl font-extrabold">Continue sua escolha</h2><p className="mt-3 text-neutral-700">Veja também <Link className="underline font-bold" href="/moveis-gamer">móveis gamer</Link>, <Link className="underline font-bold" href="/informatica-e-setup">informática e setup</Link> e <Link className="underline font-bold" href="/guia/como-montar-computador-sem-erro">como montar computador sem erro</Link>.</p><div className="mt-5"><CategoryLinks/></div></section><Faq items={item.faq}/></main>}

@@ -1239,7 +1239,7 @@ export default function MoveisGamerPage() {
               Pronto para montar seu setup gamer?
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-slate-400">
-              Escolha os melhores Moveis gamer com a curadoria de quem já montou centenas de setups em São Paulo e todo
+              Veja também <Link href="/informatica-e-setup" className="underline font-bold text-white">informática e setup</Link> e <Link href="/guia/como-montar-computador-sem-erro" className="underline font-bold text-white">como montar um computador sem erro</Link>. Escolha os melhores Moveis gamer com a curadoria de quem já montou centenas de setups em São Paulo e todo
               Brasil. Compare preços no <strong className="text-[#FFE600]">Mercado Livre</strong> e{" "}
               <strong className="text-[#EE4D2D]">Shopee</strong>.
             </p>
