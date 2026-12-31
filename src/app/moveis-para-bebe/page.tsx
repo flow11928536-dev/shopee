@@ -15,9 +15,9 @@ const LAST_REVIEWED = "2026-08-28";
 // METADATA
 // ============================================================
 export const metadata: Metadata = {
-  title: "Móveis para Bebê e Quarto Infantil | Guia 2026 | Berços, Cômodas e Kits",
+  title: "Móveis para bebê: berços, cômodas e kits",
   description:
-    "Descubra como escolher o melhor berço, cômoda e guarda-roupa infantil. Compare modelos, veja dicas de segurança, preços e encontre kits completos para montar o quarto do bebê.",
+    "Como escolher berço, cômoda e guarda-roupa infantil por medidas, segurança e espaço do quarto, com curadoria de quem monta móveis há 27 anos.",
   keywords: [
     "Móveis para bebê",
     "quarto infantil",

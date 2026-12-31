@@ -6,9 +6,9 @@ import { BANNER_GELADEIRAS } from "./banner";
 const URL = `${SITE.url}/geladeira-inverter-frost-free`;
 
 export const metadata: Metadata = {
-  title: "Geladeira inverter frost free: Electrolux, Midea e Brastemp comparadas",
+  title: "Geladeira inverter Frost Free comparada",
   description:
-    "Geladeira inverter frost free vale a pena? Compare Electrolux 380L e 490L inverse, Midea 394L e Brastemp 415L: consumo, medidas, prós, contras e para quem cada uma serve.",
+    "Geladeira inverter Frost Free vale a pena? Compare Electrolux, Midea e Brastemp por capacidade, medidas, voltagem e consumo antes de comprar.",
   alternates: { canonical: URL },
   openGraph: {
     title: "Geladeira inverter frost free: 4 modelos comparados",

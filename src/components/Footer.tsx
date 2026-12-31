@@ -17,7 +17,7 @@ const institutionalLinks = [
 
 // Rodapé destaca só móveis; eletrodomésticos seguem acessíveis fora do destaque.
 const categoryLinks = furnitureCategories.map((cat) => ({
-  href: `/categoria/${cat}`,
+  href: cat === "gamer" ? "/moveis-gamer" : `/categoria/${cat}`,
   label: CATEGORY_LABELS[cat],
 }));
 

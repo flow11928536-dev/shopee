@@ -6,8 +6,8 @@ const PUBLISHED_DATE = "2026-08-12";
 const MODIFIED_DATE = "2026-08-28";
 
 export const metadata: Metadata = {
-  title: "O Cantinho Que Toda Mulher Merece: 40 Penteadeiras Mais Vendidas | 2026",
-  description: "Guia editorial para comparar penteadeiras camarim, kits com banqueta, opções para quartos pequenos, cadeiras e organização. Confirme preço, stock e cupões no marketplace.",
+  title: "Penteadeiras camarim: o cantinho que você merece",
+  description: "Compare penteadeiras camarim, kits com banqueta e opções para quarto pequeno por medidas e organização. Confira preço e estoque no anúncio atual.",
   alternates: { canonical: `${SITE.url}/cantinho-que-toda-mulher-merece` },
 };
 

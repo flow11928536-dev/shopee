@@ -5,14 +5,14 @@ import { products, SITE } from "@/data/products";
 import type { Product } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Qual a melhor geladeira Frost Free? Consul, Brastemp e mais",
+  title: "Melhores geladeiras Frost Free comparadas",
   description:
     "Qual a melhor geladeira frost free para sua casa? Compare Consul, Brastemp, Electrolux e Samsung por capacidade, medidas, voltagem e avaliações.",
   alternates: {
     canonical: `${SITE.url}/comparativos/melhores-geladeiras-frost-free`,
   },
   openGraph: {
-    title: "Qual a melhor geladeira Frost Free? Consul, Brastemp e mais",
+    title: "Melhores geladeiras Frost Free comparadas",
     description:
       "Compare as melhores geladeiras frost free por capacidade, medidas e voltagem antes de abrir a oferta.",
     url: `${SITE.url}/comparativos/melhores-geladeiras-frost-free`,

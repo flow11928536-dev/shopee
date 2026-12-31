@@ -84,7 +84,7 @@ function getInternalGuide(product: { category: string }) {
     const text = `${guide.h1} ${guide.keyword}`.toLowerCase();
     return (terms[product.category] || [product.category]).some((term) => text.includes(term));
   });
-  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: `/categoria/${product.category}`, title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}` };
+  return match ? { href: `/guia/${match.slug}`, title: match.h1 } : { href: product.category === "gamer" ? "/moveis-gamer" : `/categoria/${product.category}`, title: `Ver produtos de ${CATEGORY_LABELS[product.category as keyof typeof CATEGORY_LABELS] || product.category}` };
 }
 
 function getPriorityEditorialVariant(product: { slug: string }) {
@@ -237,7 +237,7 @@ export default async function ProductPage({ params }: Props) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Início", item: SITE.url },
-      { "@type": "ListItem", position: 2, name: categoryLabel, item: `${SITE.url}/categoria/${categorySlug}` },
+      { "@type": "ListItem", position: 2, name: categoryLabel, item: categorySlug === "gamer" ? `${SITE.url}/moveis-gamer` : `${SITE.url}/categoria/${categorySlug}` },
       { "@type": "ListItem", position: 3, name: product.name, item: pageUrl },
     ],
   };
@@ -254,7 +254,7 @@ export default async function ProductPage({ params }: Props) {
           <ol className="flex flex-wrap items-center gap-1.5 uppercase tracking-wide">
             <li><Link href="/" className="transition hover:underline" style={{ color: "#918466" }}>Início</Link></li>
             <li aria-hidden="true">/</li>
-            <li><Link href={`/categoria/${categorySlug}`} className="transition hover:underline" style={{ color: "#918466" }}>{categoryLabel}</Link></li>
+            <li><Link href={categorySlug === "gamer" ? "/moveis-gamer" : `/categoria/${categorySlug}`} className="transition hover:underline" style={{ color: "#918466" }}>{categoryLabel}</Link></li>
             <li aria-hidden="true">/</li>
             <li className="max-w-full font-medium normal-case sm:max-w-xl" style={{ color: INK }} aria-current="page">{product.name}</li>
           </ol>

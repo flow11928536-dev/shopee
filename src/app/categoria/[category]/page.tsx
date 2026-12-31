@@ -44,7 +44,7 @@ const CATEGORY_SEO: Record<string, { title: string; description: string; intro: 
     notFits: "Sala onde o assento aberto trava a passagem, ou quem precisa de um sofá leve para mudar de lugar toda semana.",
   },
   geladeiras: {
-    title: "Melhores geladeiras Frost Free: Consul e Brastemp",
+    title: "Geladeiras Frost Free em oferta",
     description: "Procurando a melhor geladeira frost free? Compare Consul, Brastemp e Electrolux por capacidade, medidas, voltagem e avaliações antes de comprar.",
     intro: "Geladeira frost free boa é a que cabe no nicho, passa na porta e atende o tamanho da família sem sobrar nem faltar. Compare os modelos abaixo por capacidade útil, medidas externas, posição do freezer e voltagem — e confira a oferta atual antes de fechar.",
     fits: "Quem mediu largura, profundidade e altura do espaço, sabe a voltagem da casa e quer comparar Consul, Brastemp e Electrolux lado a lado.",
@@ -230,6 +230,9 @@ const STATIC_PAGE_SLUGS = [
   "moveis-para-estudantes",
   "moveis-para-bebe",
   "moveis-gamer",
+  // /categoria/gamer duplicava /moveis-gamer: redirect 301 em
+  // public/_redirects e links internos apontando para a URL principal.
+  "gamer",
 ];
 
 export async function generateStaticParams() {
@@ -507,7 +510,7 @@ export default async function CategoryPage({ params }: Props) {
               {SUB_CATEGORIES.filter((s) => s.parent === main.slug && !THIN_CATEGORIES.includes(s.slug as (typeof THIN_CATEGORIES)[number])).map((s) => (
                 <Link
                   key={s.slug}
-                  href={`/categoria/${s.slug}`}
+                  href={s.slug === "gamer" ? "/moveis-gamer" : `/categoria/${s.slug}`}
                   className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-wide transition-colors ${
                     s.slug === slug
                       ? "bg-[#e66f51] text-white"
@@ -530,7 +533,7 @@ export default async function CategoryPage({ params }: Props) {
               {SUB_CATEGORIES.filter((s) => s.parent === parent.slug && !THIN_CATEGORIES.includes(s.slug as (typeof THIN_CATEGORIES)[number])).map((s) => (
                 <Link
                   key={s.slug}
-                  href={`/categoria/${s.slug}`}
+                  href={s.slug === "gamer" ? "/moveis-gamer" : `/categoria/${s.slug}`}
                   className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-wide transition-colors ${
                     s.slug === slug
                       ? "bg-[#e66f51] text-white"

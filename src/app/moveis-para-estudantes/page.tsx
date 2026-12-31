@@ -13,9 +13,9 @@ const MODIFIED_DATE = "2026-08-28";
 // METADATA
 // ============================================================
 export const metadata: Metadata = {
-  title: "Móveis para Estudantes em Marília, Bauru, Botucatu e Região | Guia 2026",
+  title: "Móveis para estudantes: escrivaninha e cama",
   description:
-    "Guia definitivo de Móveis para estudantes universitários em Marília, Bauru, Botucatu, Assis, Tupã e região. Escrivaninhas, camas solteiro, guarda-roupas compactos e kits completos com os melhores preços.",
+    "Móveis para estudantes em Marília e região: escrivaninha, cadeira, cama e guarda-roupa para quarto pequeno, por medidas e orçamento. Confira no anúncio.",
   alternates: {
     canonical: `${SITE.url}/moveis-para-estudantes`,
   },
