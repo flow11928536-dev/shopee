@@ -1531,10 +1531,16 @@ export default async function EnPageRoute({
                   {pick.keySpec}
                 </p>
                 <p className="mt-3 text-stone-700">{pick.why}</p>
-                <p className="mt-3 rounded-xl bg-stone-50 px-4 py-3 text-sm text-stone-700">
-                  <strong className="text-stone-900">Watch out:</strong>{" "}
-                  {pick.watchOut}
-                </p>
+                <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                  <p className="rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-900">
+                    <strong>Buy it if:</strong> {pick.bestFor.charAt(0).toLowerCase() + pick.bestFor.slice(1)}
+                  </p>
+                  <p className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-900">
+                    <strong>Don&apos;t buy it if:</strong>{" "}
+                    {pick.watchOut.replace(/^Weak points:\s*/i, "").charAt(0).toLowerCase() +
+                      pick.watchOut.replace(/^Weak points:\s*/i, "").slice(1)}
+                  </p>
+                </div>
                 {(pick.pros || pick.cons) && (
                   <div className="mt-4 flex flex-wrap gap-2">
                     {pick.pros?.map((pro) => (

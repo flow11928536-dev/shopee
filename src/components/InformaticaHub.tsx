@@ -96,6 +96,25 @@ export function InformaticaHub({page}:{page:number}){
   </section>:null}
   <div className="mt-8"><CategoryLinks/></div>
   {page===1?<section className="mt-12 grid gap-5 md:grid-cols-3">{INFO_CATEGORIES.map(c=><Link key={c.slug} href={`/informatica/${c.slug}`} className="rounded-2xl border bg-white p-6 shadow-sm hover:shadow"><h2 className="text-xl font-extrabold">{c.title}</h2><p className="mt-2 text-neutral-700">{c.meta}</p></Link>)}</section>:null}
+  {page===1?<section className="mt-14" aria-labelledby="picks-intencao">
+   <h2 id="picks-intencao" className="text-3xl font-extrabold mb-3">Escolha pelo seu objetivo</h2>
+   <p className="mb-6 max-w-4xl text-neutral-700">Em vez de rolar 200 produtos, comece pela sua intenção. A seleção é feita a partir das fichas técnicas e das informações dos anúncios, com compatibilidade explicada — não é teste de laboratório e não é assinada como curadoria de montagem de móveis.</p>
+   <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    {[
+     {titulo:"Montar o PC do zero, sem incompatibilidade",serve:"Serve para você se ainda não comprou nenhuma peça e quer a ordem certa de escolha.",atencao:"Não serve se você já tem placa-mãe ou processador: comece conferindo soquete e DDR4/DDR5.",href:"/guia/como-montar-computador-sem-erro",cta:"Ver o passo a passo"},
+     {titulo:"PC gamer para Full HD",serve:"Serve para você se o foco é jogar em 1080p e a placa de vídeo é a peça principal do orçamento.",atencao:"Confira fonte com margem, conectores e espaço no gabinete para a placa escolhida.",href:"/informatica/placas-de-video",cta:"Ver placas de vídeo"},
+     {titulo:"Estudo e escritório sem placa de vídeo",serve:"Serve para você se o uso é aula, planilha, navegador e reunião: processador com vídeo integrado, SSD e RAM em dual channel.",atencao:"Não serve para jogo pesado ou edição de vídeo frequente.",href:"/informatica/processadores",cta:"Ver processadores"},
+     {titulo:"Home office confortável o dia todo",serve:"Serve para você se trabalha sentado por horas: mesa firme, cadeira com regulagem e monitor na altura dos olhos.",atencao:"Meça largura e profundidade da mesa e o espaço para reclinar a cadeira.",href:"/informatica/moveis-setup",cta:"Ver móveis de setup"},
+     {titulo:"Setup pequeno que não vira bagunça",serve:"Serve para você se o quarto é apertado: suporte articulado, hub USB-C e periféricos sem fio liberam a mesa.",atencao:"Confira furação VESA do monitor e portas do notebook antes de comprar o hub.",href:"/informatica/perifericos-setup",cta:"Ver periféricos"},
+     {titulo:"Notebook para estudar e trabalhar",serve:"Serve para você se precisa de mobilidade e quer conferir conexões e possibilidade de upgrade antes.",atencao:"Confira se aceita SSD e mais RAM; notebook sem upgrade envelhece rápido.",href:"/informatica/notebooks",cta:"Ver notebooks"},
+    ].map((pick)=><article key={pick.href} className="flex flex-col rounded-2xl border bg-white p-6 shadow-sm">
+     <h3 className="text-lg font-extrabold">{pick.titulo}</h3>
+     <p className="mt-3 text-sm text-neutral-700"><strong className="text-emerald-700">Serve para você se:</strong> {pick.serve.replace("Serve para você se ","")}</p>
+     <p className="mt-2 text-sm text-neutral-700"><strong className="text-red-700">Ponto de atenção:</strong> {pick.atencao}</p>
+     <Link href={pick.href} className="mt-auto pt-4 font-bold text-emerald-700 underline">{pick.cta} →</Link>
+    </article>)}
+   </div>
+  </section>:null}
   <section className="mt-14">
    <h2 className="text-3xl font-extrabold mb-3">Produtos de informática e periféricos selecionados{page>1?` - página ${page}`:""}</h2>
    <p className="mb-6 text-neutral-700">São {INFO_PRODUCTS.length} produtos reais com links de afiliado conferidos: placa-mãe, processador, memória RAM, SSD, placa de vídeo, fonte, gabinete, cooler, pasta térmica, monitor, teclado, mouse, headset, notebook, impressora, rede Wi-Fi, nobreak e móveis para setup. Mostrando {start+1} a {start+items.length} de {INFO_PRODUCTS.length}. Use a busca nesta página, navegue pelas páginas ou entre direto na categoria para ver todos os produtos daquele tipo.</p>
