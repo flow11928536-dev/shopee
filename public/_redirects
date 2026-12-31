@@ -177,3 +177,23 @@
 /produtos/ /moveis-baratos 301
 
 # fim fase B
+
+# Consolidacao geladeiras 31/12/2026: legados 404 com impressao no GSC
+# e comparativos duplicados -> guia principal unico
+/geladeira-frost-free-guia /geladeira-inverter-frost-free 301
+/geladeira-frost-free-guia/ /geladeira-inverter-frost-free 301
+/melhores-geladeiras-frost-free/ /geladeira-inverter-frost-free 301
+/melhores-geladeiras/ /geladeira-inverter-frost-free 301
+/melhores-geladeiras-frost-free-2026 /geladeira-inverter-frost-free 301
+/melhores-geladeiras-frost-free-2026/ /geladeira-inverter-frost-free 301
+/geladeira-brastemp-ou-consul /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/geladeira-brastemp-ou-consul/ /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/consul-ou-brastemp-qual-geladeira-escolher /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/consul-ou-brastemp-qual-geladeira-escolher/ /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/blog/geladeira-brastemp-ou-consul /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/blog/geladeira-brastemp-ou-consul/ /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/geladeira-consul-ou-brastemp /geladeira-inverter-frost-free#brastemp-ou-consul 301
+/comparativos/melhores-geladeiras-frost-free /geladeira-inverter-frost-free 301!
+/comparativos/melhores-geladeiras-frost-free/ /geladeira-inverter-frost-free 301!
+/comparativos/geladeira-brastemp-ou-consul /geladeira-inverter-frost-free#brastemp-ou-consul 301!
+/comparativos/geladeira-brastemp-ou-consul/ /geladeira-inverter-frost-free#brastemp-ou-consul 301!

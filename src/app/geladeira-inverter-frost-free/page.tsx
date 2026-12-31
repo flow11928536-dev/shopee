@@ -6,9 +6,9 @@ import { BANNER_GELADEIRAS } from "./banner";
 const URL = `${SITE.url}/geladeira-inverter-frost-free`;
 
 export const metadata: Metadata = {
-  title: "Geladeira inverter Frost Free comparada",
+  title: "Melhores geladeiras frost free e inverter por perfil",
   description:
-    "Geladeira inverter Frost Free vale a pena? Compare Electrolux, Midea e Brastemp por capacidade, medidas, voltagem e consumo antes de comprar.",
+    "Qual a melhor geladeira frost free? Escolha por perfil: custo-benefício, inverter, família, cozinha pequena e premium, com Brastemp ou Consul comparado.",
   alternates: { canonical: URL },
   openGraph: {
     title: "Geladeira inverter frost free: 4 modelos comparados",
@@ -67,6 +67,8 @@ const faqs: [string, string][] = [
   ["Quantos litros para cada família?", "2 a 3 pessoas: 350 a 400L. 4 a 5 pessoas: 415 a 490L. Quem congela muito deve olhar o tamanho do freezer, não só o total."],
   ["Geladeira inverter é bivolt?", "Não. Esses modelos são 127V ou 220V. Confira a voltagem da sua casa e a opção escolhida no anúncio antes de pagar."],
   ["Cabe em nicho de 60 cm?", "A Electrolux IF41S (≈60,4 cm) e a Midea MDRT533 (59,5 cm) foram feitas para isso. Meça também profundidade e deixe folga de ventilação nas laterais e atrás."],
+  ["Geladeira Brastemp ou Consul, qual a melhor?", "Depende do modelo, não só da marca: as duas são do mesmo grupo (Whirlpool). No comparativo desta página, a Consul CRM53MK de 455L atende quem quer duplex inverter espaçosa; a Brastemp BRE66AK inverse de 500L atende quem quer freezer embaixo e mais capacidade. Compare litros do freezer, medidas, voltagem e assistência na sua cidade."],
+  ["Qual a melhor geladeira frost free custo-benefício?", "Para a maioria das casas, um duplex inverter de 380 a 415 litros equilibra preço, consumo e espaço. Nesta página, a Midea 394L se destaca pelo freezer de 99L e a Brastemp 415L pelo refrigerador espaçoso; confirme preço e voltagem no anúncio."],
   ["Inverter dá mais defeito?", "Tem placa eletrônica, então prefira marca com assistência na sua cidade e, se a rede elétrica oscila muito, considere um protetor de surto."],
 ];
 
@@ -111,13 +113,37 @@ export default function GeladeiraInverterFrostFreePage() {
             Divulgação: alguns links são de afiliado. Podemos ganhar comissão se você comprar por
             eles, sem custo adicional para você. Preço, frete e prazo mudam — confirme no anúncio.
           </p>
+          <p className="mt-3 text-sm text-[#817466]">Página atualizada em 31 de dezembro de 2026.</p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={BANNER_GELADEIRAS} alt="Geladeira frost free inox em cozinha moderna com armários de madeira" className="mt-8 aspect-[8/3] w-full rounded-3xl object-cover" />
         </div>
       </section>
 
       <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
-        <h2 className="font-serif text-3xl font-light">Tabela comparativa</h2>
+        <h2 className="font-serif text-3xl font-light">Escolha rápida por perfil</h2>
+        <div className="mt-5 overflow-x-auto rounded-2xl border border-[#E5DDD3] bg-white">
+          <table className="w-full min-w-[640px] text-left text-sm">
+            <thead><tr className="border-b border-[#E5DDD3] bg-[#F7F1E9]"><th className="p-4">Perfil</th><th className="p-4">Modelo indicado</th><th className="p-4">Serve para você se</th><th className="p-4">Ponto de atenção</th><th className="p-4">Oferta</th></tr></thead>
+            <tbody>
+              {[
+                ["Cozinha pequena", "Electrolux IF41S 380L", "Seu nicho tem cerca de 60 cm e são 2 a 3 pessoas", "Freezer de 94L", modelos[0].link],
+                ["Custo-benefício / freezer maior", "Midea MDRT533 394L", "Você congela marmita e compra do mês", "Confira assistência na sua cidade", modelos[1].link],
+                ["Família 4 a 5 pessoas", "Brastemp BRM51MB 415L", "Você quer refrigerador espaçoso e assistência fácil", "Confira altura e profundidade", modelos[2].link],
+                ["Família grande / inverse", "Electrolux IB51S 490L", "Você tem espaço e usa freezer de verdade", "Quase 70 cm de largura e 190 cm de altura", modelos[3].link],
+                ["Premium side by side", "Samsung Family Hub 608L", "Você quer geladeira grande e conectada para família grande", "Meça porta, elevador e nicho; confira voltagem", "https://link.amazon/B0fRQ2Ypr"],
+                ["Premium multidoor", "Electrolux Multidoor 590L IM8B", "Você quer multidoor espaçosa com AutoSense", "Confira voltagem (127V no cadastro) e medidas", "https://link.amazon/B0gxPCiBc"],
+              ].map(([perfil, modelo, serve, atencao, link]) => (
+                <tr key={perfil} className="border-b border-[#EFE8DD] last:border-0">
+                  <td className="p-4 font-medium">{perfil}</td><td className="p-4">{modelo}</td><td className="p-4">{serve}</td><td className="p-4">{atencao}</td>
+                  <td className="p-4"><a href={link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="font-semibold text-[#8B6A43] hover:underline">Ver preço atual</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-sm text-[#817466]">Modelos premium do catálogo: veja também as fichas da <Link href="/produto/geladeira-samsung-side-by-side-family-hub-rs58t5561b1-608-litros" className="font-semibold text-[#8B6A43] hover:underline">Samsung Family Hub 608L</Link> e da <Link href="/produto/geladeira-electrolux-multidoor-efficient-autosense-590-litros-im8b" className="font-semibold text-[#8B6A43] hover:underline">Electrolux Multidoor 590L</Link>. Preço final é o do anúncio.</p>
+
+        <h2 className="mt-12 font-serif text-3xl font-light">Tabela comparativa</h2>
         <div className="mt-5 overflow-x-auto rounded-2xl border border-[#E5DDD3] bg-white">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead><tr className="border-b border-[#E5DDD3] bg-[#F7F1E9]">
@@ -163,6 +189,16 @@ export default function GeladeiraInverterFrostFreePage() {
           ))}
         </div>
 
+        <section id="brastemp-ou-consul" className="mt-14 rounded-3xl border border-[#E5DDD3] bg-white p-6 md:p-8">
+          <h2 className="font-serif text-3xl font-light">Geladeira Brastemp ou Consul, qual a melhor?</h2>
+          <p className="mt-4 leading-relaxed text-[#51483F]">Resposta direta: não existe marca vencedora em todos os modelos, porque Brastemp e Consul pertencem ao mesmo grupo, a Whirlpool. A escolha certa compara o modelo: capacidade total e do freezer, medidas do nicho, voltagem, consumo em kWh/mês e assistência técnica na sua cidade. No comparativo que mantemos aqui, a <strong>Consul CRM53MK duplex inverter de 455 litros</strong> serve para quem quer geladeira espaçosa no formato tradicional, com freezer em cima; a <strong>Brastemp BRE66AK inverse de 500 litros</strong> serve para quem quer mais capacidade e o freezer embaixo, deixando o refrigerador na altura dos olhos. Se o seu nicho é estreito, nenhuma das duas é a primeira opção: volte aos modelos de 380 a 394 litros da tabela acima.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a href="https://s.shopee.com.br/115RSAuEVC" target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-[#241E19] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#A08055]">Ver preço atual — Consul 455L</a>
+            <a href="https://link.amazon/B0hgI3cGx" target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-[#241E19] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#A08055]">Ver preço atual — Brastemp 500L</a>
+          </div>
+          <p className="mt-4 text-sm text-[#817466]">Fichas completas: <Link href="/produto/geladeira-consul-frost-free-455l-inox-duplex-inverter-crm53mk" className="font-semibold text-[#8B6A43] hover:underline">Consul CRM53MK 455L</Link> e <Link href="/produto/geladeira-brastemp-b-smart-frost-free-inverse-500-litros-bre66ak" className="font-semibold text-[#8B6A43] hover:underline">Brastemp BRE66AK 500L</Link>. Confirme medidas, voltagem, preço e prazo no anúncio.</p>
+        </section>
+
         <section className="mt-14 rounded-3xl border border-[#E5DDD3] bg-white p-6 md:p-8">
           <h2 className="font-serif text-3xl font-light">Como escolher sem errar</h2>
           <div className="mt-5 grid gap-5 text-sm leading-relaxed text-[#51483F] md:grid-cols-3">
@@ -174,7 +210,7 @@ export default function GeladeiraInverterFrostFreePage() {
             Montando a cozinha? Veja também nossas{" "}
             <Link href="/categoria/cozinhas" className="font-semibold text-[#8B6A43] hover:underline">cozinhas compactas e moduladas</Link>{" "}
             e o comparativo de{" "}
-            <Link href="/comparativos/melhores-geladeiras-frost-free" className="font-semibold text-[#8B6A43] hover:underline">geladeiras frost free do catálogo</Link>.
+            <Link href="/categoria/geladeiras" className="font-semibold text-[#8B6A43] hover:underline">todas as geladeiras do catálogo</Link>.
           </p>
         </section>
 
