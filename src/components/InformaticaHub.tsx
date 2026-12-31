@@ -12,7 +12,7 @@ const hubPath=(page:number)=>page<=1?"/informatica-e-setup":`/informatica-e-setu
 
 const OG_IMAGE={url:"https://www.lojademoveismarilia.com.br/banners/b_ultra_realistic_gami.jpeg",width:3136,height:1344,alt:"Setup gamer com mesa, cadeira e computador - informática e setup na Loja de Móveis Marília",type:"image/jpeg"};
 export function hubMetadata(page:number):Metadata{
- const title=page>1?`Informática e Setup: produtos selecionados - página ${page}`:"Informática e Setup: peças, periféricos e móveis";
+ const title=page>1?`Informática e Setup: produtos selecionados - página ${page}`:"Setup Gamer e Home Office: informática, peças e periféricos";
  const description=page>1?`Página ${page} da seleção de informática e setup: peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada.`:"Peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada: placa-mãe, processador, RAM, SSD, fonte e gabinete.";
  return{title,description,keywords:"informática, setup gamer, montar computador, peças de computador, periféricos gamer, PC gamer, home office",alternates:{canonical:hubUrl(page)},
  openGraph:{type:"website",siteName:"Loja de Móveis Marília",locale:"pt_BR",url:hubUrl(page),title:`${title} | Loja de Móveis Marília`,description,images:[OG_IMAGE]},
@@ -42,10 +42,30 @@ export function InformaticaHub({page}:{page:number}){
  return <main className="mx-auto max-w-7xl px-4 py-10">
   <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage",name:page>1?`Informática e Setup - página ${page}`:"Informática e Setup",description:"Seleção de peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada e links de afiliado.",url:hubUrl(page),inLanguage:"pt-BR",datePublished:"2026-12-30",dateModified:"2026-12-30",author:{"@type":"Organization",name:"Loja de Móveis Marília",url:"https://www.lojademoveismarilia.com.br/"},publisher:{"@type":"Organization",name:"Loja de Móveis Marília",url:"https://www.lojademoveismarilia.com.br/"},about:["informática","setup gamer","peças de computador","periféricos","home office"],isPartOf:{"@type":"WebSite",name:"Loja de Móveis Marília",url:"https://www.lojademoveismarilia.com.br/"}}}/>
   <JsonLd data={breadcrumb}/>
+  {page===1?<JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",mainEntity:INFO_FAQ.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}}/>:null}
   <nav aria-label="Você está aqui" className="mb-4 text-sm font-semibold text-neutral-600"><Link href="/" className="underline">Início</Link> <span aria-hidden="true">›</span> {page>1?<><Link href="/informatica-e-setup" className="underline">Informática e Setup</Link> <span aria-hidden="true">›</span> <span aria-current="page">Página {page}</span></>:<span aria-current="page">Informática e Setup</span>}</nav>
   <p className="font-bold text-emerald-700">Informática, PC gamer, home office e setup</p>
   <h1 className="text-4xl md:text-6xl font-extrabold leading-tight mt-3">{page>1?`Informática e setup: mais produtos (página ${page} de ${TOTAL_PAGES})`:"Informática e setup para montar sem comprar peça errada"}</h1>
   <p className="text-lg text-neutral-700 mt-5 max-w-4xl">Placa-mãe, processador Ryzen, placa de vídeo RTX, monitor gamer, headset, mouse sem fio, suporte de monitor, mousepad grande, hub USB-C, mesa gamer e cadeira gamer em uma seleção simples, com compatibilidade explicada em português claro.</p>
+  {page===1?<>
+  <p className="mt-5 max-w-4xl rounded-2xl border bg-white p-5 text-neutral-800"><strong>Resposta direta:</strong> nesta página você encontra peças de computador, periféricos, monitores, notebooks e móveis para setup gamer e home office, selecionados com critério de compatibilidade explicada em português claro. Serve para quem vai montar ou melhorar o PC sem comprar peça errada: cada produto traz ponto forte, ponto de atenção e o que conferir antes de pagar.</p>
+  <p className="mt-3 text-sm font-semibold text-neutral-600">Página atualizada em 30 de dezembro de 2026.</p>
+  <nav aria-label="Atalhos por objetivo" className="mt-6 grid gap-3 sm:grid-cols-3">
+   <Link href="/moveis-gamer" className="rounded-2xl bg-neutral-900 p-5 text-white hover:bg-neutral-700"><span className="block text-lg font-extrabold">Setup Gamer</span><span className="text-sm text-neutral-200">Mesa, cadeira e peças para jogar</span></Link>
+   <Link href="/informatica/moveis-setup" className="rounded-2xl bg-emerald-700 p-5 text-white hover:bg-emerald-600"><span className="block text-lg font-extrabold">Home Office</span><span className="text-sm text-emerald-50">Mesa, cadeira e conforto para trabalhar</span></Link>
+   <Link href="/informatica/perifericos-setup" className="rounded-2xl border bg-white p-5 hover:bg-neutral-100"><span className="block text-lg font-extrabold">Periféricos</span><span className="text-sm text-neutral-600">Teclado, mouse, headset e suportes</span></Link>
+  </nav>
+  <section className="mt-10 max-w-4xl">
+   <h2 className="text-2xl font-extrabold">Critério de compra por categoria</h2>
+   <div className="mt-4 space-y-4 text-neutral-700">
+    <p><strong>Escrivaninha e mesa de setup:</strong> para 2 monitores, tampo a partir de 120cm de largura e estrutura firme, porque tampo fino empena no centro com o peso. Meça largura, profundidade e altura livre para as pernas antes de comprar.</p>
+    <p><strong>Cadeira gamer e ergonômica:</strong> confira pistão, rodízios, apoio lombar e regulagem de braços e altura. Para o dia todo de trabalho, regulagem vale mais que visual; cadeira sem ajuste cansa em poucas horas.</p>
+    <p><strong>Monitor para trabalho e jogo:</strong> 24 a 27 polegadas atendem a maioria dos setups; confira entradas HDMI ou DisplayPort e furação VESA se for usar suporte articulado. Taxa de atualização alta só faz sentido se a placa de vídeo acompanhar.</p>
+    <p><strong>Teclado, mouse e headset:</strong> priorize conforto e conexão estável. Mouse sem fio bom não falha no meio do uso, teclado confortável evita dor no pulso e headset com microfone claro importa para reunião e jogo em equipe.</p>
+    <p><strong>Peças de PC:</strong> compatibilidade manda. Soquete do processador com a placa-mãe, memória DDR4 ou DDR5, fonte com margem e conectores certos e espaço no gabinete para placa de vídeo e cooler.</p>
+   </div>
+  </section>
+  </>:null}
   {page===1?<section className="mt-8 max-w-4xl space-y-4 text-neutral-700">
    <h2 className="text-2xl font-extrabold text-neutral-900">Como usar esta seleção sem comprar peça errada</h2>
    <p>Esta página é para quem vai montar ou melhorar um computador para jogo, trabalho, estudo ou home office e quer comparar opções sem cair em incompatibilidade. Comece pelo uso: PC gamer pede placa de vídeo, fonte com margem e monitor condizente; computador de escritório prioriza processador com vídeo integrado, SSD e memória em dual channel; setup de trabalho pede mesa, cadeira, suporte de monitor e periféricos confortáveis.</p>
