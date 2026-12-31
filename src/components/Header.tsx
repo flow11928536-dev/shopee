@@ -105,7 +105,7 @@ export default function Header() {
             <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#D9C7AF] bg-white shadow-sm transition duration-300 group-hover:-rotate-2 group-hover:shadow-md sm:h-11 sm:w-11">
               <Image
                 src="/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png"
-                alt=""
+                alt="Loja de Móveis Marília"
                 width={44}
                 height={44}
                 priority

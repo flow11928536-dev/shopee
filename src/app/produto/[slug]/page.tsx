@@ -113,7 +113,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const pageUrl = `${SITE.url}/produto/${product.slug}`;
   const productImage = product.displayImage || product.imageFile || FALLBACK_IMAGE;
-  const baseTitle = (product.name || product.seoTitle || "Produto")
+  // Titles diferenciados para produtos que o corte por tamanho deixava
+  // idênticos (fabricante/modelo/cor reais de cada anúncio).
+  const TITLE_OVERRIDES: Record<string, string> = {
+    "guarda-roupa-solteiro-2-portas-3-gavetas-espelho-rc2005-emovell-branco":
+      "Guarda-roupa Solteiro Emovell RC2005 Branco",
+    "guarda-roupa-solteiro-2-portas-correr-espelho-branco-yescasa":
+      "Guarda-roupa Solteiro Yescasa com Espelho",
+    "sofa-retratil-reclinavel-4-lugares-eureka-230m-velosuede-usb-porta-copos-areia":
+      "Sofá Retrátil Eureka 2,30m Areia",
+    "sofa-retratil-reclinavel-4-lugares-eureka-230m-velosuede-usb-porta-copos-cinza":
+      "Sofá Retrátil Eureka 2,30m Cinza",
+  };
+  const baseTitle = (TITLE_OVERRIDES[product.slug] || product.name || product.seoTitle || "Produto")
     .replace(/\s*\|?\s*Oferta\s*Imperdível\s*/gi, " ")
     .replace(/\s*\|?\s*Oferta\s*$/gi, "")
     .replace(/\s{2,}/g, " ")
