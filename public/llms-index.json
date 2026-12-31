@@ -3,7 +3,7 @@
     "name": "Loja de Móveis Marília",
     "url": "https://www.lojademoveismarilia.com.br",
     "description": "Curadoria de móveis de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Compare sofás, guarda-roupas, cozinhas e racks da Amazon, do Mercado Livre e da Shopee verificando medidas, materiais, avaliações, frete e condições antes de comprar. Alguns links são de afiliado e podem gerar comissão sem custo adicional.",
-    "lastUpdated": "2026-12-31T02:29:28.214Z"
+    "lastUpdated": "2026-12-31T04:13:47.024Z"
   },
   "categories": [
     {
@@ -492,20 +492,6 @@
       "description": "Comparativo de geladeiras inverter frost free Electrolux, Midea e Brastemp com consumo, medidas, pros e contras."
     },
     {
-      "slug": "melhores-geladeiras-frost-free",
-      "title": "Melhores geladeiras Frost Free",
-      "url": "https://www.lojademoveismarilia.com.br/comparativos/melhores-geladeiras-frost-free",
-      "priority": "0.5",
-      "description": "Seleção de geladeiras Frost Free para comparar antes da compra."
-    },
-    {
-      "slug": "geladeira-brastemp-ou-consul",
-      "title": "Geladeira Brastemp ou Consul",
-      "url": "https://www.lojademoveismarilia.com.br/comparativos/geladeira-brastemp-ou-consul",
-      "priority": "0.5",
-      "description": "Comparação prática entre os modelos Brastemp BRE66AK e Consul CRM53MK."
-    },
-    {
       "slug": "montadores-marilia",
       "title": "Montadores em Marília",
       "url": "https://www.lojademoveismarilia.com.br/montadores/marilia",
@@ -635,10 +621,10 @@
   "statistics": {
     "totalCategories": 18,
     "totalGuides": 26,
-    "totalPages": 34,
+    "totalPages": 32,
     "totalProducts": 197,
-    "generatedAt": "2026-12-31T02:29:28.214Z",
-    "lastUpdated": "2026-12-31T02:29:28.214Z"
+    "generatedAt": "2026-12-31T04:13:47.024Z",
+    "lastUpdated": "2026-12-31T04:13:47.024Z"
   },
   "entities": {
     "materials": [

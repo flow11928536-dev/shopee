@@ -28,7 +28,7 @@ const CATEGORY_GUIDE: Record<string, { href: string; label: string }> = {
   cadeiras: { href: "/guia/moveis-home-office-barato", label: "Móveis para home office barato" },
   gamer: { href: "/moveis-gamer", label: "Móveis gamer" },
   "air-fryers": { href: "/guia/duvidas-frequentes-air-fryer", label: "Dúvidas frequentes sobre air fryer" },
-  geladeiras: { href: "/comparativos/melhores-geladeiras-frost-free", label: "Melhores geladeiras frost free" },
+  geladeiras: { href: "/geladeira-inverter-frost-free", label: "Melhores geladeiras frost free" },
   eletrodomesticos: { href: "/comparativos", label: "Comparativos de eletrodomésticos" },
 };
 
