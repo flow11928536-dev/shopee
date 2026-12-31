@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { getGuide, getAllGuidesMeta } from "@/data/guides";
-import { getProductBySlug, SITE } from "@/data/products";
+import { getProductBySlug, getProductsByCategory, SITE } from "@/data/products";
 import type { GuideBlock } from "@/types";
 import ProductGrid from "@/components/ProductGrid";
 import FranciscoBadge from "@/components/FranciscoBadge";
@@ -502,6 +502,68 @@ export default async function GuidePage({ params }: Props) {
 
       <article className="mx-auto max-w-3xl space-y-12 px-4 py-12 sm:px-6">
         <TableOfContents blocks={guide.blocks} />
+
+        {(() => {
+          // Escolha rápida por intenção a partir do primeiro bloco de
+          // produtos do guia: dados reais do catálogo, sem preço fixo.
+          const grid = guide.blocks.find((b) => b.type === "grid");
+          if (!grid || grid.type !== "grid") return null;
+          const produtos = (
+            grid.slugs && grid.slugs.length > 0
+              ? grid.slugs.map((s) => getProductBySlug(s)).filter(Boolean)
+              : grid.category
+                ? getProductsByCategory(
+                    Array.isArray(grid.category) ? grid.category[0] : grid.category,
+                  )
+                : []
+          ).slice(0, 4);
+          if (produtos.length < 2) return null;
+          return (
+            <section aria-labelledby="escolha-rapida" className="rounded-3xl border border-stone-200 bg-white p-5 sm:p-6">
+              <h2 id="escolha-rapida" className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">
+                Escolha rápida: qual serve para você
+              </h2>
+              <p className="mt-2 text-sm text-stone-600">
+                Resumo dos produtos citados neste guia. Preço, frete e prazo mudam no anúncio: confira o valor atual antes de decidir.
+              </p>
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="border-b border-stone-200 text-xs uppercase tracking-wide text-stone-500">
+                      <th className="py-2 pr-3 font-semibold">Produto</th>
+                      <th className="py-2 pr-3 font-semibold">Serve para você se</th>
+                      <th className="py-2 pr-3 font-semibold">Não serve se / atenção</th>
+                      <th className="py-2 font-semibold">Conferir</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {produtos.map((produto) =>
+                      produto ? (
+                        <tr key={produto.slug} className="border-b border-stone-100 align-top">
+                          <td className="py-3 pr-3 font-medium text-stone-900">{produto.name}</td>
+                          <td className="py-3 pr-3 text-stone-600">
+                            {produto.recomendacao ||
+                              produto.caracteristicas?.[0] ||
+                              "Confira medidas, material e capacidade na ficha do anúncio atual."}
+                          </td>
+                          <td className="py-3 pr-3 text-stone-600">
+                            {produto.contras?.[0] ||
+                              "Confira medidas do espaço, frete e prazo no anúncio atual antes de comprar."}
+                          </td>
+                          <td className="py-3">
+                            <Link href={`/produto/${produto.slug}`} className="font-semibold text-emerald-700 underline">
+                              Ver preço atual
+                            </Link>
+                          </td>
+                        </tr>
+                      ) : null,
+                    )}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          );
+        })()}
 
         {guide.blocks.map((block, i) => {
           if (block.type === "text") return <TextBlock key={i} block={block} />;
