@@ -12,8 +12,8 @@ const hubPath=(page:number)=>page<=1?"/informatica-e-setup":`/informatica-e-setu
 
 const OG_IMAGE={url:"https://www.lojademoveismarilia.com.br/banners/b_ultra_realistic_gami.jpeg",width:3136,height:1344,alt:"Setup gamer com mesa, cadeira e computador - informática e setup na Loja de Móveis Marília",type:"image/jpeg"};
 export function hubMetadata(page:number):Metadata{
- const title=page>1?`Informática e Setup: produtos selecionados - página ${page}`:"Setup Gamer e Home Office: informática, peças e periféricos";
- const description=page>1?`Página ${page} da seleção de informática e setup: peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada.`:"Peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada: placa-mãe, processador, RAM, SSD, fonte e gabinete.";
+ const title=page>1?`Informática e Setup: produtos selecionados - página ${page}`:"Informática e setup: peças e periféricos";
+ const description=page>1?`Página ${page} da seleção de informática e setup: peças de computador, periféricos, monitores, notebooks e móveis para setup com compatibilidade explicada.`:"Peças de computador, periféricos, monitores e notebooks com compatibilidade explicada por categoria. Confira preço e garantia no anúncio atual.";
  return{title,description,keywords:"informática, setup gamer, montar computador, peças de computador, periféricos gamer, PC gamer, home office",alternates:{canonical:hubUrl(page)},
  openGraph:{type:"website",siteName:"Loja de Móveis Marília",locale:"pt_BR",url:hubUrl(page),title:`${title} | Loja de Móveis Marília`,description,images:[OG_IMAGE]},
  twitter:{card:"summary_large_image",title:`${title} | Loja de Móveis Marília`,description,images:[OG_IMAGE.url]}};

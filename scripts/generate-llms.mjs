@@ -762,6 +762,17 @@ function generateSitemap(site, categories, guides, products, pages) {
   urls.push({ loc: `${site.url}/moveis-para-estudantes`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/guias`, changefreq: 'weekly', priority: '0.8' });
   urls.push({ loc: `${site.url}/montadores/marilia`, changefreq: 'monthly', priority: '0.8' });
+  // Fase B auditoria Manus: paginas validas fora do sitemap entram.
+  // Fabricantes: slugs de src/data/fabricantes.ts (manter em sincronia).
+  for (const slug of ["gelius", "araplac", "santos-andira", "qmovi", "panan", "madesa", "bartira", "kappesberg", "henn", "demobile", "politorno", "caemmun", "moveis-bechara", "hb-moveis", "notavel-moveis", "panorama-moveis", "rufato", "moveis-albatroz", "dj-moveis", "moveis-europa", "carolina-baby"]) {
+    urls.push({ loc: `${site.url}/fabricantes/${slug}`, changefreq: 'monthly', priority: '0.6' });
+  }
+  urls.push({ loc: `${site.url}/montadores/marilia/leandro-dourado`, changefreq: 'monthly', priority: '0.6' });
+  // Fora de proposito (classificacao fase B): hubs noindex de ambiente
+  // (/categoria/quarto|sala|cozinha|escritorio), categorias finas
+  // (air-fryers/sapateiras/banquetas), /categoria/gamer (301 para
+  // /moveis-gamer), /guia/mesas (301 para /guias/como-escolher-mesa) e
+  // arquivos tecnicos (llms*.txt, sitemap.xml, feed.xml).
   // Guias EN (en.) e ES/Portugal (es.) NÃO entram neste sitemap: as URLs
   // canônicas vivem nos hosts en./es. e são listadas nos sitemaps próprios
   // (en-sitemap.xml / es-sitemap.xml, gerados abaixo a partir de

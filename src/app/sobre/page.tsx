@@ -6,9 +6,9 @@ import { SITE } from "@/data/products";
 const LAST_UPDATED = "2026-12-15"; // FIXO! Não usa new Date() senão o Google acha que muda todo dia
 
 export const metadata: Metadata = {
-  title: "Sobre Francisco Carlos Santana — 27 anos de experiência em móveis",
+  title: "Sobre Francisco Carlos Santana, de Marília-SP",
   description:
-    "Conheça Francisco Santana: 27 anos montando móveis em Casas Bahia, Ponto Frio e outras redes. Hoje ele faz a curadoria da Loja de Móveis Marília e indica profissionais de montagem.",
+    "Francisco Carlos Santana, de Marília-SP, tem 27 anos de experiência montando móveis. Hoje faz a curadoria da loja e indica profissionais de montagem.",
   alternates: {
     canonical: `${SITE.url}/sobre`,
   },

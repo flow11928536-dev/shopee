@@ -1,3 +1,37 @@
+# ============================================================
+# Auditoria Manus fase B (31/12/2026): URL principal unica gamer
+# /categoria/gamer duplicava /moveis-gamer (mesmos produtos, hub
+# noindex fora do sitemap, 324 links internos do rodape).
+# /montadores nao existia (404) e recebia links internos.
+# Legados citados em descricoes antigas apontam para o equivalente.
+# ============================================================
+/categoria/gamer /moveis-gamer 301
+/categoria/gamer/ /moveis-gamer 301
+/montadores /montadores/marilia 301
+/montadores/ /montadores/marilia 301
+/moveis-quarto-pequeno /guia/como-escolher-moveis-apartamento-pequeno 301
+/kitnet /guia/como-escolher-moveis-apartamento-pequeno 301
+/quarto-pequeno /guia/como-escolher-moveis-apartamento-pequeno 301
+/quarto-casal /guia/moveis-quarto-casal 301
+/quarto-solteiro /categoria/quartos 301
+/quarto-menina /guia/moveis-quarto-infantil 301
+/penteadeira-suspensa /cantinho-que-toda-mulher-merece 301
+/penteadeira-salao /cantinho-que-toda-mulher-merece 301
+/escrivaninha-100cm /categoria/mesas 301
+/closet-planejado /categoria/guarda-roupas 301
+/produto/cadeira-veludo /categoria/cadeiras 301
+/produto/cadeira-eames /categoria/cadeiras 301
+/produto/cadeira-escritorio /categoria/cadeiras 301
+/produto/espelho-redondo /cantinho-que-toda-mulher-merece 301
+/produto/espelho-redondo-decorativo /cantinho-que-toda-mulher-merece 301
+/produto/espelho-camarim /cantinho-que-toda-mulher-merece 301
+/produto/espelho-camarim-led /cantinho-que-toda-mulher-merece 301
+/produto/poltrona-rosa /categoria/poltronas 301
+/produto/poltrona-veludo-rosa /categoria/poltronas 301
+/produto/sapateira-rosa /cantinho-que-toda-mulher-merece 301
+/produto/sapateira-giratoria-com-espelho /cantinho-que-toda-mulher-merece 301
+/produto/penteadeira-100-mdf-suspensa-sophia-gaveta /cantinho-que-toda-mulher-merece 301
+
 # REDIRECIONAMENTOS 301 - GERADOS PELA AUDITORIA DO GOOGLE SEARCH CONSOLE
 
 # ============================================================
