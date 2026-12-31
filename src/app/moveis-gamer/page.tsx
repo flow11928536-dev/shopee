@@ -37,20 +37,20 @@ import {
 
 // ✅ Datas em ISO 8601 com fuso horário de São Paulo (best practice para Rich Results)
 const PUBLISHED_DATE = "2026-08-03T08:00:00-03:00";
-const MODIFIED_DATE = "2026-08-07T10:00:00-03:00";
-const MODIFIED_DATE_DISPLAY = "2026-08-07";
+const MODIFIED_DATE = "2026-12-31T00:30:00-03:00";
+const MODIFIED_DATE_DISPLAY = "31/12/2026";
 
 const tabelaSetup = [
   { setup: "Setup Gamer Barato Iniciante", itens: "Mesa 90cm + Cadeira até 150kg", preco: "R$ 1.500 – R$ 2.500", ideal: "Quartos pequenos, 1 monitor, orçamento reduzido" },
-  { setup: "Setup Gamer Intermediário", itens: "Mesa canto 180cm + Cadeira 200kg + Estante", preco: "R$ 2.500 – R$ 4.000", ideal: "Streamers, 2 monitores, home office" },
-  { setup: "Setup Gamer Avançado", itens: "Mesa 180cm MDF + Cadeira mesh + 2 Estantes + RGB", preco: "R$ 4.000 – R$ 6.000", ideal: "Profissionais, 3 monitores, produção de conteúdo" },
-  { setup: "Setup Gamer Premium / Alto Padrão", itens: "Mesa 180cm MDF 18mm + Cadeira couro + Moveis planejados", preco: "R$ 6.000 – R$ 10.000+", ideal: "Estúdios, alto luxo, conforto máximo" },
+  { setup: "Setup Gamer Intermediário", itens: "Mesa de canto em L 150cm + Cadeira até 200kg + Estante", preco: "R$ 2.500 – R$ 4.000", ideal: "Streamers, 2 monitores, home office" },
+  { setup: "Setup Gamer Avançado", itens: "Mesa em L 160cm + Cadeira mesh + 2 Estantes + RGB", preco: "R$ 4.000 – R$ 6.000", ideal: "Profissionais, 3 monitores, produção de conteúdo" },
+  { setup: "Setup Gamer Premium / Alto Padrão", itens: "Mesa ampla em MDF + Cadeira de couro + Móveis planejados", preco: "R$ 6.000 – R$ 10.000+", ideal: "Estúdios, alto luxo, conforto máximo" },
 ];
 
 const faqs = [
   { q: "Quanto custa montar um setup gamer barato em 2026?", a: "Um setup gamer barato sai entre R$ 1.500 e R$ 2.500. Inclui mesa de 90 cm, cadeira que suporta até 150 kg e uma estante simples. Esse investimento já atende quem joga casualmente ou quer um espaço funcional sem exageros." },
   { q: "Qual a melhor cadeira gamer para quem pesa 200 kg?", a: "A cadeira Luvinco G500 é a mais recomendada. Ela aguenta 200 kg, tem estrutura em aço, revestimento mesh respirável e encosto reclinável. O suporte lombar reduz a fadiga em longas sessões." },
-  { q: "Mesa gamer ou escrivaninha: qual escolher?", a: "Mesas gamer trazem design temático e recursos como suporte para fone e organizador de cabos. Escrivaninhas comuns são mais neutras e baratas. Para setups com múltiplos monitores, a mesa gamer em L (180 cm) oferece mais espaço. Se o quarto é pequeno, uma mesa reta de 140 cm já resolve." },
+  { q: "Mesa gamer ou escrivaninha: qual escolher?", a: "Mesas gamer trazem design temático e recursos como suporte para fone e organizador de cabos. Escrivaninhas comuns são mais neutras e baratas. Para setups com múltiplos monitores, a mesa gamer em L (150 cm ou mais) oferece mais espaço. Se o quarto é pequeno, uma mesa reta de 140 cm já resolve." },
   { q: "Vale a pena investir em Moveis gamer de alto padrão?", a: "Sim, especialmente se você passa muitas horas no computador. Moveis de alto padrão usam MDF 18 mm, estrutura de aço e ferragens mais duráveis. Eles resistem melhor ao peso e não empenam com o tempo. É um investimento em conforto e durabilidade." },
   { q: "O que preciso para montar um setup gamer completo?", a: "Os itens essenciais são: cadeira ergonômica (150 ou 200 kg), mesa com profundidade mínima de 60 cm, estante para organizar jogos e acessórios, e iluminação RGB para personalizar. Nosso guia detalha cada etapa." },
 ];
@@ -70,6 +70,18 @@ const addUtmParams = (baseUrl: string, source: string = 'moveis_marilia', medium
 
 // Função para gerar link da Shopee com tipagem Product
 const getShopeeLink = (produto: Product): string => produto.shopeeLink || "";
+
+// Plataforma interna derivada do destino real do link afiliado.
+// O botão nunca revela o marketplace; este dado serve só para
+// schema/UTM ficarem coerentes com o destino (ex.: link.amazon = Amazon).
+const detectPlatform = (url: string): string => {
+  const u = (url || "").toLowerCase();
+  if (u.includes("meli.la") || u.includes("mercadolivre")) return "Mercado Livre";
+  if (u.includes("shopee")) return "Shopee";
+  if (u.includes("link.amazon") || u.includes("amazon.")) return "Amazon";
+  if (u.includes("magazineluiza") || u.includes("magalu")) return "Magalu";
+  return "Loja parceira";
+};
 
 // ---------------------------------------------------------------------------
 // JSON-LD Otimizado: Article + Breadcrumb + FAQ + Product (com offers)
@@ -97,17 +109,17 @@ const buildProductSchemas = (produtos: Product[]): Record<string, unknown>[] => 
       image: (() => { const img = produto.displayImage || produto.imageFile || ""; return img.startsWith("http") ? img : `${SITE.url}${img.startsWith("/") ? img : `/${img}`}`; })(),
       description:
         produto.descricao?.replace(/<[^>]*>/g, "").slice(0, 300) ||
-        `${produto.name} - disponível no Mercado Livre e Shopee com frete grátis.`,
+        `${produto.name} - confira preço, frete e prazo no anúncio atual.`,
       brand: { "@type": "Brand", name: "Moveis Marilia" },
       offers: [
         {
           "@type": "Offer",
-          url: addUtmParams(produto.affiliateLink, "moveis_marilia", "blog", `compra_mercado_livre`),
+          url: addUtmParams(produto.affiliateLink, "moveis_marilia", "blog", `compra_${detectPlatform(produto.affiliateLink).toLowerCase().replace(/\s+/g, "_")}`),
           priceCurrency: "BRL",
           price: price.toFixed(2),
           availability: "https://schema.org/InStock",
           itemCondition: "https://schema.org/NewCondition",
-          seller: { "@type": "Organization", name: "Mercado Livre" },
+          seller: { "@type": "Organization", name: detectPlatform(produto.affiliateLink) },
         },
       ],
     };
@@ -121,7 +133,7 @@ const buildProductSchemas = (produtos: Product[]): Record<string, unknown>[] => 
         price: price.toFixed(2),
         availability: "https://schema.org/InStock",
         itemCondition: "https://schema.org/NewCondition",
-        seller: { "@type": "Organization", name: "Shopee" },
+        seller: { "@type": "Organization", name: detectPlatform(produto.shopeeLink || "") },
       });
     }
 
@@ -148,15 +160,15 @@ const buildBaseSchemas = () => [
     "@context": "https://schema.org",
     "@type": "Article",
     "@id": `${SITE.url}/moveis-gamer/#article`,
-    headline: "Qual o Melhor Setup Gamer em 2026? Guia Completo de Moveis",
+    headline: "Móveis gamer: mesas, cadeiras e setup | Guia 2026",
     description:
-      "Descubra como montar seu setup gamer em 2026 em São Paulo e todo Brasil. Guia completo com cadeira até 200kg, mesa 180cm, dicas de ergonomia e ofertas no Mercado Livre e Shopee.",
+      "Mesas e cadeiras gamer selecionadas por Francisco Carlos Santana, de Marília-SP, com 27 anos de experiência montando móveis. Confira medidas e preço atual no anúncio.",
     author: {
       "@type": "Person",
       "@id": `${SITE.url}/sobre/#francisco-santana`,
-      name: "Francisco Santana",
+      name: "Francisco Carlos Santana",
       url: `${SITE.url}/sobre`,
-      jobTitle: "Especialista em Moveis Gamer",
+      jobTitle: "Montador de móveis com 27 anos de experiência",
       worksFor: { "@type": "Organization", name: "Moveis Marilia" },
     },
     datePublished: PUBLISHED_DATE,
@@ -206,9 +218,9 @@ const buildBaseSchemas = () => [
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Melhores Moveis Gamer 2026",
-    description: "Seleção de mesas, cadeiras e estantes gamer com preços atualizados",
+    description: "Seleção de mesas, cadeiras e estantes gamer; confira o preço atual no anúncio de cada produto",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Mesa Gamer 180cm", url: `${SITE.url}/moveis-gamer#mesa-180` },
+      { "@type": "ListItem", position: 1, name: "Mesa Gamer em L 150cm", url: `${SITE.url}/moveis-gamer#destaques` },
       { "@type": "ListItem", position: 2, name: "Cadeira Gamer 200kg", url: `${SITE.url}/moveis-gamer#cadeira-200` },
       { "@type": "ListItem", position: 3, name: "Kit Setup Gamer", url: `${SITE.url}/moveis-gamer#kit-gamer` },
     ],
@@ -260,16 +272,16 @@ function SectionTitle({
 // Botão de compra unificado com lucide icons
 function BotaoCompra({
   href,
-  plataforma,
+  rotulo,
   cor,
   icon: Icon,
 }: {
   href: string;
-  plataforma: string;
+  rotulo: string;
   cor: string;
   icon: React.ElementType;
 }) {
-  const linkComUtm = addUtmParams(href, 'moveis_marilia', 'blog', `compra_${plataforma.toLowerCase()}`);
+  const linkComUtm = addUtmParams(href, 'moveis_marilia', 'blog', `compra_${detectPlatform(href).toLowerCase().replace(/\s+/g, "_")}`);
 
   return (
     <a
@@ -278,10 +290,10 @@ function BotaoCompra({
       rel="sponsored nofollow noopener noreferrer"
       className={`flex-1 flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-bold uppercase tracking-wide text-white transition-all hover:scale-105 ${cor}`}
       style={{ clipPath: "polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%)" }}
-      aria-label={`Comprar na ${plataforma}`}
+      aria-label={`${rotulo} (abre o anúncio em nova aba)`}
     >
       <Icon size={16} strokeWidth={2.5} aria-hidden="true" />
-      {plataforma}
+      {rotulo}
     </a>
   );
 }
@@ -294,8 +306,8 @@ function ProdutoCard({
   preco,
   badge,
   badgeCor,
-  linkMercadoLivre,
-  linkShopee,
+  linkPrincipal,
+  linkAlternativo,
 }: {
   nome: string;
   imagem: string;
@@ -303,10 +315,10 @@ function ProdutoCard({
   preco: string;
   badge?: string;
   badgeCor?: string;
-  linkMercadoLivre: string;
-  linkShopee?: string;
+  linkPrincipal: string;
+  linkAlternativo?: string;
 }) {
-  const shopeeLink = linkShopee;
+  const shopeeLink = linkAlternativo;
 
   return (
     <div className="group relative border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-all hover:border-cyan-500/50 hover:bg-white/10 hover:shadow-[0_0_25px_rgba(34,211,238,0.15)]">
@@ -336,16 +348,16 @@ function ProdutoCard({
       {/* Botões de compra: só exibe Shopee quando há link de afiliado válido */}
       <div className="mt-4 flex gap-2">
         <BotaoCompra
-          href={linkMercadoLivre}
-          plataforma="Mercado Livre"
-          cor="bg-[#FFE600] text-black hover:bg-[#FFD700]"
+          href={linkPrincipal}
+          rotulo="Ver preço atual"
+          cor="bg-emerald-600 hover:bg-emerald-500"
           icon={ShoppingCart}
         />
         {shopeeLink && (
           <BotaoCompra
             href={shopeeLink}
-            plataforma="Shopee"
-            cor="bg-[#EE4D2D] hover:bg-[#D94324]"
+            rotulo="Aproveitar oferta"
+            cor="bg-violet-600 hover:bg-violet-500"
             icon={ShoppingBag}
           />
         )}
@@ -363,12 +375,14 @@ function DestaqueCard({ produto }: { produto: Product }) {
       ? caracteristicas
       : linhas.length > 0
         ? linhas.map((l: string) => l.replace(/^-\s*/, ""))
-        : ["Produto de alta qualidade", "Material resistente", "Acabamento premium", "Design ergonômico"];
+        : ["Confira medidas, material e capacidade na ficha do anúncio atual"];
 
-  const contras: string[] = produto.contras ?? ["Nenhum ponto negativo relevante"];
+  const contras: string[] = produto.contras ?? [
+    "Confira medidas do espaço, frete e prazo no anúncio atual antes de comprar",
+  ];
   const recomendacao =
     produto.recomendacao ??
-    "Selecionado pela nossa curadoria por oferecer excelente custo-benefício e durabilidade.";
+    "Confira se as medidas e a capacidade de peso atendem ao seu espaço e ao seu uso antes de comprar.";
 
   const shopeeLink = produto.shopeeLink;
 
@@ -377,7 +391,7 @@ function DestaqueCard({ produto }: { produto: Product }) {
       <div className="relative aspect-square overflow-hidden bg-slate-800">
         <Image
           src={produto.displayImage || produto.imageFile}
-          alt={`${produto.name} - mesa gamer 180cm com suporte para monitor e organizador de cabos`}
+          alt={produto.name}
           fill
           className="object-cover"
           sizes="(max-width: 768px) 100vw, 50vw"
@@ -414,7 +428,7 @@ function DestaqueCard({ produto }: { produto: Product }) {
         <div className="grid grid-cols-2 gap-4 mb-6 mt-4">
           <div>
             <h4 className="flex items-center gap-1.5 text-sm font-bold text-emerald-400 uppercase tracking-wider mb-2 font-display">
-              <Check size={16} strokeWidth={3} /> Prós
+              <Check size={16} strokeWidth={3} /> Ponto forte
             </h4>
             <ul className="space-y-1">
               {pros.slice(0, 4).map((item: string, i: number) => (
@@ -428,7 +442,7 @@ function DestaqueCard({ produto }: { produto: Product }) {
 
           <div>
             <h4 className="flex items-center gap-1.5 text-sm font-bold text-red-400 uppercase tracking-wider mb-2 font-display">
-              <X size={16} strokeWidth={3} /> Contras
+              <X size={16} strokeWidth={3} /> Ponto de atenção
             </h4>
             <ul className="space-y-1">
               {contras.slice(0, 4).map((item: string, i: number) => (
@@ -454,15 +468,15 @@ function DestaqueCard({ produto }: { produto: Product }) {
         <div className="flex flex-col sm:flex-row gap-3">
           <BotaoCompra
             href={produto.affiliateLink}
-            plataforma="Mercado Livre"
-            cor="bg-[#FFE600] text-black hover:bg-[#FFD700]"
+            rotulo="Ver preço atual"
+            cor="bg-emerald-600 hover:bg-emerald-500"
             icon={ShoppingCart}
           />
           {shopeeLink && (
             <BotaoCompra
               href={shopeeLink}
-              plataforma="Shopee"
-              cor="bg-[#EE4D2D] hover:bg-[#D94324]"
+              rotulo="Aproveitar oferta"
+              cor="bg-violet-600 hover:bg-violet-500"
               icon={ShoppingBag}
             />
           )}
@@ -472,40 +486,58 @@ function DestaqueCard({ produto }: { produto: Product }) {
   );
 }
 
-// Componente de Comparativo de Preços
+// Componente de escolha rápida por intenção (sem preço fixo inventado:
+// o preço muda no marketplace, então o botão leva a conferir o atual)
 function ComparativoPrecos() {
-  const produtos = [
-    { nome: "Mesa Gamer 180cm", ml: "R$ 459,90", shopee: "R$ 439,90", amazon: "R$ 489,90", magalu: "R$ 499,00" },
-    { nome: "Cadeira Gamer 200kg", ml: "R$ 749,90", shopee: "R$ 699,90", amazon: "R$ 789,90", magalu: "R$ 799,00" },
-    { nome: "Kit Setup Gamer", ml: "R$ 1.299,90", shopee: "R$ 1.199,90", amazon: "R$ 1.349,90", magalu: "R$ 1.399,00" },
+  const escolhas = [
+    {
+      perfil: "Mesa de canto para dois monitores",
+      produto: "Mesa Gamer de Canto em L 3 Gavetas Nexus MP4781 150cm",
+      atencao: "Confira se os 150cm cabem no canto e a profundidade do tampo",
+      href: "/produto/mesa-gamer-de-canto-em-l-3-gavetas-nexus-mp4781-madeirado-preto-150cm",
+    },
+    {
+      perfil: "Cadeira para até 200kg",
+      produto: "Cadeira Escritório Ergonômica LuvinCo G500 Cinza 200kg",
+      atencao: "Confira altura do assento e espaço para reclinar",
+      href: "/produto/cadeira-escritorio-ergonomica-luvinco-g500-cinza-200kg-lombar",
+    },
+    {
+      perfil: "Mesa em L com RGB",
+      produto: "Mesa Gamer em L 160x100 RGB Carbono NSY 1601H",
+      atencao: "Confira os 160x100cm no quarto e onde ficam os cabos",
+      href: "/produto/mesa-gamer-em-l-160x100-rgb-carbono-nsy-1601h-300kg",
+    },
   ];
 
   return (
     <section className="mb-16 scroll-mt-20 animate-fade-in">
       <SectionTitle
-        title="Onde Comprar Mais Barato?"
-        subtitle="Comparativo de preços entre as principais lojas"
+        title="Escolha rápida por perfil"
+        subtitle="Preço, frete e prazo mudam no anúncio: confira o valor atual antes de decidir."
         icon={TrendingUp}
       />
       <div className="overflow-x-auto border border-white/10 bg-white/5">
         <table className="w-full border-collapse text-xs sm:text-sm text-left">
           <thead>
             <tr className="bg-white/5 border-b-2 border-cyan-500/30">
-              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Produto</th>
-              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Mercado Livre</th>
-              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Shopee</th>
-              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Amazon</th>
-              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Magalu</th>
+              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Perfil</th>
+              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Produto indicado</th>
+              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Ponto de atenção</th>
+              <th className="px-4 py-4 font-bold text-cyan-400 font-display uppercase tracking-wider sm:px-6">Conferir</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-white/5">
-            {produtos.map((item, index) => (
-              <tr key={index} className="hover:bg-white/5 transition-colors">
-                <td className="px-4 py-4 font-medium text-white font-display sm:px-6">{item.nome}</td>
-                <td className="px-4 py-4 font-mono text-emerald-400 sm:px-6">{item.ml}</td>
-                <td className="px-4 py-4 font-mono text-orange-400 sm:px-6">{item.shopee}</td>
-                <td className="px-4 py-4 font-mono text-slate-300 sm:px-6">{item.amazon}</td>
-                <td className="px-4 py-4 font-mono text-slate-300 sm:px-6">{item.magalu}</td>
+            {escolhas.map((item) => (
+              <tr key={item.href} className="hover:bg-white/5 transition-colors">
+                <td className="px-4 py-4 font-medium text-white font-display sm:px-6">{item.perfil}</td>
+                <td className="px-4 py-4 text-slate-300 sm:px-6">{item.produto}</td>
+                <td className="px-4 py-4 text-slate-400 sm:px-6">{item.atencao}</td>
+                <td className="px-4 py-4 sm:px-6">
+                  <Link href={item.href} className="font-bold text-emerald-400 hover:text-emerald-300">
+                    Ver preço atual
+                  </Link>
+                </td>
               </tr>
             ))}
           </tbody>
@@ -517,19 +549,19 @@ function ComparativoPrecos() {
 
 // ✅ Metadata completa: OG unificado + Twitter Card + sem keywords (inútil)
 export const metadata: Metadata = {
-  title: "Qual o Melhor Setup Gamer em 2026? Guia Completo de Moveis",
+  title: "Móveis gamer: mesas, cadeiras e setup | Guia",
   description:
-    "Monte seu setup gamer em 2026! Guia completo com cadeira até 200kg, mesa 180cm, dicas de ergonomia e ofertas no Mercado Livre e Shopee. Comparativos e preços atualizados em São Paulo e todo Brasil.",
+    "Mesas e cadeiras gamer por perfil: mesa em L de 150cm, cadeira até 200kg e ergonomia, com curadoria de quem tem 27 anos de experiência montando móveis em Marília-SP.",
   alternates: { canonical: `${SITE.url}/moveis-gamer` },
   openGraph: {
-    title: "Qual o Melhor Setup Gamer em 2026? Guia Completo de Moveis",
+    title: "Móveis gamer: mesas, cadeiras e setup | Guia",
     description:
-      "Descubra como montar seu setup gamer em 2026 em São Paulo e todo Brasil. Guia completo com cadeira até 200kg, mesa 180cm, dicas de ergonomia e ofertas no Mercado Livre e Shopee.",
+      "Mesas e cadeiras gamer selecionadas por Francisco Carlos Santana, de Marília-SP, com 27 anos de experiência montando móveis. Confira medidas e preço atual no anúncio.",
     url: `${SITE.url}/moveis-gamer`,
     type: "article",
     publishedTime: PUBLISHED_DATE,
     modifiedTime: MODIFIED_DATE,
-    authors: ["Francisco Santana"],
+    authors: ["Francisco Carlos Santana"],
     siteName: "Moveis Marilia",
     locale: "pt_BR",
     images: [
@@ -538,16 +570,16 @@ export const metadata: Metadata = {
         url: `${SITE.url}/banners/b_ultra_realistic_gami.jpeg`,
         width: 1200,
         height: 630,
-        alt: "Setup gamer completo 2026 com mesa 180cm, cadeira 200kg e iluminação RGB neon",
+        alt: "Setup gamer com mesa, cadeira e iluminação RGB",
       },
     ],
   },
   // ✅ Twitter Card adicionado (antes não existia)
   twitter: {
     card: "summary_large_image",
-    title: "Qual o Melhor Setup Gamer em 2026? Guia Completo",
+    title: "Móveis gamer: mesas, cadeiras e setup | Guia",
     description:
-      "Cadeira até 200kg, mesa 180cm, dicas de ergonomia e ofertas no Mercado Livre e Shopee. Guia completo 2026.",
+      "Mesa em L de 150cm, cadeira até 200kg e ergonomia para montar seu setup. Confira o preço atual no anúncio.",
     images: [`${SITE.url}/banners/b_ultra_realistic_gami.jpeg`],
   },
   robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -631,7 +663,7 @@ export default function MoveisGamerPage() {
             <div className="relative mb-6 aspect-[21/9] w-full overflow-hidden border border-white/10 neon-border">
               <Image
                 src="/banners/b_ultra_realistic_gami.jpeg"
-                alt="Setup gamer completo 2026 com mesa 180cm, cadeira 200kg e iluminação RGB neon"
+                alt="Setup gamer com mesa, cadeira e iluminação RGB"
                 fill
                 className="object-cover"
                 sizes="100vw"
@@ -654,25 +686,23 @@ export default function MoveisGamerPage() {
             <div className="mt-5 max-w-3xl text-lg text-slate-400 space-y-4">
               <p>
                 <strong className="text-white">Resposta rápida:</strong> O melhor setup gamer em 2026 combina uma{" "}
-                <strong className="text-cyan-400 neon-text">mesa de 180cm com profundidade de 60cm</strong>,{" "}
+                <strong className="text-cyan-400 neon-text">mesa em L de 150cm ou mais, com profundidade conferida no anúncio</strong>,{" "}
                 <strong className="text-cyan-400 neon-text">cadeira com suporte para 150-200kg</strong> e{" "}
                 <strong className="text-cyan-400 neon-text">iluminação RGB</strong>. Para iniciantes, o kit barato custa{" "}
                 <strong className="text-emerald-400">R$ 1.500</strong>. Para profissionais, invista{" "}
                 <strong className="text-amber-400">R$ 6.000+</strong>.
               </p>
               <p>
-                Com 27 anos montando Moveis em <strong className="text-white">São Paulo - SP</strong>, aprendi o que
-                realmente funciona. Neste guia para <strong className="text-white">todo Brasil</strong>, você vai
-                descobrir como escolher cadeira, mesa e acessórios para criar um espaço confortável, funcional e com a
-                sua cara. Compare os melhores preços no{" "}
-                <strong className="text-[#FFE600]">Mercado Livre</strong> e{" "}
-                <strong className="text-[#EE4D2D]">Shopee</strong>.
+                Sou Francisco Carlos Santana, de <strong className="text-white">Marília-SP</strong>, com 27 anos de
+                experiência montando móveis. Neste guia para <strong className="text-white">todo o Brasil</strong>,
+                você vai descobrir como escolher cadeira, mesa e acessórios pelo tamanho do espaço, pela capacidade
+                de peso e pelas regulagens — e conferir preço, frete e prazo no anúncio atual de cada produto.
               </p>
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-500">
               <span className="flex items-center gap-1.5">
                 <User size={14} strokeWidth={2} />
-                Por <strong className="text-slate-300 font-display">Francisco Santana</strong>
+                Por <strong className="text-slate-300 font-display">Francisco Carlos Santana</strong>
               </span>
               <span className="text-slate-700">•</span>
               <span className="flex items-center gap-1.5">
@@ -681,7 +711,7 @@ export default function MoveisGamerPage() {
               </span>
               <span className="text-slate-700">•</span>
               <span className="flex items-center gap-1.5 text-cyan-400">
-                <MapPin size={14} strokeWidth={2} /> São Paulo - Brasil
+                <MapPin size={14} strokeWidth={2} /> Marília-SP - Brasil
               </span>
             </div>
           </header>
@@ -694,9 +724,9 @@ export default function MoveisGamerPage() {
             <ul className="mt-3 space-y-2 text-sm">
               <li>✅ <strong className="text-white">Melhor custo-benefício:</strong> Mesa 140cm + Cadeira 150kg (R$ 2.500)</li>
               <li>✅ <strong className="text-white">Para quem pesa 200kg:</strong> Cadeira Luvinco G500 (R$ 749+)</li>
-              <li>✅ <strong className="text-white">Setup premium:</strong> Mesa 180cm MDF + Cadeira couro (R$ 6.000+)</li>
+              <li>✅ <strong className="text-white">Setup premium:</strong> Mesa ampla em MDF + cadeira de couro (orçamento a partir de R$ 6.000)</li>
               <li>✅ <strong className="text-white">Quarto pequeno:</strong> Mesa 90cm com prateleiras flutuantes</li>
-              <li>✅ <strong className="text-white">Ofertas:</strong> Compare preços no Mercado Livre, Shopee, Amazon e Magalu</li>
+              <li>✅ <strong className="text-white">Preço:</strong> confira o preço atual, o frete e o prazo no anúncio de cada produto</li>
             </ul>
           </section>
 
@@ -708,7 +738,7 @@ export default function MoveisGamerPage() {
             <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 { href: "#resumo-rapido", label: "Resumo Rápido", icon: Zap },
-                { href: "#destaques", label: "Destaques do ML e Shopee", icon: Star },
+                { href: "#destaques", label: "Produtos em destaque", icon: Star },
                 { href: "#moveis-gamer", label: "Todos os Moveis Gamer", icon: Gamepad2 },
                 { href: "#setup-barato", label: "Setup Barato (até R$ 500)", icon: DollarSign },
                 { href: "#setup-medio", label: "Setup Intermediário", icon: TrendingUp },
@@ -738,12 +768,18 @@ export default function MoveisGamerPage() {
             </ul>
           </nav>
 
+          <p className="mb-8 border border-amber-500/30 bg-amber-500/10 p-4 text-sm text-amber-200">
+            Alguns links desta página são links de afiliado. Podemos receber comissão se você comprar por eles, sem
+            custo adicional para você. A compra, o pagamento, a entrega, a devolução e a garantia são tratados pelo
+            varejista. Confirme preço, frete, estoque e prazo no anúncio atual.
+          </p>
+
           {/* Destaques */}
           {destaques.length > 0 && (
             <section id="destaques" className="mb-16 scroll-mt-20 animate-fade-in">
               <SectionTitle
                 title="Produtos em Destaque"
-                subtitle="Nossa seleção especial com análise detalhada de cada item. Compare preços no Mercado Livre e Shopee."
+                subtitle="Seleção por perfil de uso, com ponto forte e ponto de atenção de cada item. Confira o preço atual no anúncio."
                 icon={Star}
               />
               <div className="space-y-12">
@@ -768,10 +804,10 @@ export default function MoveisGamerPage() {
                     key={produto.slug}
                     nome={produto.name}
                     imagem={produto.displayImage || produto.imageFile}
-                    alt={`${produto.name} - móvel gamer com design ergonômico para setup completo`}
+                    alt={produto.name}
                     preco={produto.price !== null ? `R$ ${produto.price.toFixed(2)}` : "Preço sob consulta"}
-                    linkMercadoLivre={produto.affiliateLink}
-                    linkShopee={produto.shopeeLink}
+                    linkPrincipal={produto.affiliateLink}
+                    linkAlternativo={produto.shopeeLink}
                   />
                 ))}
               </div>
@@ -789,7 +825,7 @@ export default function MoveisGamerPage() {
               <div className="relative aspect-[21/9] w-full">
                 <Image
                   src="/banners/banner-meio.jpg"
-                  alt="Ofertas especiais de Moveis gamer no Mercado Livre e Shopee com até 50% de desconto"
+                  alt="Móveis gamer em promoção para montar o setup"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="100vw"
@@ -826,7 +862,7 @@ export default function MoveisGamerPage() {
             />
             <div className="grid gap-4 sm:grid-cols-3">
               {[
-                { nome: "Mesa Canto 180 cm", preco: "a partir de R$ 459", link: "#moveis-gamer" },
+                { nome: "Mesa de Canto em L Nexus 150cm", preco: "ver preço atual", link: "/produto/mesa-gamer-de-canto-em-l-3-gavetas-nexus-mp4781-madeirado-preto-150cm" },
                 { nome: "Cadeira Gamer 200 kg Mesh", preco: "a partir de R$ 749", link: "#moveis-gamer" },
                 { nome: "Estante Gamer + Fita LED", preco: "a partir de R$ 230", link: "#" },
               ].map((item) => (
@@ -880,7 +916,7 @@ export default function MoveisGamerPage() {
                         <div className="relative mb-4 w-full aspect-[4/3] overflow-hidden bg-slate-800">
                           <Image
                             src={produto.displayImage || produto.imageFile}
-                            alt={`${produto.name} - setup premium com acabamento MDF 18mm e estrutura reforçada`}
+                            alt={produto.name}
                             fill
                             className="object-contain transition-transform duration-500 group-hover:scale-105"
                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -925,15 +961,15 @@ export default function MoveisGamerPage() {
                         <div className="mt-4 flex flex-col sm:flex-row gap-2">
                           <BotaoCompra
                             href={produto.affiliateLink}
-                            plataforma="Mercado Livre"
-                            cor="bg-[#FFE600] text-black hover:bg-[#FFD700]"
+                            rotulo="Ver preço atual"
+                            cor="bg-emerald-600 hover:bg-emerald-500"
                             icon={ShoppingCart}
                           />
                           {produto.shopeeLink && (
                             <BotaoCompra
                               href={produto.shopeeLink}
-                              plataforma="Shopee"
-                              cor="bg-[#EE4D2D] hover:bg-[#D94324]"
+                              rotulo="Aproveitar oferta"
+                              cor="bg-violet-600 hover:bg-violet-500"
                               icon={ShoppingBag}
                             />
                           )}
@@ -1198,7 +1234,7 @@ export default function MoveisGamerPage() {
               </li>
               <li>
                 <Link href="/moveis-gamer#destaques" className="text-cyan-400 hover:underline flex items-center gap-2">
-                  <DollarSign size={16} strokeWidth={2} /> As Melhores Ofertas do Mercado Livre e Shopee para Gamers
+                  <DollarSign size={16} strokeWidth={2} /> Produtos em destaque para o seu setup
                 </Link>
               </li>
             </ul>
@@ -1210,15 +1246,15 @@ export default function MoveisGamerPage() {
               <ShieldCheck size={20} className="text-cyan-400" strokeWidth={2} /> Compre com Segurança
             </h3>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-              <div className="p-4 bg-[#FFE600]/10 border border-[#FFE600]/30">
-                <ShoppingCart size={32} className="mx-auto text-[#FFE600]" strokeWidth={1.5} />
-                <p className="text-sm text-[#FFE600] mt-2 font-display">Mercado Livre</p>
-                <p className="text-xs text-slate-400">Compra Protegida</p>
+              <div className="p-4 bg-cyan-500/10 border border-cyan-500/30">
+                <ShoppingCart size={32} className="mx-auto text-cyan-400" strokeWidth={1.5} />
+                <p className="text-sm text-cyan-400 mt-2 font-display">Anúncio conferido</p>
+                <p className="text-xs text-slate-400">Produto e destino verificados</p>
               </div>
-              <div className="p-4 bg-[#EE4D2D]/10 border border-[#EE4D2D]/30">
-                <ShoppingBag size={32} className="mx-auto text-[#EE4D2D]" strokeWidth={1.5} />
-                <p className="text-sm text-[#EE4D2D] mt-2 font-display">Shopee</p>
-                <p className="text-xs text-slate-400">Garantia Shopee</p>
+              <div className="p-4 bg-violet-500/10 border border-violet-500/30">
+                <ShoppingBag size={32} className="mx-auto text-violet-400" strokeWidth={1.5} />
+                <p className="text-sm text-violet-400 mt-2 font-display">Preço atual</p>
+                <p className="text-xs text-slate-400">Confira frete e prazo</p>
               </div>
               <div className="p-4 bg-blue-500/10 border border-blue-500/30">
                 <Lock size={32} className="mx-auto text-blue-400" strokeWidth={1.5} />
@@ -1239,20 +1275,19 @@ export default function MoveisGamerPage() {
               Pronto para montar seu setup gamer?
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-slate-400">
-              Veja também <Link href="/informatica-e-setup" className="underline font-bold text-white">informática e setup</Link> e <Link href="/guia/como-montar-computador-sem-erro" className="underline font-bold text-white">como montar um computador sem erro</Link>. Escolha os melhores Moveis gamer com a curadoria de quem já montou centenas de setups em São Paulo e todo
-              Brasil. Compare preços no <strong className="text-[#FFE600]">Mercado Livre</strong> e{" "}
-              <strong className="text-[#EE4D2D]">Shopee</strong>.
+              Veja também <Link href="/informatica-e-setup" className="underline font-bold text-white">informática e setup</Link> e <Link href="/guia/como-montar-computador-sem-erro" className="underline font-bold text-white">como montar um computador sem erro</Link>. Escolha os melhores Moveis gamer com a curadoria de quem já montou móveis em Marília-SP e atende todo o
+              Brasil. Confira o preço atual, o frete e o prazo no anúncio de cada produto.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link
                 href="#destaques"
-                className="px-6 py-3 text-sm font-bold text-black bg-[#FFE600] hover:bg-[#FFD700] transition-colors flex items-center gap-2 font-display"
+                className="px-6 py-3 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition-colors flex items-center gap-2 font-display"
               >
                 <ShoppingCart size={18} strokeWidth={2.5} /> Aproveitar oferta
               </Link>
               <Link
                 href="#destaques"
-                className="px-6 py-3 text-sm font-bold text-white bg-[#EE4D2D] hover:bg-[#D94324] transition-colors flex items-center gap-2 font-display"
+                className="px-6 py-3 text-sm font-bold text-white bg-violet-600 hover:bg-violet-500 transition-colors flex items-center gap-2 font-display"
               >
                 <ShoppingBag size={18} strokeWidth={2.5} /> Aproveitar oferta
               </Link>
@@ -1266,11 +1301,11 @@ export default function MoveisGamerPage() {
             <div className="mt-8 flex flex-wrap justify-center gap-6 text-xs text-slate-600">
               <span>Última atualização: {MODIFIED_DATE_DISPLAY}</span>
               <span>•</span>
-              <span>Por Francisco Santana</span>
+              <span>Por Francisco Carlos Santana, de Marília-SP</span>
               <span>•</span>
-              <span>São Paulo - Brasil</span>
+              <span>Marília-SP - Brasil</span>
               <span>•</span>
-              <span>Moveis Marilia</span>
+              <span>Loja de Móveis Marília</span>
             </div>
           </footer>
         </article>
