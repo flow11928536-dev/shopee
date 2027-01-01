@@ -5,6 +5,7 @@ import { ArrowRight, Check, Ruler, ShieldCheck, Sparkles } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
 import QuemSomosVideo from "@/components/QuemSomosVideo";
 import FranciscoBadge from "@/components/FranciscoBadge";
+import CommercialQuestions from "@/components/CommercialQuestions";
 import { ELETRO_CATEGORIES, SITE, products } from "@/data/products";
 
 const HERO_IMAGE = "/banners/banner-meio.jpg";
@@ -21,6 +22,8 @@ const categorySpots = [
 const editorialLinks = [
   { href: "/guia/sofa-retratil-vale-a-pena", tag: "Sala", title: "Sofá retrátil vale a pena?", copy: "Retrátil, reclinável ou de canto: o formato certo para a sua sala e o que conferir no mecanismo." },
   { href: "/guia/guarda-roupa-casal-mdf-ou-mdp", tag: "Quarto", title: "Guarda-roupa MDF ou MDP?", copy: "Qual material dura mais, o que olhar nas ferragens e como não errar na profundidade." },
+  { href: "/categoria/mesas", tag: "Jantar", title: "Mesas de jantar em oferta", copy: "Medida com cadeiras afastadas, tampo de vidro ou madeira e firmeza da base antes de comprar." },
+  { href: "/categoria/eletrodomesticos", tag: "Cozinha e lavanderia", title: "Eletrodomésticos em oferta", copy: "Voltagem, capacidade, consumo e medidas do nicho conferidos antes do anúncio atual." },
   { href: "/guia/moveis-cozinha-pequena", tag: "Cozinha", title: "Móveis para cozinha pequena", copy: "Como medir, aproveitar a vertical e conferir tampo e cuba antes de fechar a compra." },
   { href: "/guia/melhores-lojas-moveis-online", tag: "Compra segura", title: "Onde comprar móveis online", copy: "Marketplace ou loja própria: troca, frete, custo total e os sinais de alerta antes do checkout." },
 ];
@@ -29,6 +32,9 @@ const faqItems = [
   { question: "O site vende os móveis diretamente?", answer: "Não. A Loja de Móveis Marília é um portal independente de curadoria. Ao clicar em uma oferta, você vai para o marketplace ou vendedor indicado, onde a compra, o pagamento, a entrega e a garantia são tratados." },
   { question: "Como vocês escolhem os produtos?", answer: "A curadoria é de Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Organizamos os itens por categoria e usamos medidas, materiais, avaliações, marca, pontos de atenção e contexto de uso. Quando há uma nota técnica do montador, ela aparece na página do produto." },
   { question: "O preço mostrado é definitivo?", answer: "Não necessariamente. Preço, frete, estoque, prazo, vendedor, voltagem e condições podem variar. Por isso, os CTAs levam ao anúncio atual para você confirmar os dados antes de finalizar." },
+  { question: "Onde fica a loja em Marília? Qual o horário?", answer: "Não temos loja física: somos um site de curadoria que atende online 24 horas, de Marília-SP para todo o Brasil. Você compara aqui e compra no marketplace ou vendedor do anúncio, sem sair de casa." },
+  { question: "Vocês entregam e montam em Marília e região?", answer: "A entrega é do vendedor de cada anúncio, com frete e prazo calculados pelo seu CEP. Francisco não monta mais pessoalmente depois de 27 anos de experiência montando móveis: indicamos montadores de confiança em Marília e região." },
+  { question: "Aceitam Pix e cartão? Parcelam?", answer: "Pagamento e parcelamento são condições do marketplace de cada anúncio e mudam por campanha. Confira Pix, parcelas e valor final na página do produto antes de fechar; aqui não prometemos condição que não controlamos." },
 ];
 
 function getFeaturedProducts() {
@@ -136,6 +142,19 @@ export default function HomePage() {
           </div>
         </section>
 
+
+        <section className="site-container" aria-label="Perguntas comerciais">
+          <CommercialQuestions
+            title="Perguntas de quem compra móveis em Marília"
+            whatsappText="Olá! Vim pelo site e quero ajuda para escolher um móvel em Marília."
+            items={[
+              { question: "Onde fica a loja e qual o horário?", answer: "Não temos loja física: é curadoria online 24 horas, de Marília-SP. Você compara medidas, materiais e pontos de atenção aqui e compra no anúncio atual do vendedor." },
+              { question: "Entregam e montam em Marília e região?", answer: "Entrega é do vendedor, com frete e prazo pelo CEP no anúncio. Montagem costuma ser à parte; indicamos montadores em Marília e região, porque móvel bem nivelado dura mais e não estala." },
+              { question: "Quais categorias vale olhar primeiro?", answer: "Sofás, guarda-roupas, cozinhas, racks e painéis, mesas e geladeiras concentram a curadoria. Comece pelo ambiente, compare o critério de cada categoria e só depois abra o anúncio." },
+              { question: "Aceitam Pix e cartão? Parcelam?", answer: "Pagamento é condição do marketplace de cada produto. Confira Pix, parcelas, frete e valor final no anúncio atual antes de fechar, sem preço inventado por aqui." },
+            ]}
+          />
+        </section>
 
         <section id="categorias" className="site-container scroll-mt-32 pt-20" aria-labelledby="categories-title">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">

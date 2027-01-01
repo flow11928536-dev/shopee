@@ -12,6 +12,7 @@ import {
 } from "@/data/products";
 import type { ProductCategory, Product } from "@/types";
 import ProductGrid from "@/components/ProductGrid";
+import CommercialQuestions, { type CommercialQuestion } from "@/components/CommercialQuestions";
 
 // Guia relacionado por categoria (link interno categoria -> guia canônico)
 const CATEGORY_GUIDE: Record<string, { href: string; label: string }> = {
@@ -32,6 +33,36 @@ const CATEGORY_GUIDE: Record<string, { href: string; label: string }> = {
   eletrodomesticos: { href: "/comparativos", label: "Comparativos de eletrodomésticos" },
 };
 
+
+// Perguntas comerciais no topo (Search Console 01/01/2027): responder
+// preço/entrega/montagem/parcelamento com critério, sem inventar valor,
+// estoque, prazo ou condição — a compra é no anúncio atual.
+const COMMERCIAL_QUESTIONS: Record<string, CommercialQuestion[]> = {
+  sofas: [
+    { question: "Quanto custa um sofá em Marília hoje?", answer: "O preço muda por modelo, tecido e campanha do marketplace, então não cravamos valor fixo aqui: cada card mostra o preço de referência registrado e o botão leva ao anúncio atual, onde você confirma preço, frete e parcelamento antes de fechar." },
+    { question: "Tem sofá retrátil, reclinável e de canto?", answer: "Tem os três formatos na seleção abaixo. Retrátil pede espaço com o assento aberto; reclinável pede parede livre atrás; de canto pede medir os dois lados da sala. Compare com o assento aberto, não só fechado." },
+    { question: "Entregam e montam em Marília e região?", answer: "A entrega é do vendedor do anúncio, com prazo e frete calculados pelo seu CEP na página do produto. Montagem raramente vem inclusa em sofá: confira no anúncio e, se precisar, indicamos montadores em Marília e região." },
+    { question: "Quais medidas cabem na minha sala e passam na porta?", answer: "Meça a parede do sofá, a profundidade com o assento aberto e a largura da porta e do corredor. Sofá que não passa na porta é o erro mais comum: confira as medidas da peça e da embalagem na ficha do anúncio." },
+  ],
+  mesas: [
+    { question: "Mesa de jantar para 4, 6 ou 8 lugares: qual medida?", answer: "Some a largura da mesa com o espaço das cadeiras afastadas e gente circulando atrás. Na seleção abaixo, confira as medidas de cada conjunto e compare com o espaço total da sua sala de jantar, não só com o tampo." },
+    { question: "Entrega e montagem estão incluídas?", answer: "Depende do anúncio: entrega é do vendedor, com frete e prazo pelo CEP, e montagem costuma ser à parte. Confira os dois itens na página do produto antes de fechar; indicamos montadores em Marília e região se precisar." },
+    { question: "Tampo de vidro ou madeira: qual aguenta mais?", answer: "Vidro temperado risca menos e limpa fácil, mas marca dedo e pede cuidado na borda. Madeira e MDF aguentam melhor o uso diário com prato quente e criança, desde que a base seja firme. O critério é o seu uso, não só a foto." },
+    { question: "Parcela em quantas vezes?", answer: "O parcelamento é condição do marketplace e muda por campanha e forma de pagamento. Confira as parcelas e o valor final no anúncio atual antes de decidir; aqui não prometemos condição que não controlamos." },
+  ],
+  "guarda-roupas": [
+    { question: "Guarda-roupa de casal ou solteiro: preço e medidas?", answer: "Preço varia por largura, material e campanha, sem valor fixo aqui: cada card traz o preço de referência e o botão leva ao anúncio atual. Na medida, confira largura, altura e principalmente a profundidade útil para cabide." },
+    { question: "Montagem incluída? Qual o prazo em Marília?", answer: "Na maioria dos anúncios a montagem é à parte e o prazo de entrega é calculado pelo CEP na página do produto. Guarda-roupa mal montado entorta porta e estala: indicamos montadores em Marília e região." },
+    { question: "Porta de correr ou de abrir para quarto pequeno?", answer: "Correr economiza o espaço de abertura, mas você acessa metade do roupeiro por vez e a corrediça precisa ser boa. Abrir mostra tudo de uma vez e pede espaço livre na frente. Meça o quarto com a porta aberta antes de escolher." },
+    { question: "MDF ou MDP no guarda-roupa?", answer: "MDF aceita melhor parafuso e acabamento; MDP é mais leve e costuma custar menos, mas sofre mais com umidade e reaperto. Ferragem e espessura da chapa pesam tanto quanto o material: confira na ficha do anúncio." },
+  ],
+  eletrodomesticos: [
+    { question: "Como comparar eletrodoméstico sem errar a voltagem?", answer: "Confira a voltagem do anúncio (110V ou 220V) antes de qualquer outra coisa: é o erro que mais gera troca. Depois compare capacidade, consumo de energia e medidas do nicho onde o aparelho vai ficar." },
+    { question: "Entrega e instalação estão incluídas?", answer: "Entrega é do vendedor, com frete e prazo pelo CEP no anúncio atual. Instalação de geladeira, fogão e ar-condicionado costuma ser à parte e, no ar, exige profissional credenciado para manter a garantia." },
+    { question: "Preço e parcelamento são os da página?", answer: "O preço aqui é referência registrada da curadoria e pode ter mudado. Confirme preço final, frete, parcelas e estoque no anúncio atual antes de fechar a compra." },
+    { question: "Qual capacidade serve para minha família?", answer: "Geladeira se escolhe por litros úteis e tamanho da família; air fryer e micro-ondas, pelo uso diário. Nos guias e comparativos do site você encontra o critério por perfil antes de olhar o modelo." },
+  ],
+};
 
 // SEO etapa 3: títulos/descrições orientados a clique nas categorias com
 // mais impressão no Search Console (sem preço/prazo inventado).
@@ -504,6 +535,14 @@ export default async function CategoryPage({ params }: Props) {
           )}
         </header>
 
+        {COMMERCIAL_QUESTIONS[slug] && (
+          <CommercialQuestions
+            title={`Perguntas de quem compra ${label.toLowerCase()} em Marília`}
+            items={COMMERCIAL_QUESTIONS[slug]}
+            whatsappText={`Olá! Vim pelo site e quero ajuda para escolher ${label.toLowerCase()} em Marília.`}
+          />
+        )}
+
         <div className="mt-8 flex flex-wrap gap-2">
           {main && (
             <>
@@ -640,7 +679,7 @@ export default async function CategoryPage({ params }: Props) {
             Conheça os critérios da curadoria →
           </Link>
           <nav aria-label="Continue sua escolha" className="mt-6 flex flex-wrap gap-2">
-            {[["Sofás em oferta","/categoria/sofas"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Móveis da Shopee valem a pena?","/guia/moveis-shopee-sao-bons"],["Móveis baratos","/moveis-baratos"],["Loja de móveis em Marília","/loja-de-moveis-marilia"]].filter(([,href])=>href!==`/categoria/${slug}`).map(([label,href])=>(
+            {[["Sofás em oferta","/categoria/sofas"],["Guarda-roupas em oferta","/categoria/guarda-roupas"],["Cozinhas em oferta","/categoria/cozinhas"],["Móveis da Shopee valem a pena?","/guia/moveis-shopee-sao-bons"],["Mesas de jantar em oferta","/categoria/mesas"],["Eletrodomésticos em oferta","/categoria/eletrodomesticos"],["Móveis baratos","/moveis-baratos"],["Loja de móveis em Marília","/loja-de-moveis-marilia"]].filter(([,href])=>href!==`/categoria/${slug}`).map(([label,href])=>(
               <Link key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-white/30 px-4 text-sm font-semibold text-white transition hover:bg-white/10">{label}</Link>
             ))}
           </nav>

@@ -21,8 +21,8 @@ interface RelatedGuide {
 
 const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }> = {
   "por-que-moveis-estalam": {
-    title: "Móveis estalam à noite: é normal ou defeito?",
-    description: "Seu móvel estala à noite? Veja quando é só dilatação da madeira, quando indica montagem frouxa e o que conferir antes de se preocupar.",
+    title: "Guarda-roupa estalando à noite: causas e solução",
+    description: "Guarda-roupa ou móvel estalando de madrugada? Resposta direta: dilatação, montagem frouxa ou umidade, como parar o estalo e quando chamar um montador.",
   },
   "guarda-roupa-casal-mdf-ou-mdp": {
     title: "Guarda-roupa MDF ou MDP: qual dura mais?",
@@ -49,8 +49,8 @@ const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }
     description: "Diferença real entre MDF e MDP em resistência, umidade, acabamento e preço, explicada por quem montou móveis por 27 anos em Marília-SP.",
   },
   "moveis-shopee-sao-bons": {
-    title: "Móveis da Shopee são bons? Verdade antes de comprar",
-    description: "Móvel da Shopee vale a pena? Confira vendedor, nota, fotos de compradores, frete e devolução para não cair em anúncio bonito e produto fraco.",
+    title: "Móveis da Shopee são bons? Veredito e riscos",
+    description: "Móvel da Shopee é bom mesmo? Veredito em uma frase, riscos de material, montagem, frete e devolução, e quando comprar local sai mais barato no custo final.",
   },
   "como-restaurar-moveis-madeira": {
     title: "Como restaurar móveis de madeira sem estragar",
@@ -59,6 +59,35 @@ const GUIDE_SEO_OVERRIDES: Record<string, { title: string; description: string }
   "sofa-9-lugares": {
     title: "Sofá 9 lugares: medidas e para quem serve",
     description: "Sofá de 9 lugares cabe na sua sala? Veja medidas reais, formato em U ou canto, passagem na porta e o que conferir antes de comprar.",
+  },
+};
+
+
+// Resposta direta no topo dos guias com mais impressão e pouco clique
+// (Search Console 01/01/2027): responder a pergunta do cliente antes
+// dos concorrentes, sem inventar preço, teste ou estatística.
+const DIRECT_ANSWERS: Record<string, { heading: string; answer: string; bullets: string[] }> = {
+  "por-que-moveis-estalam": {
+    heading: "Resposta direta: por que o guarda-roupa estala à noite?",
+    answer:
+      "Na maioria dos casos é dilatação e contração da madeira e do MDF com a queda de temperatura da madrugada, somada ao silêncio da casa. Móvel novo estala mais nos primeiros meses, enquanto se acomoda. Não é cupim: cupim come em silêncio e deixa pó fino e madeira oca.",
+    bullets: [
+      "É normal se o estalo é ocasional, à noite, sem porta empenando nem gaveta travando.",
+      "É sinal de problema se estala durante o dia ao usar, balança, ou tem tábua soltando: confira aperto, nivelamento no piso e umidade na parede.",
+      "Para reduzir hoje: reaperte ferragens sem espanar a chapa, nivele o móvel e mantenha a umidade do ambiente estável.",
+      "Chame um montador ou troque a peça se houver empeno, inchamento por umidade ou estrutura cedendo.",
+    ],
+  },
+  "moveis-shopee-sao-bons": {
+    heading: "Resposta direta: móvel da Shopee é bom mesmo?",
+    answer:
+      "Depende do vendedor, não da plataforma: a Shopee é marketplace, então o mesmo modelo pode vir de loja séria ou de anúncio fraco. Com vendedor bem avaliado, material conferido e frete somado, costuma valer a pena; sem esse filtro, o barato sai caro na montagem e na troca.",
+    bullets: [
+      "Confira vendedor, nota, fotos reais de compradores e avaliações negativas antes do preço.",
+      "Some o custo final: produto + frete + montagem. É esse número que compara com a loja local.",
+      "Confira material e espessura da chapa, medidas da caixa e política de devolução do anúncio.",
+      "Comprar local em Marília vence quando frete, prazo e montagem apagam a diferença de preço.",
+    ],
   },
 };
 
@@ -502,6 +531,20 @@ export default async function GuidePage({ params }: Props) {
 
       <article className="mx-auto max-w-3xl space-y-12 px-4 py-12 sm:px-6">
         <TableOfContents blocks={guide.blocks} />
+        {DIRECT_ANSWERS[slug] && (
+          <section aria-label="Resposta direta" className="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">
+              {DIRECT_ANSWERS[slug].heading}
+            </h2>
+            <p className="mt-3 leading-relaxed text-stone-800">{DIRECT_ANSWERS[slug].answer}</p>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-stone-700">
+              {DIRECT_ANSWERS[slug].bullets.map((bullet) => (
+                <li key={bullet}>{bullet}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
 
         {(() => {
           // Escolha rápida por intenção a partir do primeiro bloco de

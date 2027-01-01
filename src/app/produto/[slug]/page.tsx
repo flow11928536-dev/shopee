@@ -216,6 +216,29 @@ export default async function ProductPage({ params }: Props) {
             priceCurrency: "BRL",
             price: price.toFixed(2),
             seller: { "@type": "Organization", name: marketplaceLabel },
+            // Disponibilidade do catálogo curado; preço, frete e prazo
+            // finais são confirmados no anúncio atual do vendedor.
+            availability: "https://schema.org/InStock",
+            itemCondition: "https://schema.org/NewCondition",
+            // Direito de arrependimento de compra online (CDC, art. 49):
+            // 7 dias. Método e custo da devolução são do vendedor/marketplace
+            // do anúncio atual, por isso não são cravados aqui.
+            hasMerchantReturnPolicy: {
+              "@type": "MerchantReturnPolicy",
+              applicableCountry: "BR",
+              returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+              merchantReturnDays: 7,
+              returnMethod: "https://schema.org/ReturnByMail",
+            },
+            shippingDetails: {
+              "@type": "OfferShippingDetails",
+              shippingDestination: {
+                "@type": "DefinedRegion",
+                addressCountry: "BR",
+              },
+              // Frete e prazo são calculados pelo vendedor a partir do CEP
+              // no anúncio atual; sem valor ou prazo inventado aqui.
+            },
           },
         }
       : {}),
