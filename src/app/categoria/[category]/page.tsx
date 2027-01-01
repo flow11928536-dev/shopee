@@ -129,19 +129,98 @@ const CATEGORY_FAQ_EXTRA: Record<string, { question: string; answer: string }[]>
   sofas: [
     { question: "Sofá retrátil ou de canto: qual ocupa menos espaço?", answer: "O de canto com chaise ocupa sempre o mesmo lugar e não precisa de folga para abrir; o retrátil é menor fechado, mas precisa de espaço livre na frente quando o assento abre. Meça os dois cenários na sua sala antes de decidir." },
     { question: "Como saber se o sofá passa na porta?", answer: "Compare a menor medida do sofá (geralmente a profundidade sem os pés, quando removíveis) com a largura da porta e das curvas do corredor. Se o anúncio não informa a medida da embalagem ou das partes, pergunte ao vendedor antes de comprar." },
+    { question: "Espuma, molas ou os dois: o que conferir no anúncio?", answer: "Confira o que a ficha declara sobre espuma do assento, tipo de mola quando houver e estrutura. Sem densidade ou construção declaradas, não dá para comparar durabilidade só pela foto: pergunte ao vendedor e leia avaliações recentes sobre afundamento e mecanismo." },
+    { question: "Sofá para sala pequena: retrátil, de canto ou reto?", answer: "Meça a sala com o assento aberto e a circulação que sobra. Retrátil fechado é compacto, mas aberto avança na sala; canto com chaise ocupa sempre o mesmo lugar; reto simples costuma ser o mais fácil de encaixar e de entrar pela porta." },
   ],
   cozinhas: [
     { question: "Tampo e cuba estão inclusos na cozinha compacta?", answer: "Nem sempre: muitos anúncios mostram a cozinha completa na foto, mas vendem tampo e cuba à parte. Confira a lista do que acompanha o produto e some esse custo antes de comparar preços entre lojas." },
     { question: "Cozinha modulada serve para parede fora de esquadro?", answer: "Serve com ressalvas: parede torta faz o módulo encostar em cima e abrir fresta embaixo. Meça a parede em três alturas e, se a diferença for grande, prefira módulos separados que permitam ajuste peça a peça." },
+    { question: "Cozinha compacta ou modulada: qual sai mais em conta no total?", answer: "Some o conjunto completo: módulos, tampo, cuba, frete e montagem. A compacta costuma resolver parede curta com menos peças; a modulada permite montar por etapas e trocar um módulo depois. Preço e condições só valem no anúncio atual." },
+    { question: "MDF ou MDP na cozinha: onde a umidade pega?", answer: "Nos dois materiais, a borda mal vedada é o ponto fraco perto de pia e piso molhado. Confira vedação das bordas, pés que afastam o móvel do chão e o que a ficha declara por parte do móvel, em vez de olhar só o nome da chapa." },
   ],
   "guarda-roupas": [
     { question: "Guarda-roupa de MDF ou MDP: qual dura mais?", answer: "Com a mesma espessura e boa montagem, a diferença prática é pequena; o MDF tem acabamento superior e aceita detalhes como ripado. O que mais pesa na durabilidade são ferragens, bordas bem vedadas e nivelamento na instalação." },
     { question: "Porta de correr ou de abrir?", answer: "Correr economiza espaço na frente do móvel, mas você acessa um lado de cada vez e o trilho pede manutenção. Abrir mostra o interior inteiro, mas exige área livre para as portas. Escolha pelo espaço real do quarto." },
+    { question: "Qual profundidade o cabideiro precisa ter?", answer: "Confira a profundidade útil interna declarada, não só a externa. Cabide de adulto pede folga para a roupa não amassar contra a porta; modelo slim economiza quarto, mas pode apertar casaco e vestido. Se a ficha não declarar a medida interna, pergunte ao vendedor." },
+    { question: "Guarda-roupa alto precisa fixar na parede?", answer: "Peça alta e estreita deve ser nivelada e fixada conforme o manual, principalmente em casa com criança. Nivelamento também evita porta abrindo sozinha e força nas dobradiças. Se não tiver segurança para fixar, chame um montador." },
   ],
   paineis: [
     { question: "Posso instalar painel com TV em parede de drywall?", answer: "Depende do peso total e de haver reforço ou buchas próprias para drywall nos pontos de fixação. Sem reforço, prefira rack de chão ou painel mais leve, e confirme o peso suportado declarado no anúncio." },
     { question: "Qual a altura ideal do painel e da TV?", answer: "O centro da tela deve ficar próximo da altura dos olhos de quem está sentado no sofá. Marque a altura com fita na parede e sente no sofá antes de furar: corrigir depois custa furos novos." },
   ],
+};
+
+
+// Categorias pilar (guarda-roupas, sofás, cozinhas): texto próprio de
+// montador antes da grade, com links para os guias do cluster. Sem preço,
+// prazo, avaliação ou característica inventada: medida e condição valem
+// no anúncio atual.
+const PILLAR_CONTENT: Record<string, {
+  heading: string;
+  paragraphs: string[];
+  bullets: string[];
+  guides: { href: string; label: string }[];
+}> = {
+  "guarda-roupas": {
+    heading: "Como escolher guarda-roupa sem errar: o olhar de quem montou por 27 anos",
+    paragraphs: [
+      "Guarda-roupa é o móvel que mais volta em reclamação por medida, não por beleza. Antes de olhar a fachada, meça a parede inteira, a altura livre até o teto ou forro e o espaço que sobra na frente do móvel com a cama no lugar. Porta de abrir pede área livre para girar; porta de correr economiza essa área, mas você acessa um lado de cada vez e o trilho precisa estar bem alinhado para não descarrilhar no uso diário.",
+      "O segundo ponto é a profundidade útil. Largura grande com profundidade curta vira armário que amassa cabide e não fecha direito com casaco pendurado. Confira na ficha a profundidade externa e, quando o anúncio declarar, a interna. Some a isso a divisão interna: cabideiro, prateleiras e gavetas precisam acompanhar o que você realmente guarda. Gaveta com corrediça que abre por inteiro ajuda no dia a dia, mas o tipo de corrediça e a espessura das chapas só valem se estiverem declarados no anúncio.",
+      "Na montagem, guarda-roupa alto fora de nível entorta porta, abre fresta e estala. Piso desnivelado, parede fora de esquadro e caixa maior que a porta do quarto são os problemas que aparecem antes da primeira roupa guardada. Por isso a comparação abaixo deve ser lida junto com os guias do cluster: medida, material e ferragem primeiro; foto e preço de referência depois, sempre conferindo preço, frete, prazo e montagem no anúncio atual.",
+    ],
+    bullets: [
+      "Meça parede, altura livre e espaço de abertura das portas com a cama no lugar.",
+      "Confira profundidade útil para cabides, não só largura e número de portas.",
+      "Veja o caminho de entrega: caixa maior, escada, elevador e porta do quarto.",
+      "Nivelamento e fixação conforme o manual evitam porta torta e estalo.",
+    ],
+    guides: [
+      { href: "/guia/como-escolher-guarda-roupa-ideal", label: "Como escolher o guarda-roupa ideal" },
+      { href: "/guias/guarda-roupa-casal-6-portas", label: "Guarda-roupa de casal 6 portas" },
+      { href: "/guia/mdf-vs-mdp-diferenca", label: "MDF ou MDP: qual é melhor?" },
+      { href: "/guia/guarda-roupa-casal-mdf-ou-mdp", label: "Guarda-roupa de casal em MDF ou MDP" },
+    ],
+  },
+  sofas: {
+    heading: "Como escolher sofá sem errar: medida aberto, espuma e porta de entrada",
+    paragraphs: [
+      "Sofá se compra pelo espaço que ele ocupa em uso, não pela medida fechado da foto. Retrátil e reclinável avançam na sala quando abrem; sofá de canto com chaise ocupa sempre o mesmo lugar e pode travar a circulação se o lado da chaise for o errado. Antes de comparar modelos, marque no chão com fita a largura e a profundidade com o assento aberto e veja se ainda sobra passagem para porta, rack e mesa de centro.",
+      "Conforto e durabilidade moram no que a ficha declara: construção do assento, espuma, molas quando houver, estrutura e mecanismo. Se o anúncio não declara esses itens, não dá para prometer que um modelo dura mais que outro só pelo visual. Leia avaliações recentes procurando relatos de afundamento, folga no retrátil, costura e entrega, e trate nota de marketplace como relato de comprador, não como teste nosso.",
+      "O erro mais caro é o sofá não passar na porta, no corredor ou no elevador. Confira medidas da peça e, quando declaradas, das partes e da embalagem; pé removível só ajuda se o anúncio disser que remove. Com a medida da sala e do caminho de entrega na mão, use a grade abaixo para comparar formato e tamanho e abra os guias do cluster antes de fechar. Preço, frete, prazo e parcelamento mudam: confira no anúncio atual.",
+    ],
+    bullets: [
+      "Marque no chão a medida com o assento aberto e a circulação que sobra.",
+      "Confira o lado da chaise e a folga atrás do reclinável antes de escolher.",
+      "Espuma, molas e estrutura só comparam se estiverem declarados na ficha.",
+      "Meça porta, corredor e elevador: sofá que não entra é o erro mais comum.",
+    ],
+    guides: [
+      { href: "/guias/sofa-retratil-sala-pequena", label: "Sofá retrátil para sala pequena" },
+      { href: "/guia/sofa-retratil-vale-a-pena", label: "Sofá retrátil vale a pena?" },
+      { href: "/categoria/paineis", label: "Painéis e racks para TV" },
+      { href: "/loja-de-moveis-marilia", label: "Loja de móveis em Marília" },
+    ],
+  },
+  cozinhas: {
+    heading: "Como escolher cozinha compacta ou modulada: parede, água e o que está incluso",
+    paragraphs: [
+      "Cozinha compacta ou modulada acerta quando fecha com a parede real da sua casa. Meça a parede em três alturas, anote onde ficam ponto de água, esgoto, tomadas e a posição de geladeira e fogão, e só depois compare conjuntos. Parede fora de esquadro faz módulo encostar em cima e abrir fresta embaixo; módulo de pia desalinhado com o ponto hidráulico vira adaptação de mangueira que ninguém quer ver todo dia.",
+      "O segundo ponto é o que está incluso no preço. Foto de cozinha completa nem sempre significa tampo, cuba, válvula e ferragens no pacote. Some o conjunto inteiro, incluindo frete e montagem quando forem à parte, antes de dizer que um modelo é mais barato que outro. Em cozinha, umidade manda: borda mal vedada perto da pia e móvel encostado no piso molhado encurtam a vida de MDF e de MDP do mesmo jeito.",
+      "Compacta resolve parede curta com menos peças; modulada permite montar por etapas, trocar um módulo depois e ajustar melhor a combinação, desde que as medidas fechem com folga para abrir portas e gavetas sem bater em eletrodoméstico ou parede lateral. Use a grade abaixo para comparar formato e tamanho e leia os guias do cluster para decidir material e custo total. Preço, frete, prazo e itens inclusos valem no anúncio atual.",
+    ],
+    bullets: [
+      "Meça a parede em três alturas e marque água, esgoto e tomadas.",
+      "Confira se tampo, cuba e ferragens estão inclusos ou são à parte.",
+      "Some módulos, frete e montagem para comparar o custo total.",
+      "Borda vedada e pés que afastam do piso protegem contra umidade.",
+    ],
+    guides: [
+      { href: "/guia/melhores-cozinhas-moduladas-baratas", label: "Cozinhas moduladas baratas" },
+      { href: "/guia/moveis-cozinha-pequena", label: "Móveis para cozinha pequena" },
+      { href: "/guia/mdf-vs-mdp-diferenca", label: "MDF ou MDP na cozinha" },
+      { href: "/guia/moveis-planejados-vs-modulados", label: "Planejados ou modulados?" },
+    ],
+  },
 };
 
 // Hubs de ambiente agregam as subcategorias: acessíveis, mas fora do índice
@@ -421,6 +500,12 @@ export default async function CategoryPage({ params }: Props) {
       url: `${SITE.url}${path}`,
       description: decision?.description ?? `${label} selecionados com curadoria de montador em Marília-SP.`,
       numberOfItems: items.length,
+      ...(PILLAR_CONTENT[slug]
+        ? {
+            author: { "@type": "Person", "@id": `${SITE.url}/sobre/#person`, name: "Francisco Carlos Santana" },
+            dateModified: "2027-01-01",
+          }
+        : {}),
       isPartOf: { "@id": `${SITE.url}/#website` },
     },
     {
@@ -585,6 +670,45 @@ export default async function CategoryPage({ params }: Props) {
             </>
           )}
         </div>
+
+        {PILLAR_CONTENT[slug] && (
+          <section className="mt-10 rounded-[2rem] border border-[#eadbc9] bg-white p-6 sm:p-9" aria-labelledby="pilar-title">
+            <p className="eyebrow">Guia da categoria</p>
+            <h2 id="pilar-title" className="section-title mt-3">{PILLAR_CONTENT[slug].heading}</h2>
+            <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-[#8a7a68]">
+              Por Francisco Carlos Santana, 27 anos de experiência montando móveis · Atualizado em 1º de janeiro de 2027
+            </p>
+            <div className="mt-5 grid gap-8 lg:grid-cols-[1.6fr_1fr]">
+              <div className="space-y-4 text-sm leading-relaxed text-[#51483f] sm:text-base">
+                {PILLAR_CONTENT[slug].paragraphs.map((paragraph) => (
+                  <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+                ))}
+              </div>
+              <div>
+                <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#17212b]">Checklist rápido</h3>
+                <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#5b4a3a]">
+                  {PILLAR_CONTENT[slug].bullets.map((bullet) => (
+                    <li key={bullet} className="flex gap-2">
+                      <span aria-hidden="true" className="font-extrabold text-[#b84b34]">✓</span>
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+                <h3 className="mt-6 text-sm font-extrabold uppercase tracking-wide text-[#17212b]">Guias deste tema</h3>
+                <nav aria-label="Guias relacionados à categoria" className="mt-3 flex flex-wrap gap-2">
+                  {PILLAR_CONTENT[slug].guides.map((guide) => (
+                    <Link key={guide.href} href={guide.href} className="inline-flex min-h-11 items-center rounded-full border border-[#e5eaed] bg-white px-4 text-sm font-semibold text-[#34414d] transition hover:border-[#e66f51]">
+                      {guide.label}
+                    </Link>
+                  ))}
+                </nav>
+                <p className="mt-5 text-xs leading-relaxed text-[#8a7a68]">
+                  Curadoria de afiliado: alguns links podem gerar comissão, sem custo adicional para você. Preço, frete, prazo e estoque confira no anúncio atual.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
 
         <div className="mt-10">
           <ProductGrid products={items} />

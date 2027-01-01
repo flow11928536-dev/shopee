@@ -555,9 +555,25 @@ const SEEDS: Record<string, GuideSeed> = {
     },
     sub3: {
       heading: "Tabela comparativa MDF x MDP",
-      paragraphs: ["Resumo prático para decidir em segundos qual material faz sentido para você."],
+      paragraphs: ["Resumo prático para decidir em segundos qual material faz sentido para você. A tabela compara o comportamento típico de cada chapa; a ficha do anúncio é que declara o material, a espessura e o acabamento do modelo que você está olhando."],
     },
-    faq: genericFaq("diferença entre MDF e MDP"),
+    table: {
+      headers: ["Critério", "MDF", "MDP", "Ponto de atenção"],
+      rows: [
+        ["Miolo", "Fibras finas e uniformes", "Partículas maiores", "Confira o material por parte do móvel"],
+        ["Acabamento", "Aceita usinagem, friso e pintura", "Melhor em superfície reta com revestimento", "Detalhe ripado pede chapa que aceite o corte"],
+        ["Parafuso e ferragem", "Segura a rosca com mais firmeza", "Pede cuidado para não espanar", "Montagem e reaperto mudam a vida útil"],
+        ["Umidade", "Sofre se a borda ficar exposta", "Sofre se a borda ficar exposta", "Vedação da borda importa nos dois"],
+        ["Uso típico", "Portas com detalhe e peças pintadas", "Laterais, prateleiras e peças retas", "Espessura da chapa pesa tanto quanto o nome"],
+      ],
+    },
+    faq: [
+      { question: "MDF é sempre melhor que MDP?", answer: "Não. MDF leva vantagem em acabamento, usinagem e pintura; MDP bem especificado funciona bem em peça reta e costuma custar menos. Durabilidade depende de espessura, borda vedada, ferragem e montagem." },
+      { question: "MDP aguenta guarda-roupa e cozinha?", answer: "Aguenta quando a chapa, as ferragens e a montagem são adequadas e a borda está vedada. Em cozinha, o ponto crítico é umidade perto da pia e do piso, nos dois materiais." },
+      { question: "Como sei se o anúncio é MDF ou MDP de verdade?", answer: "Anúncio sério declara o material por parte do móvel: estrutura, portas e gavetas podem ser de chapas diferentes. Se a descrição só diz madeira sem especificar, pergunte ao vendedor antes de comprar." },
+      { question: "Espessura da chapa importa mais que o material?", answer: "Importa muito: prateleira longa e fina empena com peso em qualquer chapa. Confira a espessura declarada nas peças que carregam peso e compare modelos com a mesma especificação." },
+      { question: "Móvel misto, com MDF e MDP, é problema?", answer: "Não necessariamente: é comum usar cada chapa onde ela rende melhor. O problema é pagar por uma especificação e receber outra, por isso a declaração por parte do móvel precisa estar clara no anúncio." },
+    ],
   },
   // Cole este bloco DENTRO do objeto SEEDS (após as seeds existentes):
 
@@ -1415,7 +1431,7 @@ const SEEDS: Record<string, GuideSeed> = {
   "melhores-guarda-roupas-casal-baratos": {
     keyword: "melhores guarda-roupas casal baratos",
     h1: "Melhores Guarda-Roupas Casal Baratos e Espaçosos em 2026",
-    intro: "Nem todo guarda-roupa de casal precisa custar uma fortuna. Em 2026, há opções excelentes por menos de R$ 1.000 com bom espaço interno, portas de correr e espelho. O segredo é saber onde procurar e o que priorizar. Aqui está a lista dos melhores custo-benefício do momento.",
+    intro: "Guarda-roupa de casal barato de verdade é o que cabe no quarto, guarda a roupa sem amassar e fecha a conta com frete e montagem. Aqui está o critério para comparar modelos econômicos sem confiar em preço antigo.",
     heroImage: IMG.melhoresGR,
     heroAlt: "Quarto de casal com guarda-roupa barato e espaçoso em MDP",
     cross: CROSS_SELL["quarto"],
@@ -1431,7 +1447,7 @@ const SEEDS: Record<string, GuideSeed> = {
       paragraphs: [
         "Um guarda-roupa barato não significa baixa qualidade. Os melhores modelos econômicos usam MDP de 15mm a 18mm, com revestimento BP (baixa pressão) em cores neutras (branco, off-white, amendoim). Eles têm portas de correr para economizar espaço e, geralmente, incluem um espelho central e divisões internas simples: cabideiro, 2-3 prateleiras e gavetas.",
         "O truque para economizar sem perder espaço: opte por modelos com 6 a 8 portas, que oferecem boa capacidade sem ocupar a parede toda. Guarda-roupas com espelho embutido também são uma mão na roda, pois você não precisa comprar um espelho separado.",
-        "Outra dica: compre durante as promoções sazonais (Black Friday, Dia dos Solteiros, liquidações de estoque). Descontos de 20-40% são comuns e podem transformar um modelo de R$ 1.200 em R$ 800.",
+        "Compare o custo total com frete e montagem e confira preço e condições no anúncio atual: campanha muda e valor antigo não garante o valor de hoje.",
       ],
       bullets: [
         "MDP 15-18mm com revestimento BP – custo-benefício.",
@@ -1443,29 +1459,29 @@ const SEEDS: Record<string, GuideSeed> = {
     sub2: {
       heading: "Modelos mais vendidos com bom custo-benefício",
       paragraphs: [
-        "O Guarda-Roupa Casal Easy Slim 8 Portas (Panorama Móveis) lidera as vendas com avaliação 4,8 e preço em torno de R$ 650. É em MDP com espelho e estrutura bem resistente. O Classic 6 Portas 6 Gavetas (100% MDF) custa um pouco mais (R$ 600-700) mas oferece excelente acabamento e durabilidade.",
-        "Para quem precisa de um modelo mais compacto, o Harvard 3 Portas com Espelho (R$ 699) é uma ótima opção para quartos menores, mantendo boa capacidade de armazenamento.",
+        "Nos modelos abaixo, compare largura, profundidade útil, divisão interna e ferragens declaradas. Preço, frete e prazo mudam por campanha e CEP: confira no anúncio atual antes de decidir.",
+        "Para quarto menor, priorize profundidade útil que não amasse o cabide e porta que não trave a circulação, mesmo que isso signifique menos portas.",
       ],
     },
     callout: {
       variant: "dica",
       title: "💡 Dica de economia",
-      text: "Compre o guarda-roupa sem as gavetas internas, se possível. Gavetas adicionam de R$ 100 a R$ 300 ao preço. Você pode comprar organizadores de plástico ou cestos depois, gastando menos e mantendo a funcionalidade.",
+      text: "Some frete e montagem ao preço do guarda-roupa antes de comparar. O modelo mais barato na foto pode deixar de ser o mais barato no custo total.",
     },
     sub3: {
       heading: "Comparativo dos melhores modelos econômicos",
       paragraphs: [
-        "A tabela abaixo compara os modelos mais baratos e espaçosos disponíveis em 2026. Preços podem variar conforme promoção e região.",
+        "Compare os modelos pelo critério de medida, material e ferragem. Preços e condições variam conforme promoção e região: confira no anúncio atual.",
       ],
     },
     faq: [
       {
         question: "Qual o guarda-roupa casal mais barato e espaçoso?",
-        answer: "O Guarda-Roupa Casal Easy Slim 8 Portas com Espelho (Panorama Móveis) é o campeão de custo-benefício: custa cerca de R$ 650 e tem ótima capacidade e avaliação 4,8. O Classic 6 Portas 6 Gavetas (MDF) é outro excelente, por volta de R$ 600 com descontos.",
+        answer: "O que fecha com a sua parede, com profundidade útil para cabides e com o custo total somando frete e montagem. Compare os modelos do catálogo e confira preço e condições no anúncio atual.",
       },
       {
         question: "Vale a pena comprar guarda-roupa com espelho?",
-        answer: "Sim! Além de funcional, o espelho amplia visualmente o quarto e elimina a necessidade de comprar um espelho separado. Modelos com espelho central costumam custar apenas R$ 50-100 a mais que os sem espelho.",
+        answer: "Vale quando falta parede livre para espelho separado. Confira peso, fixação e cuidado na entrega, e compare o custo total com o modelo sem espelho no anúncio atual.",
       },
       {
         question: "Quantas portas são ideais para um casal?",
@@ -1473,7 +1489,7 @@ const SEEDS: Record<string, GuideSeed> = {
       },
       {
         question: "Guarda-roupa de MDP barato é durável?",
-        answer: "Sim, desde que seja de 18mm e com bordas bem vedadas. Com manutenção básica (evitar umidade, não sobrecarregar prateleiras), ele dura de 10 a 15 anos. Marcas como Panorama Móveis e Madesa têm boa reputação.",
+        answer: "Pode durar bem se chapa, bordas, ferragens e montagem forem adequadas e o móvel ficar longe de umidade. Confira espessura e material declarados na ficha, sem confiar em promessa de anos de uso.",
       },
       {
         question: "Onde encontrar as melhores promoções de guarda-roupa?",
@@ -1500,12 +1516,12 @@ const SEEDS: Record<string, GuideSeed> = {
       heading: "Medidas: o primeiro e mais importante passo",
       paragraphs: [
         "Pegue a trena e meça a largura, altura e profundidade da parede onde o guarda-roupa vai ficar. Deixe pelo menos 10 cm de folga de cada lado para circulação e montagem. A altura padrão dos modelos é 200-210 cm – verifique se seu pé-direito comporta.",
-        "A profundidade mínima para um guarda-roupa funcional é 45 cm (para cabideiros laterais) e 50 cm para cabideiros frontais. Se o espaço for muito curto, opte por modelos com portas de correr, que não precisam de área para abertura. Em quartos muito pequenos (menos de 2,5m de largura), um guarda-roupa de 3 portas pode ser a única solução.",
+        "A profundidade é o ponto que mais aperta no uso: cabide de adulto precisa de folga para a roupa não amassar contra a porta, então confira a profundidade útil declarada na ficha, e não só a medida externa. Modelo slim economiza quarto, mas pode apertar casaco e vestido. Se o espaço na frente for curto, portas de correr evitam a área de abertura; em quarto estreito, um modelo mais largo com correr pode caber melhor que um de abrir mais estreito.",
       ],
       bullets: [
         "Largura: deixe 10 cm de folga de cada lado.",
         "Altura: padrão 200-210 cm – confira o pé-direito.",
-        "Profundidade: mínimo 45 cm (frontal) ou 50 cm (lateral).",
+        "Profundidade: confira a medida útil interna para cabides na ficha.",
         "Portas de correr: indispensáveis em quartos pequenos.",
       ],
     },
@@ -1524,13 +1540,22 @@ const SEEDS: Record<string, GuideSeed> = {
     sub3: {
       heading: "Escolha entre portas de correr, abrir ou ripadas",
       paragraphs: [
-        "Portas de correr são as melhores para quartos pequenos, pois não precisam de área para abertura. Portas de abrir (tipo 'bater') exigem cerca de 60 cm na frente do guarda-roupa, o que pode ser inviável em ambientes compactos. Portas ripadas em MDF estão na moda e dão um toque contemporâneo, mas tendem a ser mais caras.",
+        "Portas de correr economizam a área de abertura, mas você acessa um lado de cada vez e o trilho precisa de alinhamento e manutenção. Portas de abrir mostram o interior inteiro e pedem espaço livre na frente do móvel. Porta com detalhe, como ripado, depende da chapa e do acabamento declarados no anúncio. A tabela resume a troca para você decidir pelo seu quarto, não pela foto.",
+      ],
+    },
+    table: {
+      headers: ["Tipo de porta", "Ponto forte", "Ponto de atenção", "Serve para você se"],
+      rows: [
+        ["Correr", "Não pede área de abertura", "Acesso a um lado por vez; trilho pede alinhamento", "A cama fica perto do guarda-roupa"],
+        ["Abrir", "Mostra o interior inteiro", "Precisa de espaço livre na frente", "Há circulação folgada no quarto"],
+        ["Com espelho", "Dispensa espelho separado", "Peso e cuidado na entrega e na limpeza", "Falta parede livre para espelho"],
+        ["Slim", "Ocupa menos profundidade", "Pode apertar cabide e casaco", "A profundidade útil declarada atende sua roupa"],
       ],
     },
     faq: [
       {
         question: "Qual o tamanho ideal de guarda-roupa para quarto pequeno?",
-        answer: "Para quartos com largura menor que 3m, o ideal é um guarda-roupa com 2 a 3 portas (80-120 cm de largura) e portas de correr. A profundidade deve ser de 45 a 50 cm e a altura de 200 a 210 cm.",
+        answer: "Depende da parede livre e da circulação, não só do número de portas. Meça largura, altura e profundidade útil para cabides, marque a área no chão e teste a abertura das portas com a cama no lugar antes de decidir o tamanho.",
       },
       {
         question: "Porta de correr ou de abrir: qual ocupa menos espaço?",
@@ -1538,11 +1563,11 @@ const SEEDS: Record<string, GuideSeed> = {
       },
       {
         question: "Posso colocar um guarda-roupa de 6 portas em um quarto pequeno?",
-        answer: "Depende da largura do quarto. Um guarda-roupa de 6 portas tem cerca de 2,4-2,6m de largura. Em um quarto com largura de 3m, ainda sobra espaço para circulação (cerca de 40-60 cm). Meça a largura disponível e faça o teste com fita crepe no chão antes de comprar.",
+        answer: "Depende da largura declarada do modelo e do espaço que sobra para circular e abrir as portas. Meça a parede, marque a área com fita no chão e confira o caminho de entrega: caixa maior que a porta ou o elevador inviabiliza a compra.",
       },
       {
         question: "Qual material é melhor para quarto pequeno?",
-        answer: "MDP de 18mm é o mais indicado para quartos pequenos – é resistente, mais barato e, se bem montado, dura muitos anos. MDF é mais caro e recomendado se você quer portas com detalhes diferenciados.",
+        answer: "O material certo depende da peça e do acabamento: MDP bem especificado funciona em peça reta; MDF leva vantagem em porta com detalhe e pintura. Confira material por parte do móvel, espessura das chapas e ferragens na ficha do anúncio.",
       },
       {
         question: "Como otimizar o espaço interno do guarda-roupa?",
@@ -1556,7 +1581,7 @@ const SEEDS: Record<string, GuideSeed> = {
   "melhores-cozinhas-moduladas-baratas": {
     keyword: "melhores cozinhas moduladas baratas",
     h1: "Melhores Cozinhas Moduladas Baratas para Apartamento",
-    intro: "Ter uma cozinha bonita e funcional não precisa custar um apartamento. Com um bom planejamento e a escolha certa dos módulos, você monta uma cozinha modulada completa por menos de R$ 2.000. Aqui estão os melhores modelos baratos e acessíveis para apartamento.",
+    intro: "Cozinha modulada barata de verdade é a que fecha com a sua parede, com o ponto de água e com o custo total: módulos, tampo, cuba, frete e montagem. Aqui está o critério para comparar modelos econômicos sem pagar por peça que falta.",
     heroImage: IMG.cozinha,
     heroAlt: "Cozinha modulada barata e moderna com armários em MDP",
     cross: CROSS_SELL["cozinha"],
@@ -1570,55 +1595,63 @@ const SEEDS: Record<string, GuideSeed> = {
     sub1: {
       heading: "O que torna uma cozinha modulada barata e de qualidade",
       paragraphs: [
-        "Uma cozinha modulada barata não significa baixa qualidade. Os melhores modelos econômicos usam MDP de 15mm com revestimento BP (baixa pressão) em cores neutras (branco, cinza, off-white). Eles têm módulos básicos: armário superior e inferior, balcão e, em alguns casos, nicho para micro-ondas.",
-        "O segredo para economizar sem perder a função: opte por modelos com portas lisas (sem detalhes) e puxadores simples de PVC. Isso reduz o custo de produção e o preço final. Módulos com 'efeito ripado' ou 'alto brilho' podem custar o dobro.",
-        "Fique atento também ao número de módulos. Um conjunto básico para apartamento pequeno tem de 8 a 11 portas. Se você precisar de mais espaço, pode adicionar um armário aéreo extra depois.",
+        "Uma cozinha modulada barata não significa baixa qualidade, mas exige leitura da ficha: material e espessura das chapas, revestimento, ferragens e lista de módulos inclusos variam muito entre anúncios parecidos na foto. Confira cada item declarado antes de comparar preço.",
+        "Para economizar sem perder função, compare conjuntos com o mesmo pacote: número de módulos, tampo e cuba inclusos ou à parte, e ferragens declaradas. Acabamento com detalhe costuma custar mais; se o orçamento é curto, priorize medida certa, borda vedada e gaveta que aguenta o uso diário.",
+        "Fique atento também ao número de módulos e à possibilidade de expandir depois com aéreo ou balcão extra da mesma linha, se o fabricante oferecer. Começar pelo conjunto que fecha a parede e crescer por etapas evita trocar a cozinha inteira.",
       ],
       bullets: [
-        "MDP 15mm com revestimento BP – econômico e resistente.",
-        "Portas lisas e puxadores simples de PVC – menores custos.",
-        "Conjunto básico com 8-11 portas – suficiente para apartamento.",
-        "Possibilidade de expansão com módulos extras.",
+        "Material, espessura e revestimento declarados na ficha.",
+        "Tampo, cuba e ferragens: inclusos ou à parte, por escrito.",
+        "Medidas dos módulos fechando com a parede e os pontos da cozinha.",
+        "Possibilidade de expansão com módulos extras da mesma linha.",
       ],
     },
     sub2: {
-      heading: "Modelos mais vendidos com melhor custo-benefício",
+      heading: "Como comparar os modelos econômicos do catálogo",
       paragraphs: [
-        "A Cozinha Compacta Pop (Madesa) é a campeã de vendas por menos de R$ 600. Tem 8 portas, balcão e tampo branco, ideal para apartamentos de até 4m². A Cozinha Reims 310001 (também Madesa) é um pouco mais cara (R$ 719) mas vem com armário e balcão em preto, design mais moderno.",
-        "Para quem quer mais espaço, a Cozinha Modulada Completa Móveis Home tem 10 portas e 6 gavetas por cerca de R$ 630 – excelente custo-benefício para quem precisa de bastante armazenamento.",
+        "Nos modelos abaixo, compare o pacote completo de cada anúncio: módulos, tampo, cuba, ferragens, frete e montagem. Preço e condições mudam com campanha e CEP, então o valor que vale é o do anúncio atual, conferido antes de fechar.",
+        "Se a parede é curta, um conjunto compacto com aéreo resolve com menos peças. Se você precisa de mais armazenamento, a modulada permite crescer por etapas, desde que as medidas fechem com folga para abrir portas e gavetas sem bater em geladeira, fogão ou parede lateral.",
       ],
     },
     callout: {
       variant: "dica",
       title: "💡 Dica para economizar ainda mais",
-      text: "Compre a cozinha sem o tampo de pia (alguns modelos vendem o tampo separado) e compre um tampo de granilite ou fórmica em uma loja de materiais de construção. Você pode economizar até R$ 100-200.",
+      text: "Antes de fechar, confira se tampo e cuba estão inclusos. Se forem à parte, some esse custo ao conjunto e compare o total com os modelos completos: é assim que a cozinha barata continua barata no fim.",
     },
     sub3: {
-      heading: "Comparativo dos melhores modelos baratos",
+      heading: "Comparativo: compacta, modulada ou planejada",
       paragraphs: [
-        "Resumo dos modelos mais baratos e bem avaliados disponíveis atualmente:",
+        "A tabela compara o formato, não um preço fechado: valores, frete e itens inclusos mudam por anúncio e por CEP. Use o critério para escolher o formato e confira as condições atuais de cada modelo.",
+      ],
+    },
+    table: {
+      headers: ["Formato", "Ponto forte", "Ponto de atenção", "Serve para você se"],
+      rows: [
+        ["Compacta", "Menos peças para parede curta", "Confira tampo e cuba inclusos", "A cozinha é pequena e a parede é reta"],
+        ["Modulada", "Monta por etapas e troca um módulo depois", "Medidas precisam fechar com a parede e os pontos", "Você quer crescer o conjunto aos poucos"],
+        ["Planejada", "Aproveita medida irregular", "Custo e prazo dependem de orçamento próprio", "A planta tem nicho, pilar ou medida fora do padrão"],
       ],
     },
     faq: [
       {
-        question: "Qual a cozinha modulada mais barata e boa?",
-        answer: "A Cozinha Compacta Pop da Madesa é a mais vendida, custando cerca de R$ 549. Tem 8 portas, balcão e tampo branco, ótima para apartamentos pequenos. Avaliação 4,8 na Shopee.",
+        question: "Qual a cozinha modulada barata que vale a pena?",
+        answer: "A que fecha com a sua parede e com o custo total: módulos, tampo, cuba, frete e montagem somados. Compare modelos com o mesmo pacote de itens inclusos e confira preço e condições no anúncio atual.",
       },
       {
         question: "Quantos módulos preciso para uma cozinha de apartamento?",
-        answer: "Para um apartamento de até 40m², um conjunto com 8-11 portas (superior + inferior) é suficiente. Isso dá cerca de 2,5-3,0m de largura de parede ocupada.",
+        answer: "Depende da parede livre, dos pontos de água e tomada e do que você guarda. Meça a parede, marque geladeira e fogão no desenho e só depois conte módulos: conjunto que não fecha a medida sai caro em adaptação.",
       },
       {
         question: "Vale a pena comprar cozinha modulada usada?",
-        answer: "Sim, se estiver em bom estado. Verifique as bordas (não podem estar inchadas) e as ferragens (devem abrir e fechar suavemente). O preço de usada costuma ser 50-60% do valor novo.",
+        answer: "Pode valer se bordas não estiverem inchadas, ferragens abrirem sem travar e as medidas fecharem com a sua parede. Some transporte e remontagem ao preço antes de comparar com um conjunto novo.",
       },
       {
         question: "Qual material é melhor para cozinha modulada barata?",
-        answer: "MDP 15mm com revestimento BP texturizado. É resistente, fácil de limpar e tem bom custo-benefício. Evite MDP de 12mm (muito fino) e MDF (mais caro e não necessário para cozinhas populares).",
+        answer: "Confira material e espessura declarados por parte do móvel e, principalmente, a vedação das bordas perto da pia. Em cozinha, umidade na borda encurta a vida de qualquer chapa mal vedada.",
       },
       {
         question: "Posso montar a cozinha modulada sozinho?",
-        answer: "Sim, a maioria vem com manual e ferragens. Se você tem habilidades básicas de marcenaria, monta em 2-4 horas. Para conjuntos maiores, peça ajuda a um amigo ou contrate um montador (custo de R$ 100-200).",
+        answer: "Depende do conjunto, do manual e da sua experiência com nível, furadeira e fixação de aéreo em parede. Aéreo mal fixado é risco: se não tiver segurança, contrate um montador e some esse custo à comparação.",
       },
     ],
   },
