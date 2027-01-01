@@ -89,6 +89,80 @@ const DIRECT_ANSWERS: Record<string, { heading: string; answer: string; bullets:
       "Comprar local em Marília vence quando frete, prazo e montagem apagam a diferença de preço.",
     ],
   },
+  "mdf-vs-mdp-diferenca": {
+    heading: "Resposta direta: MDF ou MDP, qual é melhor?",
+    answer:
+      "Nenhum dos dois vence em tudo. MDF tem miolo uniforme, aceita usinagem, friso e pintura e segura parafuso com mais firmeza. MDP é feito de partículas, costuma custar menos e funciona bem em peça reta, como lateral e prateleira. O que decide a durabilidade é o conjunto: espessura da chapa, borda bem vedada, ferragem e montagem nivelada.",
+    bullets: [
+      "Porta com detalhe, ripado ou pintura: MDF leva vantagem pelo acabamento.",
+      "Peça reta e orçamento apertado: MDP bem especificado resolve sem pagar a mais.",
+      "Cozinha e área úmida: vedação da borda importa mais que o nome da chapa.",
+      "Confira o material por parte do móvel: estrutura, portas e gavetas podem ser diferentes no mesmo produto.",
+    ],
+  },
+  "melhores-cozinhas-moduladas-baratas": {
+    heading: "Resposta direta: como achar cozinha modulada barata sem cair em armadilha?",
+    answer:
+      "Compare o custo total, não o preço da foto: módulos mais tampo, cuba, frete e montagem quando forem à parte. Cozinha barata boa é a que fecha com a sua parede, com o ponto de água e com o que está incluso declarado no anúncio. Sem medida da parede e lista de itens inclusos, o menor preço costuma ser o que falta peça.",
+    bullets: [
+      "Meça a parede em três alturas e marque água, esgoto e tomadas antes de comparar.",
+      "Confira na descrição se tampo, cuba e ferragens acompanham ou são vendidos à parte.",
+      "Some frete e montagem ao preço do conjunto para comparar modelos de verdade.",
+      "Borda vedada e pés que afastam do piso molhado protegem o móvel da umidade.",
+    ],
+  },
+  "como-escolher-guarda-roupa-ideal": {
+    heading: "Resposta direta: como escolher o guarda-roupa ideal?",
+    answer:
+      "Comece pela medida, não pelo número de portas: largura e altura da parede, profundidade útil para cabides e espaço livre na frente para abrir as portas com a cama no lugar. Porta de correr economiza espaço de abertura; porta de abrir mostra o interior inteiro. Depois confira divisão interna, corrediça das gavetas e o caminho de entrega até o quarto.",
+    bullets: [
+      "Marque no chão a área do móvel e teste a abertura das portas antes de comprar.",
+      "Profundidade curta amassa cabide: confira a medida útil declarada na ficha.",
+      "Divisão interna precisa acompanhar o que você guarda: cabideiro, prateleira e gaveta.",
+      "Caixa maior que a porta, a escada ou o elevador é problema antes da montagem.",
+    ],
+  },
+};
+
+// Checklist do montador e data de revisão dos guias dinheiro revisados em
+// 01/01/2027. Data só onde houve revisão real nesta rodada.
+const GUIDE_CHECKLISTS: Record<string, { title: string; items: string[] }> = {
+  "mdf-vs-mdp-diferenca": {
+    title: "Checklist do montador: MDF e MDP sem erro",
+    items: [
+      "O anúncio declara o material por parte do móvel ou só diz madeira?",
+      "Qual é a espessura das chapas nas prateleiras longas e nas laterais?",
+      "A fita de borda está bem colada, principalmente perto de pia e piso?",
+      "Ferragens e parafusos são compatíveis com a chapa, sem espanar na montagem?",
+      "Para quem não serve: quem espera acabamento usinado pagando preço de peça reta, ou quem vai molhar a borda todo dia sem vedação.",
+    ],
+  },
+  "melhores-cozinhas-moduladas-baratas": {
+    title: "Checklist do montador: cozinha modulada barata",
+    items: [
+      "Parede medida em três alturas, com água, esgoto e tomadas marcados.",
+      "Lista de itens inclusos conferida: módulos, tampo, cuba e ferragens.",
+      "Folga para abrir portas e gavetas sem bater em geladeira, fogão ou parede.",
+      "Custo total somado com frete e montagem, sem confiar em preço antigo.",
+      "Para quem não serve: parede muito fora de esquadro ou ponto hidráulico longe do módulo de pia sem adaptação prevista.",
+    ],
+  },
+  "como-escolher-guarda-roupa-ideal": {
+    title: "Checklist do montador: guarda-roupa ideal",
+    items: [
+      "Parede, altura livre e área de abertura das portas medidas com a cama no lugar.",
+      "Profundidade útil para cabides conferida na ficha do anúncio.",
+      "Corrediça das gavetas, dobradiças ou trilho da porta de correr declarados.",
+      "Caminho de entrega medido: porta, corredor, escada e elevador.",
+      "Para quem não serve: quarto onde a caixa maior não entra ou onde a porta aberta trava a circulação toda vez.",
+    ],
+  },
+};
+
+const GUIDE_UPDATED: Record<string, string> = {
+  "mdf-vs-mdp-diferenca": "2027-01-01",
+  "melhores-cozinhas-moduladas-baratas": "2027-01-01",
+  "como-escolher-guarda-roupa-ideal": "2027-01-01",
 };
 
 function slugifyHeading(value: string) {
@@ -395,12 +469,15 @@ export default async function GuidePage({ params }: Props) {
       url: `${SITE.url}${path}`,
       inLanguage: "pt-BR",
         author: {
+      "@type": "Person",
       "@id": `${SITE.url}/sobre/#person`,
       name: "Francisco Carlos Santana",
       url: `${SITE.url}/sobre/#person`
          },
+      ...(GUIDE_UPDATED[slug] ? { dateModified: GUIDE_UPDATED[slug] } : {}),
       publisher: {
         "@type": "Organization",
+        "@id": `${SITE.url}/#organization`,
         name: SITE.name,
         url: SITE.url,
         logo: {
@@ -504,8 +581,14 @@ export default async function GuidePage({ params }: Props) {
               <Link href="/sobre" className="font-semibold text-white underline-offset-4 hover:underline">
                 Francisco Carlos Santana
               </Link>
-              , montador de móveis em Marília-SP com 27 anos de experiência
+              , de Marília-SP, com 27 anos de experiência montando móveis
             </span>
+            {GUIDE_UPDATED[slug] && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span>Atualizado em 1º de janeiro de 2027</span>
+              </>
+            )}
             <span aria-hidden="true">·</span>
             <span>
               {Math.ceil(
@@ -542,6 +625,26 @@ export default async function GuidePage({ params }: Props) {
                 <li key={bullet}>{bullet}</li>
               ))}
             </ul>
+          </section>
+        )}
+
+
+        {GUIDE_CHECKLISTS[slug] && (
+          <section aria-label={GUIDE_CHECKLISTS[slug].title} className="rounded-3xl border border-amber-200 bg-amber-50 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">
+              {GUIDE_CHECKLISTS[slug].title}
+            </h2>
+            <ul className="mt-4 space-y-2.5">
+              {GUIDE_CHECKLISTS[slug].items.map((item) => (
+                <li key={item} className="flex gap-2.5 text-stone-700">
+                  <span aria-hidden="true" className="font-extrabold text-emerald-700">✓</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-xs leading-relaxed text-stone-500">
+              Curadoria de afiliado: alguns links podem gerar comissão, sem custo adicional para você. Preço, frete, prazo e estoque confira no anúncio atual; não testamos os produtos citados.
+            </p>
           </section>
         )}
 
