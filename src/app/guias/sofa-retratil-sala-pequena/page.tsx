@@ -225,6 +225,16 @@ export default function GuiaSofaPremiumCompleto() {
             Sofá retrátil para sala pequena:{" "}
             <span className="text-zinc-400">qual não trava sua porta?</span>
           </h1>
+          <p className="mt-3 text-sm opacity-80">Por Francisco Carlos Santana, 27 anos de experiência montando móveis em Marília-SP · Atualizado em 1º de janeiro de 2027 · Link de afiliado identificado: posso ganhar comissão sem custo extra para você. Preço, frete e prazo só no anúncio atual.</p>
+          <section aria-label="Checklist do montador" className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-left">
+            <h2 className="font-bold">Checklist do montador antes de comprar</h2>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+              <li>Meça o ambiente, a porta e o caminho de entrada antes de fechar a compra.</li>
+              <li>Confira material, espessura das chapas e ferragens na ficha do anúncio atual.</li>
+              <li>Erro comum: comprar pelo preço sem conferir medida, material e ponto de atenção.</li>
+              <li>Não serve para você se a medida não couber com folga ou se o material não aguentar seu uso diário.</li>
+            </ul>
+          </section>
 
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600">
             Parede de 2,50m? Sofá de 2,75m trava a porta. E se a porta do

@@ -112,11 +112,24 @@ const organizationSchema = {
   logo: `${SITE.url}/loja-moveis-jardim-esmeralda-marilia-moveis-de-alto-padrao-marilia-logo.png`,
   description: "Portal independente de curadoria de móveis criado por Francisco Carlos Santana, montador de móveis em Marília-SP com 27 anos de experiência. Alguns links podem gerar comissão sem custo adicional para o comprador.",
   founder: { "@id": `${SITE.url}/sobre/#person` },
-  sameAs: ["https://www.youtube.com/@lojademoveismarilia"],
+  sameAs: ["https://www.youtube.com/@lojademoveismarilia", "https://www.instagram.com/lojademoveismarilia", "https://www.facebook.com/lojademoveismarilia", "https://br.pinterest.com/lojademoveismarilia/"],
   areaServed: {
     "@type": "Country",
     name: "Brasil"
   }
+};
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE.url}/sobre/#person`,
+  name: "Francisco Carlos Santana",
+  jobTitle: "Montador de móveis",
+  description: "Francisco Carlos Santana, de Marília-SP, com 27 anos de experiência montando móveis. Curadoria de móveis com medidas, materiais e pontos de atenção antes da compra.",
+  address: { "@type": "PostalAddress", addressLocality: "Marília", addressRegion: "SP", addressCountry: "BR" },
+  knowsAbout: ["montagem de móveis", "guarda-roupa", "cozinha modulada", "MDF", "MDP", "ferragens de móveis", "sofá retrátil", "painel ripado"],
+  worksFor: { "@id": `${SITE.url}/#organization` },
+  sameAs: ["https://www.instagram.com/lojademoveismarilia", "https://www.facebook.com/lojademoveismarilia", "https://www.youtube.com/@lojademoveismarilia", "https://br.pinterest.com/lojademoveismarilia/"],
 };
 
 const websiteSchema = {
@@ -134,7 +147,7 @@ const websiteSchema = {
 
 const graphSchema = {
   "@context": "https://schema.org",
-  "@graph": [organizationSchema, websiteSchema],
+  "@graph": [organizationSchema, personSchema, websiteSchema],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -118,7 +118,8 @@ export default function HomePage() {
             <FranciscoBadge />
             <div className="relative z-10 w-full p-6 pb-8 text-white sm:p-10 lg:p-14">
               <p className="inline-flex rounded-full bg-white/15 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[0.16em] backdrop-blur">Francisco Carlos Santana · 27 anos de experiência montando móveis</p>
-              <h1 id="home-title" className="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:text-8xl">Sua casa nova começa com <em className="not-italic text-[#ffb59f]">a escolha certa.</em></h1>
+              <h1 id="home-title" className="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:text-8xl">Loja de móveis em Marília: sofás, guarda-roupas e cozinhas <em className="not-italic text-[#ffb59f]">selecionados por quem montou móveis por 27 anos</em></h1>
+              <p className="mt-4 font-serif text-2xl text-white/90">Sua casa nova começa com a escolha certa.</p>
               <p className="mt-5 max-w-xl text-base leading-7 text-white/85 sm:text-lg">Curadoria de quem montou móveis por 27 anos em Marília: medidas, materiais e pontos de atenção antes de você conferir a oferta atual. <Link href="/sobre" className="font-bold text-white underline decoration-[#ffb59f] decoration-2 underline-offset-4">Conheça quem indica</Link>.</p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <Link href="#ofertas" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-[#e66f51] px-8 text-base font-extrabold text-white shadow-[0_16px_35px_rgba(230,111,81,0.45)] transition hover:bg-[#b84b34]">Ver ofertas em destaque <ArrowRight size={19} /></Link>

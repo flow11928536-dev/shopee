@@ -111,42 +111,8 @@ const buildProductSchemas = (produtos: Product[]): Record<string, unknown>[] => 
         produto.descricao?.replace(/<[^>]*>/g, "").slice(0, 300) ||
         `${produto.name} - confira preço, frete e prazo no anúncio atual.`,
       brand: { "@type": "Brand", name: "Moveis Marilia" },
-      offers: [
-        {
-          "@type": "Offer",
-          url: addUtmParams(produto.affiliateLink, "moveis_marilia", "blog", `compra_${detectPlatform(produto.affiliateLink).toLowerCase().replace(/\s+/g, "_")}`),
-          priceCurrency: "BRL",
-          price: price.toFixed(2),
-          availability: "https://schema.org/InStock",
-          itemCondition: "https://schema.org/NewCondition",
-          seller: { "@type": "Organization", name: detectPlatform(produto.affiliateLink) },
-        },
-      ],
     };
 
-    // Adiciona oferta da Shopee se existir
-    if (produto.shopeeLink) {
-      (productSchema.offers as Array<Record<string, unknown>>).push({
-        "@type": "Offer",
-        url: addUtmParams(produto.shopeeLink, "moveis_marilia", "blog", `compra_shopee`),
-        priceCurrency: "BRL",
-        price: price.toFixed(2),
-        availability: "https://schema.org/InStock",
-        itemCondition: "https://schema.org/NewCondition",
-        seller: { "@type": "Organization", name: detectPlatform(produto.shopeeLink || "") },
-      });
-    }
-
-    // Adiciona aggregateRating se houver avaliação
-    if (produto.rating && produto.reviews) {
-      productSchema.aggregateRating = {
-        "@type": "AggregateRating",
-        ratingValue: produto.rating,
-        reviewCount: produto.reviews,
-        bestRating: "5",
-        worstRating: "1",
-      };
-    }
 
     schemas.push(productSchema);
   }
