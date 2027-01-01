@@ -490,20 +490,6 @@ const reviewSchema = {
   },
 };
 
-const aggregateRatingSchema = {
-  "@context": "https://schema.org",
-  "@type": "AggregateRating",
-  "@id": `${SITE.url}/moveis-para-bebe/#aggregaterating`,
-  ratingValue: reviewData.nota,
-  ratingCount: reviewData.totalReviews,
-  bestRating: 10,
-  worstRating: 1,
-  itemReviewed: {
-    "@type": "Thing",
-    name: "Móveis para Bebê - Loja de Móveis Marília",
-  },
-};
-
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -610,7 +596,6 @@ const jsonLd = [
   howToSchema,
   articleSchema,
   reviewSchema,
-  aggregateRatingSchema,
   breadcrumbSchema,
   faqSchema,
   itemListSchema,
