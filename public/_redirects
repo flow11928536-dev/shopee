@@ -116,7 +116,8 @@
 /produto/mesa-gamer-em-l-3-gavetas-nexus-multimoveis-mp6048-preto-150cm /produto/mesa-gamer-de-canto-em-l-3-gavetas-nexus-mp4781-madeirado-preto-150cm/ 301
 /confirmar-estoque/paineis /categoria/paineis/ 301
 /guia /guias/ 301
-/ofertas/ / 301
+/ofertas /moveis-baratos 301
+/ofertas/ /moveis-baratos 301
 
 # ============================================================
 # ETAPA 2 (2026-12-21): guias fundidos -> URL canônica
@@ -197,3 +198,12 @@
 /comparativos/melhores-geladeiras-frost-free/ /geladeira-inverter-frost-free 301
 /comparativos/geladeira-brastemp-ou-consul /geladeira-inverter-frost-free#brastemp-ou-consul 301
 /comparativos/geladeira-brastemp-ou-consul/ /geladeira-inverter-frost-free#brastemp-ou-consul 301
+
+# 404 importantes GSC/Bing 02/01/2027: variantes com barra final e
+# URLs comerciais curtas -> equivalente real (nunca home em massa)
+/categoria/racks/ /categoria/paineis 301
+/guia/como-pintar-moveis-madeira/ /guia/como-restaurar-moveis-madeira 301
+/ofertas-mercado-livre /moveis-baratos 301
+/ofertas-mercado-livre/ /moveis-baratos 301
+/kitnet/ /guia/como-escolher-moveis-apartamento-pequeno 301
+/quarto-menina/ /guia/moveis-quarto-infantil 301
